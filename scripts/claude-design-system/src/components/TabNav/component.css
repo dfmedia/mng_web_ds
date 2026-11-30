@@ -8,7 +8,7 @@
 }
 .mngds-tab-nav--desktop .mngds-tab-nav__nav { max-width: var(--mng-tab-nav-breakpoint-desktop-nav-width); }
 .mngds-tab-nav__tab-list {
-  display: flex; gap: var(--mng-tab-nav-base-nav-tab-list-gap); justify-content: flex-start; align-items: flex-start;
+  display: flex; gap: var(--mng-spacing-100) /* the 8px default gap; the Figma Mobile start variant shows the 12px step (spacing/150) that fit() picks there */; justify-content: flex-start; align-items: flex-start;
   position: relative; flex: 1 1 auto; margin: 0; padding: 0; list-style: none; min-width: 0; max-width: 100%;
   overflow-x: auto; overflow-y: hidden; scroll-behavior: auto; scrollbar-width: none; -ms-overflow-style: none;
 }

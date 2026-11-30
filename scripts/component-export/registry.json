@@ -514,7 +514,7 @@
       "node": "3629:44949",
       "description": "One tab in the Tab Nav bar (For You feature: Editor's Picks / For You). Named Homepage Tab until 2026-11-16. State = Default, Hover, Active, Focus; Label text property.",
       "rules": [
-        "**Text:** Noto Sans SemiBold 12 (`font/size/12`, `font/style/semibold`), line height auto, letter spacing 0, uppercase.",
+        "**Text:** Noto Sans SemiBold 12 (`font/size/12`, `font/style/semibold`), line height auto, letter spacing 0, title case as typed (Karl, 2026-11-30; was uppercase).",
         "**Colors:** Default `color/gray/200`; Hover `color/gray/min`; Active `color/gray/black` with a 2px `color/theme/primary` underline; Focus a 2px `color/gray/black` ring set 3px inside the tab.",
         "**Padding:** 12px (`spacing/150`) top and bottom, 8px (`spacing/100`) left and right (Karl, 2026-11-24; was 16px), then a 2px underline (transparent unless Active) that overlaps the bar's 1px rule.",
         "**Accessibility:** a button with `role=tab`, `aria-selected` and `aria-controls`; keyboard focus shows the Focus state."

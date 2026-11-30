@@ -9,7 +9,7 @@ component_key: f6f0992bc1126f8cfc17158b13600b3a8318213e
 variants: 8
 tokens: tab-nav.tokens.json
 skeleton: tab-nav.html
-exported: 2026-11-25
+exported: 2026-11-30
 ---
 
 # Tab Nav
@@ -49,9 +49,9 @@ Default variant `Desktop / None` (hidden layers marked):
 - **Breakpoint=Desktop, Overflow=None** `COMPONENT`: 1280×42, vertical, gap 0, padding 0/0/0/0, fixed×hug
   - **Bottom Border** `RECTANGLE`: 1280×1, fixed×fixed, absolute
   - **Nav** `FRAME`: 1280×42, horizontal, gap 0, padding 0/8/0/8, fixed×hug
-    - **Tab List** `FRAME`: 184×42, horizontal, gap 8, padding 0/0/0/0, hug×hug
-      - **Tab** `INSTANCE`: 107×42, vertical, gap 0, padding 0/0/0/0, hug×hug, instance of Tab Nav Item (State=Active)
-      - **Tab** `INSTANCE`: 69×42, vertical, gap 0, padding 0/0/0/0, hug×hug, instance of Tab Nav Item (State=Default)
+    - **Tab List** `FRAME`: 162×42, horizontal, gap 8, padding 0/0/0/0, hug×hug
+      - **Tab** `INSTANCE`: 94×42, vertical, gap 0, padding 0/0/0/0, hug×hug, instance of Tab Nav Item (State=Active)
+      - **Tab** `INSTANCE`: 60×42, vertical, gap 0, padding 0/0/0/0, hug×hug, instance of Tab Nav Item (State=Default)
 
 ## Component tokens
 
@@ -82,21 +82,28 @@ From `tab-nav.tokens.json`. References point at system tokens (`tokens/core/`, `
 | `tab-nav.base.nav.overflow-right-fade-chevron.padding-strip.background` | `{color.gray.max}` |
 | `tab-nav.base.nav.overflow-right-fade-chevron.padding-strip.height` | 41px |
 | `tab-nav.base.nav.overflow-right-fade-chevron.padding-strip.width` | 8px |
-| `tab-nav.base.nav.tab-list.gap` | `{spacing.100}` |
 | `tab-nav.base.nav.tab-list.width` | 216px |
 | `tab-nav.base.nav.tab-list.tab.height` | 42px |
 | `tab-nav.base.nav.tab-list.tab.icon-color` | `{color.gray.200}` |
 | `tab-nav.base.root.background` | `{color.gray.max}` |
 | `tab-nav.breakpoint-desktop.nav.width` | 1280px |
 | `tab-nav.breakpoint-desktop.root.width` | 1280px |
-| `tab-nav.breakpoint-desktop.overflow-none.nav.tab-list.tab.width` | 69px |
-| `tab-nav.breakpoint-desktop.overflow-start.nav.tab-list.tab.width` | 102px |
-| `tab-nav.breakpoint-desktop.overflow-middle.nav.tab-list.tab.width` | 102px |
-| `tab-nav.breakpoint-desktop.overflow-end.nav.tab-list.tab.width` | 82px |
-| `tab-nav.breakpoint-mobile.overflow-none.nav.tab-list.tab.width` | 69px |
-| `tab-nav.breakpoint-mobile.overflow-start.nav.tab-list.tab.width` | 125px |
-| `tab-nav.breakpoint-mobile.overflow-middle.nav.tab-list.tab.width` | 149px |
-| `tab-nav.breakpoint-mobile.overflow-end.nav.tab-list.tab.width` | 149px |
+| `tab-nav.breakpoint-desktop.overflow-none.nav.tab-list.gap` | `{spacing.100}` |
+| `tab-nav.breakpoint-desktop.overflow-none.nav.tab-list.tab.width` | 60px |
+| `tab-nav.breakpoint-desktop.overflow-start.nav.tab-list.gap` | `{spacing.100}` |
+| `tab-nav.breakpoint-desktop.overflow-start.nav.tab-list.tab.width` | 94px |
+| `tab-nav.breakpoint-desktop.overflow-middle.nav.tab-list.gap` | `{spacing.100}` |
+| `tab-nav.breakpoint-desktop.overflow-middle.nav.tab-list.tab.width` | 94px |
+| `tab-nav.breakpoint-desktop.overflow-end.nav.tab-list.gap` | `{spacing.100}` |
+| `tab-nav.breakpoint-desktop.overflow-end.nav.tab-list.tab.width` | 73px |
+| `tab-nav.breakpoint-mobile.overflow-none.nav.tab-list.gap` | `{spacing.100}` |
+| `tab-nav.breakpoint-mobile.overflow-none.nav.tab-list.tab.width` | 60px |
+| `tab-nav.breakpoint-mobile.overflow-start.nav.tab-list.gap` | `{spacing.150}` |
+| `tab-nav.breakpoint-mobile.overflow-start.nav.tab-list.tab.width` | 114px |
+| `tab-nav.breakpoint-mobile.overflow-middle.nav.tab-list.gap` | `{spacing.100}` |
+| `tab-nav.breakpoint-mobile.overflow-middle.nav.tab-list.tab.width` | 134px |
+| `tab-nav.breakpoint-mobile.overflow-end.nav.tab-list.gap` | `{spacing.100}` |
+| `tab-nav.breakpoint-mobile.overflow-end.nav.tab-list.tab.width` | 134px |
 | `tab-nav.breakpoint-mobile.root.width` | 360px |
 
 ## Behavior and breakpoints
@@ -140,4 +147,4 @@ Production World Cup tabs (`ul.sr-nav-tabs > button.tab-btn`, staging.dailylocal
 - `tab-nav.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-11-30 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

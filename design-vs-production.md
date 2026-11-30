@@ -1668,6 +1668,7 @@ Lines: the drawer's top border (under the header, the full 300px) and the divide
 | Property | Production | Design |
 |---|---|---|
 | Tab font | Inter 600 12px | Noto Sans SemiBold, `font/size/12` |
+| Tab text case | Uppercase (`text-transform: uppercase`; checked on staging 2026-11-30) | Title case as typed, e.g. "Editor's Picks" (Karl, 2026-11-30; was uppercase) |
 | Tab letter spacing | 0.14em (1.68px) | 0 (no token; the production top nav and Subscriber Only badge use none) |
 | Default text | `#6B7280` | `color/gray/200` (#5E5D5C, 6.6:1 on white) |
 | Hover text | `#111827` | `color/gray/min` (#141414) |

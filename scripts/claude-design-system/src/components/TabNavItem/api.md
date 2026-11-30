@@ -10,7 +10,7 @@ h(TabNavItem, { label: 'For You', controls: 'panel-for-you', id: 'tab-for-you', 
 |---|---|---|
 | `selected` | boolean: Active look + `aria-selected` | `false` |
 | `state` | `'Default'`, `'Hover'`, `'Active'`, `'Focus'` (documentation only) | unset |
-| `label` | text (shown uppercase) | `"Editor's Picks"` |
+| `label` | text, shown as typed in title case (e.g. "Editor's Picks") | `"Editor's Picks"` |
 | `controls` | panel id, set as `aria-controls` | |
 | `id`, `onClick`, `tabIndex`, … | button attributes | |
 

@@ -10,7 +10,7 @@
   font-family: var(--mng-tab-nav-item-base-label-container-label-font-family);
   font-size: var(--mng-tab-nav-item-base-label-container-label-font-size);
   font-weight: var(--mng-tab-nav-item-base-label-container-label-font-weight);
-  line-height: normal; letter-spacing: 0; white-space: nowrap; text-transform: uppercase;
+  line-height: normal; letter-spacing: 0; white-space: nowrap; text-transform: none; /* title case as typed (Karl, 2026-11-30; was uppercase) */
   color: var(--mng-tab-nav-item-state-default-label-container-label-color);
 }
 .mngds-tab-nav-item__underline { display: block; height: var(--mng-tab-nav-item-base-underline-height); background: transparent; }
