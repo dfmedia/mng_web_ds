@@ -119,7 +119,7 @@
      "name": "Button Primary",
      "where": "Buttons | 2026.09.30, 5328:15928",
      "status": "In system",
-     "updated": "2026-11-24",
+     "updated": "2026-12-01",
      "component": "ButtonPrimary"
     },
     {
@@ -133,14 +133,14 @@
      "name": "Button Tertiary",
      "where": "Buttons, 5333:16089",
      "status": "In system",
-     "updated": "2026-11-24",
+     "updated": "2026-12-01",
      "component": "ButtonTertiary"
     },
     {
      "name": "Button Linkstyle",
      "where": "Buttons, 5428:3953",
      "status": "In system",
-     "updated": "2026-11-24",
+     "updated": "2026-12-01",
      "component": "ButtonLinkstyle"
     },
     {
@@ -201,7 +201,7 @@
      "name": "Button Social-Login",
      "where": "Buttons, 6516:5394",
      "status": "In system",
-     "updated": "2026-11-17",
+     "updated": "2026-12-01",
      "component": "ButtonSocialLogin",
      "note": "Rebuilt in place 2026-11-11 (Embedded Login uses it); Brand None / Apple / Google / Facebook added 2026-11-17 (vendor-required looks; the Vendor proposal set merged in). 40 variants."
     },

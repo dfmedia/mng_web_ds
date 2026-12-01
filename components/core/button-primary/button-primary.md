@@ -9,7 +9,7 @@ component_key: 6bd2bc0fe1532df6beb4cd56593b624012dbe8c4
 variants: 36
 tokens: button-primary.tokens.json
 skeleton: button-primary.html
-exported: 2026-11-25
+exported: 2026-12-01
 ---
 
 # Button Primary
@@ -184,7 +184,7 @@ From `button-primary.tokens.json`. References point at system tokens (`tokens/co
 
 Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **135**.
 
-Inside components: InLineMessage ×61, Modals ×6, ModalsCenter ×6, ReaderDash Tempates ×5, Regiwall ×5, UserStatus ×3, Page Body Templates ×1.
+Inside components: InLineMessage ×61, Modals ×6, ModalsCenter ×6, Regiwall ×5, ReaderDash Tempates ×5, UserStatus ×3, Page Body Templates ×1.
 Placed on pages: In-Line Content Containers | 2026.01.02 ×17, Modal Panels | 2026.11.10 ×15, Alerts and Icons ×6, Embedded Login | 2026.11.20 ×3, Buttons | 2026.09.30 ×2, User Avatars and Status | 2026.11.13 ×1.
 
 **Built from:** Icons ×20, Spinner ×6
@@ -204,4 +204,4 @@ None open.
 - `button-primary.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-01 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

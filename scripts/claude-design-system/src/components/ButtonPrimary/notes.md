@@ -32,7 +32,7 @@ Feature: Button states (every button family)
     # Button Primary and Button Tertiary only. aria-busy="true".
     Given the reader selected a main button
     When the response takes a moment
-    Then the button shows a spinner and a waiting label, such as "Logging in…"
+    Then the button shows a spinner and a waiting label, such as "Logging In…"
     And it can't be selected again until the response arrives
     And the other buttons and links in the panel, including the close button, are disabled
 

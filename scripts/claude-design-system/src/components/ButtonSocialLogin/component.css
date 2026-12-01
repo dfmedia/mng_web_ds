@@ -56,7 +56,10 @@
 .mngds-button-social-login__label {
   font-family: var(--sl-font), Roboto, Arial, sans-serif; font-size: var(--sl-size); font-weight: var(--sl-weight);
   line-height: var(--sl-lh); color: var(--sl-color); white-space: nowrap;
+  text-transform: none; /* Apple, Google, Facebook: sentence case as typed, never capitalize (Karl, 2026-12-01) */
 }
+/* Brand=None is our own button: Title Case on every word, like Button Primary and Tertiary (Figma text case Title). */
+.mngds-button-social-login--brand-none .mngds-button-social-login__label { text-transform: capitalize; }
 .mngds-button-social-login__icon { width: var(--sl-icon); height: var(--sl-icon); font-size: var(--sl-icon); color: var(--sl-icon-color); }
 /* Hover and pressed (forced or real). */
 .mngds-button-social-login__button:hover, .mngds-button-social-login__button.is-hover {

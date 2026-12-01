@@ -9,7 +9,7 @@ component_key: fd1547f6e1150e102fa02d22d6cf83d8b865a0c3
 variants: 40
 tokens: button-social-login.tokens.json
 skeleton: button-social-login.html
-exported: 2026-11-25
+exported: 2026-12-01
 ---
 
 # Button Social-Login
@@ -194,6 +194,7 @@ No Breakpoint property: one size at every width.
 - **Icon only:** Apple (black) and Google (white, #747775 border) are allowed by the vendors. **The blue Facebook circle is not allowed by Facebook** (no "f" without a call to action); kept at Karl's request (2026-11-17). The Email circle (Brand=None, `email` icon) isn't used in Embedded Login any more (Karl, 2026-11-17: the Regiwall doesn't need it) but stays in the component for future use.
 - **Vendor exception** (Karl, 2026-11-17; CLAUDE.md, Design vs. production): the Apple, Google and Facebook variants follow each vendor's branding rules, not the MNG system. Raw vendor values are allowed where the vendor sets them (Google's 12px padding, 10px gap, #747775 border, #1F1F1F text and hover / pressed fills; Apple's 17px label; Facebook blue #1877F2 and its hover / pressed), off the 4 / 8 grid and instead of MNG grays, and so is the vendor font (Google Sans Flex). Tokens only where a vendor value matches one exactly (`color/gray/black` for Apple). The unbound values and the Google Sans Flex font listed under Known issues are this exception, not defects. Brand=None stays fully on the system.
 - **Brand label and logo are fixed in the variant** (not bound to the `Label` or `Icon` property), so they can't be swapped by mistake; the label can still be overridden (ModalsOffset: "Sign in with Apple"). Logos are placeholders from our icon font until the vendors' own artwork is used.
+- **Label case** (Karl, 2026-12-01): Brand = Apple, Google and Facebook labels are sentence case (only the first word and the provider name capitalized): "Continue with Apple", "Continue with Facebook", "Continue with Google". Do not apply `text-transform: capitalize` to these buttons; their label layers use Figma's text case "As typed". Brand=None follows the button rule (Title Case on every word, like Button Primary and Tertiary), which is why only its label has `text-transform: capitalize` in the skeleton.
 - **Focus ring:** a `Focus Ring` frame 1px outside the button, 2px `color/gray/black`, round like the button. In CSS: `outline: 2px solid var(--mng-color-gray-black); outline-offset: 1px;`.
 - **Accessibility:** a button (or link) named by its label; an icon-only button needs an accessible name (e.g. `aria-label="Continue with Apple"`). Icons and logos are decorative.
 - **Borders:** Brand=None borders are faint on a white page (`color/gray/400` 2.4:1, hover `color/gray/500` 1.6:1), as on Button Tertiary; accepted (Karl, 2026-11-11).
@@ -230,4 +231,4 @@ Used in the Embedded Login designs (Apple, Google and Facebook sign-in buttons a
 - `button-social-login.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-01 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
