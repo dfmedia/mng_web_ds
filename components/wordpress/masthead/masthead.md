@@ -9,12 +9,12 @@ component_key: 5cf04e3021e4ccd5357b9d77f3d03e02ed41dc28
 variants: 110
 tokens: masthead.tokens.json
 skeleton: masthead.html
-exported: 2026-11-25
+exported: 2026-12-01
 ---
 
 # Masthead
 
-> The site header on every WordPress page. Page = Home, SectionFront, Article, Obituaries, Dashboard; State = Default (top of the page, with ads), AdFree (top of the page, subscriber), Scrolled (sticky condensed bar, logged out), AdFree-Scrolled (sticky condensed bar, subscriber); Device = the 5 WordPress grid widths. Built from SectionMenu, AccountMenu (UserStatus inside), Weather Bug, SocialButtons and Ad Blocks.
+> The site header on every WordPress page. Page = Home, SectionFront, BestReviews, Article, Obituaries, Dashboard; State = Default (top of the page, with ads), AdFree (top of the page, subscriber), Scrolled (sticky condensed bar, logged out), AdFree-Scrolled (sticky condensed bar, subscriber); Device = the 5 WordPress grid widths. Every variant starts with the Skip Link ("Skip link focused" shows it). Built from Skip Link, SectionMenu, AccountMenu (UserStatus inside), Weather Bug, SocialButtons and Ad Blocks.
 
 ## Figma
 
@@ -30,6 +30,10 @@ exported: 2026-11-25
 | Device | XS-Fold (≤639px · built 340px) | XL-Desktop (≥1040px), LG-TabletH (800–1039px), MD-TabletV (640–799px), SM-Mobile (≤639px · built 360px), XS-Fold (≤639px · built 340px) |
 | Page | Home | SectionFront, Obituaries, Dashboard, Home, Article, BestReviews |
 
+| Other property | Type | Default |
+|---|---|---|
+| Skip link focused | boolean | False |
+
 ## Variants
 
 | Variant | Size | Node | Instances | Preview |
@@ -37,7 +41,7 @@ exported: 2026-11-25
 | `Default / XL-Desktop (≥1040px) / SectionFront` | 1040×496 | [456:2653](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2653) | 3 | ![](previews/masthead--default-xl-desktop-1040px-sectionfront.png) |
 | `Default / XL-Desktop (≥1040px) / Obituaries` | 1040×257 | [456:3394](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3394) | 0 | ![](previews/masthead--default-xl-desktop-1040px-obituaries.png) |
 | `Default / XL-Desktop (≥1040px) / Dashboard` | 1280×144 | [456:2715](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2715) | 7 | ![](previews/masthead--default-xl-desktop-1040px-dashboard.png) |
-| `Default / XL-Desktop (≥1040px) / Home` | 1040×496 | [456:2573](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2573) | 9 | ![](previews/masthead--default-xl-desktop-1040px-home.png) |
+| `Default / XL-Desktop (≥1040px) / Home` | 1040×496 | [456:2573](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2573) | 10 | ![](previews/masthead--default-xl-desktop-1040px-home.png) |
 | `Default / XL-Desktop (≥1040px) / Article` | 1040×496 | [824:4526](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-4526) | 0 | ![](previews/masthead--default-xl-desktop-1040px-article.png) |
 | `Default / XL-Desktop (≥1040px) / BestReviews` | 1040×496 | [3902:44552](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3902-44552) | 0 | ![](previews/masthead--default-xl-desktop-1040px-bestreviews.png) |
 | `Default / LG-TabletH (800–1039px) / SectionFront` | 1024×346 | [456:2896](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2896) | 0 | ![](previews/masthead--default-lg-tableth-800-1039px-sectionfront.png) |
@@ -61,7 +65,7 @@ exported: 2026-11-25
 | `Default / XS-Fold (≤639px · built 340px) / SectionFront` | 340×180 | [736:1647](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=736-1647) | 0 | ![](previews/masthead--default-xs-fold-639px-built-340px-sectionfront.png) |
 | `Default / XS-Fold (≤639px · built 340px) / Obituaries` | 340×353 | [456:3592](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3592) | 0 | ![](previews/masthead--default-xs-fold-639px-built-340px-obituaries.png) |
 | `Default / XS-Fold (≤639px · built 340px) / Dashboard` | 340×104 | [456:3324](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3324) | 0 | ![](previews/masthead--default-xs-fold-639px-built-340px-dashboard.png) |
-| `Default / XS-Fold (≤639px · built 340px) / Home` | 340×180 | [736:2450](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=736-2450) | 1 | ![](previews/masthead--default-xs-fold-639px-built-340px-home.png) |
+| `Default / XS-Fold (≤639px · built 340px) / Home` | 340×180 | [736:2450](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=736-2450) | 2 | ![](previews/masthead--default-xs-fold-639px-built-340px-home.png) |
 | `Default / XS-Fold (≤639px · built 340px) / Article` | 340×180 | [824:5197](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-5197) | 0 | ![](previews/masthead--default-xs-fold-639px-built-340px-article.png) |
 | `Default / XS-Fold (≤639px · built 340px) / BestReviews` | 340×180 | [3903:45357](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45357) | 0 | ![](previews/masthead--default-xs-fold-639px-built-340px-bestreviews.png) |
 | `AdFree / XL-Desktop (≥1040px) / SectionFront` | 1040×212 | [822:3434](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=822-3434) | 0 | ![](previews/masthead--adfree-xl-desktop-1040px-sectionfront.png) |
@@ -204,6 +208,7 @@ Default variant `Default / XL-Desktop (≥1040px) / SectionFront` (hidden layers
       - **Trending Item** `TEXT`: 258×20, hug×hug, "New Castle Complex Building Stalled", Noto Sans Regular 15px
     - **Ad Container** `FRAME`: 1040×282, vertical, gap 8, padding 16/0/16/0, fill×hug
       - **Ad Blocks** `INSTANCE`: 970×250, vertical, gap 8, padding 0/0/0/0, fixed×fixed, instance of Ad Blocks (Device=Desktop, Name=Top Leaderboard 970x250)
+  - **Skip Link** `INSTANCE`: 198×35, horizontal, gap 0, padding 8/32/8/32, hug×hug, absolute, instance of Skip Link (), **hidden**
 
 ## Component tokens
 
@@ -1362,6 +1367,8 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 - **Subscribers (AdFree, AdFree-Scrolled):** no ads; the avatar (AccountMenu, loggedIn) replaces Subscribe / Log In. Below 1040px the subscriber bar is the same at the top and when scrolled. AdFree-Scrolled for Home, Section Front and Article added 2026-10-30 (Karl).
 - **Accessibility:** a `header` landmark with the section links in a `nav` (aria-label "Main"); the hamburger is a button with aria-expanded; search is a labelled button. Keep focused elements clear of the sticky bar (scroll-padding-top 65px).
 - **Obituaries title:** centered horizontally and vertically in its row at every width (Karl, 2026-10-30). At 1040px and up it's styled as the Section Front name: Noto Serif Bold 40, line height 100%, `color/theme/primary` (production's obituaries pages use the same `.section-header`, 40px / 40px, on all 6 review sites; Karl, 2026-11-25). Below 1040px it's 26px (`font/size/26`), also line height 100% (production 1.6em = 25.6px / 1em at 320–1039px). Section Front, Article and BestReviews have no section name below 1040px: production hides the name row (`.nav-primary-middle`) there on all 6 review sites; only obituaries keep it. Ads show wherever ads are expected: in Default, Sponsorship 1 300x50 sits to the right of the title at 800px and up and in its own centered row under the title below 800px; AdFree hides it.
+- **Skip to content** (Karl, 2026-12-01; WCAG 2.4.1): the masthead's first focusable element on every page and state is the Skip Link, a link to the page's main content (`#content` by default, as production on the 6 review sites). It's visually hidden until it has keyboard focus, then shows at the top left of the full masthead, over it (the "Skip link focused" property shows it). It lives at the top of the page, never on the scrolled bar: focusing it while the bar is pinned scrolls back to the top, as production. Following it moves focus to the main content.
+- **Section name link** (Karl, 2026-12-01): on Article (as production's `.section-header` link on the 6 review sites) and BestReviews sub-sections, the section name can link to its section front, in the name's own color and type, with no underline and no hover change (as production). A Section Front's own name stays plain text; it's a paragraph, not a heading (production's is an `h1`), because pages supply their own H1.
 
 ## Accessibility
 
@@ -1371,7 +1378,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 
 ## Where it is used
 
-Scope: instances in the Figma file **WordPress Elements** only (other files that use the library are not counted). Total: **66**.
+Scope: instances in the Figma file **WordPress Elements** only (other files that use the library are not counted). Total: **68**.
 
 Placed on pages: Menus and Parts ×51, Homepage ×6, Article Page ×4, Section Front ×2.
 
@@ -1380,7 +1387,7 @@ Icon variants: `search` ×20, `equalizer2` ×20.
 
 ## Production
 
-WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / `--not-top`), audited on the 6 review sites 2026-09-15 (`components/breakpoint-audit.md`), logged out and as an ad-free subscriber. Gaps: design-vs-production 9, 10, 11, 24 and 33.
+WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / `--not-top`), audited on the 6 review sites 2026-09-15 (`components/breakpoint-audit.md`), logged out and as an ad-free subscriber. Skip link: the theme's `a.sr-only` before `#page` (checked 2026-12-01). Gaps: design-vs-production 9, 10, 11, 24 and 33.
 
 ## Known issues
 
@@ -1392,7 +1399,8 @@ WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / 
 6. The 7px top and bottom padding of the weather row (Home, Section Front, Article, Dashboard) was rounded to 8px (`spacing/100`) on 2026-10-30; the row height didn't change. Production not measured.
 7. The logo is the Fakeville Daily News placeholder drawn as vectors, not an instance of the Logo component (status open item 10(d)).
 8. The search bar's own shadow (production 0 3px 3px, 25%) hasn't been checked.
-9. **Values not bound to a token** (literal in the component tokens): `base` button-frame.button border-radius = 5px; `base` button-frame.powered-by-container gap = 2px; `base` button-frame.search-container.search-field gap = 8px; `base` container.button-frame.button border-radius = 5px; `base` container.container.container.search-field border-radius = 3px; `base` container.container.container.search-field gap = 8px; `base` masthead-container gap = 14px; `base` masthead-container.container gap = 14px; `base` masthead-container.header gap = 14px; `base` masthead-container.masthead-container gap = 14px; `base` masthead-container.mastheadtop.menus-container gap = 14px; `base` masthead-container.menus-container gap = 14px; and 17 more.
+9. Production's skip link (`a.sr-only`) sits outside `#page`, so it shows the theme's default primary instead of the site's on Denver Post (#007580, site #8E1024), Orlando Sentinel (#3F51B5, site #1776C4) and The Morning Call (#BC3B10, site #014B78); its padding is 10 / 30px and its type Helvetica 19.2px (design-vs-production 9.5).
+10. **Values not bound to a token** (literal in the component tokens): `base` button-frame.button border-radius = 5px; `base` button-frame.powered-by-container gap = 2px; `base` button-frame.search-container.search-field gap = 8px; `base` container.button-frame.button border-radius = 5px; `base` container.container.container.search-field border-radius = 3px; `base` container.container.container.search-field gap = 8px; `base` masthead-container gap = 14px; `base` masthead-container.container gap = 14px; `base` masthead-container.header gap = 14px; `base` masthead-container.masthead-container gap = 14px; `base` masthead-container.mastheadtop.menus-container gap = 14px; `base` masthead-container.menus-container gap = 14px; and 17 more.
 
 ## Files
 
@@ -1400,4 +1408,4 @@ WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / 
 - `masthead.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-01 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

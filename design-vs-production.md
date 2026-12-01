@@ -20,7 +20,7 @@
   - [7. Radius — buttons are 4px; 5px on a button is drift](#7-radius--buttons-are-4px-5px-on-a-button-is-drift)
   - [8. Breakpoints off the official sets — WordPress themes, trust indicators, digisubs (all 6 sites)](#8-breakpoints-off-the-official-sets--wordpress-themes-trust-indicators-digisubs-all-6-sites)
 - **Masthead and navigation**
-  - [9. Masthead — nav overflow, article scrolled-state headline and nav bottom border](#9-masthead--nav-overflow-article-scrolled-state-headline-and-nav-bottom-border)
+  - [9. Masthead — nav overflow, article scrolled-state headline, nav bottom border and skip link](#9-masthead--nav-overflow-article-scrolled-state-headline-nav-bottom-border-and-skip-link)
   - [10. Navigation menus — section menu drawer, avatar, hidden duplicate links and device-class timing](#10-navigation-menus--section-menu-drawer-avatar-hidden-duplicate-links-and-device-class-timing)
   - [11. Account menu — shadow, keyboard, width, position and missing parts](#11-account-menu--shadow-keyboard-width-position-and-missing-parts)
   - [12. Tab Nav (World Cup tabs) — font, colors, spacing and breakpoint off the design system](#12-tab-nav-world-cup-tabs--font-colors-spacing-and-breakpoint-off-the-design-system)
@@ -1324,7 +1324,7 @@ Check after the change: the subscribe CTA keeps its 44px min height and its fill
 
 ---
 
-## 9. Masthead — nav overflow, article scrolled-state headline and nav bottom border
+## 9. Masthead — nav overflow, article scrolled-state headline, nav bottom border and skip link
 
 ### 9.1 Top nav bar overflows its container at the 1040–1279px (Tier 4) breakpoint
 
@@ -1400,6 +1400,23 @@ The headline's flex/width allocation fails to shrink correctly relative to the f
 **Fix:** set `.nav-primary .menu > li > a` to `font-weight: 700`; add `white-space: nowrap` to the nav links together with the overflow fix in 9.1.
 
 **Status:** Open. Added 2026-11-02.
+
+### 9.5 "Skip to content" link — the site's primary color, padding and type
+
+**Found:** 2026-12-01, on all 6 review sites (home page, 1728px window; the same markup and CSS everywhere). **Team:** CMS. Figma: WordPress Elements ▸ Menus and Parts ▸ `Skip Link` (`3918:52690`), in every `Masthead` variant (`456:2572`, property "Skip link focused").
+
+**Production:** our WordPress theme renders `<a href="#content" class="sr-only">Skip to content</a>` as the first thing in `body`, before `<div id="page">`. `.sr-only:focus { padding: 10px 30px; background: var(--primary); color: #fff; font-size: 1.2em; text-decoration: underline; border-radius: 0 0 5px; z-index: 1000 }`, so it shows white underlined Helvetica 19.2px (line height 19.2px), about 187 × 39px, at the top left of the page. It works: it's the first Tab stop and points at `#content`.
+
+**Design (Karl, 2026-12-01):** Noto Sans Regular 19 (`font/size/19`), line height 100%, underlined, `color/gray/max` on `color/theme/primary` (4.75:1 or more on every site with a primary), padding 8 / 32px (`spacing/100`, `spacing/400`), bottom-right corner `radius/utility` (5px); 198 × 35px.
+
+**Production differs from the design:**
+- **Background color on 3 of the 6 sites:** the link sits outside `#page`, where each site sets its `--primary`, so it gets the theme's default from `body` instead: Denver Post shows #007580 (its primary is #8E1024), Orlando Sentinel #3F51B5 (#1776C4) and The Morning Call #BC3B10 (#014B78). OC Register, Chicago Tribune and Canon City match their `#page` color. White passes AA on all of these.
+- **Padding:** 10 / 30px; the design rounds to the 4 / 8 grid, 8 / 32px.
+- **Type:** Helvetica 19.2px; the design is Noto Sans 19px (entry 2).
+
+**Fix:** set the skip link's background from the site's primary (for example, move the link inside `#page` as its first child, or set `--primary` on `body` for each site); padding `8px 32px`; `font: 400 19px/1 "Noto Sans", …`.
+
+**Status:** Open. Added 2026-12-01.
 
 ---
 

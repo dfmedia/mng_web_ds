@@ -197,3 +197,22 @@
 .mngds-masthead--scrolled.mngds-masthead--xl-desktop .mngds-masthead__obits,
 .mngds-masthead--scrolled.mngds-masthead--lg-tablet-h .mngds-masthead__obits,
 .mngds-masthead--scrolled.mngds-masthead--md-tablet-v .mngds-masthead__obits { margin-top: var(--mng-spacing-100); }
+
+/* ---- "Skip to content" (Karl, 2026-12-01; WCAG 2.4.1; Figma: Skip Link) ----
+   Visually hidden until it has focus (production's .sr-only / .sr-only:focus on the 6 review sites), then at the top left of the
+   masthead (a zero-height wrapper keeps it there inside any scroll container): Noto Sans Regular 19, line height 100%, underlined, color/gray/max on color/theme/primary (4.75:1 or more on every
+   site), padding 8 / 32px (production 10 / 30px), bottom-right corner radius/utility. It sits above the masthead and ads. */
+.mngds-masthead__skip-wrap { position: relative; height: 0; }
+.mngds-masthead__skip { position: absolute; top: 0; left: 0; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0);
+  white-space: nowrap; border: 0; }
+.mngds-masthead__skip:focus, .mngds-masthead__skip.is-shown {
+  z-index: var(--mngds-layer-menu); width: auto; height: auto; margin: 0; clip: auto; overflow: visible;
+  padding: var(--mng-spacing-100) var(--mng-spacing-400); border-radius: 0 0 var(--mng-radius-utility) 0;
+  background: var(--mng-color-theme-primary); color: var(--mng-color-gray-max);
+  font-family: var(--mng-font-family-noto-sans); font-size: var(--mng-font-size-19); font-weight: var(--mng-font-weight-regular); line-height: 1;
+  text-decoration: underline;
+}
+.mngds-masthead__skip:focus-visible { outline: 2px solid var(--mng-color-gray-black); outline-offset: 2px; }
+
+/* The section name as a link (sectionHref): the name's own color and type, no underline, as production's article pages. */
+.mngds-masthead__section-link { color: inherit; font: inherit; text-decoration: none; }

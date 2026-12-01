@@ -43,7 +43,7 @@ function MastheadArticleBar(p) {
     h('a', { className: 'mngds-masthead__logo-link mngds-masthead__logo-link--article', href: p.homeHref || '/', 'aria-label': p.siteName },
       p.logo || h(PlaceholderLogo, { className: 'mngds-masthead__logo', decorative: true })),
     h('p', { className: 'mngds-masthead__article-title' },
-      h('span', { className: 'mngds-masthead__article-section' }, p.sectionName),
+      h('span', { className: 'mngds-masthead__article-section' }, mastheadSectionName(p.sectionName, p.sectionHref, p.onSectionClick)),
       p.articleTitle ? h('span', { className: 'mngds-masthead__article-headline' }, ' | ' + p.articleTitle) : null),
     h(MastheadSocial, p.social));
 }
@@ -78,6 +78,34 @@ function MastheadNavMenu(p) {
   return h('button', { type: 'button', className: 'mngds-masthead__navmenu', 'aria-expanded': p.open ? 'true' : 'false', onClick: p.onClick },
     h('span', { className: 'mngds-masthead__navmenu-title' }, p.label || 'Reader Dashboard'),
     h('span', { className: 'mngds-masthead__navmenu-icon' }, h(Icon, { name: 'arrow-down', size: 16 })));
+}
+
+/* "Skip to content" (Karl, 2026-12-01; WCAG 2.4.1): the masthead's first focusable element, a link to the page's main content
+   (#content by default, as production on the 6 review sites: our WordPress theme's `a.sr-only` before #page). Visually
+   hidden until focused, then shown at the top left of the full masthead (Figma: the Skip Link component); focusing it while
+   the bar is pinned scrolls back to the top, as production. Following it moves focus to the target (given tabindex="-1" if it can't take focus) instead of only
+   scrolling, so the next Tab starts there. `focused` (documentation) shows it as when focused. */
+function MastheadSkipLink(p) {
+  var to = p.to || '#content';
+  return h('a', { className: cx('mngds-masthead__skip', p.focused && 'is-shown'), href: to,
+    onClick: function (e) {
+      if (p.onClick) p.onClick(e);
+      if (e.defaultPrevented || to.charAt(0) !== '#' || typeof document === 'undefined') return;
+      var el = null;
+      try { el = document.querySelector(to); } catch (err) { el = null; }
+      if (!el) return;
+      e.preventDefault();
+      if (el.tabIndex < 0 && !el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1');
+      el.focus();
+      if (el.scrollIntoView) el.scrollIntoView({ block: 'start' });
+    } }, p.label || 'Skip to content');
+}
+
+/* The section name: a link to its section front when the page gives one (sectionHref / onSectionClick; production's
+   article pages link it, .section-header a), in the name's own color and type, no underline. */
+function mastheadSectionName(name, href, onClick) {
+  if (!href && !onClick) return name;
+  return h('a', { className: 'mngds-masthead__section-link', href: href || '#', onClick: onClick }, name);
 }
 
 function mastheadSponsorship(p, visible, name) {
@@ -140,7 +168,7 @@ var MASTHEAD_PROPS = ['page', 'device', 'state', 'adFree', 'ads', 'sticky', 'scr
   'date', 'temperature', 'eEditionLabel', 'eEditionHref', 'sectionsLabel', 'onMenuClick', 'menuOpen', 'menuId', 'onSearchClick', 'onSubscribe', 'onLogIn',
   'subscribeHref', 'logInHref', 'onAccountClick', 'user', 'logo', 'siteName', 'homeHref', 'renderAd', 'className', 'sectionName', 'articleTitle',
   'onShare', 'onSave', 'saved', 'shareTheme', 'shareNetworks', 'pageTitle', 'showSearch', 'obitsSearchPlaceholder', 'onObitsSearch', 'onObitsFilter', 'submitObituaryHref', 'onSubmitObituary',
-  'dashboardLabel', 'onDashboardMenuClick', 'dashboardMenuOpen'];
+  'dashboardLabel', 'onDashboardMenuClick', 'dashboardMenuOpen', 'skipTo', 'skipLabel', 'onSkip', 'showSkipLink', 'skipLinkFocused', 'sectionHref', 'onSectionClick'];
 
 function Masthead(props) {
   var page = props.page || 'Home';
@@ -183,18 +211,22 @@ function Masthead(props) {
       subscribeHref: props.subscribeHref, logInHref: props.logInHref, onAccountClick: props.onAccountClick }
   };
   var extra = {
-    article: { sectionName: sectionName, articleTitle: props.articleTitle != null ? props.articleTitle : 'Roughly forty characters of the article title',
+    article: { sectionName: sectionName, sectionHref: props.sectionHref, onSectionClick: props.onSectionClick, articleTitle: props.articleTitle != null ? props.articleTitle : 'Roughly forty characters of the article title',
       social: { onShare: props.onShare, onSave: props.onSave, saved: props.saved, theme: props.shareTheme, networks: props.shareNetworks } },
     obits: { id: props.id ? props.id + '-obits-search' : undefined, placeholder: props.obitsSearchPlaceholder || 'Search Obituaries by Name',
       onSearch: props.onObitsSearch, onFilter: props.onObitsFilter, submitHref: props.submitObituaryHref, onSubmit: props.onSubmitObituary },
     navMenu: { label: props.dashboardLabel, onClick: props.onDashboardMenuClick, open: props.dashboardMenuOpen }
   };
+  var skip = props.showSkipLink === false ? null
+    /* A zero-height positioned wrapper, so the link stays at the top of the masthead inside any scroll container. */
+    : h('div', { className: 'mngds-masthead__skip-wrap' },
+        h(MastheadSkipLink, { to: props.skipTo, label: props.skipLabel, onClick: props.onSkip, focused: props.skipLinkFocused }));
   var cls = cx('mngds-masthead', 'mngds-masthead--' + slug(device), 'mngds-masthead--page-' + slug(page), adFree && 'mngds-masthead--ad-free', props.className);
 
   /* Forced condensed states (previews): the condensed content, with its rule and shadow. */
   if (forced === 'Scrolled' || forced === 'AdFree-Scrolled') {
     return h('header', Object.assign(rest(props, MASTHEAD_PROPS), { ref: dv[1], className: cx(cls, 'mngds-masthead--scrolled') }),
-      mastheadCondensed(page, device, common, extra));
+      skip, mastheadCondensed(page, device, common, extra));
   }
 
   var top;
@@ -242,7 +274,7 @@ function Masthead(props) {
       /* Section Front (and BestReviews): three equal columns, the name wrapping in the middle one (Figma 2026-11-24). */
       h('div', { className: cx('mngds-masthead__weather-row', sectionFront && 'mngds-masthead__weather-row--section') },
         weather(),
-        page === 'Home' ? logoLarge() : h('p', { className: 'mngds-masthead__section-name' }, sectionName),
+        page === 'Home' ? logoLarge() : h('p', { className: 'mngds-masthead__section-name' }, mastheadSectionName(sectionName, props.sectionHref, props.onSectionClick)),
         mastheadSponsorship(props, showAds, 'Sponsorship 1 320x50')),
       h('nav', { className: 'mngds-masthead__nav', 'aria-label': props.navLabel || (sectionFront ? sectionName : 'Main') },
         h('ul', { className: 'mngds-masthead__nav-list' }, nav.map(function (it, i) { return mastheadLink(it, i, 'mngds-masthead__nav'); }))),
@@ -263,6 +295,8 @@ function Masthead(props) {
      scrolling: 56px for 55, as production (still the full masthead at 55px). */
   var sentinelStyle = props.scrollThreshold == null && whole ? { bottom: 0 } : { top: Math.max(0, threshold - 1) + 'px' };
   return h(React.Fragment, null,
+    /* The skip link comes first, before the condensed bar, so it is the first thing the Tab key reaches. */
+    skip,
     /* The condensed bar's zero-height sticky wrapper comes BEFORE the header, so it is pinned to the top of the scroll
        area from the first pixel and appears there at the threshold (production: the header turns position: fixed,
        top: 0). After the header, it only reached the top once the whole masthead had scrolled away and showed under

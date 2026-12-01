@@ -37,13 +37,15 @@
   }
   function Demo(p) {
     var el = React.useState(null);
-    return h('div', { ref: el[1], style: { height: 420, overflow: 'auto', background: 'var(--mng-color-gray-max)', boxShadow: 'inset 0 0 0 1px var(--mng-color-gray-500)' } },
+    var main = 'pv-content-' + p.page;
+    return h('div', { ref: el[1], style: { position: 'relative', height: 420, overflow: 'auto', background: 'var(--mng-color-gray-max)', boxShadow: 'inset 0 0 0 1px var(--mng-color-gray-500)' } },
       el[0] ? h(React.Fragment, null,
-        h(M, { key: p.page, page: p.page, scrollRoot: el[0], user: { name: 'Gina Moreno' } }),
-        Array.from({ length: 30 }).map(function (_, i) {
+        h(M, { key: p.page, page: p.page, scrollRoot: el[0], skipTo: '#' + main, user: { name: 'Gina Moreno' },
+          sectionHref: p.page === 'SectionFront' ? undefined : '#' }),
+        h('div', { id: main }, Array.from({ length: 30 }).map(function (_, i) {
           return h('p', { key: i, style: { margin: '0 24px 16px', fontFamily: 'var(--mng-font-family-noto-sans)', fontSize: 16, lineHeight: '24px', color: 'var(--mng-color-gray-200)' } },
             'Page content line ' + (i + 1) + '. Scroll this box: the condensed masthead appears and sticks to the top.');
-        })) : null);
+        }))) : null);
   }
   function App() {
     var pg = React.useState('Home');
@@ -56,6 +58,10 @@
       })),
       h(I.SpecimenSection, { title: 'Live: Page=' + page + ', scroll behavior', note: info[1] + ' The masthead takes its device from its width. Scroll the box: on Home, Section Front and Article the condensed state takes over after 55px of scrolling at 1040px and up and 1px below, as in production; on Obituaries and Dashboard once the whole masthead has scrolled away.' },
         h(I.Specimen, { items: [{ label: 'At the card width', width: '100%', node: h(Demo, { page: page }) }] })),
+      h(I.SpecimenSection, { title: 'Skip to content and the section name link', note: '“Skip to content” is the masthead’s first focusable element on every page and state, hidden until it has keyboard focus (WCAG 2.4.1; Figma property “Skip link focused”). Click inside the live box above and press Tab, or Shift+Tab back to it: it shows at the top left, and Enter moves focus to the page content. Noto Sans Regular 19, underlined, color/gray/max on color/theme/primary (4.75:1 or more on every site). On Article and BestReviews, sectionHref makes the section name a link to its section front, in the name’s color and type with no underline, as production’s article pages.' },
+        h(I.Specimen, { items: [
+          { label: 'skipLinkFocused, Page=' + page + ', XL-Desktop', width: 1072, node: h('div', { style: { width: 1040 } }, h(M, { page: page, state: 'Default', device: 'XL-Desktop', skipLinkFocused: true, user: { name: 'Gina Moreno' } })) },
+          { label: 'skipLinkFocused, Page=' + page + ', XS-Fold', width: 372, node: h('div', { style: { width: 340 } }, h(M, { page: page, state: 'Default', device: 'XS-Fold', skipLinkFocused: true, user: { name: 'Gina Moreno' } })) }] })),
       states.map(function (s) { return sec(page, s); }));
   }
   ReactDOM.createRoot(document.getElementById('root')).render(h(App));

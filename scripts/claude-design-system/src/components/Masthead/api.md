@@ -7,6 +7,7 @@ h(Masthead, { adFree: true, user: { name: 'Gina Moreno' }, onAccountClick: open 
 h(Masthead, { page: 'Article', sectionName: 'Sports', articleTitle: headline, onShare: share })  // article page
 h(Masthead, { page: 'Obituaries', onObitsSearch: findObit, submitObituaryHref: '/submit' })     // Endless Tributes obituaries (search hidden, its space kept)
 h(Masthead, { page: 'BestReviews', adFree: true, navItems: categoryLinks })                   // BestReviews: categories as sub-sections, search hidden, its space kept
+h(Masthead, { page: 'BestReviews', sectionHref: '/bestreviews/', skipTo: '#main' })         // a sub-section: the name links back; the skip link targets the page's main
 h(Masthead, { page: 'Dashboard', user, onDashboardMenuClick: toggle })                          // Reader Dashboard: logged in, no ads
 h(Masthead, { state: 'Scrolled', device: 'XL-Desktop' })                             // documentation: one Figma variant
 ```
@@ -16,6 +17,10 @@ h(Masthead, { state: 'Scrolled', device: 'XL-Desktop' })                        
 | `page` | `'Home'`, `'SectionFront'`, `'BestReviews'`, `'Article'`, `'Obituaries'`, `'Dashboard'` | `'Home'` |
 | `showSearch` | the search button beside the account menu (AccountMenu's `showSearch`) | shown; hidden on Obituaries (as production) and BestReviews, its space kept |
 | `sectionName` | Section Front, BestReviews, Article: the section name (weather row at 1040px and up, wrapping in its column on Section Front and BestReviews; Article's condensed bar) | `'Section Name'`; BestReviews `'BestReviews'` |
+| `sectionHref`, `onSectionClick` | Section Front, BestReviews, Article: make the section name (and Article's condensed-bar section) a link to its section front, in the name's color and type, no underline (production links it on article pages; a Section Front's own name stays plain) | plain text |
+| `skipTo` | "Skip to content" target, the page's main content (WCAG 2.4.1). Following the link moves focus there (`tabindex="-1"` added if needed) | `'#content'`, as production |
+| `skipLabel`, `onSkip`, `showSkipLink` | the skip link's text, a click handler (`e.preventDefault()` to handle it yourself), and `false` to leave it out (only if the page has its own) | `'Skip to content'`, shown |
+| `skipLinkFocused` | documentation: show the skip link as when focused (Figma "Skip link focused") | `false` |
 | `articleTitle` | Article: the headline in the condensed bar at 1040px and up (one line, ellipsis); `''` hides it | the Figma sample |
 | `onShare(network, e)`, `onSave`, `saved` | Article share bar (the `SocialButtons` component): `network` is `'Facebook'`, `'Reddit'`, `'X'`, `'Email'`, `'Link'` or `'Gift'`; `saved` / `onSave` are Save's state | |
 | `shareTheme`, `shareNetworks` | passed to `SocialButtons` as `theme` and `networks` | `'Bold Coastal'`; Facebook, Reddit, X, Email, Link, Gift |
@@ -38,4 +43,4 @@ h(Masthead, { state: 'Scrolled', device: 'XL-Desktop' })                        
 | `onSearchClick`, `onSubscribe`, `onLogIn`, `subscribeHref`, `logInHref`, `onAccountClick` | actions | |
 | `logo`, `siteName`, `homeHref` | replace the Fakeville Daily News placeholder | placeholder |
 
-Renders `header` (top of the page, with the Top Nav as `nav aria-label="Main"`, or the section name and its sub-section nav, labelled with the section name, on a Section Front or BestReviews) and the sticky bar after it. While the bar is hidden it has `visibility: hidden` and `aria-hidden`, so keyboard and screen-reader users meet one set of controls at a time.
+Renders "Skip to content" first (an `a` to `skipTo`, visually hidden until focused, at the top left of the full masthead), then `header` (top of the page, with the Top Nav as `nav aria-label="Main"`, or the section name and its sub-section nav, labelled with the section name, on a Section Front or BestReviews) and the sticky bar after it. While the bar is hidden it has `visibility: hidden` and `aria-hidden`, so keyboard and screen-reader users meet one set of controls at a time.

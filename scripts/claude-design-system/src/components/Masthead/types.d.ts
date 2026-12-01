@@ -73,5 +73,18 @@ export interface MastheadProps extends React.HTMLAttributes<HTMLElement> {
   dashboardLabel?: string;
   onDashboardMenuClick?: (e: React.MouseEvent) => void;
   dashboardMenuOpen?: boolean;
+  /** "Skip to content" target, the page's main content (WCAG 2.4.1). Default '#content', as production. Following the link moves focus there (tabindex="-1" is added if the target can't take focus). */
+  skipTo?: string;
+  /** The skip link's text. Default 'Skip to content'. */
+  skipLabel?: string;
+  /** Called when the skip link is followed; call e.preventDefault() to handle it yourself. */
+  onSkip?: (e: React.MouseEvent) => void;
+  /** The skip link, the masthead's first focusable element, hidden until focused. Default true. */
+  showSkipLink?: boolean;
+  /** Documentation: show the skip link as when it has focus (Figma "Skip link focused"). */
+  skipLinkFocused?: boolean;
+  /** Section Front, BestReviews, Article: makes the section name a link to its section front (production links it on article pages), in the name's color and type, no underline. */
+  sectionHref?: string;
+  onSectionClick?: (e: React.MouseEvent) => void;
 }
 export declare function Masthead(props: MastheadProps): React.ReactElement;

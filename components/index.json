@@ -1149,9 +1149,9 @@
         "set": "Masthead"
       },
       "variants": 110,
-      "instances": 66,
-      "knownIssues": 9,
-      "exported": "2026-11-25"
+      "instances": 68,
+      "knownIssues": 10,
+      "exported": "2026-12-01"
     },
     {
       "slug": "search-bar",
@@ -1232,6 +1232,22 @@
       "instances": 1064,
       "knownIssues": 3,
       "exported": "2026-11-25"
+    },
+    {
+      "slug": "skip-link",
+      "name": "Skip Link",
+      "group": "navigation",
+      "layer": "wordpress",
+      "path": "components/wordpress/skip-link/",
+      "figma": {
+        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
+        "node": "3918:52690",
+        "set": "Skip Link"
+      },
+      "variants": 1,
+      "instances": 178,
+      "knownIssues": 1,
+      "exported": "2026-12-01"
     },
     {
       "slug": "tab-nav",

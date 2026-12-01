@@ -1,4 +1,6 @@
 - **All six pages** (Home 2026-10-30; Section Front, Article, Obituaries and Dashboard added the same day for the For You prototype; BestReviews 2026-11-25). All 110 Figma variants are drawn in the preview (pick the page at the top).
+- **Skip to content** (Karl, 2026-12-01; WCAG 2.4.1): the masthead's first focusable element, before the condensed bar, on every page and state. Production (all 6 review sites, checked 2026-12-01) renders it from our WordPress theme: `<a href="#content" class="sr-only">Skip to content</a>`, the first thing in `body`, visually hidden until focused, then white underlined Helvetica 19.2px on `var(--primary)`, padding 10px 30px, bottom-right radius 5px, at the top left of the page. Here: Noto Sans Regular 19 (`font/size/19`), line height 100%, underlined, `color/gray/max` on `color/theme/primary` (4.75:1 or more on all 96 sites with a primary; themes: Bold Coastal 5.5:1, Measured Vibrant 6.9:1, Modern Earthy 5.2:1), padding 8 / 32px (`spacing/100`, `spacing/400`; Karl picked them for production's 10 / 30px), bottom-right `radius/utility`, about 198 × 35px; the masthead's 2px `color/gray/black` focus outline. It sits in a zero-height positioned wrapper at the top of the full masthead, never on the pinned bar: focusing it while the bar is pinned scrolls back to the top, as production. Following it moves focus to `skipTo` (default `#content`) and adds `tabindex="-1"` if the target can't take focus. Production's link sits outside `#page`, so it picks up the theme's default primary instead of the site's on Denver Post, Orlando Sentinel and The Morning Call (design-vs-production 9.5).
+- **Section name link** (Karl, 2026-12-01; Kristen's BestReviews ask): `sectionHref` / `onSectionClick` make the section name a link to its section front on Section Front, BestReviews and Article (the weather-row name, and Article's condensed-bar section). Production links it on article pages (`div.section-header > a`, all 6 review sites) in the name's color, no underline and no hover change, so this does the same with the masthead's focus outline. A Section Front's own name stays plain text (production: `h1.section-header`); here it's a paragraph, because pages supply their own H1.
 - **Section Front / Article** (1040px and up): the logo moves to the middle of the menus row and the section name (Noto Serif Bold 40, line height 100% on Section Front, Article and BestReviews, as production on the 6 review sites (40px / 40px; Karl, 2026-11-25), `color/theme/primary`, 5.2–6.9:1 on white across the three themes) takes its place in the weather row. Section Front's Top Nav is the section's **sub-section list** (Figma's "Sub-Section Nav" of "Sub-Section List Item"s: Food & Drink … Amusement Parks, Shopping), the same with or without ads (Karl, 2026-11-25: the AdFree variant had dropped Shopping, and both said "Amusements Parks"); its `nav` is labelled with the section name. Production shows the section's own subnav menu at 1040px and up and hides it below (`.nav-primary-bottom`, denverpost.com/things-to-do, 2026-11-25), so the smaller Section Front variants have none. Article keeps the main nav. **Section Front name row** (Figma rebuilt 2026-11-24, here 2026-11-25): three equal columns (weather, name, sponsorship) in a grid, the name centered with line height 100% and `overflow-wrap: anywhere`, so a long name wraps onto two lines and the row (64px minimum) grows, and a word wider than its column breaks with no hyphen (production on the 6 sites at 1728px). Article's row isn't rebuilt in Figma, so it keeps the old flex row; at 1040px and up with ads it's 66px (8px around the sponsorship), as Home and Section Front. Below 1040px both match Home. Article's condensed bar at 1040px and up: 64px hamburger, 176×36 logo, the section name (`color/theme/primary-dark`, 5.8–9.3:1) and headline (`color/gray/min`) in Noto Serif Bold 16 on one line with an ellipsis, and the share bar, which is the `SocialButtons` component (Karl, 2026-11-12; Theme = Bold Coastal as in Figma, or `shareTheme`): Save with its divider, then Facebook, Reddit, X, Email, Link, Gift in SocialButtons' order. The account menu is hidden in that bar, as in Figma. Figma's XL Article bar has the logo touching the section name (open item); here the row has its 14px gap.
 - **BestReviews** (Karl, 2026-11-25): the Section Front with two changes, for the BestReviews landing page and its category pages (sub-sections): the sub-section list is the BestReviews categories, alphabetical, then Deals (`Baby, Kids, & Toys` … `Sports, Outdoors, & Travel`, `Deals`; BestReviews UI decisions log, Miscellaneous hidden), and there is no search button by the account menu (`showSearch` false; the page's own BestReviews search replaces it). The section name defaults to "BestReviews". Everything else, ads included, is the Section Front's; BestReviews pages themselves run without ads (`adFree` or `ads: false`).
 - **No search button on Obituaries, its space kept** (Karl, 2026-11-25): production's obituaries hide the search icon but keep its space (`visibility: hidden`, 43–44px, on all 6 review sites' obituaries pages, checked 2026-11-25), so the account controls sit where they do on every other page. Masthead passes `showSearch: false` to AccountMenu on Obituaries and BestReviews, which keeps the empty space; `showSearch` overrides it on any page. Figma's Obituaries variants match (the Search frame at 0% opacity, 2026-11-25).
@@ -21,12 +23,37 @@
 
 ### Behavior (Gherkin)
 
-The same Gherkin as the Figma spec (2026-11-24). Behavior only; sizes, colors and tokens are in the spec above.
+The same Gherkin as the Figma spec (2026-11-24; skip link and section name link 2026-12-01). Behavior only; sizes, colors and tokens are in the spec above.
 
 ```gherkin
 Feature: Masthead
   # A header landmark; the section links are in a nav (aria-label "Main").
   # The hamburger is a button with aria-expanded; search is a button with a label.
+
+  Rule: "Skip to content" comes first (WCAG 2.4.1)
+
+    Scenario: The reader starts tabbing through the page
+      Given the page has just loaded
+      When the reader presses Tab
+      Then "Skip to content" shows at the top left of the page, over the masthead
+      # <a href="#content">, the first focusable element; visually hidden until focused.
+
+    Scenario: The reader follows the skip link
+      Given "Skip to content" has focus
+      When the reader presses Enter
+      Then focus moves to the main content, past the masthead
+      # skipTo sets the target (default "#content", as production).
+
+    Scenario: The reader tabs past it
+      Given "Skip to content" has focus
+      When the reader presses Tab
+      Then the link is hidden again and focus moves to the first masthead control
+
+    Scenario: The bar is pinned
+      Given the reader has scrolled down and the bar is pinned
+      When focus moves back to "Skip to content"
+      Then the page scrolls to the top and the link shows over the full masthead
+      # As production: the link sits at the top of the page, never on the bar.
 
   Rule: The Section Front name wraps instead of being cut
 
@@ -40,6 +67,20 @@ Feature: Masthead
         | "Things To Do"                 | on one line                                        |
         | "Restaurants, Food And Drink"  | on two lines, and the row grows taller             |
         | one word wider than its column | with the word broken onto the next line, no hyphen |
+
+  Rule: The section name links to its section front when the page gives it one
+
+    Scenario Outline: The section name on a <page> page
+      Given the page <link>
+      When the masthead shows
+      Then the section name is <what>
+      # sectionHref sets the link; it keeps the name's color and type, no underline.
+
+      Examples:
+        | page                    | link                 | what                         |
+        | Section Front           | gives no link        | plain text (the page itself) |
+        | Article                 | links to its section | a link to that section front |
+        | BestReviews sub-section | links to BestReviews | a link to BestReviews        |
 
   Rule: A Section Front's Top Nav lists its sub-sections (1040px and up)
 

@@ -975,7 +975,7 @@
       "file": "b1iZxkFwtAYq9rElmnCAzd",
       "node": "456:2572",
       "documentationFrame": "3676:41569",
-      "description": "The site header on every WordPress page. Page = Home, SectionFront, Article, Obituaries, Dashboard; State = Default (top of the page, with ads), AdFree (top of the page, subscriber), Scrolled (sticky condensed bar, logged out), AdFree-Scrolled (sticky condensed bar, subscriber); Device = the 5 WordPress grid widths. Built from SectionMenu, AccountMenu (UserStatus inside), Weather Bug, SocialButtons and Ad Blocks.",
+      "description": "The site header on every WordPress page. Page = Home, SectionFront, BestReviews, Article, Obituaries, Dashboard; State = Default (top of the page, with ads), AdFree (top of the page, subscriber), Scrolled (sticky condensed bar, logged out), AdFree-Scrolled (sticky condensed bar, subscriber); Device = the 5 WordPress grid widths. Every variant starts with the Skip Link (\"Skip link focused\" shows it). Built from Skip Link, SectionMenu, AccountMenu (UserStatus inside), Weather Bug, SocialButtons and Ad Blocks.",
       "rules": [
         "**Bar:** `color/gray/max`; every variant ends in a 1px `color/gray/400` rule (production #9D9A98, design-vs-production 9.3).",
         "**Below 1040px:** one 64px row: hamburger (SectionMenu) left, logo centered, account icon or avatar (AccountMenu) and search right. The Top Leaderboard sits under the rule: 970x250 at 800–1039px and 728x90 at 640–799px with 16px (`spacing/200`) around it; 320x50 at 360px and 320x100 at 340px with 8px (`spacing/100`) around it.",
@@ -985,7 +985,9 @@
         "**Scroll (Scrolled / AdFree-Scrolled):** after 55px of scrolling at 1040px and up (production's headroom offset: `.headroom--not-top` and `position: fixed` at 56px; checked 2026-11-16 on denverpost.com and mcall.com) and from the first pixel below 1040px, the masthead becomes a 64px bar fixed to the top of the viewport, with the rule and `shadow/masthead` (0 3px 3px, black 25%, production's value). The ads under it scroll away. No shadow at the top of the page. It stays shown scrolling down and back up (production's `headroom--unpinned` / `--pinned` don't hide it). On articles at 1040px and up the bar shows the section name, headline and share buttons instead of All Sections / Subscribe / Log In.",
         "**Subscribers (AdFree, AdFree-Scrolled):** no ads; the avatar (AccountMenu, loggedIn) replaces Subscribe / Log In. Below 1040px the subscriber bar is the same at the top and when scrolled. AdFree-Scrolled for Home, Section Front and Article added 2026-10-30 (Karl).",
         "**Accessibility:** a `header` landmark with the section links in a `nav` (aria-label \"Main\"); the hamburger is a button with aria-expanded; search is a labelled button. Keep focused elements clear of the sticky bar (scroll-padding-top 65px).",
-        "**Obituaries title:** centered horizontally and vertically in its row at every width (Karl, 2026-10-30). At 1040px and up it's styled as the Section Front name: Noto Serif Bold 40, line height 100%, `color/theme/primary` (production's obituaries pages use the same `.section-header`, 40px / 40px, on all 6 review sites; Karl, 2026-11-25). Below 1040px it's 26px (`font/size/26`), also line height 100% (production 1.6em = 25.6px / 1em at 320–1039px). Section Front, Article and BestReviews have no section name below 1040px: production hides the name row (`.nav-primary-middle`) there on all 6 review sites; only obituaries keep it. Ads show wherever ads are expected: in Default, Sponsorship 1 300x50 sits to the right of the title at 800px and up and in its own centered row under the title below 800px; AdFree hides it."
+        "**Obituaries title:** centered horizontally and vertically in its row at every width (Karl, 2026-10-30). At 1040px and up it's styled as the Section Front name: Noto Serif Bold 40, line height 100%, `color/theme/primary` (production's obituaries pages use the same `.section-header`, 40px / 40px, on all 6 review sites; Karl, 2026-11-25). Below 1040px it's 26px (`font/size/26`), also line height 100% (production 1.6em = 25.6px / 1em at 320–1039px). Section Front, Article and BestReviews have no section name below 1040px: production hides the name row (`.nav-primary-middle`) there on all 6 review sites; only obituaries keep it. Ads show wherever ads are expected: in Default, Sponsorship 1 300x50 sits to the right of the title at 800px and up and in its own centered row under the title below 800px; AdFree hides it.",
+        "**Skip to content** (Karl, 2026-12-01; WCAG 2.4.1): the masthead's first focusable element on every page and state is the Skip Link, a link to the page's main content (`#content` by default, as production on the 6 review sites). It's visually hidden until it has keyboard focus, then shows at the top left of the full masthead, over it (the \"Skip link focused\" property shows it). It lives at the top of the page, never on the scrolled bar: focusing it while the bar is pinned scrolls back to the top, as production. Following it moves focus to the main content.",
+        "**Section name link** (Karl, 2026-12-01): on Article (as production's `.section-header` link on the 6 review sites) and BestReviews sub-sections, the section name can link to its section front, in the name's own color and type, with no underline and no hover change (as production). A Section Front's own name stays plain text; it's a paragraph, not a heading (production's is an `h1`), because pages supply their own H1."
       ],
       "breakpoints": "| Device | Viewport | Built at |\n|---|---|---|\n| XS-Fold | below 640px | 340px |\n| SM-Mobile | below 640px | 360px |\n| MD-TabletV | 640–799px | 768px |\n| LG-TabletH | 800–1039px | 1024px |\n| XL-Desktop | 1040px and up | 1040px (Masthead) / 1280px |",
       "knownIssues": [
@@ -996,9 +998,31 @@
         "Obituaries and Dashboard variants aren't audited for the design system yet (open item 17): they keep raw 14px and 2px gaps and 3px / 5px radii.",
         "The 7px top and bottom padding of the weather row (Home, Section Front, Article, Dashboard) was rounded to 8px (`spacing/100`) on 2026-10-30; the row height didn't change. Production not measured.",
         "The logo is the Fakeville Daily News placeholder drawn as vectors, not an instance of the Logo component (status open item 10(d)).",
-        "The search bar's own shadow (production 0 3px 3px, 25%) hasn't been checked."
+        "The search bar's own shadow (production 0 3px 3px, 25%) hasn't been checked.",
+        "Production's skip link (`a.sr-only`) sits outside `#page`, so it shows the theme's default primary instead of the site's on Denver Post (#007580, site #8E1024), Orlando Sentinel (#3F51B5, site #1776C4) and The Morning Call (#BC3B10, site #014B78); its padding is 10 / 30px and its type Helvetica 19.2px (design-vs-production 9.5)."
       ],
-      "production": "WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / `--not-top`), audited on the 6 review sites 2026-09-15 (`components/breakpoint-audit.md`), logged out and as an ad-free subscriber. Gaps: design-vs-production 9, 10, 11, 24 and 33."
+      "production": "WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / `--not-top`), audited on the 6 review sites 2026-09-15 (`components/breakpoint-audit.md`), logged out and as an ad-free subscriber. Skip link: the theme's `a.sr-only` before `#page` (checked 2026-12-01). Gaps: design-vs-production 9, 10, 11, 24 and 33."
+    },
+    {
+      "slug": "skip-link",
+      "name": "Skip Link",
+      "group": "navigation",
+      "layer": "wordpress",
+      "order": 3,
+      "file": "b1iZxkFwtAYq9rElmnCAzd",
+      "node": "3918:52690",
+      "documentationFrame": null,
+      "description": "\"Skip to content\": the Masthead's first focusable element (WCAG 2.4.1), a link to the page's main content, visually hidden until it has keyboard focus. Every Masthead variant carries one; the Masthead's \"Skip link focused\" property shows it. Documented in the Masthead's container.",
+      "rules": [
+        "**Look when focused:** Noto Sans Regular 19 (`font/size/19`), line height 100%, underlined, `color/gray/max` on `color/theme/primary` (4.75:1 or more on every site with a primary; Bold Coastal 5.5:1, Measured Vibrant 6.9:1, Modern Earthy 5.2:1); padding 8 / 32px (`spacing/100`, `spacing/400`); bottom-right corner `radius/utility` (5px); 198 × 35px. At the top left of the full masthead, above it and the ads.",
+        "**Behavior:** hidden (visually) until focused; the first Tab on the page reaches it. Enter moves focus to the main content (`#content` by default, as production; the target gets `tabindex=\"-1\"` if it can't take focus). Tabbing past it hides it again. It never shows on the pinned bar: focusing it scrolls back to the top, as production.",
+        "**Accessibility:** a real `a href` with visible text (WCAG 2.4.1 Bypass Blocks); the masthead's 2px `color/gray/black` focus outline."
+      ],
+      "breakpoints": null,
+      "knownIssues": [
+        "Production pads it 10 / 30px (rounded to 8 / 32px, Karl 2026-12-01), sets it in Helvetica 19.2px, and shows the theme's default primary instead of the site's on Denver Post, Orlando Sentinel and The Morning Call, because the link sits outside `#page` (design-vs-production 9.5)."
+      ],
+      "production": "Our WordPress theme (wp-mason / scng): `<a href=\"#content\" class=\"sr-only\">Skip to content</a>`, the first thing in `body`, before `#page`; `.sr-only:focus` shows it with `background: var(--primary)`, white underlined 1.2em text, padding 10px 30px, radius 0 0 5px. Same on all 6 review sites (checked 2026-12-01)."
     },
     {
       "slug": "section-menu",
