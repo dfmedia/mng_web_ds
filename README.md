@@ -55,7 +55,7 @@ mng_web_ds/
 │   ├── breakpoint-inventory.json           ← production breakpoints in MNG code, classified (official /
 │   │                                         component / drift), from scripts/breakpoint-inventory/
 │   └── icons/                              ← production icon font (icomoon .ttf/.woff/.woff2), glyph map,
-│                                             CSS and preview
+│                                             CSS and preview, IcoMoon project file (selection.json)
 ├── logos/                                  ← newspaper logos: transparent SVGs (publications/, placeholder/),
 │                                             logos.json manifest, preview.html, README, missing-logos.md (what Marketing still owes)
 ├── figma-exports/                          ← LEGACY, frozen 2026-10-13: older Figma → spec exports.
