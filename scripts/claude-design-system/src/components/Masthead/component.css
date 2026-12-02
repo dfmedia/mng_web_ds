@@ -212,7 +212,8 @@
   font-family: var(--mng-font-family-noto-sans); font-size: var(--mng-font-size-19); font-weight: var(--mng-font-weight-regular); line-height: 1;
   text-decoration: underline;
 }
-.mngds-masthead__skip:focus-visible { outline: 2px solid var(--mng-color-gray-black); outline-offset: 2px; }
+/* Focus ring tight to the link, no gap, as production (Karl, 2026-12-02). */
+.mngds-masthead__skip:focus-visible { outline: 2px solid var(--mng-color-gray-black); outline-offset: 0; }
 
 /* The section name as a link (sectionHref): the name's own color and type, no underline, as production's article pages. */
 .mngds-masthead__section-link { color: inherit; font: inherit; text-decoration: none; }

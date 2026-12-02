@@ -1413,11 +1413,11 @@ The headline's flex/width allocation fails to shrink correctly relative to the f
 - **Background color on 3 of the 6 sites:** the link sits outside `#page`, where each site sets its `--primary`, so it gets the theme's default from `body` instead: Denver Post shows #007580 (its primary is #8E1024), Orlando Sentinel #3F51B5 (#1776C4) and The Morning Call #BC3B10 (#014B78). OC Register, Chicago Tribune and Canon City match their `#page` color. White passes AA on all of these.
 - **Padding:** 10 / 30px; the design rounds to the 4 / 8 grid, 8 / 32px.
 - **Type:** Helvetica 19.2px; the design is Noto Sans 19px (entry 2).
-- **Focus ring** (added 2026-12-02): production has no focus style of its own, so it shows the browser's default ring (Chrome: blue `rgb(0, 95, 204)`, `outline: auto 1px`). The design draws the masthead's focus outline: 2px `color/gray/black`, 2px outside the link (Figma: Skip Link, State = Focus).
+- **Focus ring** (added 2026-12-02): production has no focus style of its own, so it shows the browser's default ring (Chrome: blue `rgb(0, 95, 204)`, `outline: auto 1px`). The design keeps production's placement, tight to the link with no gap (Karl, 2026-12-02), but draws it 2px `color/gray/black` (Figma: Skip Link, State = Focus).
 
 **States** (checked 2026-12-02, the same CSS on all 6 review sites): two, and the design matches them: hidden (`.sr-only`) and focused (`.sr-only:focus`). Hover and pressed change nothing (`a:hover, a:active, a:focus { color: inherit }` is outranked by `.sr-only:focus`'s white).
 
-**Fix:** set the skip link's background from the site's primary (for example, move the link inside `#page` as its first child, or set `--primary` on `body` for each site); padding `8px 32px`; `font: 400 19px/1 "Noto Sans", …`; `.sr-only:focus-visible { outline: 2px solid #000; outline-offset: 2px; }` (`color/gray/black`).
+**Fix:** set the skip link's background from the site's primary (for example, move the link inside `#page` as its first child, or set `--primary` on `body` for each site); padding `8px 32px`; `font: 400 19px/1 "Noto Sans", …`; `.sr-only:focus-visible { outline: 2px solid #000; outline-offset: 0; }` (`color/gray/black`).
 
 **Status:** Open. Added 2026-12-01; focus ring and states 2026-12-02.
 
