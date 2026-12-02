@@ -1968,7 +1968,7 @@
   }
  ],
  "nextFontBuild": {
-  "source": "MNG IcoMoon project \"MNG Icon Font 2025.03.19\", updated and exported by Karl 2026-10-22 (187 icons), then 8 arrows added and the font generated 2026-12-02 (195 icons, font export \"icomoon-v1.0\"). Every production class is in the export's CSS under its production name, with the same codepoint. Not in production yet.",
+  "source": "MNG IcoMoon project \"MNG Icon Font 2025.03.19\", updated and exported by Karl 2026-10-22 (187 icons), then 8 arrows added and the font generated 2026-12-02 (195 icons, font export \"icomoon-v1.0\"). Every production class is in the export's CSS under its production name, with the same codepoint. Not in production yet. The IcoMoon project file is tokens/icons/selection.json.",
   "add": [
    {
     "name": "plus-circle",
