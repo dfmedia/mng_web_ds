@@ -1,6 +1,6 @@
 {
  "schema": "mng/icon-font@3",
- "updated": "2026-10-22",
+ "updated": "2026-12-02",
  "font": {
   "family": "icomoon",
   "files": {
@@ -1968,7 +1968,7 @@
   }
  ],
  "nextFontBuild": {
-  "source": "MNG IcoMoon project \"MNG Icon Font 2025.03.19\", updated and exported by Karl 2026-10-22 (187 icons). Every production class is in the export's CSS under its production name. Not in production yet.",
+  "source": "MNG IcoMoon project \"MNG Icon Font 2025.03.19\", updated and exported by Karl 2026-10-22 (187 icons), then 8 arrows added and exported as SVG 2026-12-02 (195 icons). Every production class is in the export's CSS under its production name. Not in production yet. The 8 arrows added 2026-12-02 have no codepoint yet: IcoMoon assigns one when the font is generated.",
   "add": [
    {
     "name": "plus-circle",
@@ -2119,6 +2119,78 @@
     "codepoint": "U+EE8C",
     "source": "Pending Updates › ADD",
     "artwork": "svg-missing/filter4.svg"
+   },
+   {
+    "name": "arrow-up8",
+    "class": "icon-arrow-up8",
+    "artworkSource": "icomoon",
+    "icomoonName": "arrow-up8",
+    "codepoint": null,
+    "source": "IcoMoon export 2026-12-02",
+    "artwork": "svg-missing/arrow-up8.svg"
+   },
+   {
+    "name": "arrow-right8",
+    "class": "icon-arrow-right8",
+    "artworkSource": "icomoon",
+    "icomoonName": "arrow-right8",
+    "codepoint": null,
+    "source": "IcoMoon export 2026-12-02",
+    "artwork": "svg-missing/arrow-right8.svg"
+   },
+   {
+    "name": "arrow-down8",
+    "class": "icon-arrow-down8",
+    "artworkSource": "icomoon",
+    "icomoonName": "arrow-down8",
+    "codepoint": null,
+    "source": "IcoMoon export 2026-12-02",
+    "artwork": "svg-missing/arrow-down8.svg"
+   },
+   {
+    "name": "arrow-left8",
+    "class": "icon-arrow-left8",
+    "artworkSource": "icomoon",
+    "icomoonName": "arrow-left8",
+    "codepoint": null,
+    "source": "IcoMoon export 2026-12-02",
+    "artwork": "svg-missing/arrow-left8.svg"
+   },
+   {
+    "name": "circle-up2",
+    "class": "icon-circle-up2",
+    "artworkSource": "icomoon",
+    "icomoonName": "circle-up2",
+    "codepoint": null,
+    "source": "IcoMoon export 2026-12-02",
+    "artwork": "svg-missing/circle-up2.svg"
+   },
+   {
+    "name": "circle-right2",
+    "class": "icon-circle-right2",
+    "artworkSource": "icomoon",
+    "icomoonName": "circle-right2",
+    "codepoint": null,
+    "source": "IcoMoon export 2026-12-02",
+    "artwork": "svg-missing/circle-right2.svg"
+   },
+   {
+    "name": "circle-down2",
+    "class": "icon-circle-down2",
+    "artworkSource": "icomoon",
+    "icomoonName": "circle-down2",
+    "codepoint": null,
+    "source": "IcoMoon export 2026-12-02",
+    "artwork": "svg-missing/circle-down2.svg"
+   },
+   {
+    "name": "circle-left2",
+    "class": "icon-circle-left2",
+    "artworkSource": "icomoon",
+    "icomoonName": "circle-left2",
+    "codepoint": null,
+    "source": "IcoMoon export 2026-12-02",
+    "artwork": "svg-missing/circle-left2.svg"
    }
   ],
   "changeArtwork": [

@@ -95,8 +95,9 @@ for i in d["icons"]:
         out.append(f'<figure title="{html.escape(pc["note"])}"><div class="g">{svg(pc["artwork"])}</div><figcaption>{html.escape(i["name"])}<br>'
                    f'<b style="color:{BLUE}">Custom</b><br><small>{i["class"]} {i["codepoint"]}</small><br><em>New artwork, same class</em></figcaption></figure>')
 for i in nb["add"]:
+    code = i["codepoint"] or "codepoint pending"  # null until the font is generated in IcoMoon
     out.append(f'<figure><div class="g">{svg(i["artwork"])}</div><figcaption>{html.escape(i["name"])}<br>{source_line(i)}<br>'
-               f'<small>{i["class"]} {i["codepoint"]}</small><br><em>Add</em></figcaption></figure>')
+               f'<small>{i["class"]} {code}</small><br><em>Add</em></figcaption></figure>')
 out.append("</div></html>")
 (ICONS / "preview.html").write_text("\n".join(out) + "\n")
 print(f"icomoon.css: {len(seen)} classes; preview.html: {len(d['icons'])} icons + next build")

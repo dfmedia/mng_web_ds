@@ -78,11 +78,11 @@
      "component": "Icon"
     },
     {
-     "name": "Icons, next font build (17 new, 2 redrawn)",
+     "name": "Icons, next font build (25 new, 2 redrawn)",
      "where": "tokens/icons/svg-missing/",
      "status": "Partial",
-     "note": "Assets only until the font ships.",
-     "updated": "2026-10-29"
+     "note": "Assets only until the font ships. 8 arrows added 2026-12-02 (codepoints pending).",
+     "updated": "2026-12-02"
     },
     {
      "name": "Placeholder logos (Fakeville Daily News, Newspaper Town Times, Newspaper Town News)",
