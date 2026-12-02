@@ -81,7 +81,7 @@
      "name": "Icons, next font build (25 new, 2 redrawn)",
      "where": "tokens/icons/svg-missing/",
      "status": "Partial",
-     "note": "Assets only until the font ships. 8 arrows added 2026-12-02 (codepoints pending).",
+     "note": "Assets only until the font ships. 8 arrows added 2026-12-02 (U+EDDC–U+EDEA).",
      "updated": "2026-12-02"
     },
     {
