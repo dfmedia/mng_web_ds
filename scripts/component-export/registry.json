@@ -999,7 +999,8 @@
         "The 7px top and bottom padding of the weather row (Home, Section Front, Article, Dashboard) was rounded to 8px (`spacing/100`) on 2026-10-30; the row height didn't change. Production not measured.",
         "The logo is the Fakeville Daily News placeholder drawn as vectors, not an instance of the Logo component (status open item 10(d)).",
         "The search bar's own shadow (production 0 3px 3px, 25%) hasn't been checked.",
-        "Production's skip link (`a.sr-only`) sits outside `#page`, so it shows the theme's default primary instead of the site's on Denver Post (#007580, site #8E1024), Orlando Sentinel (#3F51B5, site #1776C4) and The Morning Call (#BC3B10, site #014B78); its padding is 10 / 30px and its type Helvetica 19.2px (design-vs-production 9.5)."
+        "Production's skip link (`a.sr-only`) sits outside `#page`, so it shows the theme's default primary instead of the site's on Denver Post (#007580, site #8E1024), Orlando Sentinel (#3F51B5, site #1776C4) and The Morning Call (#BC3B10, site #014B78); its padding is 10 / 30px and its type Helvetica 19.2px (design-vs-production 9.5).",
+        "Skip link keyboard behavior in production (focus doesn't move, no scroll padding for the pinned bar, the jump lands on the Top Leaderboard ad): design-vs-production 9.6."
       ],
       "production": "WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / `--not-top`), audited on the 6 review sites 2026-09-15 (`components/breakpoint-audit.md`), logged out and as an ad-free subscriber. Skip link: the theme's `a.sr-only` before `#page` (checked 2026-12-01). Gaps: design-vs-production 9, 10, 11, 24 and 33."
     },
@@ -1010,17 +1011,19 @@
       "layer": "wordpress",
       "order": 3,
       "file": "b1iZxkFwtAYq9rElmnCAzd",
-      "node": "3918:52690",
+      "node": "3921:53243",
       "documentationFrame": null,
-      "description": "\"Skip to content\": the Masthead's first focusable element (WCAG 2.4.1), a link to the page's main content, visually hidden until it has keyboard focus. Every Masthead variant carries one; the Masthead's \"Skip link focused\" property shows it. Documented in the Masthead's container.",
+      "description": "\"Skip to content\": the Masthead's first focusable element (WCAG 2.4.1), a link to the page's main content, visually hidden until it has keyboard focus. Two states, as production: State = Default (visually hidden, 1 × 1px, clipped; screen readers still read it) and State = Focus. Every Masthead variant carries State = Focus; the Masthead's \"Skip link focused\" property shows it. Documented in the Masthead's container.",
       "rules": [
-        "**Look when focused:** Noto Sans Regular 19 (`font/size/19`), line height 100%, underlined, `color/gray/max` on `color/theme/primary` (4.75:1 or more on every site with a primary; Bold Coastal 5.5:1, Measured Vibrant 6.9:1, Modern Earthy 5.2:1); padding 8 / 32px (`spacing/100`, `spacing/400`); bottom-right corner `radius/utility` (5px); 198 × 35px. At the top left of the full masthead, above it and the ads.",
+        "**State = Focus:** Noto Sans Regular 19 (`font/size/19`), line height 100%, underlined, `color/gray/max` on `color/theme/primary` (4.75:1 or more on every site with a primary; Bold Coastal 5.5:1, Measured Vibrant 6.9:1, Modern Earthy 5.2:1); padding 8 / 32px (`spacing/100`, `spacing/400`); bottom-right corner `radius/utility` (5px); 198 × 35px. At the top left of the full masthead, above it and the ads. Focus ring: 2px `color/gray/black`, 2px outside the link (the Masthead's focus outline; production shows the browser's default ring).",
+        "**States** (Karl, 2026-12-02; as production, checked on all 6 review sites): Default is visually hidden (`.sr-only`: 1 × 1px, clipped), still read by screen readers; Focus shows it. There is no hover or pressed change: production has none.",
         "**Behavior:** hidden (visually) until focused; the first Tab on the page reaches it. Enter moves focus to the main content (`#content` by default, as production; the target gets `tabindex=\"-1\"` if it can't take focus). Tabbing past it hides it again. It never shows on the pinned bar: focusing it scrolls back to the top, as production.",
         "**Accessibility:** a real `a href` with visible text (WCAG 2.4.1 Bypass Blocks); the masthead's 2px `color/gray/black` focus outline."
       ],
       "breakpoints": null,
       "knownIssues": [
-        "Production pads it 10 / 30px (rounded to 8 / 32px, Karl 2026-12-01), sets it in Helvetica 19.2px, and shows the theme's default primary instead of the site's on Denver Post, Orlando Sentinel and The Morning Call, because the link sits outside `#page` (design-vs-production 9.5)."
+        "Production pads it 10 / 30px (rounded to 8 / 32px, Karl 2026-12-01), sets it in Helvetica 19.2px, and shows the theme's default primary instead of the site's on Denver Post, Orlando Sentinel and The Morning Call, because the link sits outside `#page` (design-vs-production 9.5).",
+        "Production's keyboard behavior (design-vs-production 9.6): following the link doesn't move focus (`#content` can't take focus), so after an ad refresh the next Tab can go back to the top of the page; there's no `scroll-padding-top`, so the pinned masthead covers the top 64px of `#content`; and `#content` starts with the Top Leaderboard ad, so the first Tab after the jump lands in the ad. Karl keeps `#content` as the target (2026-12-02); pointing it at `main` is a suggestion only."
       ],
       "production": "Our WordPress theme (wp-mason / scng): `<a href=\"#content\" class=\"sr-only\">Skip to content</a>`, the first thing in `body`, before `#page`; `.sr-only:focus` shows it with `background: var(--primary)`, white underlined 1.2em text, padding 10px 30px, radius 0 0 5px. Same on all 6 review sites (checked 2026-12-01)."
     },

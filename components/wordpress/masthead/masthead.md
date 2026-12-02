@@ -9,7 +9,7 @@ component_key: 5cf04e3021e4ccd5357b9d77f3d03e02ed41dc28
 variants: 110
 tokens: masthead.tokens.json
 skeleton: masthead.html
-exported: 2026-12-01
+exported: 2026-12-02
 ---
 
 # Masthead
@@ -208,7 +208,7 @@ Default variant `Default / XL-Desktop (≥1040px) / SectionFront` (hidden layers
       - **Trending Item** `TEXT`: 258×20, hug×hug, "New Castle Complex Building Stalled", Noto Sans Regular 15px
     - **Ad Container** `FRAME`: 1040×282, vertical, gap 8, padding 16/0/16/0, fill×hug
       - **Ad Blocks** `INSTANCE`: 970×250, vertical, gap 8, padding 0/0/0/0, fixed×fixed, instance of Ad Blocks (Device=Desktop, Name=Top Leaderboard 970x250)
-  - **Skip Link** `INSTANCE`: 198×35, horizontal, gap 0, padding 8/32/8/32, hug×hug, absolute, instance of Skip Link (), **hidden**
+  - **Skip Link** `INSTANCE`: 198×35, horizontal, gap 0, padding 8/32/8/32, hug×hug, absolute, instance of Skip Link (State=Focus), **hidden**
 
 ## Component tokens
 
@@ -1400,7 +1400,8 @@ WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / 
 7. The logo is the Fakeville Daily News placeholder drawn as vectors, not an instance of the Logo component (status open item 10(d)).
 8. The search bar's own shadow (production 0 3px 3px, 25%) hasn't been checked.
 9. Production's skip link (`a.sr-only`) sits outside `#page`, so it shows the theme's default primary instead of the site's on Denver Post (#007580, site #8E1024), Orlando Sentinel (#3F51B5, site #1776C4) and The Morning Call (#BC3B10, site #014B78); its padding is 10 / 30px and its type Helvetica 19.2px (design-vs-production 9.5).
-10. **Values not bound to a token** (literal in the component tokens): `base` button-frame.button border-radius = 5px; `base` button-frame.powered-by-container gap = 2px; `base` button-frame.search-container.search-field gap = 8px; `base` container.button-frame.button border-radius = 5px; `base` container.container.container.search-field border-radius = 3px; `base` container.container.container.search-field gap = 8px; `base` masthead-container gap = 14px; `base` masthead-container.container gap = 14px; `base` masthead-container.header gap = 14px; `base` masthead-container.masthead-container gap = 14px; `base` masthead-container.mastheadtop.menus-container gap = 14px; `base` masthead-container.menus-container gap = 14px; and 17 more.
+10. Skip link keyboard behavior in production (focus doesn't move, no scroll padding for the pinned bar, the jump lands on the Top Leaderboard ad): design-vs-production 9.6.
+11. **Values not bound to a token** (literal in the component tokens): `base` button-frame.button border-radius = 5px; `base` button-frame.powered-by-container gap = 2px; `base` button-frame.search-container.search-field gap = 8px; `base` container.button-frame.button border-radius = 5px; `base` container.container.container.search-field border-radius = 3px; `base` container.container.container.search-field gap = 8px; `base` masthead-container gap = 14px; `base` masthead-container.container gap = 14px; `base` masthead-container.header gap = 14px; `base` masthead-container.masthead-container gap = 14px; `base` masthead-container.mastheadtop.menus-container gap = 14px; `base` masthead-container.menus-container gap = 14px; and 17 more.
 
 ## Files
 
@@ -1408,4 +1409,4 @@ WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / 
 - `masthead.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-01 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-02 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

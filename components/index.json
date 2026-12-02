@@ -1150,8 +1150,8 @@
       },
       "variants": 110,
       "instances": 68,
-      "knownIssues": 10,
-      "exported": "2026-12-01"
+      "knownIssues": 11,
+      "exported": "2026-12-02"
     },
     {
       "slug": "search-bar",
@@ -1241,13 +1241,13 @@
       "path": "components/wordpress/skip-link/",
       "figma": {
         "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
-        "node": "3918:52690",
+        "node": "3921:53243",
         "set": "Skip Link"
       },
-      "variants": 1,
+      "variants": 2,
       "instances": 178,
-      "knownIssues": 1,
-      "exported": "2026-12-01"
+      "knownIssues": 2,
+      "exported": "2026-12-02"
     },
     {
       "slug": "tab-nav",

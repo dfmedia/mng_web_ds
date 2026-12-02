@@ -1413,10 +1413,31 @@ The headline's flex/width allocation fails to shrink correctly relative to the f
 - **Background color on 3 of the 6 sites:** the link sits outside `#page`, where each site sets its `--primary`, so it gets the theme's default from `body` instead: Denver Post shows #007580 (its primary is #8E1024), Orlando Sentinel #3F51B5 (#1776C4) and The Morning Call #BC3B10 (#014B78). OC Register, Chicago Tribune and Canon City match their `#page` color. White passes AA on all of these.
 - **Padding:** 10 / 30px; the design rounds to the 4 / 8 grid, 8 / 32px.
 - **Type:** Helvetica 19.2px; the design is Noto Sans 19px (entry 2).
+- **Focus ring** (added 2026-12-02): production has no focus style of its own, so it shows the browser's default ring (Chrome: blue `rgb(0, 95, 204)`, `outline: auto 1px`). The design draws the masthead's focus outline: 2px `color/gray/black`, 2px outside the link (Figma: Skip Link, State = Focus).
 
-**Fix:** set the skip link's background from the site's primary (for example, move the link inside `#page` as its first child, or set `--primary` on `body` for each site); padding `8px 32px`; `font: 400 19px/1 "Noto Sans", …`.
+**States** (checked 2026-12-02, the same CSS on all 6 review sites): two, and the design matches them: hidden (`.sr-only`) and focused (`.sr-only:focus`). Hover and pressed change nothing (`a:hover, a:active, a:focus { color: inherit }` is outranked by `.sr-only:focus`'s white).
 
-**Status:** Open. Added 2026-12-01.
+**Fix:** set the skip link's background from the site's primary (for example, move the link inside `#page` as its first child, or set `--primary` on `body` for each site); padding `8px 32px`; `font: 400 19px/1 "Noto Sans", …`; `.sr-only:focus-visible { outline: 2px solid #000; outline-offset: 2px; }` (`color/gray/black`).
+
+**Status:** Open. Added 2026-12-01; focus ring and states 2026-12-02.
+
+### 9.6 "Skip to content" — keyboard behavior after the jump
+
+**Found:** 2026-12-02, tested with the real Enter and Tab keys on OC Register and Denver Post (home page, 1728px window), and the CSS read on The Morning Call and Chicago Tribune; the markup and CSS are the same on all 6 review sites. **Team:** CMS. WCAG 2.4.1 Bypass Blocks (A), 2.4.3 Focus Order (A), 2.4.11 Focus Not Obscured (Minimum) (AA, WCAG 2.2). Figma: WordPress Elements ▸ Masthead container ▸ "Production differences".
+
+**What happens now:** Enter scrolls the page to `#content` (about 240px down) and sets the URL to `#content`, but focus stays on the page itself: `#content` is a plain `div` that can't take focus. The browser carries on from that point, so the next Tab goes into the first thing in `#content`, the Top Leaderboard ad (`.header-banners`, 970 × 250), and only the Tab after that reaches the lead story in `main#main`. On OC Register the ad refreshed while it had focus, and the next Tab went back to "Skip to content" at the top of the page, so the reader had to start again. Production sets no `scroll-padding-top`, so when the masthead is pinned it covers the top 64px of `#content`.
+
+**Design:** the Masthead moves focus to the target (it adds `tabindex="-1"` if the target can't take focus), so the next Tab continues inside the content even if an ad refreshes; `scroll-padding-top: 65px` keeps the target and focused controls clear of the 64px pinned bar (Gherkin: "Keyboard focus near the top of the page"). The target stays `#content`, as production (Karl, 2026-12-02).
+
+**Fix:**
+1. Make the target take focus: `<div id="content" tabindex="-1">` (with `#content:focus { outline: none; }`, since it isn't a control), or focus it in script when the link is followed.
+2. `html { scroll-padding-top: 65px; }` while the masthead is pinned, so the jump and later Tab stops land below the bar.
+
+**Suggestion, not in the design** (Karl keeps `#content`, 2026-12-02): point the link at `main#main`, which starts at the lead story, so readers skip the Top Leaderboard ad too. WCAG lists advertising among the repeated blocks a skip link bypasses (Understanding 2.4.1), and W3C's newspaper example skips to the lead story (technique G1).
+
+**Note, no action:** when the Osano cookie banner is open, it comes before "Skip to content" in the page (a script inserts it first in `body`), so its links and Close button are reached first. Once it's closed, the skip link is first again.
+
+**Status:** Open. Added 2026-12-02.
 
 ---
 

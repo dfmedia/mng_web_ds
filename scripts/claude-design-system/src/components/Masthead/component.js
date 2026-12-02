@@ -201,6 +201,16 @@ function Masthead(props) {
     return function () { io.disconnect(); };
   }, [sticky, props.scrollRoot, device, page]);
 
+  /* Keep focused controls and skip-link targets clear of the 64px pinned bar and its 1px rule (WCAG 2.4.11; Gherkin
+     "Keyboard focus near the top of the page"): scroll-padding-top 65px on the scroll root while the bar can pin. */
+  React.useEffect(function () {
+    if (!sticky || typeof document === 'undefined') return undefined;
+    var root = props.scrollRoot || document.documentElement;
+    var before = root.style.scrollPaddingTop;
+    root.style.scrollPaddingTop = '65px';
+    return function () { root.style.scrollPaddingTop = before; };
+  }, [sticky, props.scrollRoot]);
+
   var bestReviews = page === 'BestReviews';
   var sectionName = props.sectionName || (bestReviews ? 'BestReviews' : 'Section Name');
   var showSearch = props.showSearch != null ? props.showSearch !== false : MASTHEAD_NO_SEARCH.indexOf(page) < 0;

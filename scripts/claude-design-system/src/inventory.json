@@ -783,9 +783,9 @@
     },
     {
      "name": "Skip Link",
-     "where": "Menus and Parts, 3918:52690",
+     "where": "Menus and Parts, 3921:53243",
      "status": "In system",
-     "note": "New 2026-12-01 (Karl; WCAG 2.4.1): \"Skip to content\", drawn inside Masthead (the first focusable element, hidden until focused). Exported to components/wordpress/skip-link/.",
+     "note": "New 2026-12-01 (Karl; WCAG 2.4.1): \"Skip to content\", drawn inside Masthead (the first focusable element, hidden until focused). 2026-12-02: two states, Default (hidden) and Focus (2px focus ring), as production. Exported to components/wordpress/skip-link/.",
      "component": "Masthead",
      "updated": "2026-12-01"
     },

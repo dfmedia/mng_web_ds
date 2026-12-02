@@ -31,7 +31,7 @@ h(Masthead, { state: 'Scrolled', device: 'XL-Desktop' })                        
 | `adFree` | subscriber (AdFree / AdFree-Scrolled). Dashboard is always logged in and ad-free | `false` |
 | `device` | `'XL-Desktop'`, `'LG-TabletH'`, `'MD-TabletV'`, `'SM-Mobile'`, `'XS-Fold'` | from the width |
 | `state` | `'Default'`, `'AdFree'`, `'Scrolled'`, `'AdFree-Scrolled'` (documentation: renders that variant only, no sticking) | unset |
-| `sticky` | the condensed bar appears on scroll | `true` |
+| `sticky` | the condensed bar appears on scroll; also sets `scroll-padding-top: 65px` on the scroll root, so focused controls and the skip link's target land below the pinned bar (WCAG 2.4.11) | `true` |
 | `scrollThreshold` | px of scroll before the condensed masthead appears | Home, Section Front, BestReviews, Article: `55` at 1040px and up (production's headroom offset), `1` below. Obituaries, Dashboard: when the whole masthead has scrolled away |
 | `scrollRoot` | scroll container element, when it isn't the page | viewport |
 | `ads`, `renderAd(name)` | show or replace the Sponsorship 1 / Top Leaderboard placeholders | `true` |
