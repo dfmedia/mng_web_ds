@@ -8,11 +8,11 @@
       "loads": "boldcoastal.css + Customizer override (div#page)",
       "figmaMode": null,
       "productionAudit": null,
-      "mismatchCount": 0,
+      "mismatchCount": 1,
       "sites": [
         "baltimoresun.com"
       ],
-      "note": "Uses its documented Figma styles as is. No production comparison is tracked."
+      "note": "Uses its documented Figma styles as is; no live production audit. Its tertiary changed 2026-12-03 (Karl, #5f6264 to #7b7e7f, so dark text passes), so that one fix is tracked against its documented value."
     }
   },
   "color": {
@@ -130,16 +130,16 @@
         "$value": {
           "colorSpace": "srgb",
           "components": [
-            0.3725,
-            0.3843,
-            0.3922
+            0.4824,
+            0.4941,
+            0.498
           ],
           "alpha": 1,
-          "hex": "#5f6264"
+          "hex": "#7b7e7f"
         },
         "$extensions": {
           "com.mng": {
-            "rgba": "rgba(95, 98, 100, 1)",
+            "rgba": "rgba(123, 126, 127, 1)",
             "figma": null
           }
         }

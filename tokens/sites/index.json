@@ -9,7 +9,7 @@
       "theme": "Bold Coastal",
       "subTheme": "Capital Gazette",
       "file": "capitalgazette-com.tokens.json",
-      "mismatchCount": 3
+      "mismatchCount": 4
     },
     {
       "publication": "The Baltimore Sun",
@@ -18,7 +18,7 @@
       "theme": "Bold Coastal",
       "subTheme": "The Baltimore Sun",
       "file": "baltimoresun-com.tokens.json",
-      "mismatchCount": 0
+      "mismatchCount": 1
     },
     {
       "publication": "East Bay Times",
@@ -27,7 +27,7 @@
       "theme": "Bold Coastal",
       "subTheme": "The Mercury News + East Bay Times",
       "file": "eastbaytimes-com.tokens.json",
-      "mismatchCount": 1
+      "mismatchCount": 2
     },
     {
       "publication": "The Mercury News",
@@ -36,7 +36,7 @@
       "theme": "Bold Coastal",
       "subTheme": "The Mercury News + East Bay Times",
       "file": "mercurynews-com.tokens.json",
-      "mismatchCount": 0
+      "mismatchCount": 1
     },
     {
       "publication": "The Denver Post",
@@ -72,7 +72,7 @@
       "theme": "Bold Coastal",
       "subTheme": "Petaluma Argus-Courier",
       "file": "petalumanews-com.tokens.json",
-      "mismatchCount": 1
+      "mismatchCount": 2
     },
     {
       "publication": "Sonoma County Gazette",

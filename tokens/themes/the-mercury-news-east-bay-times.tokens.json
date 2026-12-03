@@ -8,7 +8,7 @@
       "loads": "boldcoastal.css + Customizer override (div#page)",
       "figmaMode": "The Mercury News + East Bay Times",
       "productionAudit": "2026-08-03",
-      "mismatchCount": 1,
+      "mismatchCount": 2,
       "sites": [
         "mercurynews.com",
         "eastbaytimes.com"
@@ -221,16 +221,16 @@
         "$value": {
           "colorSpace": "srgb",
           "components": [
-            0.8039,
-            0.1529,
-            0.0353
+            0.902,
+            0.2549,
+            0.1059
           ],
           "alpha": 1,
-          "hex": "#cd2709"
+          "hex": "#e6411b"
         },
         "$extensions": {
           "com.mng": {
-            "rgba": "rgba(205, 39, 9, 1)",
+            "rgba": "rgba(230, 65, 27, 1)",
             "figma": {
               "file": "MNG Web Design System",
               "collection": "Colors",
@@ -244,7 +244,10 @@
                 "eastbaytimes.com"
               ],
               "verified": "2026-08-03",
-              "matches": true
+              "matches": false,
+              "productionValue": "#cd2709",
+              "fix": "Change --tertiary from #cd2709 to #e6411b (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.",
+              "differencesEntry": 5
             }
           }
         }

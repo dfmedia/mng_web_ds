@@ -31,7 +31,7 @@
    "primary-dark": {"$value": "#770000"},
    "primary-darker": {"$value": "#4d0000"},
    "secondary": {"$value": "#b3bc9c"},
-   "tertiary": {"$value": "#3a252b"},
+   "tertiary": {"$value": "#2d84bb"},
    "tan": {"$value": "#a39c8a"},
    "tan-light": {"$value": "#e8e6e2"}
   },
@@ -73,7 +73,7 @@
     "primary-dark": {"$value": "#b93611"},
     "primary-darker": {"$value": "#a52804"},
     "secondary": {"$value": "#eeff41"},
-    "tertiary": {"$value": "#00828f"},
+    "tertiary": {"$value": "#1c8a97"},
     "near-black": {"$value": "#1a1a1a"},
     "white": {"$value": "#fafafa"},
     "nav-text": {"$value": "#1a1a1a"},
@@ -91,7 +91,7 @@
        { "token": "primary-lighter", "design": "#fe521e", "production": "MISSING", "productionSource": "not set", "fix": "Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today.", "scope": "theme", "figmaCallout": true },
        { "token": "primary", "design": "#cc3300", "production": "#bc3b10", "productionSource": "Theme default (body)", "fix": "Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body).", "scope": "theme", "figmaCallout": true },
        { "token": "primary-darker", "design": "#a52804", "production": "MISSING", "productionSource": "not set", "fix": "Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today.", "scope": "theme", "figmaCallout": true },
-       { "token": "tertiary", "design": "#00828f", "production": "#ff5722", "productionSource": "Theme default (body)", "fix": "Change --tertiary from #ff5722 to #00828f (modernearthy.css, body).", "scope": "theme", "figmaCallout": true }
+       { "token": "tertiary", "design": "#1c8a97", "production": "#ff5722", "productionSource": "Theme default (body)", "fix": "Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.", "scope": "theme", "figmaCallout": true }
       ],
       "sites": [ "dailyfreeman.com", "oneidadispatch.com", "saratogian.com", "troyrecord.com", "news-herald.com", "morningjournal.com", "delcotimes.com", "timesherald.com", "readingeagle.com", "thereporteronline.com", "pottsmerc.com", "trentonian.com", "dailylocal.com", "mainlinemedianews.com", "siliconvalley.com", "nashobavalleyvoice.com", "lowellsun.com", "sentinelandenterprise.com", "dailynews.com", "pasadenastarnews.com", "pressenterprise.com", "sbsun.com", "sgvtribune.com", "whittierdailynews.com", "excelsiorcalifornia.com" ]
      }
@@ -164,7 +164,7 @@
     "primary-dark": {"$value": "#006394"},
     "primary-darker": {"$value": "#00527a"},
     "secondary": {"$value": "#ffc518"},
-    "tertiary": {"$value": "#cd2709"},
+    "tertiary": {"$value": "#e6411b"},
     "near-black": {"$value": "#0a0908"},
     "white": {"$value": "#ffffff"},
     "nav-text": {"$value": "#0a0908"},
@@ -178,9 +178,10 @@
       "inFigma": true,
       "figmaMode": "The Mercury News + East Bay Times",
       "productionAudit": "2026-08-03",
-      "mismatchCount": 1,
+      "mismatchCount": 2,
       "mismatches": [
-       { "token": "secondary", "design": "#ffc518", "production": "#eeff41", "productionSource": "Customizer (div#page)", "fix": "Change --secondary from #eeff41 to #ffc518 (Customizer, div#page). East Bay Times only; The Mercury News already matches. Rechecked live 2026-10-19: the East Bay Times Customizer sets #eeff41 explicitly, the stock Modern Earthy / Measured Vibrant secondary, copied in by mistake (Karl, 2026-10-19).", "scope": "site", "sites": [ "eastbaytimes.com" ], "figmaCallout": true }
+       { "token": "secondary", "design": "#ffc518", "production": "#eeff41", "productionSource": "Customizer (div#page)", "fix": "Change --secondary from #eeff41 to #ffc518 (Customizer, div#page). East Bay Times only; The Mercury News already matches. Rechecked live 2026-10-19: the East Bay Times Customizer sets #eeff41 explicitly, the stock Modern Earthy / Measured Vibrant secondary, copied in by mistake (Karl, 2026-10-19).", "scope": "site", "sites": [ "eastbaytimes.com" ], "figmaCallout": true },
+       { "token": "tertiary", "design": "#e6411b", "production": "#cd2709", "productionSource": "div#page override", "fix": "Change --tertiary from #cd2709 to #e6411b (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.", "scope": "sub-theme", "figmaCallout": true }
       ],
       "sites": [ "mercurynews.com", "eastbaytimes.com" ],
       "note": "Combined 2026-10-19 (Karl): The Mercury News and East Bay Times had identical design palettes, so they share one Figma mode (the old The Mercury News mode, renamed). The East Bay Times mode became Daily Herald. Each site keeps its own production audit; the secondary fix applies to East Bay Times only. subsite-custom #0097a7 documented 2026-10-19 (Karl): the Bold Coastal value, which both sites already render from boldcoastal.css."
@@ -226,7 +227,7 @@
     "primary-dark": {"$value": "#643d0d"},
     "primary-darker": {"$value": "#492c09"},
     "secondary": {"$value": "#ffea00"},
-    "tertiary": {"$value": "#006fb7"},
+    "tertiary": {"$value": "#2a81ce"},
     "near-black": {"$value": "#0a0908"},
     "white": {"$value": "#ffffff"},
     "nav-text": {"$value": "#0a0908"},
@@ -239,9 +240,10 @@
       "inFigma": true,
       "figmaMode": "Petaluma Argus-Courier",
       "productionAudit": "2026-08-03",
-      "mismatchCount": 1,
+      "mismatchCount": 2,
       "mismatches": [
-       { "token": "secondary", "design": "#ffea00", "production": "MISSING", "productionSource": "not set", "fix": "Define --secondary: #ffea00 (Customizer, div#page). It isn't set today.", "scope": "sub-theme", "figmaCallout": true }
+       { "token": "secondary", "design": "#ffea00", "production": "MISSING", "productionSource": "not set", "fix": "Define --secondary: #ffea00 (Customizer, div#page). It isn't set today.", "scope": "sub-theme", "figmaCallout": true },
+       { "token": "tertiary", "design": "#2a81ce", "production": "#006fb7", "productionSource": "div#page override", "fix": "Change --tertiary from #006fb7 to #2a81ce (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.", "scope": "sub-theme", "figmaCallout": true }
       ],
       "sites": [ "petalumanews.com" ]
      }
@@ -254,7 +256,7 @@
     "primary-dark": {"$value": "#8f0a0e"},
     "primary-darker": {"$value": "#6e0b0c"},
     "secondary": {"$value": "#ffea00"},
-    "tertiary": {"$value": "#006fb7"},
+    "tertiary": {"$value": "#2a81ce"},
     "near-black": {"$value": "#0a0908"},
     "white": {"$value": "#ffffff"},
     "nav-text": {"$value": "#0a0908"},
@@ -271,7 +273,7 @@
       "mismatchCount": 2,
       "mismatches": [
        { "token": "secondary", "design": "#ffea00", "production": "MISSING", "productionSource": "not set", "fix": "Define --secondary: #ffea00 (Customizer, div#page). It isn't set today.", "scope": "sub-theme", "figmaCallout": true },
-       { "token": "tertiary", "design": "#006fb7", "production": "#d10f14", "productionSource": "div#page override", "fix": "Change --tertiary from #d10f14 to #006fb7 (Customizer, div#page).", "scope": "sub-theme", "figmaCallout": true }
+       { "token": "tertiary", "design": "#2a81ce", "production": "#d10f14", "productionSource": "div#page override", "fix": "Change --tertiary from #d10f14 to #2a81ce (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.", "scope": "sub-theme", "figmaCallout": true }
       ],
       "sites": [ "pressdemocrat.com", "sonomacountygazette.com" ]
      }
@@ -312,7 +314,7 @@
     "primary-dark": {"$value": "#1c2551"},
     "primary-darker": {"$value": "#014a52"},
     "secondary": {"$value": "#98712a"},
-    "tertiary": {"$value": "#5f6264"},
+    "tertiary": {"$value": "#7b7e7f"},
     "near-black": {"$value": "#0a0908"},
     "white": {"$value": "#ffffff"},
     "nav-text": {"$value": "#0a0908"},
@@ -326,10 +328,12 @@
       "inFigma": false,
       "figmaMode": null,
       "productionAudit": null,
-      "mismatchCount": 0,
-      "mismatches": [],
+      "mismatchCount": 1,
+      "mismatches": [
+       { "token": "tertiary", "design": "#7b7e7f", "production": "#5f6264", "productionSource": "div#page override (documented styles; not audited live)", "fix": "Change --tertiary from #5f6264 to #7b7e7f (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.", "scope": "sub-theme", "figmaCallout": true }
+      ],
       "sites": [ "baltimoresun.com" ],
-      "note": "Uses its documented Figma styles as is. No production comparison is tracked."
+      "note": "Uses its documented Figma styles as is; no live production audit. Its tertiary changed 2026-12-03 (Karl, #5f6264 to #7b7e7f, so dark text passes), so that one fix is tracked against its documented value."
      }
     }
    },
@@ -340,7 +344,7 @@
     "primary-dark": {"$value": "#004171"},
     "primary-darker": {"$value": "#04365a"},
     "secondary": {"$value": "#eaeaea"},
-    "tertiary": {"$value": "#5f6264"},
+    "tertiary": {"$value": "#7b7e7f"},
     "near-black": {"$value": "#0a0908"},
     "white": {"$value": "#ffffff"},
     "nav-text": {"$value": "#0a0908"},
@@ -354,11 +358,12 @@
       "inFigma": false,
       "figmaMode": null,
       "productionAudit": "2026-08-03",
-      "mismatchCount": 3,
+      "mismatchCount": 4,
       "mismatches": [
        { "token": "primary-lighter", "design": "#3c6f95", "production": "#285f87", "productionSource": "div#page override", "fix": "Change --primary-lighter from #285f87 to #3c6f95 (Customizer, div#page).", "scope": "sub-theme", "figmaCallout": true },
        { "token": "primary-dark", "design": "#004171", "production": "#004e87", "productionSource": "div#page override", "fix": "Change --primary-dark from #004e87 to #004171 (Customizer, div#page).", "scope": "sub-theme", "figmaCallout": true },
-       { "token": "primary-darker", "design": "#04365a", "production": "#014a52", "productionSource": "Theme default (inherited)", "fix": "Change --primary-darker from #014a52 to #04365a (Customizer, div#page).", "scope": "sub-theme", "figmaCallout": true }
+       { "token": "primary-darker", "design": "#04365a", "production": "#014a52", "productionSource": "Theme default (inherited)", "fix": "Change --primary-darker from #014a52 to #04365a (Customizer, div#page).", "scope": "sub-theme", "figmaCallout": true },
+       { "token": "tertiary", "design": "#7b7e7f", "production": "#5f6264", "productionSource": "div#page override", "fix": "Change --tertiary from #5f6264 to #7b7e7f (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.", "scope": "sub-theme", "figmaCallout": true }
       ],
       "sites": [ "capitalgazette.com" ]
      }
@@ -643,7 +648,7 @@
     "primary-dark": {"$value": "#084e6f"},
     "primary-darker": {"$value": "#171e44"},
     "secondary": {"$value": "#eeff41"},
-    "tertiary": {"$value": "#6a54ca"},
+    "tertiary": {"$value": "#836ae3"},
     "near-black": {"$value": "#141414"},
     "white": {"$value": "#ffffff"},
     "nav-text": {"$value": "#141414"},
@@ -663,7 +668,7 @@
        { "token": "primary-dark", "design": "#084e6f", "production": "#2b7ea5", "productionSource": "same as --primary (div#page)", "fix": "Change --primary-dark from #2b7ea5 to #084e6f (Customizer, div#page).", "scope": "sub-theme", "figmaCallout": true },
        { "token": "primary-darker", "design": "#171e44", "production": "MISSING", "productionSource": "not set", "fix": "Define --primary-darker: #171e44 (Customizer, div#page). It isn't set today.", "scope": "sub-theme", "figmaCallout": true },
        { "token": "secondary", "design": "#eeff41", "production": "MISSING", "productionSource": "not set", "fix": "Define --secondary: #eeff41 (Customizer, div#page). It isn't set today.", "scope": "sub-theme", "figmaCallout": true },
-       { "token": "tertiary", "design": "#6a54ca", "production": "MISSING", "productionSource": "not set", "fix": "Define --tertiary: #6a54ca (Customizer, div#page). It isn't set today.", "scope": "sub-theme", "figmaCallout": true }
+       { "token": "tertiary", "design": "#836ae3", "production": "MISSING", "productionSource": "not set", "fix": "Define --tertiary: #836ae3 (Customizer, div#page). It isn't set today. Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.", "scope": "sub-theme", "figmaCallout": true }
       ],
       "sites": [ "courant.com" ],
       "note": "Verified live 2026-09-25: loads measuredvibrant.css + site-tribune style.min.css, with a div#page Customizer override (primary, light and dark all #2b7ea5). Production matches the Figma production column."
@@ -677,7 +682,7 @@
     "primary-dark": {"$value": "#770000"},
     "primary-darker": {"$value": "#4d0000"},
     "secondary": {"$value": "#b3bc9c"},
-    "tertiary": {"$value": "#3a252b"},
+    "tertiary": {"$value": "#2d84bb"},
     "near-black": {"$value": "#141414"},
     "white": {"$value": "#ffffff"},
     "nav-text": {"$value": "#141414"},
@@ -1195,7 +1200,7 @@
      "theme": "Bold Coastal",
      "subTheme": "The Mercury News + East Bay Times",
      "tokenSource": "color.theme.the-mercury-news-east-bay-times",
-     "mismatchCount": 1,
+     "mismatchCount": 2,
      "fixesFrom": "color.theme.the-mercury-news-east-bay-times"
     }
    }
@@ -1220,7 +1225,7 @@
      "theme": "Bold Coastal",
      "subTheme": "The Mercury News + East Bay Times",
      "tokenSource": "color.theme.the-mercury-news-east-bay-times",
-     "mismatchCount": 0,
+     "mismatchCount": 1,
      "fixesFrom": "color.theme.the-mercury-news-east-bay-times"
     }
    }
@@ -2631,7 +2636,7 @@
      "theme": "Bold Coastal",
      "subTheme": "Petaluma Argus-Courier",
      "tokenSource": "color.theme.petaluma-argus-courier",
-     "mismatchCount": 1,
+     "mismatchCount": 2,
      "fixesFrom": "color.theme.petaluma-argus-courier"
     }
    }
@@ -2793,7 +2798,7 @@
      "theme": "Bold Coastal",
      "subTheme": "Capital Gazette",
      "tokenSource": "color.theme.capital-gazette",
-     "mismatchCount": 3,
+     "mismatchCount": 4,
      "fixesFrom": "color.theme.capital-gazette"
     }
    }
@@ -2920,8 +2925,9 @@
      "theme": "Bold Coastal",
      "subTheme": "The Baltimore Sun",
      "tokenSource": "color.theme.the-baltimore-sun",
-     "mismatchCount": 0,
-     "note": "Uses its documented Figma styles as is."
+     "mismatchCount": 1,
+     "fixesFrom": "color.theme.the-baltimore-sun",
+     "note": "Uses its documented Figma styles as is; its tertiary changed 2026-12-03 (one fix)."
     }
    }
   },

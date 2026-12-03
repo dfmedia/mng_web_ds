@@ -210,3 +210,25 @@ Carried over from `CRUX-Gap-Analysis.md`, which was retired on 2026-09-24. All o
 2. **Figma:** the existing Chicago Tribune mode (`6857:1`) took the new values, so the Colors collection stays at 20 modes and nothing was moved out. New "Chicago Tribune — Style Guide" section on the Color Pallets page (`7632:22566`), between Measured Vibrant and Hartford Courant (Hartford Courant, GrowthSpotter, Orlando Sentinel and South Florida Sun Sentinel moved right). Its design spec swatches are bound to the variables in the Chicago Tribune mode. Chicago Tribune was removed from Measured Vibrant's "Sites Using This Theme" list.
 3. **Contrast (WCAG AA):** every chip label passes: primary-lighter 4.65:1, primary-light 4.62:1, primary 6.27:1, primary-dark 7.29:1, primary-darker 9.04:1, secondary 16.68:1, tertiary 5.06:1; subsite-custom 18.11:1, subsite-text 19.80:1. As text on white, primary-lighter (3.96:1) and tertiary (3.64:1) are large text only, primary-light is 4.62:1 on `#ffffff` but 4.46:1 on Measured Vibrant's `#fbfbfb`, and secondary is never text on white (1.10:1).
 4. **Production** (checked live 2026-11-18 on `#page`): chicagotribune.com loads `measuredvibrant.css` only, with no Customizer override, so it still shows the Measured Vibrant defaults (primary-lighter not set, falls back to `#47b6ff`; primary-light `#5869ca`; primary `#3f51b5`; dark `#32408f`; darker `#171e44`; secondary `#eeff41`; tertiary `#303f9f`). Six fixes, set in the Customizer on `div#page` (tertiary is covered by the Measured Vibrant theme fix); secondary already matches. `--subsite-custom` isn't set on `div#page` on the homepage; `--subsite-text` `#0a0a0a` is.
+
+## 14. Tertiary colors where dark text passes (2026-12-03)
+
+1. **Why** (Karl, 2026-12-03). Text on `--tertiary` should be dark (`color/gray/min` `#141414`) on every palette, the way it already is on Bold Coastal, Measured Vibrant and their sub-themes. Checked every palette's design tertiary against `color/gray/min` and `color/gray/max` (WCAG AA, 4.5:1): 7 palettes (33 publications) and Endless Tributes needed white text. Each got the closest color where `color/gray/min` passes (smallest CIEDE2000 difference, searched in OKLCH near the same hue); Endless Tributes got a blue instead, so its tertiary stands apart from the red primary ramp and the Sage secondary.
+2. **New values** (old → new; dark text / white text):
+
+   | Palette | Old | New | Dark | White | ΔE2000 |
+   |---|---|---|---|---|---|
+   | The Mercury News + East Bay Times | `#cd2709` | `#e6411b` | 4.51:1 | 4.09:1 | 7.7 |
+   | Hartford Courant | `#6a54ca` | `#836ae3` | 4.51:1 | 4.09:1 | 8.8 |
+   | Petaluma Argus-Courier | `#006fb7` | `#2a81ce` | 4.50:1 | 4.09:1 | 7.2 |
+   | The Press Democrat | `#006fb7` | `#2a81ce` | 4.50:1 | 4.09:1 | 7.2 |
+   | Capital Gazette | `#5f6264` | `#7b7e7f` | 4.50:1 | 4.09:1 | 11.0 |
+   | The Baltimore Sun | `#5f6264` | `#7b7e7f` | 4.50:1 | 4.09:1 | 11.0 |
+   | Modern Earthy (theme) | `#00828f` | `#1c8a97` | 4.50:1 | 4.09:1 | 3.1 |
+   | Endless Tributes (and `color/tributes/tertiary`) | `#3a252b` "Brown" | `#2d84bb` "Blue" | 4.50:1 | 4.09:1 | 42.3 |
+
+   Endless Tributes: Karl picked `#227db4` (production's old `--tertiary-obit`); dark text fails on it (4.09:1), so `#2d84bb` is the closest blue that passes (ΔE2000 2.7 from `#227db4`). Its smallest ΔE2000 to the primary ramp is 48.6 and to Sage 40.0 (Brown's was 16.0 to primary-darker).
+3. **Figma:** `color/theme/tertiary` in 6 modes and `color/tributes/tertiary` (every mode) changed; Capital Gazette and The Baltimore Sun aren't Figma modes, so only their style guides changed. The Color Pallets style guides, Shared Platform Reference and the Endless Tributes brand sheet show the new hex, rgb and a `#141414` chip; production rows that now differ have the red-dashed outline. The 2026.12.03 comparison sections keep the old values (raw hex) as the "before".
+4. **Production:** none of these sites loads the new values yet. New fixes in design-vs-production entry 5 (Mercury News, East Bay Times, Petaluma, Capital Gazette, The Baltimore Sun) and entry 4 (Endless Tributes); the Modern Earthy, Hartford Courant and Press Democrat tertiary fixes now name the new values. The Baltimore Sun has no live audit, so its fix is tracked against its documented `#5f6264`.
+5. **Colors freeze (2026-10-27):** lifted for these 8 values only (Karl, 2026-12-03); reviewed on `review/tertiary-dark-text-2026-12-03`.
+

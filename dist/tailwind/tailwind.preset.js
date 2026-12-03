@@ -33,7 +33,7 @@ const preset = {
           "primary-dark": "#770000",
           "primary-darker": "#4d0000",
           "secondary": "#b3bc9c",
-          "tertiary": "#3a252b",
+          "tertiary": "#2d84bb",
           "tan": "#a39c8a",
           "tan-light": "#e8e6e2"
         },
