@@ -2,29 +2,38 @@
 >
 > **Updated {{UPDATED}}.**
 
-The MNG Web Design System is MediaNews Group's design system for its news websites (90+ publications). It's built from what is live on our sites and corrected in Figma, so what you see here is what the sites should look like. Use it to look up colors, type, spacing and components, and to design and prototype in Claude with the real components instead of copies.
+The MNG Web Design System is the shared set of colors, fonts, spacing and building blocks (buttons, cards, menus and so on) for MediaNews Group's news websites, more than 90 publications. It's based on what our sites show today, corrected in Figma, so what you see here is how the sites should look. Use it to look things up, and to design and prototype in Claude with the real parts instead of copies.
 
 ## How to use it
 
-- **Browse.** The sidebar has the foundations (Colors, Typography, Spacing, Corner radius, Shadows, Breakpoint, Font size, Font weight), every **Component** as a live sample, and **Assets** (placeholder logos and the next icon artwork).
-- **Long names.** The pages cut long names off. On the Colors, Typography and other token pages, the note button at the right of a row opens its usage note, which starts with the full name. On the Components page, the header at the top of each sample shows the full name.
-- **Switch themes.** Our sites use three shared themes: Bold Coastal, Measured Vibrant and Modern Earthy. Use the theme menu at the top of the Components page to see any component in another theme.
-- **Read a component's guidance.** On the Components page, the note button at the right of each row opens its guidance: what it's for, its variants, accessibility, and how production differs from the design. Each sample starts with a header that names the component in full, says whether it belongs to **Core** or **WordPress Elements**, and links to it in Figma.
-- **Design in Claude.** When you make a mock-up, prototype or canvas in Claude, ask it to use the **MNG Web Design System**. It then uses these components, colors, fonts and icons directly, so the result matches the system.
-- **Figma is the source of truth.** If something here looks wrong, check Figma. Changes are made in Figma first, then this system is rebuilt from it; nothing here is edited by hand.
-- **Production differences** (where a live site doesn't match the design yet) are tracked for Engineering in the [drift doc](https://github.com/dfmedia/mng_web_ds/blob/main/design-vs-production.md), not here.
+- **Browse.** The sidebar has the basics (Colors, Typography, Spacing, Corner radius, Shadows, Breakpoint, Font size, Font weight), every **Component** as a live sample you can try, and **Assets** (placeholder logos and new icon artwork).
+- **Switch themes.** Our sites share three looks, called themes: Bold Coastal, Measured Vibrant and Modern Earthy. The theme menu at the top of the Components page shows any component in another theme.
+- **Read a component's guidance.** On the Components page, the note button at the right of each row opens its guidance: what it's for, its versions, how to keep it accessible, and where the live sites still differ. Each sample's header gives its full name, says whether it's **Core** or **WordPress Elements** (see below), and links to it in Figma.
+- **Long names.** The pages cut long names short. Open a row's note to see the full name: it's the first line.
+- **Design in Claude.** When you ask Claude for a mock-up, prototype or canvas, ask it to use the **MNG Web Design System**. It then uses these components, colors, fonts and icons, so the result matches our sites.
+- **Figma comes first.** If something here looks wrong, check Figma. Changes are made in Figma, then this system is rebuilt from it; nothing here is edited by hand.
+- **Where a live site doesn't match the design yet,** the gap is listed for the engineers in the [design-vs-production list](https://github.com/dfmedia/mng_web_ds/blob/main/design-vs-production.md) (the "drift doc"), not here.
 
-## Where things live in Figma
+## A few words used here
+
+- **Component:** a reusable building block, such as a button, a card or the masthead. **Variant:** one version of a component (a size, a state, a page type).
+- **Token:** a named value you pick from a list instead of typing a number or color yourself, such as `mng-color-theme-primary` (the site's brand color) or `mng-spacing-200` (16px). The names you see on the Colors, Typography and Spacing pages are token names.
+- **Theme:** one of the three shared looks. A theme changes the fonts and colors; sizes and spacing stay the same.
+- **Breakpoint:** the screen width at which a layout changes, for example from the phone layout to the tablet one.
+- **Production:** the live websites, as readers see them today.
+- **Contrast:** how easy text is to read against what's behind it. Every color pairing that ships passes WCAG AA, the accessibility standard we follow.
+
+## Where things are in Figma
 
 | What | Figma |
 |---|---|
-| **MNG Web Design System** (main library: foundations and Core components) | [Open the file](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/) · [Introduction / About](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=74-67) |
+| **MNG Web Design System** (the main library: the basics and the Core components) | [Open the file](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/) · [Introduction / About](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=74-67) |
 | **WordPress Elements** (site parts, cards and page templates) | [Open the file](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/) · [Homepage](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=0-1) · [Menus and Parts](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=14-499) · [Article Page](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=14-1697) |
 | **Reader Dashboard v2.0** (part of the system; not in Claude yet) | [Open the file](https://www.figma.com/design/PhXogWaQcnNSnQqxyRu4b2/) · [Reader Dashboard v2 templates in WordPress Elements](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=1053-26960) |
-| **Themes** (color style guides for every theme and sub-theme) | [Color Pallets](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=2321-5) · [Style Guide: Themes](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1079-955) (planned) |
+| **Themes** (the color guides for every theme and site) | [Color Pallets](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=2321-5) · [Style Guide: Themes](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1079-955) (planned) |
 | Colors | [Color Pallets](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=2321-5) |
-| Typography | [Fonts](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1079-4658) (families, fallbacks, font changes). Sizes, weights and text styles are Figma variables in the main file (Type Primitives, Typography Tokens, Typography Theme). |
-| Spacing and corner radius | Figma variables in the [main file](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/) (Spacing & Radius) |
+| Typography | [Fonts](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1079-4658) (the two font families, backup fonts and font changes). Sizes, weights and text styles are saved in the [main file](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/) as variables (Figma's name for tokens). |
+| Spacing and corner radius | Saved as variables in the [main file](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/) (Spacing & Radius) |
 | Shadows | [Shadows](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7376-25745) |
 | Breakpoints | [Breakpoints and Page Templates](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1782-1151) |
 | Icons | [Icons](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1082-55553) |
@@ -33,10 +42,12 @@ The MNG Web Design System is MediaNews Group's design system for its news websit
 
 ## Core and WordPress Elements
 
-The system has two parts, matching the two Figma libraries:
+The components come in two groups, one for each Figma library:
 
-- **Core** (the main MNG Web Design System file) holds the building blocks used everywhere, on WordPress sites, the Reader Dashboard and anything new: buttons, links, icons, tooltips, modals and in-line messages.
-- **WordPress Elements** holds the parts of our WordPress news sites, built from Core: tab nav and section titles, article cards and their pieces (kicker, author, timestamp), slideshows and the gallery badge.
+- **Core** (the main MNG Web Design System file): the building blocks used everywhere, on the news sites, the Reader Dashboard and anything new: buttons, links, icons, tooltips, pop-up panels (modals), messages and form fields.
+- **WordPress Elements:** the parts of our WordPress news sites, built from Core: the masthead and its menus, the footer, section titles, article cards and their pieces (section label, author, time), homepage blocks, slideshows and ads.
+
+The "Name in Claude" column is the name to use when you ask Claude for a component (or in code).
 
 ### Core
 
@@ -48,86 +59,87 @@ The system has two parts, matching the two Figma libraries:
 
 ## Themes
 
-Every site uses one of three shared WordPress themes, and many sites have their own colors on top (theme, then sub-theme, then site). This system carries the three themes; per-site colors come later. Theme style guides: [Color Pallets in Figma](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=2321-5).
+Every site uses one of three shared themes, and many sites have their own colors on top. This system has the three themes; each site's own colors come later. The color guides are on the [Color Pallets page in Figma](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=2321-5).
 
-| Theme | Example sites | Headlines / body text | Eyebrow (section label) |
+| Theme | Example sites | Headlines / body text | Section label (eyebrow) |
 |---|---|---|---|
-| Bold Coastal (default) | ocregister.com, denverpost.com (own colors) | Noto Serif / Noto Sans | Noto Sans 20, Regular |
-| Measured Vibrant | chicagotribune.com (own colors), orlandosentinel.com (own colors) | Noto Serif / Noto Sans | Noto Sans 17, Bold |
-| Modern Earthy | canoncitydailyrecord.com (NEPA-PMP), mcall.com (own colors) | Noto Sans / Noto Serif | Noto Serif 21, Regular |
+| Bold Coastal (the default) | ocregister.com, denverpost.com (its own colors) | Noto Serif / Noto Sans | Noto Sans 20, Regular |
+| Measured Vibrant | chicagotribune.com (its own colors), orlandosentinel.com (its own colors) | Noto Serif / Noto Sans | Noto Sans 17, Bold |
+| Modern Earthy | canoncitydailyrecord.com, mcall.com (its own colors) | Noto Sans / Noto Serif | Noto Serif 21, Regular |
 
-- Type sizes, weights and spacing are the same in every theme; only the font families and the eyebrow change.
-- `color/theme/subsite-custom` isn't shown yet: only Bold Coastal has a value (`#0097a7`); Measured Vibrant and Modern Earthy have none. The sub-theme values (Denver Post `#000000`, The Press Democrat `#eeeeee`, St. Paul Pioneer Press `#ffffff`, The Baltimore Sun `#1c2551`, South Florida Sun Sentinel `#000000`) come with the per-site themes.
-- Chicago Tribune has its own colors since 2026-11-18: primary-lighter `#1583db`, primary-light `#1378c8`, primary `#1063a5`, primary-dark `#0e5995`, primary-darker `#0c4b7e`, secondary `#eeff41`, tertiary `#eb5300` (Figma: [Chicago Tribune style guide](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7632-22566)). Like the other per-site colors, they come with the per-site themes; until then the Measured Vibrant theme gives Chicago Tribune's fonts and eyebrow, not its colors.
-- Obituaries (Endless Tributes) look the same on every site: use the `mng-color-tributes-*` colors, whatever the theme.
+- Sizes, weights and spacing are the same in every theme; only the fonts and the section label change.
+- Sites with their own colors (Denver Post, Chicago Tribune, The Baltimore Sun and others) look like their theme here until their colors are added. Their color guides are already in Figma, for example the [Chicago Tribune style guide](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7632-22566).
+- Obituaries (Endless Tributes) look the same on every site: use the Tributes colors (`mng-color-tributes-*`), whatever the theme.
 
 ## Color
 
-Figma: [Color Pallets](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=2321-5).
+The full palette is on the [Color Pallets page in Figma](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=2321-5).
 
-- Text is `mng-color-gray-min` (our "black") unless a component's guidance says otherwise. Use `mng-color-gray-black` only for focus rings and where a spec names it.
-- Secondary text is `mng-color-gray-100`; meta text (timestamps, captions) is `mng-color-gray-200`, the lightest gray that's readable for small text on white. `gray-300` and lighter are never used for small text.
-- Borders and dividers: `mng-color-gray-500` (cards), `gray-300` (tooltip and modal edges), `gray-400` (masthead rules).
-- `mng-color-theme-primary` is the brand color: Button Primary, links, kickers, active tabs, card hover. It's readable on white in every theme. Text on a primary fill is `mng-color-gray-max` (white).
-- `mng-color-theme-secondary` and `tertiary` are fills only, never text on white.
-- On the Colors page, a warning such as "hard to read on mng-color-gray-max" means that color fails WCAG AA contrast as text on that background. Those colors are meant for borders, fills and focus rings, not text.
-- Everything that ships must meet WCAG AA contrast: 4.5:1 for normal text; 3:1 for large text (24px+, or 18.66px+ bold), icons, borders and focus rings.
+- **Text** is Gray-Min (`mng-color-gray-min`), our near-black, unless a component's guidance says otherwise. True black (`mng-color-gray-black`) is only for focus outlines and where a guidance names it.
+- **Secondary text** is Gray-100; **small details** such as times and captions are Gray-200, the lightest gray that's still easy to read in small sizes. Gray-300 and lighter are never used for small text.
+- **Borders and dividers:** Gray-500 for cards, Gray-300 for the edges of tooltips and pop-up panels, Gray-400 for the lines in the masthead.
+- **The brand color** (`mng-color-theme-primary`) is used for the main button, links, section labels, the active tab and card hovers. It's readable on white in every theme. Text on the brand color is white (`mng-color-gray-max`).
+- **Secondary and tertiary brand colors** are for fills only, never for text on white.
+- On the Colors page, a warning such as "hard to read on mng-color-gray-max" means that color is too light to read as text on that background. Use those colors for borders, fills and focus outlines, not text.
+- **Everything that ships must be easy to read:** normal text needs a contrast of at least 4.5:1; large text (24px and up, or 18.66px bold), icons, borders and focus outlines need 3:1.
 
 ## Type
 
-Figma: [Fonts](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1079-4658).
+The fonts are on the [Fonts page in Figma](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1079-4658).
 
-- Two families: **Noto Sans** and **Noto Serif** (Google Fonts). Each theme decides which one is used for headlines, body text, small headlines and the eyebrow (see Themes).
-- Editorial text uses the text styles on the Typography page. The main ones: `mng-editorial-titles-display` (article headline, 36), `mng-editorial-titles-title` (29), `mng-editorial-titles-card-secondary` (26), `mng-editorial-titles-card-tertiary` (20), `mng-editorial-titles-card-tertiary-row` (18), `mng-editorial-titles-card-tertiary-compact` (16), `mng-editorial-titles-card-quaternary` (19), `mng-editorial-titles-headline-list` (15), `mng-editorial-titles-subtitle` (deck, 23), `mng-editorial-titles-section-header` (40), `mng-editorial-body-default` (16.5 / 27), `mng-editorial-body-excerpt` (15 / 21), `mng-editorial-body-excerpt-compact` (15 / 19).
-- Sizes come only from the Font size list; weights from the Font weight list (400 Regular, 500 Medium, 600 SemiBold, 700 Bold). No display fonts and no italic style.
-- Excerpts are always 15px Regular; the card sets their line height (21px, or 19px when compact).
+- **Two font families:** Noto Sans and Noto Serif (free from Google Fonts). Each theme decides which one is used for headlines, body text, small headlines and the section label (see Themes).
+- **News text uses the text styles** on the Typography page. The main ones: article headline (`mng-editorial-titles-display`, 36px), large card headlines (`…-title`, 29; `…-card-secondary`, 26), smaller card headlines (`…-card-tertiary`, 20; `…-card-tertiary-row`, 18; `…-card-tertiary-compact`, 16; `…-card-quaternary`, 19), headline lists (`…-headline-list`, 15), the deck under a headline (`…-subtitle`, 23), section names (`…-section-header`, 40), article body text (`mng-editorial-body-default`, 16.5px on 27px lines) and story summaries (`…-body-excerpt`, 15 on 21; `…-excerpt-compact`, 15 on 19).
+- **Sizes and weights** come only from the Font size and Font weight lists. The weights are Regular (400), Medium (500), SemiBold (600) and Bold (700). No decorative fonts and no italics.
+- **Story summaries (excerpts)** are always 15px Regular; the card sets the line spacing (21px, or 19px when compact).
 
-## Spacing, radius, shadow
+## Spacing, corners and shadows
 
-Figma: spacing and radius are variables in the [main file](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/); [Shadows](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7376-25745).
+Spacing and corner sizes are saved in the [main Figma file](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/); shadows are on the [Shadows page](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7376-25745).
 
-- Spacing is on a 4/8 grid: `mng-spacing-050` 4, `100` 8, `150` 12, `200` 16, `250` 20, `300` 24, `400` 32, `500` 40. Production's 10px and 14px are drift, not part of the system.
-- Corner radius: `mng-radius-sm` (4px) on every button and control; `mng-radius-field` (3px) on form field outlines (Form Field, Code Box, search field); `mng-radius-utility` (5px) on containers only (in-line messages, status badge); `mng-radius-lg` (8px) on cards and the modal card.
-- Shadows are black only: `mng-shadow-sm` sticky bars, `mng-shadow-md` cards, `mng-shadow-lg` anything floating (modals, menus, tooltips). The masthead keeps production's shadow (only when scrolled); it isn't in the system yet.
-- Focus rings: a 2px `mng-color-gray-black` outline, 1px outside the element. The ring never changes the element's size (a 40px button measures 46px with its ring).
+- **Spacing** comes in steps of 4 and 8: `mng-spacing-050` is 4px, `100` 8px, `150` 12px, `200` 16px, `250` 20px, `300` 24px, `400` 32px, `500` 40px. The 10px and 14px gaps on some live pages are mistakes, not part of the system.
+- **Rounded corners:** 4px (`mng-radius-sm`) on every button and control; 3px (`mng-radius-field`) on form fields; 5px (`mng-radius-utility`) on containers such as messages and badges; 8px (`mng-radius-lg`) on cards and pop-up panels.
+- **Shadows** are always black: small (`mng-shadow-sm`) for bars that stay at the top of the screen, medium (`mng-shadow-md`) for cards, large (`mng-shadow-lg`) for anything that floats over the page (pop-up panels, menus, tooltips). The masthead keeps the live sites' own shadow, only once the reader scrolls.
+- **Focus outline** (what keyboard users see on the control they're on): a 2px true-black line just outside the control. It never changes the control's size.
 
-## Breakpoints
+## Screen widths (breakpoints)
 
-Figma: [Breakpoints and Page Templates](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1782-1151). Two official sets for now; the goal is the Device set only.
+The breakpoints are on the [Breakpoints and Page Templates page in Figma](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1782-1151). There are two official sets for now; the goal is to use only the first one.
 
-- **MNG Device** (core; the Figma screen widths; Reader Dashboard): Fold 340, Mobile 360, Tablet 768, Tablet landscape 1024, Desktop 1280.
-- **WordPress grid** (WordPress themes, including Obituaries; legacy): 320, 640, 800, 1040 (the masthead switches to desktop here), 1280 (container width: 16 columns × 80px, 20px gutters).
-- Components with Mobile and Desktop versions switch at 640px unless their guidance says otherwise.
-- **Component breakpoints are production's, for now** (Karl, 2026-10-30). Many production components switch at their own widths, so each component's guidance lists its real ranges, and its `device` values are named by them (for example the TopZone Article Card: `XS (≤639px)`, `M (800–1039px)`, `L (1040–1279px)`, `XL (≥1280px)`). Use the variant for the range you're designing at.
-- **Future:** everything moves to the MNG Device breakpoints above. Each component's guidance shows which Device breakpoint each of its ranges will become (not adopted yet).
+- **MNG Device widths** (the screen sizes we design at in Figma, also used by the Reader Dashboard): Fold 340, Mobile 360, Tablet 768, Tablet landscape 1024, Desktop 1280.
+- **WordPress widths** (the older set our WordPress sites use, Obituaries too): 320, 640, 800, 1040 (where the masthead changes to its desktop layout) and 1280 (the widest the page content gets).
+- Components with a phone and a desktop version change at 640px unless their guidance says otherwise.
+- **For now, components change at the same widths as the live sites** (Karl, 2026-10-30). Many live components change at their own widths, so each component's guidance lists them, and its versions are named after the widths they cover, for example `XS (≤639px)`, `M (800–1039px)`, `L (1040–1279px)`, `XL (≥1280px)`. Pick the version for the width you're designing at.
+- **Later,** every component moves to the MNG Device widths above. Each component's guidance already shows which width it will move to.
 
 ## Icons
 
-Figma: [Icons](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1082-55553).
+The icons are on the [Icons page in Figma](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1082-55553).
 
-The icons are the production icon font (the same file on every MNG site): 171 icons in 6 categories, shown on the Components page under Icons. Icons keep their production names, always; only brand-new icons get new names. The next font build's artwork (17 new icons, 2 redrawn) is in **Assets › Icons Next Build** and isn't in the font yet. Payment marks stay out of the icon font.
+The icons are the same set the live sites use: 171 icons in 6 groups, shown on the Components page under Icons. Icons keep the names the sites use; only brand-new icons get new names. New icons for the next update of the set are in **Assets › Icons Next Build**; they aren't on the sites yet. Payment card logos aren't part of the icon set.
 
 ## Logos
 
-- **Publication logos** aren't part of this system. Find them in Figma, [Newspaper Logos, Favicons, User Pics](https://www.figma.com/design/oXaN4tEoa4GsH4x7kWpAFZ/?node-id=0-1), and as SVG files in the repo's [logos folder](https://github.com/dfmedia/mng_web_ds/tree/main/logos). Never draw or approximate a logo; a publication without artwork gets its name in plain type.
-- **Placeholder logos** (fake newspapers for mock-ups) are in **Assets › Placeholder Logos**. Use them in prototypes unless the work is for a specific publication.
+- **Newspaper logos** are in Figma ([Newspaper Logos, Favicons, User Pics](https://www.figma.com/design/oXaN4tEoa4GsH4x7kWpAFZ/?node-id=0-1)) and as SVG files in the [logos folder](https://github.com/dfmedia/mng_web_ds/tree/main/logos); they're coming to this system as a Logo component. Never draw or imitate a logo: a publication without artwork gets its name in plain type.
+- **Placeholder logos** (made-up newspapers for mock-ups) are in **Assets › Placeholder Logos**. Use them in prototypes unless the work is for a specific publication.
 
 ## Sample content
 
-- Use real headlines and bylines, the way the sites print them: "Norte fire that destroyed homes in South Orange County is at 80% containment", "Ruby Gonzales". Never lorem ipsum.
-- Kickers are the section name as written ("Crime and Public Safety"); the Article Section Kicker sets them in capitals.
-- Timestamps are relative, like production: "56 mins ago", "2 hours ago", "3 days ago", "1 week ago".
+- Use real-looking headlines and bylines, the way the sites print them: "Norte fire that destroyed homes in South Orange County is at 80% containment", "Ruby Gonzales". Never "lorem ipsum".
+- Section labels (kickers) are the section name as written ("Crime and Public Safety"); the component sets them in capitals.
+- Times are relative, as on the sites: "56 mins ago", "2 hours ago", "3 days ago", "1 week ago".
 
 ## Rules
 
-- Design (Figma) is the source of truth. Production gaps go in the [drift doc](https://github.com/dfmedia/mng_web_ds/blob/main/design-vs-production.md), one entry per component; the system never changes to match production.
-- No off-system values in new work: round a production value to the nearest token and log the production value in the drift doc. Breakpoints are the exception: components keep production's ranges for now (see Breakpoints).
-- Accessibility as specced: real buttons and links, tabs and dialogs marked up as such, decorative icons hidden from screen readers, a label on icon-only controls, visible focus rings, readable text (WCAG AA).
-- Each component's guidance keeps its known issues and production notes. Read them before using it in a layout.
+- **Figma is the design.** When a live site differs, the difference goes in the [design-vs-production list](https://github.com/dfmedia/mng_web_ds/blob/main/design-vs-production.md); the system doesn't change to match the site.
+- **Use only the system's values in new work.** If a live site uses something in between (a 10px gap, say), use the nearest value in the system and note the difference in that list. Screen widths are the one exception for now (see Screen widths).
+- **Keep it accessible:** buttons and links that work as buttons and links, labels on icon-only buttons, visible focus outlines, and text that's easy to read.
+- **Read a component's guidance before using it in a layout:** it lists its known issues and where the live sites differ.
 
 {{INVENTORY}}
 
 ## For developers
+
+You can skip this section unless you write code with the system.
 
 Everything here is generated from the exports in [dfmedia/mng_web_ds](https://github.com/dfmedia/mng_web_ds) (`{{REF}}`) by `scripts/claude-design-system/build.py`. Never type a value in by hand: change Figma, re-export, rebuild.
 
@@ -135,6 +147,7 @@ Everything here is generated from the exports in [dfmedia/mng_web_ds](https://gi
 - **Load order on a canvas or page:** `tokens.css`, then `components/bundle.css`, then React 18, ReactDOM 18, then `components/bundle.js`.
 - **Theme:** set `data-theme` on `<html>` (or any wrapper): `bold-coastal` (default), `measured-vibrant` or `modern-earthy`. Colors, the font roles and the eyebrow all switch from that one attribute.
 - **CSS variables** keep the repo's `dist/` names: `--mng-` + the token path (`--mng-color-theme-primary`, `--mng-spacing-200`, `--mng-radius-lg`, `--mng-shadow-lg`, `--mng-font-size-16`, `--mng-editorial-titles-title-font-size`). Component tokens follow the same rule (`--mng-blocks-card-state-hover-root-border-color`). Code written against `dist/css/` works here unchanged. Editorial styles are also CSS classes of the same name.
+- **Per-site colors:** `color/theme/subsite-custom` isn't in the themes yet (only Bold Coastal has a value, `#0097a7`); the sub-theme values (Denver Post `#000000`, The Press Democrat `#eeeeee`, St. Paul Pioneer Press `#ffffff`, The Baltimore Sun `#1c2551`, South Florida Sun Sentinel `#000000`) and Chicago Tribune's own ramp (primary `#1063a5`, 2026-11-18) come with the per-site themes.
 - **Props mirror Figma.** Each Figma variant property is a prop with the Figma values, camel-cased: `breakpoint: 'Desktop' | 'Mobile'`, `icon: 'None' | 'Left' | 'Right'`, `state: 'Default' | 'Hover' | …`. `state` forces a state for documentation and mock-ups; leave it unset in real layouts so hover, pressed and keyboard focus happen on their own.
 - **Images:** card components take `image` (a URL) and `imageAlt`. Without `image` they draw WordPress Elements' Article Image Placeholder.
 - **Icons:** `h(Icon, { name: 'access-time', size: 13 })`. Names are the production class names (without `icon-`) in `tokens/icons/icons.json`.

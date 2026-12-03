@@ -632,9 +632,9 @@ def inventory_md(comps):
             counts[it["status"]] = counts.get(it["status"], 0) + 1
     order = list(inv["statuses"])
     out = ["## Inventory", "",
-           "Everything in the MNG Web Design System, present and future, from the Figma libraries (MNG Web Design System, WordPress Elements, Reader Dashboard v2.0). "
-           + ", ".join(f"{counts[k]} {k.lower()}" for k in order if k in counts) + ". Updated in Claude = the date the item was last built or changed here.", "",
-           "**Still to audit:** Obits isn't connected to the design system yet (audit it in the future), and the Reader Dashboard v2.0 audit isn't complete (its list below is good for now; review the whole file before building from it).", ""]
+           "Everything in the MNG Web Design System, what's built and what's still to come, from the Figma files (MNG Web Design System, WordPress Elements, Reader Dashboard v2.0). "
+           + ", ".join(f"{counts[k]} {k.lower()}" for k in order if k in counts) + ". \"Updated in Claude\" is the date the item was last built or changed here; the Figma links open each item.", "",
+           "**Not checked yet:** the Obituaries pages aren't part of the system yet, and the Reader Dashboard v2.0 list below is a first pass (good for now; check the whole Figma file before building from it).", ""]
     out += [f"- **{k}:** {v}" for k, v in inv["statuses"].items()]
     for g in inv["groups"]:
         out += ["", f"### {g['name']}"] + (["", f"> {g['note']}"] if g.get("note") else [])
@@ -745,7 +745,7 @@ def main():
     # README
     readme = (SRC / "README.md").read_text()
     def comp_table(section):
-        rows = ["| Component | Code name | Figma |", "|---|---|---|"]
+        rows = ["| Component | Name in Claude | Figma |", "|---|---|---|"]
         if section == "Core":
             rows.append(f"| Icons (icon font) | `Icon` | [Icons page]({figma_url(*ICONS_PAGE)}) |")
         for slug, i, f, sec in comps:
