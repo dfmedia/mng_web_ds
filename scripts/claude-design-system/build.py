@@ -113,6 +113,8 @@ COMPONENTS = [
     ("social-media-button", "SocialMediaButton", "Social Media Button", "WordPress Elements"),
     ("button-save", "ButtonSave", "Button_Save", "WordPress Elements"),
     ("social-buttons", "SocialButtons", "SocialButtons", "WordPress Elements"),
+    ("top-nav-item", "TopNavItem", "Top Nav Item", "WordPress Elements"),
+    ("top-nav", "TopNav", "Top Nav", "WordPress Elements"),
     ("account-menu", "AccountMenu", "AccountMenu", "WordPress Elements"),
     ("masthead", "Masthead", "Masthead", "WordPress Elements"),
     ("footer", "Footer", "Footer", "WordPress Elements"),

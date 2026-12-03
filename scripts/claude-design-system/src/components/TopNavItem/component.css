@@ -1,0 +1,13 @@
+/* Top Nav Item: hugs its label, 26px tall; the Top Nav spaces the items. */
+.mngds-top-nav-item {
+  display: inline-block; white-space: nowrap;
+  font-family: var(--mng-top-nav-item-base-label-font-family);
+  font-size: var(--mng-top-nav-item-base-label-font-size);
+  font-weight: var(--mng-top-nav-item-base-label-font-weight);
+  line-height: var(--mng-top-nav-item-base-label-line-height);
+  letter-spacing: 0; text-transform: none; /* title case as typed */
+  color: var(--mng-top-nav-item-base-label-color); text-decoration: none;
+}
+/* No hover state in Figma yet; the underline on hover is what the Masthead drew before (production has none of its own). */
+.mngds-top-nav-item:hover, .mngds-top-nav-item.is-hover { text-decoration: underline; }
+.mngds-top-nav-item:focus-visible, .mngds-top-nav-item.is-focus { outline: 2px solid var(--mng-color-gray-black); outline-offset: 2px; }

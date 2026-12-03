@@ -11,7 +11,7 @@
       },
       "production": "WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / `--not-top`), audited on the 6 review sites 2026-09-15 (`components/breakpoint-audit.md`), logged out and as an ad-free subscriber. Skip link: the theme's `a.sr-only` before `#page` (checked 2026-12-01). Gaps: design-vs-production 9, 10, 11, 24 and 33.",
       "layer": "wordpress",
-      "exported": "2026-12-02"
+      "exported": "2026-12-03"
     }
   },
   "masthead": {
@@ -1816,17 +1816,6 @@
             }
           },
           "container": {
-            "gap": {
-              "$type": "dimension",
-              "$value": "{spacing.400}",
-              "$extensions": {
-                "com.mng": {
-                  "figma": {
-                    "variable": "Spacing & Radius/spacing/400"
-                  }
-                }
-              }
-            },
             "height": {
               "$type": "dimension",
               "$value": {
@@ -1834,587 +1823,11 @@
                 "unit": "px"
               }
             },
-            "business": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "entertainment": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "fakeville-local": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "news": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "obituaries": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "politics": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "public-notices": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "sponsored-content": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "sportsball": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "stuff-happening": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "suburbs": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
+            "width": {
+              "$type": "dimension",
+              "$value": {
+                "value": 235.25,
+                "unit": "px"
               }
             },
             "vector": {
@@ -2778,86 +2191,6 @@
               }
             }
           },
-          "sub-section-nav": {
-            "gap": {
-              "$type": "dimension",
-              "$value": "{spacing.400}",
-              "$extensions": {
-                "com.mng": {
-                  "figma": {
-                    "variable": "Spacing & Radius/spacing/400"
-                  }
-                }
-              }
-            },
-            "height": {
-              "$type": "dimension",
-              "$value": {
-                "value": 48,
-                "unit": "px"
-              }
-            },
-            "width": {
-              "$type": "dimension",
-              "$value": {
-                "value": 1202,
-                "unit": "px"
-              }
-            },
-            "sub-section-list-item": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            }
-          },
           "title": {
             "color": {
               "$type": "color",
@@ -2906,6 +2239,26 @@
             "line-height": {
               "$type": "number",
               "$value": 1.0
+            }
+          },
+          "top-nav": {
+            "height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 48,
+                "unit": "px"
+              }
+            },
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.min}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/min"
+                  }
+                }
+              }
             }
           },
           "vector": {
@@ -4438,28 +3791,6 @@
             }
           },
           "top-nav": {
-            "background": {
-              "$type": "color",
-              "$value": "{color.gray.max}",
-              "$extensions": {
-                "com.mng": {
-                  "figma": {
-                    "variable": "Colors/color/gray/max"
-                  }
-                }
-              }
-            },
-            "gap": {
-              "$type": "dimension",
-              "$value": "{spacing.400}",
-              "$extensions": {
-                "com.mng": {
-                  "figma": {
-                    "variable": "Spacing & Radius/spacing/400"
-                  }
-                }
-              }
-            },
             "height": {
               "$type": "dimension",
               "$value": {
@@ -4467,593 +3798,14 @@
                 "unit": "px"
               }
             },
-            "width": {
-              "$type": "dimension",
-              "$value": {
-                "value": 1202,
-                "unit": "px"
-              }
-            },
-            "business": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.min}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/min"
                   }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "entertainment": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "fakeville-local": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "news": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "obituaries": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "politics": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "public-notices": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "sponsored-content": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "sportsball": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "stuff-happening": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
-                }
-              }
-            },
-            "suburbs": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.min}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/min"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.15}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/15"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/bold"
-                    }
-                  }
-                }
-              },
-              "line-height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 26,
-                  "unit": "px"
                 }
               }
             }
@@ -9792,17 +8544,6 @@
               }
             }
           }
-        },
-        "container": {
-          "container": {
-            "width": {
-              "$type": "dimension",
-              "$value": {
-                "value": 1202,
-                "unit": "px"
-              }
-            }
-          }
         }
       }
     },
@@ -9840,17 +8581,6 @@
               "unit": "px"
             }
           }
-        },
-        "container": {
-          "container": {
-            "width": {
-              "$type": "dimension",
-              "$value": {
-                "value": 235.25,
-                "unit": "px"
-              }
-            }
-          }
         }
       }
     },
@@ -9871,17 +8601,6 @@
               "$type": "dimension",
               "$value": {
                 "value": 112,
-                "unit": "px"
-              }
-            }
-          }
-        },
-        "container": {
-          "container": {
-            "width": {
-              "$type": "dimension",
-              "$value": {
-                "value": 235.25,
                 "unit": "px"
               }
             }
@@ -9934,6 +8653,17 @@
                   "value": 294,
                   "unit": "px"
                 }
+              }
+            }
+          }
+        },
+        "top-nav-container": {
+          "top-nav": {
+            "width": {
+              "$type": "dimension",
+              "$value": {
+                "value": 1271,
+                "unit": "px"
               }
             }
           }
@@ -10038,6 +8768,15 @@
                 }
               }
             }
+          },
+          "top-nav": {
+            "width": {
+              "$type": "dimension",
+              "$value": {
+                "value": 1071,
+                "unit": "px"
+              }
+            }
           }
         },
         "mastheadtop": {
@@ -10124,6 +8863,15 @@
                 }
               }
             }
+          },
+          "top-nav": {
+            "width": {
+              "$type": "dimension",
+              "$value": {
+                "value": 1271,
+                "unit": "px"
+              }
+            }
           }
         },
         "mastheadtop": {
@@ -10165,6 +8913,15 @@
                 "figma": {
                   "variable": "Spacing & Radius/spacing/100"
                 }
+              }
+            }
+          },
+          "top-nav": {
+            "width": {
+              "$type": "dimension",
+              "$value": {
+                "value": 1625,
+                "unit": "px"
               }
             }
           }
@@ -10210,6 +8967,15 @@
                 }
               }
             }
+          },
+          "top-nav": {
+            "width": {
+              "$type": "dimension",
+              "$value": {
+                "value": 1071,
+                "unit": "px"
+              }
+            }
           }
         },
         "mastheadtop": {
@@ -10253,6 +9019,15 @@
                 }
               }
             }
+          },
+          "top-nav": {
+            "width": {
+              "$type": "dimension",
+              "$value": {
+                "value": 856,
+                "unit": "px"
+              }
+            }
           }
         },
         "mastheadtop": {
@@ -10294,6 +9069,15 @@
                 "figma": {
                   "variable": "Spacing & Radius/spacing/100"
                 }
+              }
+            }
+          },
+          "top-nav": {
+            "width": {
+              "$type": "dimension",
+              "$value": {
+                "value": 1625,
+                "unit": "px"
               }
             }
           }
@@ -10353,6 +9137,17 @@
                   "value": 112,
                   "unit": "px"
                 }
+              }
+            }
+          }
+        },
+        "top-nav-container": {
+          "top-nav": {
+            "width": {
+              "$type": "dimension",
+              "$value": {
+                "value": 856,
+                "unit": "px"
               }
             }
           }

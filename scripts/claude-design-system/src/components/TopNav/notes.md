@@ -1,0 +1,3 @@
+- **Its own component since 2026-12-03** (Karl): in Figma it replaces the nav frame each XL Masthead variant had (Home, Article, Section Front, BestReviews; Default and AdFree), and here `Masthead` renders it. Before, the Masthead drew the row itself, in Bold.
+- **Clipping** stays the Top Nav's own (`overflow: hidden`, centered), so the row behaves the same inside or outside the Masthead. Figma draws the component at its natural width (1271px with 11 items) and lets the Masthead clip it.
+- **`current`** only sets `aria-current="page"` for now; the visual current-page underline, the arrows and the dropdowns come with the Top Nav work (status open item 24b).

@@ -1151,7 +1151,7 @@
       "variants": 110,
       "instances": 68,
       "knownIssues": 11,
-      "exported": "2026-12-02"
+      "exported": "2026-12-03"
     },
     {
       "slug": "search-bar",
@@ -1280,6 +1280,38 @@
       "instances": 94,
       "knownIssues": 0,
       "exported": "2026-11-30"
+    },
+    {
+      "slug": "top-nav",
+      "name": "Top Nav",
+      "group": "navigation",
+      "layer": "wordpress",
+      "path": "components/wordpress/top-nav/",
+      "figma": {
+        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
+        "node": "3949:47041",
+        "set": "Top Nav"
+      },
+      "variants": 1,
+      "instances": 21,
+      "knownIssues": 3,
+      "exported": "2026-12-03"
+    },
+    {
+      "slug": "top-nav-item",
+      "name": "Top Nav Item",
+      "group": "navigation",
+      "layer": "wordpress",
+      "path": "components/wordpress/top-nav-item/",
+      "figma": {
+        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
+        "node": "3949:47039",
+        "set": "Top Nav Item"
+      },
+      "variants": 1,
+      "instances": 242,
+      "knownIssues": 2,
+      "exported": "2026-12-03"
     },
     {
       "slug": "weather-bug",

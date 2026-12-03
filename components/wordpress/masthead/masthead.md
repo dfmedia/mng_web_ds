@@ -9,12 +9,12 @@ component_key: 5cf04e3021e4ccd5357b9d77f3d03e02ed41dc28
 variants: 110
 tokens: masthead.tokens.json
 skeleton: masthead.html
-exported: 2026-12-02
+exported: 2026-12-03
 ---
 
 # Masthead
 
-> The site header on every WordPress page. Page = Home, SectionFront, BestReviews, Article, Obituaries, Dashboard; State = Default (top of the page, with ads), AdFree (top of the page, subscriber), Scrolled (sticky condensed bar, logged out), AdFree-Scrolled (sticky condensed bar, subscriber); Device = the 5 WordPress grid widths. Every variant starts with the Skip Link ("Skip link focused" shows it). Built from Skip Link, SectionMenu, AccountMenu (UserStatus inside), Weather Bug, SocialButtons and Ad Blocks.
+> The site header on every WordPress page. Page = Home, SectionFront, BestReviews, Article, Obituaries, Dashboard; State = Default (top of the page, with ads), AdFree (top of the page, subscriber), Scrolled (sticky condensed bar, logged out), AdFree-Scrolled (sticky condensed bar, subscriber); Device = the 5 WordPress grid widths. Every variant starts with the Skip Link ("Skip link focused" shows it). Built from Skip Link, SectionMenu, AccountMenu (UserStatus inside), Weather Bug, Top Nav (Top Nav Item inside; its own component since 2026-12-03), SocialButtons and Ad Blocks.
 
 ## Figma
 
@@ -187,18 +187,7 @@ Default variant `Default / XL-Desktop (≥1040px) / SectionFront` (hidden layers
       - **Right column** `FRAME`: 320×50, horizontal, gap 0, padding 0/0/0/0, fill×hug
         - **Ad Blocks** `INSTANCE`: 320×50, vertical, gap 8, padding 0/0/0/0, fixed×fixed, instance of Ad Blocks (Device=All, Name=Sponsorship 1 320x50)
     - **Container** `FRAME`: 1040×48, vertical, gap 0, padding 0/0/0/0, fill×hug
-      - **Sub-Section Nav** `FRAME`: 1086×48, horizontal, gap 32, padding 0/0/0/0, hug×fixed
-        - **Sub-Section List Item** `TEXT`: 97×26, hug×hug, "Food & Drink", Noto Sans Bold 15px
-        - **Sub-Section List Item** `TEXT`: 53×26, hug×hug, "Movies", Noto Sans Bold 15px
-        - **Sub-Section List Item** `TEXT`: 44×26, hug×hug, "Music", Noto Sans Bold 15px
-        - **Sub-Section List Item** `TEXT`: 109×26, hug×hug, "Theater & Arts", Noto Sans Bold 15px
-        - **Sub-Section List Item** `TEXT`: 58×26, hug×hug, "Casinos", Noto Sans Bold 15px
-        - **Sub-Section List Item** `TEXT`: 46×26, hug×hug, "Travel", Noto Sans Bold 15px
-        - **Sub-Section List Item** `TEXT`: 46×26, hug×hug, "Books", Noto Sans Bold 15px
-        - **Sub-Section List Item** `TEXT`: 54×26, hug×hug, "Comics", Noto Sans Bold 15px
-        - **Sub-Section List Item** `TEXT`: 50×26, hug×hug, "Events", Noto Sans Bold 15px
-        - **Sub-Section List Item** `TEXT`: 138×26, hug×hug, "Amusement Parks", Noto Sans Bold 15px
-        - **Sub-Section List Item** `TEXT`: 71×26, hug×hug, "Shopping", Noto Sans Bold 15px
+      - **Top Nav** `INSTANCE`: 1071×48, horizontal, gap 32, padding 0/0/0/0, hug×fixed, instance of Top Nav ()
       - **Divider** `LINE`: 1040×0, fill×fixed
     - **Trending** `FRAME`: 1040×36, horizontal, gap 32, padding 8/40/8/40, fill×hug
       - **Trending Label** `TEXT`: 78×19, hug×hug, "Trending:", Noto Sans Bold 14px
@@ -394,63 +383,8 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.masthead-container.container.bestreviews.font-size` | `{font.size.40}` |
 | `masthead.base.masthead-container.container.bestreviews.font-weight` | `{font.weight.bold}` |
 | `masthead.base.masthead-container.container.bestreviews.line-height` | 1.0 |
-| `masthead.base.masthead-container.container.container.gap` | `{spacing.400}` |
 | `masthead.base.masthead-container.container.container.height` | 48px |
-| `masthead.base.masthead-container.container.container.business.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.container.container.business.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.container.container.business.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.container.container.business.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.container.container.business.line-height` | 26px |
-| `masthead.base.masthead-container.container.container.entertainment.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.container.container.entertainment.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.container.container.entertainment.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.container.container.entertainment.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.container.container.entertainment.line-height` | 26px |
-| `masthead.base.masthead-container.container.container.fakeville-local.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.container.container.fakeville-local.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.container.container.fakeville-local.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.container.container.fakeville-local.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.container.container.fakeville-local.line-height` | 26px |
-| `masthead.base.masthead-container.container.container.news.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.container.container.news.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.container.container.news.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.container.container.news.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.container.container.news.line-height` | 26px |
-| `masthead.base.masthead-container.container.container.obituaries.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.container.container.obituaries.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.container.container.obituaries.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.container.container.obituaries.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.container.container.obituaries.line-height` | 26px |
-| `masthead.base.masthead-container.container.container.politics.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.container.container.politics.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.container.container.politics.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.container.container.politics.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.container.container.politics.line-height` | 26px |
-| `masthead.base.masthead-container.container.container.public-notices.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.container.container.public-notices.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.container.container.public-notices.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.container.container.public-notices.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.container.container.public-notices.line-height` | 26px |
-| `masthead.base.masthead-container.container.container.sponsored-content.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.container.container.sponsored-content.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.container.container.sponsored-content.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.container.container.sponsored-content.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.container.container.sponsored-content.line-height` | 26px |
-| `masthead.base.masthead-container.container.container.sportsball.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.container.container.sportsball.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.container.container.sportsball.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.container.container.sportsball.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.container.container.sportsball.line-height` | 26px |
-| `masthead.base.masthead-container.container.container.stuff-happening.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.container.container.stuff-happening.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.container.container.stuff-happening.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.container.container.stuff-happening.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.container.container.stuff-happening.line-height` | 26px |
-| `masthead.base.masthead-container.container.container.suburbs.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.container.container.suburbs.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.container.container.suburbs.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.container.container.suburbs.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.container.container.suburbs.line-height` | 26px |
+| `masthead.base.masthead-container.container.container.width` | 235.25px |
 | `masthead.base.masthead-container.container.container.vector.background` | `{color.gray.min}` |
 | `masthead.base.masthead-container.container.container.vector.height` | 22.89px |
 | `masthead.base.masthead-container.container.container.vector.width` | 15.79px |
@@ -490,19 +424,13 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.masthead-container.container.section-title.line-height` | 1.0 |
 | `masthead.base.masthead-container.container.sectionmenu.height` | 64px |
 | `masthead.base.masthead-container.container.sectionmenu.icon-color` | `{color.gray.max}` |
-| `masthead.base.masthead-container.container.sub-section-nav.gap` | `{spacing.400}` |
-| `masthead.base.masthead-container.container.sub-section-nav.height` | 48px |
-| `masthead.base.masthead-container.container.sub-section-nav.width` | 1202px |
-| `masthead.base.masthead-container.container.sub-section-nav.sub-section-list-item.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.container.sub-section-nav.sub-section-list-item.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.container.sub-section-nav.sub-section-list-item.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.container.sub-section-nav.sub-section-list-item.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.container.sub-section-nav.sub-section-list-item.line-height` | 26px |
 | `masthead.base.masthead-container.container.title.color` | `{color.theme.primary}` |
 | `masthead.base.masthead-container.container.title.font-family` | `{font.family.noto-serif}` |
 | `masthead.base.masthead-container.container.title.font-size` | `{font.size.40}` |
 | `masthead.base.masthead-container.container.title.font-weight` | `{font.weight.bold}` |
 | `masthead.base.masthead-container.container.title.line-height` | 1.0 |
+| `masthead.base.masthead-container.container.top-nav.height` | 48px |
+| `masthead.base.masthead-container.container.top-nav.icon-color` | `{color.gray.min}` |
 | `masthead.base.masthead-container.container.vector.background` | `{color.gray.min}` |
 | `masthead.base.masthead-container.container.vector.height` | 22.89px |
 | `masthead.base.masthead-container.container.vector.width` | 15.79px |
@@ -666,65 +594,8 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.masthead-container.top-nav-container.divider.border-style` | solid |
 | `masthead.base.masthead-container.top-nav-container.divider.border-width` | 1px |
 | `masthead.base.masthead-container.top-nav-container.divider.height` | 0px |
-| `masthead.base.masthead-container.top-nav-container.top-nav.background` | `{color.gray.max}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.gap` | `{spacing.400}` |
 | `masthead.base.masthead-container.top-nav-container.top-nav.height` | 48px |
-| `masthead.base.masthead-container.top-nav-container.top-nav.width` | 1202px |
-| `masthead.base.masthead-container.top-nav-container.top-nav.business.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.business.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.business.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.business.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.business.line-height` | 26px |
-| `masthead.base.masthead-container.top-nav-container.top-nav.entertainment.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.entertainment.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.entertainment.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.entertainment.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.entertainment.line-height` | 26px |
-| `masthead.base.masthead-container.top-nav-container.top-nav.fakeville-local.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.fakeville-local.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.fakeville-local.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.fakeville-local.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.fakeville-local.line-height` | 26px |
-| `masthead.base.masthead-container.top-nav-container.top-nav.news.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.news.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.news.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.news.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.news.line-height` | 26px |
-| `masthead.base.masthead-container.top-nav-container.top-nav.obituaries.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.obituaries.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.obituaries.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.obituaries.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.obituaries.line-height` | 26px |
-| `masthead.base.masthead-container.top-nav-container.top-nav.politics.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.politics.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.politics.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.politics.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.politics.line-height` | 26px |
-| `masthead.base.masthead-container.top-nav-container.top-nav.public-notices.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.public-notices.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.public-notices.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.public-notices.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.public-notices.line-height` | 26px |
-| `masthead.base.masthead-container.top-nav-container.top-nav.sponsored-content.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.sponsored-content.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.sponsored-content.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.sponsored-content.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.sponsored-content.line-height` | 26px |
-| `masthead.base.masthead-container.top-nav-container.top-nav.sportsball.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.sportsball.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.sportsball.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.sportsball.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.sportsball.line-height` | 26px |
-| `masthead.base.masthead-container.top-nav-container.top-nav.stuff-happening.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.stuff-happening.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.stuff-happening.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.stuff-happening.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.stuff-happening.line-height` | 26px |
-| `masthead.base.masthead-container.top-nav-container.top-nav.suburbs.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.suburbs.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.suburbs.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.suburbs.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.top-nav-container.top-nav.suburbs.line-height` | 26px |
+| `masthead.base.masthead-container.top-nav-container.top-nav.icon-color` | `{color.gray.min}` |
 | `masthead.base.masthead-container.top-nav-container.trending.background` | `{color.gray.max}` |
 | `masthead.base.masthead-container.top-nav-container.trending.gap` | `{spacing.400}` |
 | `masthead.base.masthead-container.top-nav-container.trending.padding-bottom` | `{spacing.100}` |
@@ -1174,19 +1045,17 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.page-home.masthead-container.accountmenu-container.accountmenu.width` | 112px |
 | `masthead.page-article.masthead-container.accountmenu.width` | 112px |
 | `masthead.page-article.masthead-container.accountmenu-container.accountmenu.width` | 112px |
-| `masthead.page-article.masthead-container.container.container.width` | 1202px |
 | `masthead.page-bestreviews.masthead-container.accountmenu.width` | 66px |
 | `masthead.page-bestreviews.masthead-container.accountmenu-container.accountmenu.width` | 66px |
 | `masthead.page-obituaries.masthead-container.accountmenu.width` | 112px |
-| `masthead.page-obituaries.masthead-container.container.container.width` | 235.25px |
 | `masthead.page-dashboard.masthead-container.accountmenu.width` | 112px |
 | `masthead.page-dashboard.masthead-container.accountmenu-container.accountmenu.width` | 112px |
-| `masthead.page-dashboard.masthead-container.container.container.width` | 235.25px |
 | `masthead.state-default.masthead-container.container.height` | 80px |
 | `masthead.state-default.masthead-container.container.ad-blocks.height` | 250px |
 | `masthead.state-default.masthead-container.container.ad-blocks.width` | 970px |
 | `masthead.state-default.masthead-container.container.weather-bug.width` | 285.78px |
 | `masthead.state-default.masthead-container.menus-container.accountmenu-container.accountmenu.width` | 294px |
+| `masthead.state-default.masthead-container.top-nav-container.top-nav.width` | 1271px |
 | `masthead.state-default.section-menu.navmenu.width` | 366px |
 | `masthead.state-scrolled.masthead-container.container.height` | 48px |
 | `masthead.state-scrolled.masthead-container.masthead-container.section-menu-desktop.accountmenu.width` | 294px |
@@ -1195,29 +1064,36 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.state-adfree-scrolled.masthead-container.masthead-container.section-menu-desktop.accountmenu.width` | 112px |
 | `masthead.state-default.page-sectionfront.masthead-container.container.padding-bottom` | `{spacing.100}` |
 | `masthead.state-default.page-sectionfront.masthead-container.container.padding-top` | `{spacing.100}` |
+| `masthead.state-default.page-sectionfront.masthead-container.container.top-nav.width` | 1071px |
 | `masthead.state-default.page-sectionfront.masthead-container.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 294px |
 | `masthead.state-default.page-dashboard.masthead-container.container.padding-bottom` | `{spacing.100}` |
 | `masthead.state-default.page-dashboard.masthead-container.container.padding-top` | `{spacing.100}` |
 | `masthead.state-default.page-dashboard.masthead-container.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 112px |
 | `masthead.state-default.page-article.masthead-container.container.padding-bottom` | `{spacing.200}` |
 | `masthead.state-default.page-article.masthead-container.container.padding-top` | `{spacing.200}` |
+| `masthead.state-default.page-article.masthead-container.container.top-nav.width` | 1271px |
 | `masthead.state-default.page-article.masthead-container.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 294px |
 | `masthead.state-default.page-bestreviews.masthead-container.container.padding-bottom` | `{spacing.100}` |
 | `masthead.state-default.page-bestreviews.masthead-container.container.padding-top` | `{spacing.100}` |
+| `masthead.state-default.page-bestreviews.masthead-container.container.top-nav.width` | 1625px |
 | `masthead.state-default.page-bestreviews.masthead-container.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 256px |
 | `masthead.state-adfree.page-sectionfront.masthead-container.container.padding-bottom` | `{spacing.100}` |
 | `masthead.state-adfree.page-sectionfront.masthead-container.container.padding-top` | `{spacing.100}` |
+| `masthead.state-adfree.page-sectionfront.masthead-container.container.top-nav.width` | 1071px |
 | `masthead.state-adfree.page-sectionfront.masthead-container.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 112px |
 | `masthead.state-adfree.page-article.masthead-container.container.padding-bottom` | `{spacing.100}` |
 | `masthead.state-adfree.page-article.masthead-container.container.padding-top` | `{spacing.100}` |
+| `masthead.state-adfree.page-article.masthead-container.container.top-nav.width` | 856px |
 | `masthead.state-adfree.page-article.masthead-container.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 112px |
 | `masthead.state-adfree.page-bestreviews.masthead-container.container.padding-bottom` | `{spacing.100}` |
 | `masthead.state-adfree.page-bestreviews.masthead-container.container.padding-top` | `{spacing.100}` |
+| `masthead.state-adfree.page-bestreviews.masthead-container.container.top-nav.width` | 1625px |
 | `masthead.state-adfree.page-bestreviews.masthead-container.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 66px |
 | `masthead.state-adfree.masthead-container.container.ad-blocks.height` | 50px |
 | `masthead.state-adfree.masthead-container.container.ad-blocks.width` | 300px |
 | `masthead.state-adfree.masthead-container.container.weather-bug.width` | 333px |
 | `masthead.state-adfree.masthead-container.menus-container.accountmenu-container.accountmenu.width` | 112px |
+| `masthead.state-adfree.masthead-container.top-nav-container.top-nav.width` | 856px |
 | `masthead.device-md-tabletv-640-799px.page-sectionfront.masthead-container.logo.height` | 29.79px |
 | `masthead.device-md-tabletv-640-799px.page-sectionfront.masthead-container.logo.width` | 146px |
 | `masthead.device-md-tabletv-640-799px.page-sectionfront.masthead-container.logo.vector.height` | 14.21px |
@@ -1360,8 +1236,8 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 
 - **Bar:** `color/gray/max`; every variant ends in a 1px `color/gray/400` rule (production #9D9A98, design-vs-production 9.3).
 - **Below 1040px:** one 64px row: hamburger (SectionMenu) left, logo centered, account icon or avatar (AccountMenu) and search right. The Top Leaderboard sits under the rule: 970x250 at 800–1039px and 728x90 at 640–799px with 16px (`spacing/200`) around it; 320x50 at 360px and 320x100 at 340px with 8px (`spacing/100`) around it.
-- **1040px and up, top of the page:** a 64px menus row (All Sections left; Subscribe / Log In or the avatar, then search, 40px `spacing/500` right padding); the weather, date and logo row with Sponsorship 1 320x50 (8px `spacing/100` top and bottom, 40px `spacing/500` sides); the Top Nav (48px tall with the items centered in it, as production; items 32px `spacing/400` apart, centered); the rule; the Trending row (8px top and bottom, 40px sides, 32px apart); then the Top Leaderboard 970x250 with 16px above and below.
-- **Type:** Top Nav items Noto Sans Bold 15 (`font/size/15`, `font/style/bold`), 26px line height, `color/gray/min` (18.4:1); matches what production renders (Karl, 2026-11-02; was Bold 16, auto line height). Production's CSS is 15px / 600 / 26px, but the themes load only the 400, 700 and 800 Noto Sans faces, so it renders Bold (design-vs-production 9.4). Trending label Noto Sans Bold 14 uppercase `color/theme/primary` (4.75:1 or more on every site; 5.5:1 Bold Coastal); Trending items Noto Sans Regular 15 `color/gray/min`. Section front: the section name under the logo. Section name (Section Front, Article, BestReviews at 1040px and up): Noto Serif Bold 40, line height 100%, as production (40px / 40px on the 6 review sites, 2026-11-25). The weather row with the Sponsorship is 66px on every page (8px, `spacing/100`, above and below the ad).
+- **1040px and up, top of the page:** a 64px menus row (All Sections left; Subscribe / Log In or the avatar, then search, 40px `spacing/500` right padding); the weather, date and logo row with Sponsorship 1 320x50 (8px `spacing/100` top and bottom, 40px `spacing/500` sides); the Top Nav (the Top Nav component: 48px tall with the items centered in it, as production; items 32px `spacing/400` apart, centered; on Section Front and BestReviews it lists the section's sub-sections); the rule; the Trending row (8px top and bottom, 40px sides, 32px apart); then the Top Leaderboard 970x250 with 16px above and below.
+- **Type:** Top Nav items Noto Sans SemiBold 15 (`font/size/15`, `font/style/semibold`), 26px line height, `color/gray/min` (18.4:1) (Karl, 2026-12-03; Bold from 2026-11-02, Bold 16 before). Production's CSS asks for 600, but the themes load only the 400, 700 and 800 Noto Sans faces, so it renders Bold until the 600 face is loaded (design-vs-production 9.4). Trending label Noto Sans Bold 14 uppercase `color/theme/primary` (4.75:1 or more on every site; 5.5:1 Bold Coastal); Trending items Noto Sans Regular 15 `color/gray/min`. Section front: the section name under the logo. Section name (Section Front, Article, BestReviews at 1040px and up): Noto Serif Bold 40, line height 100%, as production (40px / 40px on the 6 review sites, 2026-11-25). The weather row with the Sponsorship is 66px on every page (8px, `spacing/100`, above and below the ad).
 - **Top Nav overflow:** the row keeps its natural width and is clipped at both edges when a site has more items than fit (11 on Chicago Tribune and Orlando Sentinel), as production does (design-vs-production 9.1).
 - **Scroll (Scrolled / AdFree-Scrolled):** after 55px of scrolling at 1040px and up (production's headroom offset: `.headroom--not-top` and `position: fixed` at 56px; checked 2026-11-16 on denverpost.com and mcall.com) and from the first pixel below 1040px, the masthead becomes a 64px bar fixed to the top of the viewport, with the rule and `shadow/masthead` (0 3px 3px, black 25%, production's value). The ads under it scroll away. No shadow at the top of the page. It stays shown scrolling down and back up (production's `headroom--unpinned` / `--pinned` don't hide it). On articles at 1040px and up the bar shows the section name, headline and share buttons instead of All Sections / Subscribe / Log In.
 - **Subscribers (AdFree, AdFree-Scrolled):** no ads; the avatar (AccountMenu, loggedIn) replaces Subscribe / Log In. Below 1040px the subscriber bar is the same at the top and when scrolled. AdFree-Scrolled for Home, Section Front and Article added 2026-10-30 (Karl).
@@ -1382,7 +1258,7 @@ Scope: instances in the Figma file **WordPress Elements** only (other files that
 
 Placed on pages: Menus and Parts ×51, Homepage ×6, Article Page ×4, Section Front ×2.
 
-**Built from:** SectionMenu ×110, AccountMenu ×108, Icons ×40, Ad Blocks ×35, Weather Bug ×14, NavMenu ×6, SocialButtons ×2
+**Built from:** SectionMenu ×110, AccountMenu ×108, Icons ×40, Ad Blocks ×35, Weather Bug ×14, Top Nav ×8, NavMenu ×6, SocialButtons ×2
 Icon variants: `search` ×20, `equalizer2` ×20.
 
 ## Production
@@ -1409,4 +1285,4 @@ WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / 
 - `masthead.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-02 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-03 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

@@ -2,7 +2,8 @@
    Top of the page (Default / AdFree) in flow; the condensed content (Scrolled / AdFree-Scrolled) sticks to the top of the
    scroll area once the reader scrolls (production: headroom.js .headroom--not-top). The device comes from the rendered width
    (WordPress grid: 1040 / 800 / 640 / 360) unless `device` forces one. Parts drawn here: SectionMenu (closed), AccountMenu
-   (its own component since 2026-11-16, with the search button), WeatherBug (its own component since 2026-11-09), SocialButtons, NavMenu (closed), Ad Blocks. */
+   (its own component since 2026-11-16, with the search button), WeatherBug (its own component since 2026-11-09), TopNav (its own
+   component since 2026-12-03), SocialButtons, NavMenu (closed), Ad Blocks. */
 var MASTHEAD_NAV = ['News', 'Fakeville Local', 'Sportsball', 'Stuff Happening', 'Obituaries', 'Sponsored Content',
   'Public Notices', 'Business', 'Politics', 'Entertainment', 'Suburbs'];
 var MASTHEAD_TRENDING = ['Dragon sightings near Fakeville shire', 'Pseudonyms up 3-1', 'Fire Storms in the forecast',
@@ -286,8 +287,7 @@ function Masthead(props) {
         weather(),
         page === 'Home' ? logoLarge() : h('p', { className: 'mngds-masthead__section-name' }, mastheadSectionName(sectionName, props.sectionHref, props.onSectionClick)),
         mastheadSponsorship(props, showAds, 'Sponsorship 1 320x50')),
-      h('nav', { className: 'mngds-masthead__nav', 'aria-label': props.navLabel || (sectionFront ? sectionName : 'Main') },
-        h('ul', { className: 'mngds-masthead__nav-list' }, nav.map(function (it, i) { return mastheadLink(it, i, 'mngds-masthead__nav'); }))),
+      h(TopNav, { className: 'mngds-masthead__nav', items: nav, label: props.navLabel || (sectionFront ? sectionName : 'Main') }),
       h('div', { className: 'mngds-masthead__rule' }),
       h('div', { className: 'mngds-masthead__trending' },
         h('span', { className: 'mngds-masthead__trending-label', id: props.id ? props.id + '-trending' : undefined }, props.trendingLabel || 'Trending:'),

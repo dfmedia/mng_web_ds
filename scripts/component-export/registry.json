@@ -974,12 +974,12 @@
       "file": "b1iZxkFwtAYq9rElmnCAzd",
       "node": "456:2572",
       "documentationFrame": "3676:41569",
-      "description": "The site header on every WordPress page. Page = Home, SectionFront, BestReviews, Article, Obituaries, Dashboard; State = Default (top of the page, with ads), AdFree (top of the page, subscriber), Scrolled (sticky condensed bar, logged out), AdFree-Scrolled (sticky condensed bar, subscriber); Device = the 5 WordPress grid widths. Every variant starts with the Skip Link (\"Skip link focused\" shows it). Built from Skip Link, SectionMenu, AccountMenu (UserStatus inside), Weather Bug, SocialButtons and Ad Blocks.",
+      "description": "The site header on every WordPress page. Page = Home, SectionFront, BestReviews, Article, Obituaries, Dashboard; State = Default (top of the page, with ads), AdFree (top of the page, subscriber), Scrolled (sticky condensed bar, logged out), AdFree-Scrolled (sticky condensed bar, subscriber); Device = the 5 WordPress grid widths. Every variant starts with the Skip Link (\"Skip link focused\" shows it). Built from Skip Link, SectionMenu, AccountMenu (UserStatus inside), Weather Bug, Top Nav (Top Nav Item inside; its own component since 2026-12-03), SocialButtons and Ad Blocks.",
       "rules": [
         "**Bar:** `color/gray/max`; every variant ends in a 1px `color/gray/400` rule (production #9D9A98, design-vs-production 9.3).",
         "**Below 1040px:** one 64px row: hamburger (SectionMenu) left, logo centered, account icon or avatar (AccountMenu) and search right. The Top Leaderboard sits under the rule: 970x250 at 800–1039px and 728x90 at 640–799px with 16px (`spacing/200`) around it; 320x50 at 360px and 320x100 at 340px with 8px (`spacing/100`) around it.",
-        "**1040px and up, top of the page:** a 64px menus row (All Sections left; Subscribe / Log In or the avatar, then search, 40px `spacing/500` right padding); the weather, date and logo row with Sponsorship 1 320x50 (8px `spacing/100` top and bottom, 40px `spacing/500` sides); the Top Nav (48px tall with the items centered in it, as production; items 32px `spacing/400` apart, centered); the rule; the Trending row (8px top and bottom, 40px sides, 32px apart); then the Top Leaderboard 970x250 with 16px above and below.",
-        "**Type:** Top Nav items Noto Sans Bold 15 (`font/size/15`, `font/style/bold`), 26px line height, `color/gray/min` (18.4:1); matches what production renders (Karl, 2026-11-02; was Bold 16, auto line height). Production's CSS is 15px / 600 / 26px, but the themes load only the 400, 700 and 800 Noto Sans faces, so it renders Bold (design-vs-production 9.4). Trending label Noto Sans Bold 14 uppercase `color/theme/primary` (4.75:1 or more on every site; 5.5:1 Bold Coastal); Trending items Noto Sans Regular 15 `color/gray/min`. Section front: the section name under the logo. Section name (Section Front, Article, BestReviews at 1040px and up): Noto Serif Bold 40, line height 100%, as production (40px / 40px on the 6 review sites, 2026-11-25). The weather row with the Sponsorship is 66px on every page (8px, `spacing/100`, above and below the ad).",
+        "**1040px and up, top of the page:** a 64px menus row (All Sections left; Subscribe / Log In or the avatar, then search, 40px `spacing/500` right padding); the weather, date and logo row with Sponsorship 1 320x50 (8px `spacing/100` top and bottom, 40px `spacing/500` sides); the Top Nav (the Top Nav component: 48px tall with the items centered in it, as production; items 32px `spacing/400` apart, centered; on Section Front and BestReviews it lists the section's sub-sections); the rule; the Trending row (8px top and bottom, 40px sides, 32px apart); then the Top Leaderboard 970x250 with 16px above and below.",
+        "**Type:** Top Nav items Noto Sans SemiBold 15 (`font/size/15`, `font/style/semibold`), 26px line height, `color/gray/min` (18.4:1) (Karl, 2026-12-03; Bold from 2026-11-02, Bold 16 before). Production's CSS asks for 600, but the themes load only the 400, 700 and 800 Noto Sans faces, so it renders Bold until the 600 face is loaded (design-vs-production 9.4). Trending label Noto Sans Bold 14 uppercase `color/theme/primary` (4.75:1 or more on every site; 5.5:1 Bold Coastal); Trending items Noto Sans Regular 15 `color/gray/min`. Section front: the section name under the logo. Section name (Section Front, Article, BestReviews at 1040px and up): Noto Serif Bold 40, line height 100%, as production (40px / 40px on the 6 review sites, 2026-11-25). The weather row with the Sponsorship is 66px on every page (8px, `spacing/100`, above and below the ad).",
         "**Top Nav overflow:** the row keeps its natural width and is clipped at both edges when a site has more items than fit (11 on Chicago Tribune and Orlando Sentinel), as production does (design-vs-production 9.1).",
         "**Scroll (Scrolled / AdFree-Scrolled):** after 55px of scrolling at 1040px and up (production's headroom offset: `.headroom--not-top` and `position: fixed` at 56px; checked 2026-11-16 on denverpost.com and mcall.com) and from the first pixel below 1040px, the masthead becomes a 64px bar fixed to the top of the viewport, with the rule and `shadow/masthead` (0 3px 3px, black 25%, production's value). The ads under it scroll away. No shadow at the top of the page. It stays shown scrolling down and back up (production's `headroom--unpinned` / `--pinned` don't hide it). On articles at 1040px and up the bar shows the section name, headline and share buttons instead of All Sections / Subscribe / Log In.",
         "**Subscribers (AdFree, AdFree-Scrolled):** no ads; the avatar (AccountMenu, loggedIn) replaces Subscribe / Log In. Below 1040px the subscriber bar is the same at the top and when scrolled. AdFree-Scrolled for Home, Section Front and Article added 2026-10-30 (Karl).",
@@ -1025,6 +1025,52 @@
         "Production's keyboard behavior (design-vs-production 9.6): following the link doesn't move focus (`#content` can't take focus), so after an ad refresh the next Tab can go back to the top of the page; there's no `scroll-padding-top`, so the pinned masthead covers the top 64px of `#content`; and `#content` starts with the Top Leaderboard ad, so the first Tab after the jump lands in the ad. Karl keeps `#content` as the target (2026-12-02); pointing it at `main` is a suggestion only."
       ],
       "production": "Our WordPress theme (wp-mason / scng): `<a href=\"#content\" class=\"sr-only\">Skip to content</a>`, the first thing in `body`, before `#page`; `.sr-only:focus` shows it with `background: var(--primary)`, white underlined 1.2em text, padding 10px 30px, radius 0 0 5px. Same on all 6 review sites (checked 2026-12-01)."
+    },
+    {
+      "slug": "top-nav",
+      "name": "Top Nav",
+      "group": "navigation",
+      "layer": "wordpress",
+      "order": 3,
+      "file": "b1iZxkFwtAYq9rElmnCAzd",
+      "node": "3949:47041",
+      "documentationFrame": null,
+      "description": "The Masthead's desktop nav row (1040px and up): up to 11 Top Nav Items in a 48px row. Inside the XL-Desktop Home, Article, Section Front and BestReviews variants (Default and AdFree); on Section Front and BestReviews it lists the section's sub-sections. Its own component since 2026-12-03 (Karl; it was a frame in each variant). Documented in the Masthead's container.",
+      "rules": [
+        "**Layout:** a horizontal row, 48px tall (fixed), the items centered in it; 32px (`spacing/400`) between items; no padding; `color/gray/max` fill. It hugs its items and sits centered in the Masthead, which clips it at its edges when the items don't fit (design-vs-production 9.1).",
+        "**Items:** up to 11 Top Nav Items (Label property); hide the ones a site doesn't use (the Masthead's AdFree variants show 7).",
+        "**Accessibility:** a `nav` (aria-label \"Main\") holding a list of links; every link in the Tab order.",
+        "**Coming:** arrows, a current-page underline and a dropdown on each item (status open item 24b); the Tab Nav link mode (24a) and the Tab Nav with breadcrumbs (24c) are separate."
+      ],
+      "breakpoints": "| Device | Viewport | Shown |\n|---|---|---|\n| XL-Desktop | 1040px and up | yes (built at 1040px) |\n| LG-TabletH and narrower | below 1040px | no (the section menu drawer has the links) |",
+      "knownIssues": [
+        "The row keeps its natural width and is clipped at both edges when the items don't fit (1040–1322px with 11 items), as production (design-vs-production 9.1).",
+        "At 1040–1279px production wraps long items onto two lines; the design doesn't show wrapping (design-vs-production 9.4).",
+        "The 48px height and 26px line height have no tokens."
+      ],
+      "production": "`.nav-wrapper-primary .nav-primary` (WordPress themes, all 6 review sites)."
+    },
+    {
+      "slug": "top-nav-item",
+      "name": "Top Nav Item",
+      "group": "navigation",
+      "layer": "wordpress",
+      "order": 3,
+      "file": "b1iZxkFwtAYq9rElmnCAzd",
+      "node": "3949:47039",
+      "documentationFrame": null,
+      "description": "One link in the Masthead's Top Nav (the desktop nav row, 1040px and up). One text property, Label. Documented in the Masthead's container, with Top Nav.",
+      "rules": [
+        "**Type:** Noto Sans SemiBold 15 (`font/size/15`, `font/style/semibold`, `font/family/noto-sans`), 26px line height, title case as typed, `color/gray/min` on the row's `color/gray/max` (18.4:1) (Karl, 2026-12-03).",
+        "**Size:** hugs its label; 26px tall. No padding: the Top Nav spaces the items.",
+        "**Accessibility:** a real `a href` in the Top Nav's list; the visible label is the link's name."
+      ],
+      "breakpoints": null,
+      "knownIssues": [
+        "No states yet (hover, current page, dropdown): they come with the Top Nav work (status open item 24b; Karl, 2026-12-03).",
+        "Production renders the items Bold: its CSS asks for 600, but the 600 face isn't loaded (design-vs-production 9.4)."
+      ],
+      "production": "`.nav-primary .menu > li > a` (WordPress themes, all 6 review sites): 15px / 600 / 26px, rendered Bold."
     },
     {
       "slug": "section-menu",

@@ -1385,22 +1385,22 @@ The headline's flex/width allocation fails to shrink correctly relative to the f
 
 **Fix:** change the border color to the gray/400 value (#A7A6A3). The obituaries masthead's own #CCCCCC border goes away with entry 24.
 
-### 9.4 Top nav items — CSS asks for semi-bold but renders Bold; row height and wrapping
+### 9.4 Top nav items — the SemiBold face isn't loaded, so they render Bold; row height and wrapping
 
-**Found:** 2026-11-02. CSS read on all 6 review sites (identical rules); what renders measured in Chrome on one site per theme (ocregister.com Bold Coastal, chicagotribune.com Measured Vibrant, mcall.com Modern Earthy) at 1046px (1040–1279 tier) and 1286px (1280 and up), plus ocregister.com at 1920px. **Team:** CMS. Figma: WordPress Elements ▸ Menus and Parts ▸ `Masthead` (`456:2572`), the Top Nav row in the XL-Desktop Home, SectionFront and Article variants (Default and AdFree).
+**Found:** 2026-11-02. CSS read on all 6 review sites (identical rules); what renders measured in Chrome on one site per theme (ocregister.com Bold Coastal, chicagotribune.com Measured Vibrant, mcall.com Modern Earthy) at 1046px (1040–1279 tier) and 1286px (1280 and up), plus ocregister.com at 1920px. **Team:** CMS. Figma: WordPress Elements ▸ Menus and Parts ▸ `Top Nav` (`3949:47041`) and `Top Nav Item` (`3949:47039`), inside the XL-Desktop Home, SectionFront, Article and BestReviews variants of `Masthead` (`456:2572`), Default and AdFree (its own component since 2026-12-03; it was a frame in each variant).
 
 **Production:** `.nav-primary .menu > li > a { font: 600 0.9375em/1.73333 "Noto Sans" }` = 15px, weight 600, 26px line height, at every desktop width (an earlier `700 1em/1` rule is overridden; the `max-width: 79.9375em` rule keeps 15px). But the themes' Google Fonts request (`family=Noto+Sans:400,700,800|Noto+Serif:…`) loads no 600 face, so the browser draws weight 600 with the **700 (Bold)** file. Checked two ways on all three themes: `document.fonts.load('600 15px "Noto Sans"')` returns the 700 face, and every nav item's rendered width equals Bold's to the hundredth of a pixel (e.g. "Entertainment" 109.88px Bold vs. 101.82px Regular). Same pattern as the Headline List Item and Related Article List Item (600 in CSS, rendered Bold).
 
-**Design (changed 2026-11-02, Karl):** the nav items match what renders: Noto Sans **Bold 15** (`font/size/15`, `font/style/bold`), **26px** line height (no line-height token), `color/gray/min` on `color/gray/max` (18.4:1). Was Bold 16 (`font/size/16`) with auto line height (22px). The row is a fixed **48px** with the items centered, as production (Karl, 2026-11-03; it was 54px, then 58px for a day with 16px `spacing/200` padding).
+**Design (Karl, 2026-12-03: SemiBold; was Bold from 2026-11-02):** the nav items are Noto Sans **SemiBold 15** (`font/size/15`, `font/style/semibold`), the weight production's CSS asks for, **26px** line height (no line-height token), `color/gray/min` on `color/gray/max` (18.4:1). Was Bold 16 (`font/size/16`) with auto line height (22px). The row is a fixed **48px** with the items centered, as production (Karl, 2026-11-03; it was 54px, then 58px for a day with 16px `spacing/200` padding).
 
 **Production differs from the design:**
-- **Weight:** CSS 600, rendered 700. Either is fine visually today because 600 isn't loaded; set the CSS to 700 so the code says what renders. If semi-bold is ever wanted, load the 600 face and tell design, because the design would change too.
+- **Weight:** CSS 600, rendered 700 because the 600 face isn't loaded. The design is SemiBold (Karl, 2026-12-03), so the CSS is right; load the face: add 600 to the themes' Google Fonts request (`family=Noto+Sans:400,600,700,800`). Until then readers see Bold. (Before 2026-12-03 the fix asked for `font-weight: 700`.)
 - ~~**Row height:**~~ resolved 2026-11-03 (Karl): the design's row is now production's 48px (fixed height, items centered). Production keeps the row at 48px even when items wrap to two lines (52px), at every width measured (1046, 1234, 1286, 1920px).
 - **Wrapping at 1040–1279px:** items wrap onto two lines (52px tall; the nav row stays 48px). At 1046px: "Chicago / Magazine" on chicagotribune.com; "Local / News", "Photos and / Videos" and "Public / Notices" on mcall.com; nothing on ocregister.com (8 items). At 1234px only "Chicago Magazine" still wraps; at 1286px nothing wraps. The design doesn't show wrapping. Related to 9.1 (the row is still 1102px wide at 1046px on chicagotribune.com).
 
-**Fix:** set `.nav-primary .menu > li > a` to `font-weight: 700`; add `white-space: nowrap` to the nav links together with the overflow fix in 9.1.
+**Fix:** load Noto Sans 600 (SemiBold) in the themes' Google Fonts request, so `.nav-primary .menu > li > a { font-weight: 600 }` renders SemiBold; add `white-space: nowrap` to the nav links together with the overflow fix in 9.1. SemiBold text is narrower than Bold, so the row gets a little shorter.
 
-**Status:** Open. Added 2026-11-02.
+**Status:** Open. Added 2026-11-02; design changed to SemiBold 2026-12-03.
 
 ### 9.5 "Skip to content" link — the site's primary color, padding and type
 

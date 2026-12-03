@@ -1,0 +1,19 @@
+<!-- @dsCard group="WordPress Elements" height=640 subtitle="Figma: Top Nav · 1 variant" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>TopNav</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(I.SpecimenSection, { title: 'Top Nav at 1040px', note: 'Eleven items keep their natural width (1271px) and are clipped at both edges, as production at 1040–1322px (design-vs-production 9.1).' },
+      h(I.Specimen, { items: [{ label: 'Home / Article: the site’s sections', width: 1040, white: true, node: h(NS.TopNav, null) }] })),
+    h(I.SpecimenSection, { title: 'Fewer items', note: 'Seven items (the AdFree variants) fit, centered. On Section Front and BestReviews the row lists the section’s sub-sections and the nav is named after the section.' },
+      h(I.Specimen, { items: [
+        { label: '7 items', width: 1040, white: true, node: h(NS.TopNav, { items: ['News', 'Fakeville Local', 'Sportsball', 'Stuff Happening', 'Obituaries', 'Sponsored Content', 'Public Notices'] }) },
+        { label: 'Sub-sections (Section Front)', width: 1040, white: true, node: h(NS.TopNav, { label: 'Things To Do', items: ['Food & Drink', 'Movies', 'Music', 'Theater & Arts', 'Casinos', 'Travel', 'Books'] }) }] }))));
+</script>
+</body>
+</html>

@@ -45,14 +45,9 @@
 /* Weather: the WeatherBug component (Location = Masthead), production values. */
 .mngds-masthead__sponsorship { justify-content: flex-end; }
 
-/* Top Nav: natural width, centered, clipped at both edges when it overflows (production; design-vs-production 9.1) */
-.mngds-masthead__nav { display: flex; justify-content: center; overflow: hidden; }
-.mngds-masthead__nav-list {
-  display: flex; flex-shrink: 0; align-items: center; height: 48px; gap: var(--mng-spacing-400); margin: 0; padding: 0; list-style: none; white-space: nowrap;
-}
-.mngds-masthead__nav-item, .mngds-masthead__trending-item { margin: 0; padding: 0; }
-.mngds-masthead__nav-link { font-size: var(--mng-font-size-15); font-weight: var(--mng-font-weight-bold); line-height: 26px; color: var(--mng-color-gray-min); text-decoration: none; }
-.mngds-masthead__nav-link:hover, .mngds-masthead__trending-link:hover { text-decoration: underline; }
+/* Top Nav: the TopNav component (its own since 2026-12-03; natural width, centered, clipped at both edges, design-vs-production 9.1). */
+.mngds-masthead__trending-item { margin: 0; padding: 0; }
+.mngds-masthead__trending-link:hover { text-decoration: underline; }
 .mngds-masthead__rule { height: 1px; background: var(--mng-color-gray-400); }
 .mngds-masthead__trending {
   display: flex; align-items: center; gap: var(--mng-spacing-400); padding: var(--mng-spacing-100) var(--mng-spacing-500); overflow: hidden; white-space: nowrap;
