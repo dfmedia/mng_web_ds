@@ -1,7 +1,7 @@
 {
  "$description": "Snapshot of the MNG Web Design System Figma variables and shadow/* effect styles (file jFHYqhZbJjvWQmDI4myCsd), from one full read with scripts/build-tokens/extract.js through the Desktop Bridge plugin, saved by scripts/build-tokens/save-snapshot.py; never edit by hand. \"read\" is the date of that read; \"counts\" and \"hashes\" are what the read reported, and the saved data matches them. Input for make-tokens.py. Dashboard Typography is not included yet (Reader Dashboard tokens are added to core when ready).",
  "file": "jFHYqhZbJjvWQmDI4myCsd",
- "read": "2026-11-18",
+ "read": "2026-12-03",
  "counts": {
   "collections": {
    "Colors": 33,
@@ -14,7 +14,7 @@
  },
  "hashes": {
   "collections": {
-   "Colors": "061fba8d76905f",
+   "Colors": "0f620e8d19d02a",
    "Type Primitives": "03e9b7706ae082",
    "Typeography Tokens": "0b5b4326362dd5",
    "Typography Theme": "003945fc31d96f",
@@ -265,36 +265,6 @@
     ]
    },
    {
-    "name": "color/theme/primary-lighter",
-    "type": "COLOR",
-    "values": {
-     "MeasuredVibrant": "#717fd1",
-     "ModernEarthy": "#fe521e",
-     "BoldCoastal": "#1799a5",
-     "DenverPost": "#c81632",
-     "Endless Tributes": "#f15f87",
-     "Chicago Tribune": "#1583db",
-     "South Florida Sun Sentinel": "#4a92af",
-     "Orlando Sentinel": "#5c95dd",
-     "Daily Herald": "#3b97dc",
-     "The Mercury News + East Bay Times": "#a0d0ed",
-     "St. Paul Pioneer Press": "#0187e0",
-     "Petaluma Argus-Courier": "#a8681a",
-     "The Press Democrat": "#d10f14",
-     "The Sonoma Index-Tribune": "#149de6",
-     "Morning Call": "#5399c4",
-     "21C Michigan Sites (Combined)": "#3e7cb2",
-     "NEPA-PMP": "#717fd1",
-     "Boston Herald": "#3c81c7",
-     "Hartford Courant": "#5796bd",
-     "GrowthSpotter": "#529950"
-    },
-    "description": "Theme primary ramp — lighter step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/tributes/primary-lighter (#F15F87) — the prior UI Style Guide value (#A39C8A) was a row-misalignment error that actually matched the Tan swatch, not this ramp step.",
-    "scopes": [
-     "ALL_SCOPES"
-    ]
-   },
-   {
     "name": "color/gray/max",
     "type": "COLOR",
     "values": {
@@ -320,6 +290,36 @@
      "GrowthSpotter": "#ffffff"
     },
     "description": "",
+    "scopes": [
+     "ALL_SCOPES"
+    ]
+   },
+   {
+    "name": "color/theme/primary-lighter",
+    "type": "COLOR",
+    "values": {
+     "MeasuredVibrant": "#717fd1",
+     "ModernEarthy": "#fe521e",
+     "BoldCoastal": "#1799a5",
+     "DenverPost": "#c81632",
+     "Endless Tributes": "#f15f87",
+     "Chicago Tribune": "#1583db",
+     "South Florida Sun Sentinel": "#4a92af",
+     "Orlando Sentinel": "#5c95dd",
+     "Daily Herald": "#3b97dc",
+     "The Mercury News + East Bay Times": "#a0d0ed",
+     "St. Paul Pioneer Press": "#0187e0",
+     "Petaluma Argus-Courier": "#a8681a",
+     "The Press Democrat": "#d10f14",
+     "The Sonoma Index-Tribune": "#149de6",
+     "Morning Call": "#5399c4",
+     "21C Michigan Sites (Combined)": "#3e7cb2",
+     "NEPA-PMP": "#717fd1",
+     "Boston Herald": "#3c81c7",
+     "Hartford Courant": "#5796bd",
+     "GrowthSpotter": "#529950"
+    },
+    "description": "Theme primary ramp — lighter step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/tributes/primary-lighter (#F15F87) — the prior UI Style Guide value (#A39C8A) was a row-misalignment error that actually matched the Tan swatch, not this ramp step.",
     "scopes": [
      "ALL_SCOPES"
     ]
@@ -479,24 +479,24 @@
     "type": "COLOR",
     "values": {
      "MeasuredVibrant": "#eb5300",
-     "ModernEarthy": "#00828f",
+     "ModernEarthy": "#1c8a97",
      "BoldCoastal": "#f4a700",
      "DenverPost": "#ffc518",
-     "Endless Tributes": "#3a252b",
+     "Endless Tributes": "#2d84bb",
      "Chicago Tribune": "#eb5300",
      "South Florida Sun Sentinel": "#ab9500",
      "Orlando Sentinel": "#48a395",
      "Daily Herald": "#ff5722",
-     "The Mercury News + East Bay Times": "#cd2709",
+     "The Mercury News + East Bay Times": "#e6411b",
      "St. Paul Pioneer Press": "#f4a700",
-     "Petaluma Argus-Courier": "#006fb7",
-     "The Press Democrat": "#006fb7",
+     "Petaluma Argus-Courier": "#2a81ce",
+     "The Press Democrat": "#2a81ce",
      "The Sonoma Index-Tribune": "#f4a700",
      "Morning Call": "#ff5722",
      "21C Michigan Sites (Combined)": "#ff5722",
      "NEPA-PMP": "#eb5300",
      "Boston Herald": "#ff5722",
-     "Hartford Courant": "#6a54ca",
+     "Hartford Courant": "#836ae3",
      "GrowthSpotter": "#e7632a"
     },
     "description": "",
@@ -928,26 +928,26 @@
     "name": "color/tributes/tertiary",
     "type": "COLOR",
     "values": {
-     "MeasuredVibrant": "#3a252b",
-     "ModernEarthy": "#3a252b",
-     "BoldCoastal": "#3a252b",
-     "DenverPost": "#3a252b",
-     "Endless Tributes": "#3a252b",
-     "Chicago Tribune": "#3a252b",
-     "South Florida Sun Sentinel": "#3a252b",
-     "Orlando Sentinel": "#3a252b",
-     "Daily Herald": "#3a252b",
-     "The Mercury News + East Bay Times": "#3a252b",
-     "St. Paul Pioneer Press": "#3a252b",
-     "Petaluma Argus-Courier": "#3a252b",
-     "The Press Democrat": "#3a252b",
-     "The Sonoma Index-Tribune": "#3a252b",
-     "Morning Call": "#3a252b",
-     "21C Michigan Sites (Combined)": "#3a252b",
-     "NEPA-PMP": "#3a252b",
-     "Boston Herald": "#3a252b",
-     "Hartford Courant": "#3a252b",
-     "GrowthSpotter": "#3a252b"
+     "MeasuredVibrant": "#2d84bb",
+     "ModernEarthy": "#2d84bb",
+     "BoldCoastal": "#2d84bb",
+     "DenverPost": "#2d84bb",
+     "Endless Tributes": "#2d84bb",
+     "Chicago Tribune": "#2d84bb",
+     "South Florida Sun Sentinel": "#2d84bb",
+     "Orlando Sentinel": "#2d84bb",
+     "Daily Herald": "#2d84bb",
+     "The Mercury News + East Bay Times": "#2d84bb",
+     "St. Paul Pioneer Press": "#2d84bb",
+     "Petaluma Argus-Courier": "#2d84bb",
+     "The Press Democrat": "#2d84bb",
+     "The Sonoma Index-Tribune": "#2d84bb",
+     "Morning Call": "#2d84bb",
+     "21C Michigan Sites (Combined)": "#2d84bb",
+     "NEPA-PMP": "#2d84bb",
+     "Boston Herald": "#2d84bb",
+     "Hartford Courant": "#2d84bb",
+     "GrowthSpotter": "#2d84bb"
     },
     "description": "",
     "scopes": [

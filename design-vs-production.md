@@ -162,7 +162,7 @@ The same two stacks apply on every theme; each theme only chooses which one its 
 | primary-dark | `#770000` (rgb 119, 0, 0) |
 | primary-darker | `#4d0000` |
 | secondary ("Sage") | `#b3bc9c` |
-| tertiary ("Brown") | `#3a252b` |
+| tertiary ("Blue"; was Brown `#3a252b` until 2026-12-03) | `#2d84bb` |
 | tan | `#a39c8a` |
 | tan-light | `#e8e6e2` |
 
@@ -176,12 +176,12 @@ The same two stacks apply on every theme; each theme only chooses which one its 
 | primary-dark `#770000` | Not in any stylesheet | Add it. |
 | primary-darker `#4d0000` | Not in any stylesheet | Add it. |
 | Sage `#b3bc9c` | Declared as `--quaternary-obit`, not used on the pages checked | Replace `--quaternary-obit` with the Endless Tributes secondary (Sage). |
-| Brown `#3a252b` | Hard-coded on `.obits-homepage-*`, not on the pages checked | None. |
+| tertiary `#2d84bb` (was Brown `#3a252b`) | Brown `#3a252b` hard-coded on `.obits-homepage-*`, not on the pages checked | Change the hard-coded `#3a252b` to `#2d84bb` (design changed 2026-12-03 so dark text passes on tertiary). |
 | tan `#a39c8a` | Hard-coded (search filter button) | None. |
 | tan-light `#e8e6e2` | Renders `#ecede7` | Change to `#e8e6e2`. |
-| `--secondary-obit` `#946c82`, `--tertiary-obit` `#227db4` | Declared at `:root`, not part of the palette | Remove. |
+| `--secondary-obit` `#946c82`, `--tertiary-obit` `#227db4` | Declared at `:root`, not part of the palette | Remove both; use the Endless Tributes tertiary `#2d84bb` where `--tertiary-obit` was used (`#2d84bb` is the closest blue to `#227db4` where dark text passes). |
 
-**Remove the old obituaries widget variables from the code** (Figma: Shared Platform Reference style guide, "Obituaries Widget Colors (--*-obit vars) - NEED TO REMOVE THESE FROM CODE"). All five are still declared at `:root` on every site: `--primary-obit`, `--primary-obit-light`, `--secondary-obit`, `--tertiary-obit`, `--quaternary-obit`. Delete them all; the three that carry palette colors (`--primary-obit`, `--primary-obit-light`, `--quaternary-obit`) are replaced by the Endless Tributes colors above (same values), and `--secondary-obit` and `--tertiary-obit` have no replacement.
+**Remove the old obituaries widget variables from the code** (Figma: Shared Platform Reference style guide, "Obituaries Widget Colors (--*-obit vars) - NEED TO REMOVE THESE FROM CODE"). All five are still declared at `:root` on every site: `--primary-obit`, `--primary-obit-light`, `--secondary-obit`, `--tertiary-obit`, `--quaternary-obit`. Delete them all; the three that carry palette colors (`--primary-obit`, `--primary-obit-light`, `--quaternary-obit`) are replaced by the Endless Tributes colors above (same values), `--tertiary-obit` is replaced by the Endless Tributes tertiary `#2d84bb` (close to its `#227db4`; changed 2026-12-03), and `--secondary-obit` has no replacement.
 
 **Beige `#ccc7bc` on obituary article pages:** not a palette color, still live on Denver Post obituary articles (rechecked 2026-10-19 on two articles): the "Click here to Send Flowers" banner (`.obit-tribute-wrapper`, black text), the guestbook "Post Your Message" button (`.guestbook-form-submit`), and the "Upcoming events" and "Sign Guestbook" buttons when they show. Set in `styleArticleObit.min.css`. **Fix:** replace it with tan-light `#e8e6e2` (Karl, 2026-10-19).
 
@@ -224,13 +224,14 @@ Loads: `boldcoastal.css`. Figma mode: BoldCoastal. Production audited 2026-08-03
 
 Loads: `boldcoastal.css + Customizer override (div#page)`. Figma mode: none (not a Figma mode). Production audited 2026-08-03.
 
-**Capital Gazette** (capitalgazette.com) · sub-theme Capital Gazette · 3 fixes
+**Capital Gazette** (capitalgazette.com) · sub-theme Capital Gazette · 4 fixes
 
 | Token | Design | Production | Fix |
 |---|---|---|---|
 | `--primary-lighter` | `#3c6f95` | `#285f87` (div#page override) | Change --primary-lighter from #285f87 to #3c6f95 (Customizer, div#page). |
 | `--primary-dark` | `#004171` | `#004e87` (div#page override) | Change --primary-dark from #004e87 to #004171 (Customizer, div#page). |
 | `--primary-darker` | `#04365a` | `#014a52` (Theme default (inherited)) | Change --primary-darker from #014a52 to #04365a (Customizer, div#page). |
+| `--tertiary` | `#7b7e7f` | `#5f6264` (div#page override) | Change --tertiary from #5f6264 to #7b7e7f (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 ##### Sub-theme: The Baltimore Sun
 
@@ -238,9 +239,11 @@ Loads: `boldcoastal.css + Customizer override (div#page)`. Figma mode: none (not
 
 > Uses its documented Figma styles as is. No production comparison is tracked.
 
-**The Baltimore Sun** (baltimoresun.com) · sub-theme The Baltimore Sun · 0 fixes
+**The Baltimore Sun** (baltimoresun.com) · sub-theme The Baltimore Sun · 1 fix
 
-No fixes.
+| Token | Design | Production | Fix |
+|---|---|---|---|
+| `--tertiary` | `#7b7e7f` | `#5f6264` (div#page override (documented styles; not audited live)) | Change --tertiary from #5f6264 to #7b7e7f (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Bold Coastal — BANG cluster
 
@@ -252,15 +255,18 @@ Why the two sites differ (checked live 2026-10-19): both Customizers set the sam
 
 `--subsite-custom` is `#0097a7` in design since 2026-10-19 (Karl): it is the Bold Coastal value, and both sites already render it from `boldcoastal.css` (body), so there is no fix. It was blank in the old 2025 guide for these two sites.
 
-**East Bay Times** (eastbaytimes.com) · sub-theme The Mercury News + East Bay Times · 1 fix
+**East Bay Times** (eastbaytimes.com) · sub-theme The Mercury News + East Bay Times · 2 fixes
 
 | Token | Design | Production | Fix |
 |---|---|---|---|
 | `--secondary` | `#ffc518` | `#eeff41` (Customizer (div#page)) | Change --secondary from #eeff41 to #ffc518 (Customizer, div#page). East Bay Times only; The Mercury News already matches. Rechecked live 2026-10-19: the East Bay Times Customizer sets #eeff41 explicitly, the stock Modern Earthy / Measured Vibrant secondary, copied in by mistake (Karl, 2026-10-19). |
+| `--tertiary` | `#e6411b` | `#cd2709` (div#page override) | Change --tertiary from #cd2709 to #e6411b (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
-**The Mercury News** (mercurynews.com) · sub-theme The Mercury News + East Bay Times · 0 fixes
+**The Mercury News** (mercurynews.com) · sub-theme The Mercury News + East Bay Times · 1 fix
 
-No fixes.
+| Token | Design | Production | Fix |
+|---|---|---|---|
+| `--tertiary` | `#e6411b` | `#cd2709` (div#page override) | Change --tertiary from #cd2709 to #e6411b (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Bold Coastal — Denver cluster
 
@@ -298,11 +304,12 @@ Loads: `boldcoastal.css + Customizer override (div#page)`. Figma mode: DenverPos
 
 Loads: `boldcoastal.css + Customizer override (div#page)`. Figma mode: Petaluma Argus-Courier. Production audited 2026-08-03.
 
-**Petaluma Argus-Courier** (petalumanews.com) · sub-theme Petaluma Argus-Courier · 1 fix
+**Petaluma Argus-Courier** (petalumanews.com) · sub-theme Petaluma Argus-Courier · 2 fixes
 
 | Token | Design | Production | Fix |
 |---|---|---|---|
 | `--secondary` | `#ffea00` | `MISSING` (not set) | Define --secondary: #ffea00 (Customizer, div#page). It isn't set today. |
+| `--tertiary` | `#2a81ce` | `#006fb7` (div#page override) | Change --tertiary from #006fb7 to #2a81ce (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 ##### Sub-theme: The Press Democrat
 
@@ -315,14 +322,14 @@ Loads: `boldcoastal.css + Customizer override (div#page)`. Figma mode: The Press
 | Token | Design | Production | Fix |
 |---|---|---|---|
 | `--secondary` | `#ffea00` | `MISSING` (not set) | Define --secondary: #ffea00 (Customizer, div#page). It isn't set today. |
-| `--tertiary` | `#006fb7` | `#d10f14` (div#page override) | Change --tertiary from #d10f14 to #006fb7 (Customizer, div#page). |
+| `--tertiary` | `#2a81ce` | `#d10f14` (div#page override) | Change --tertiary from #d10f14 to #2a81ce (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **The Press Democrat** (pressdemocrat.com) · sub-theme The Press Democrat · 2 fixes
 
 | Token | Design | Production | Fix |
 |---|---|---|---|
 | `--secondary` | `#ffea00` | `MISSING` (not set) | Define --secondary: #ffea00 (Customizer, div#page). It isn't set today. |
-| `--tertiary` | `#006fb7` | `#d10f14` (div#page override) | Change --tertiary from #d10f14 to #006fb7 (Customizer, div#page). |
+| `--tertiary` | `#2a81ce` | `#d10f14` (div#page override) | Change --tertiary from #d10f14 to #2a81ce (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 ##### Sub-theme: The Sonoma Index-Tribune
 
@@ -362,7 +369,7 @@ Loads: `modernearthy.css`. Figma mode: ModernEarthy. Production audited 2026-08-
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Modern Earthy — 21C Michigan cluster
 
@@ -411,7 +418,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Oneida Daily Dispatch** (oneidadispatch.com) · theme Modern Earthy · 4 fixes
 
@@ -420,7 +427,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Saratogian** (saratogian.com) · theme Modern Earthy · 4 fixes
 
@@ -429,7 +436,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **The Troy Record** (troyrecord.com) · theme Modern Earthy · 4 fixes
 
@@ -438,7 +445,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Modern Earthy — 21C Ohio cluster
 
@@ -449,7 +456,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Lorain Morning Journal** (morningjournal.com) · theme Modern Earthy · 4 fixes
 
@@ -458,7 +465,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Modern Earthy — 21C Pennsylvania cluster
 
@@ -469,7 +476,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Main Line Media News** (mainlinemedianews.com) · theme Modern Earthy · 4 fixes
 
@@ -478,7 +485,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Norristown Times Herald** (timesherald.com) · theme Modern Earthy · 4 fixes
 
@@ -487,7 +494,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Reading Eagle** (readingeagle.com) · theme Modern Earthy · 4 fixes
 
@@ -496,7 +503,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **The Lansdale Reporter** (thereporteronline.com) · theme Modern Earthy · 4 fixes
 
@@ -505,7 +512,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **The Pottstown Mercury** (pottsmerc.com) · theme Modern Earthy · 4 fixes
 
@@ -514,7 +521,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Trentonian** (trentonian.com) · theme Modern Earthy · 4 fixes
 
@@ -523,7 +530,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **West Chester Daily Local** (dailylocal.com) · theme Modern Earthy · 4 fixes
 
@@ -532,7 +539,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Modern Earthy — BANG cluster
 
@@ -543,7 +550,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Modern Earthy — Boston cluster
 
@@ -554,7 +561,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 ##### Sub-theme: Boston Herald
 
@@ -609,7 +616,7 @@ Greeley Tribune's `div#page` override of `--primary`, `--primary-light` and `--p
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Sentinel & Enterprise (Fitchburg)** (sentinelandenterprise.com) · theme Modern Earthy · 4 fixes
 
@@ -618,7 +625,7 @@ Greeley Tribune's `div#page` override of `--primary`, `--primary-light` and `--p
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Modern Earthy — NEPA cluster
 
@@ -796,7 +803,7 @@ Sub-theme notes: see its first cluster above.
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **LA Daily News** (dailynews.com) · theme Modern Earthy · 4 fixes
 
@@ -805,7 +812,7 @@ Sub-theme notes: see its first cluster above.
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Pasadena Star-News** (pasadenastarnews.com) · theme Modern Earthy · 4 fixes
 
@@ -814,7 +821,7 @@ Sub-theme notes: see its first cluster above.
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Press Enterprise (Riverside)** (pressenterprise.com) · theme Modern Earthy · 4 fixes
 
@@ -823,7 +830,7 @@ Sub-theme notes: see its first cluster above.
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **San Bernardino Sun** (sbsun.com) · theme Modern Earthy · 4 fixes
 
@@ -832,7 +839,7 @@ Sub-theme notes: see its first cluster above.
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **San Gabriel Valley Tribune** (sgvtribune.com) · theme Modern Earthy · 4 fixes
 
@@ -841,7 +848,7 @@ Sub-theme notes: see its first cluster above.
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Whittier Daily News** (whittierdailynews.com) · theme Modern Earthy · 4 fixes
 
@@ -850,7 +857,7 @@ Sub-theme notes: see its first cluster above.
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Modern Earthy — Tribune cluster
 
@@ -1106,7 +1113,7 @@ Loads: `measuredvibrant.css + site-tribune style.min.css + Customizer override (
 | `--primary-dark` | `#084e6f` | `#2b7ea5` (same as --primary (div#page)) | Change --primary-dark from #2b7ea5 to #084e6f (Customizer, div#page). |
 | `--primary-darker` | `#171e44` | `MISSING` (not set) | Define --primary-darker: #171e44 (Customizer, div#page). It isn't set today. |
 | `--secondary` | `#eeff41` | `MISSING` (not set) | Define --secondary: #eeff41 (Customizer, div#page). It isn't set today. |
-| `--tertiary` | `#6a54ca` | `MISSING` (not set) | Define --tertiary: #6a54ca (Customizer, div#page). It isn't set today. |
+| `--tertiary` | `#836ae3` | `MISSING` (not set) | Define --tertiary: #836ae3 (Customizer, div#page). It isn't set today. Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 ##### Sub-theme: Orlando Sentinel
 
@@ -1146,14 +1153,14 @@ Ordered theme > cluster > sub-theme > site, as above.
 
 | Theme | Cluster | Sub-theme | Publication | Domain | Fixes |
 |---|---|---|---|---|---|
-| Bold Coastal | Baltimore | Capital Gazette | Capital Gazette | capitalgazette.com | 3 |
-| Bold Coastal | Baltimore | The Baltimore Sun | The Baltimore Sun | baltimoresun.com | 0 |
-| Bold Coastal | BANG | The Mercury News + East Bay Times | East Bay Times | eastbaytimes.com | 1 |
-| Bold Coastal | BANG | The Mercury News + East Bay Times | The Mercury News | mercurynews.com | 0 |
+| Bold Coastal | Baltimore | Capital Gazette | Capital Gazette | capitalgazette.com | 4 |
+| Bold Coastal | Baltimore | The Baltimore Sun | The Baltimore Sun | baltimoresun.com | 1 |
+| Bold Coastal | BANG | The Mercury News + East Bay Times | East Bay Times | eastbaytimes.com | 2 |
+| Bold Coastal | BANG | The Mercury News + East Bay Times | The Mercury News | mercurynews.com | 1 |
 | Bold Coastal | Denver | Denver Post | The Denver Post | denverpost.com | 3 |
 | Bold Coastal | SCNG | — | Orange County Register | ocregister.com | 2 |
 | Bold Coastal | SCNG | — | Torrance Daily Breeze | dailybreeze.com | 2 |
-| Bold Coastal | Sonoma | Petaluma Argus-Courier | Petaluma Argus-Courier | petalumanews.com | 1 |
+| Bold Coastal | Sonoma | Petaluma Argus-Courier | Petaluma Argus-Courier | petalumanews.com | 2 |
 | Bold Coastal | Sonoma | The Press Democrat | Sonoma County Gazette | sonomacountygazette.com | 2 |
 | Bold Coastal | Sonoma | The Press Democrat | The Press Democrat | pressdemocrat.com | 2 |
 | Bold Coastal | Sonoma | The Sonoma Index-Tribune | The Sonoma Index-Tribune | sonomanews.com | 1 |

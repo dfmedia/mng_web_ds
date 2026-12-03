@@ -42,9 +42,9 @@
         },
         {
           "token": "tertiary",
-          "design": "#6a54ca",
+          "design": "#836ae3",
           "production": "MISSING",
-          "fix": "Define --tertiary: #6a54ca (Customizer, div#page). It isn't set today."
+          "fix": "Define --tertiary: #836ae3 (Customizer, div#page). It isn't set today. Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary."
         }
       ],
       "note": "Verified live 2026-09-25: Measured Vibrant (measuredvibrant.css + site-tribune style.min.css) with a div#page Customizer override. Production matches the Figma production column."
@@ -201,21 +201,21 @@
         "$value": {
           "colorSpace": "srgb",
           "components": [
+            0.5137,
             0.4157,
-            0.3294,
-            0.7922
+            0.8902
           ],
           "alpha": 1,
-          "hex": "#6a54ca"
+          "hex": "#836ae3"
         },
         "$extensions": {
           "com.mng": {
-            "rgba": "rgba(106, 84, 202, 1)",
+            "rgba": "rgba(131, 106, 227, 1)",
             "figma": null,
             "production": {
               "matches": false,
               "productionValue": "MISSING",
-              "fix": "Define --tertiary: #6a54ca (Customizer, div#page). It isn't set today.",
+              "fix": "Define --tertiary: #836ae3 (Customizer, div#page). It isn't set today. Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.",
               "differencesEntry": 5
             },
             "resolvedFrom": "color.theme.hartford-courant.tertiary"

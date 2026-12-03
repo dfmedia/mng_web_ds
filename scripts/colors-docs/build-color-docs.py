@@ -111,7 +111,8 @@ OBITS = [  # design-vs-production entry 4 (rechecked 2026-10-19); obituaries loo
     ('--primary-obit', '#8d092d', 'remove (use tributes primary #8d092d)', 'Remove the old widget variable --primary-obit; use the Endless Tributes primary #8d092d instead (same color).'),
     ('--primary-obit-light', '#c00c3d', 'remove (use tributes primary-light #c00c3d)', 'Remove --primary-obit-light; use the Endless Tributes primary-light #c00c3d instead (same color).'),
     ('--secondary-obit', '#946c82', 'remove', 'Remove --secondary-obit (not part of the Endless Tributes palette; no replacement).'),
-    ('--tertiary-obit', '#227db4', 'remove', 'Remove --tertiary-obit (not part of the Endless Tributes palette; no replacement).'),
+    ('tertiary (tributes)', '#3a252b', '#2d84bb', 'Change the Endless Tributes tertiary from Brown #3a252b to #2d84bb (hard-coded on .obits-homepage-service-*). Design changed 2026-12-03 (Karl) so dark text passes on it.'),
+    ('--tertiary-obit', '#227db4', 'remove (use tributes tertiary #2d84bb)', 'Remove --tertiary-obit; use the Endless Tributes tertiary #2d84bb instead (the closest blue to #227db4 where dark text passes).'),
     ('--quaternary-obit', '#b3bc9c', 'remove (use tributes secondary Sage #b3bc9c)', 'Remove --quaternary-obit; use the Endless Tributes secondary (Sage) #b3bc9c instead (same color).'),
     ('beige #ccc7bc (article pages)', '#ccc7bc', '#e8e6e2', 'Replace #ccc7bc with tan-light #e8e6e2 on the Send Flowers banner (.obit-tribute-wrapper), the guestbook submit button and the Upcoming events / Sign Guestbook buttons (styleArticleObit.min.css).'),
 ]
