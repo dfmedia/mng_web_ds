@@ -102,7 +102,8 @@
      "name": "Logo component (Publication × Layout × Color, 190 variants)",
      "where": "Newspaper Logos, Favicons, User Pics (oXaN4tEoa4GsH4x7kWpAFZ), 389:385",
      "status": "To add",
-     "note": "Not in the main library yet."
+     "note": "Part of the main DS, Core (Karl, 2026-12-03). Next: Karl moves the set into the main library (Move to this file); then export it and build Logo here.",
+     "updated": "2026-12-03"
     },
     {
      "name": "Fonts page (fallbacks, font changes)",

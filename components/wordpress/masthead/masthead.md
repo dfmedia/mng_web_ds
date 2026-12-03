@@ -1394,7 +1394,7 @@ WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / 
 1. The Top Nav overflow at 1040–1322px is built in on purpose to match production (design-vs-production 9.1).
 2. The Top Nav row is a fixed 48px with the 26px items centered (11px above and below), as production (Karl, 2026-11-03; was 58px with 16px padding). The 48px height and 26px line height have no tokens.
 3. At 1040–1279px production wraps long nav items onto two lines (Chicago Tribune "Chicago Magazine"; Morning Call "Local News", "Photos and Videos", "Public Notices" at 1046px). The design doesn't show wrapping (design-vs-production 9.4).
-4. Article, Scrolled, XL-Desktop: in Figma the logo touches the section name (the row's content is wider than 1040px with space-between); production's headline overlap is design-vs-production 9.2. Found 2026-10-30.
+4. Article, Scrolled, XL-Desktop: the logo touches the section name and the row is wider than the bar, as in production (logo 20% and headline 62% with no gap, on all 6 review sites, measured 2026-12-03). A bug for production to fix (Karl, 2026-12-03): design-vs-production 9.7; the headline running under the share buttons is 9.2. Found 2026-10-30.
 5. Obituaries and Dashboard variants aren't audited for the design system yet (open item 17): they keep raw 14px and 2px gaps and 3px / 5px radii.
 6. The 7px top and bottom padding of the weather row (Home, Section Front, Article, Dashboard) was rounded to 8px (`spacing/100`) on 2026-10-30; the row height didn't change. Production not measured.
 7. The logo is the Fakeville Daily News placeholder drawn as vectors, not an instance of the Logo component (status open item 10(d)).

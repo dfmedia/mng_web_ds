@@ -20,7 +20,7 @@
   - [7. Radius — buttons are 4px; 5px on a button is drift](#7-radius--buttons-are-4px-5px-on-a-button-is-drift)
   - [8. Breakpoints off the official sets — WordPress themes, trust indicators, digisubs (all 6 sites)](#8-breakpoints-off-the-official-sets--wordpress-themes-trust-indicators-digisubs-all-6-sites)
 - **Masthead and navigation**
-  - [9. Masthead — nav overflow, article scrolled-state headline, nav bottom border and skip link](#9-masthead--nav-overflow-article-scrolled-state-headline-nav-bottom-border-and-skip-link)
+  - [9. Masthead — nav overflow, article scrolled-state headline and logo, nav bottom border and skip link](#9-masthead--nav-overflow-article-scrolled-state-headline-and-logo-nav-bottom-border-and-skip-link)
   - [10. Navigation menus — section menu drawer, avatar, hidden duplicate links and device-class timing](#10-navigation-menus--section-menu-drawer-avatar-hidden-duplicate-links-and-device-class-timing)
   - [11. Account menu — shadow, keyboard, width, position and missing parts](#11-account-menu--shadow-keyboard-width-position-and-missing-parts)
   - [12. Tab Nav (World Cup tabs) — font, colors, spacing and breakpoint off the design system](#12-tab-nav-world-cup-tabs--font-colors-spacing-and-breakpoint-off-the-design-system)
@@ -1325,7 +1325,7 @@ Check after the change: the subscribe CTA keeps its 44px min height and its fill
 
 ---
 
-## 9. Masthead — nav overflow, article scrolled-state headline, nav bottom border and skip link
+## 9. Masthead — nav overflow, article scrolled-state headline and logo, nav bottom border and skip link
 
 ### 9.1 Top nav bar overflows its container at the 1040–1279px (Tier 4) breakpoint
 
@@ -1439,6 +1439,20 @@ The headline's flex/width allocation fails to shrink correctly relative to the f
 **Note, no action:** when the Osano cookie banner is open, it comes before "Skip to content" in the page (a script inserts it first in `body`), so its links and Close button are reached first. Once it's closed, the skip link is first again.
 
 **Status:** Open. Added 2026-12-02.
+
+---
+
+### 9.7 Article scrolled bar — the logo and headline touch at 1040–1279px
+
+**Found:** 2026-10-30 in Figma (Masthead export); measured in production 2026-12-03 on an article page on all 6 review sites, scrolled, at 1040, 1100 and 1279px (fixed-width same-site frames inside the page, no window resizing). The bar's CSS is identical on all 6. **Team:** CMS. Figma: WordPress Elements ▸ Masthead container ▸ "Production differences".
+
+**What happens now:** on an article, once the masthead condenses (`.single-post .site-header.headroom--not-top`, from 1040px), the bar holds the menu button, the logo (`.hidden-logo`, `width: 20%`), the section name and headline (`.hidden_article_headline`, `width: 62%`, centered) and the share buttons (`.sharedaddy`, 231px). Nothing separates the logo from the headline, and the four parts are wider than the bar. At 1040px: logo box 55–250px, headline box 250–853px (0px between them), share buttons 768–999px (85px under the headline box). At 1100px the headline box still runs 76px under the share buttons. A short headline is centered, so it looks fine; a long one runs from the logo's edge to under the share buttons. The headline running under the share buttons is 9.2.
+
+**Design:** the XL-Desktop Article Scrolled variant draws it the same way as production (the logo and section name touch; 74px too wide for the 1000px row) so the bug stays visible (Karl, 2026-12-03: a bug for production to fix, like 9.1).
+
+**Fix:** keep the parts inside the bar with a gap between them: for example a flex row with `gap: 16px` (`spacing/200`), the logo and share buttons at their own width (`flex: none`), and the headline taking the rest (`flex: 1 1 auto; min-width: 0`) with one line and an ellipsis (`white-space: nowrap; overflow: hidden; text-overflow: ellipsis`). That also fixes 9.2.
+
+**Status:** Open. Added 2026-12-03.
 
 ---
 

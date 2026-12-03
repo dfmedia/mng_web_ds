@@ -9,7 +9,7 @@ component_key: ee63f90bb43e86ecf93d65870821a8291c205a01
 variants: 6
 tokens: modals-center.tokens.json
 skeleton: modals-center.html
-exported: 2026-11-25
+exported: 2026-12-03
 ---
 
 # ModalsCenter
@@ -275,11 +275,11 @@ From `modals-center.tokens.json`. References point at system tokens (`tokens/cor
 - **Body Container:** 1px `color/gray/500` border, `radius/sm`; padding 24px (`spacing/300`), 16px (`spacing/200`) on Mobile and Fold.
 - **Text:** title Noto Sans Bold 20, subtitle and body Noto Sans Regular 16, all `color/gray/min`. CTAs: Button Linkstyle (`color/theme/primary`) and Button Primary, stacked and centered.
 - **Close** (Karl, 2026-11-10): Button In-Line Close (`in-line-close`: 40×40 target, 28px box, 12px icon) inside the card's top-right corner, flush with its top and right edges, on every Device and in every modal (it was Button Modal Close centered on the corner). On Mobile and Fold the header keeps 16px (`spacing/200`) clear on its right so the title and subtitle wrap before the button; on Desktop and tablets the 40px card padding already clears it. At least 24px (`spacing/300`) between the card and the screen edge.
-- **Overlay:** black at 50% over the page below the masthead (no token yet). The masthead stays visible above it in most cases.
+- **Overlay:** black at 50% over the page below the masthead (no token yet). The masthead stays visible above it, except while the on-screen keyboard is open: then the overlay and card cover it (Karl, 2026-12-03).
 - **Closing:** the close button, an inline text link, or a click anywhere outside the card.
 - **Where scroll is needed** (MobileScroll, 2026-11-04, from the Embedded Login keyboard spec): only the body scrolls. The header and CTA stack are fixed, the Body Container scrolls (`overflow-y: auto`), and the page behind the modal is scroll-locked. The card keeps the 24px (`spacing/300`) margin and fills the screen height when its content is taller.
 - **Scroll indicator:** shown whenever the body overflows; 4px wide, `color/gray/300` (3.84:1 on white, passes the 3:1 non-text check), `radius/sm`, 4px (`spacing/050`) inside the Body Container's top-right edge.
-- **On-screen keyboard:** the modal lives inside the visible area (screen minus keyboard and browser bars), measured with `window.visualViewport` (`height` + `offsetTop`) and re-measured on every `visualViewport` `resize` and `scroll` event (the keyboard changes height while typing; browser bars hide and show). A centered modal stays centered in the visible area, or fills it with 8px (`spacing/100`) gaps top and bottom when taller. The 8px gap applies only while the keyboard is open; otherwise the 24px margin applies. Left and right margins stay 24px. While the keyboard is open the overlay and card cover the masthead (feasibility being checked with DigiScrum and CMS, 2026-11-04).
+- **On-screen keyboard:** the modal lives inside the visible area (screen minus keyboard and browser bars), measured with `window.visualViewport` (`height` + `offsetTop`) and re-measured on every `visualViewport` `resize` and `scroll` event (the keyboard changes height while typing; browser bars hide and show). A centered modal stays centered in the visible area, or fills it with 8px (`spacing/100`) gaps top and bottom when taller. The 8px gap applies only while the keyboard is open; otherwise the 24px margin applies. Left and right margins stay 24px. While the keyboard is open the overlay and card cover the masthead (decided by Karl, 2026-12-03; DigiScrum and CMS were asked about it 2026-11-04).
 - **Compact mode** (visible area under 560px: every phone, tablet landscape): the header shrinks to the icon and title, and the subtitle moves to the top of the body; card padding top and bottom 16px (`spacing/200`; approved by Karl 2026-11-05). Only Button Primary stays pinned; the Button Linkstyle links move to the end of the body until the keyboard closes.
 - **Focus:** when a field gets focus, scroll the body (never the page; focus with `preventScroll`) so the field's label sits at least 24px (`spacing/300`) below the top of the Body Container and its hint or error is fully above the CTA area. Next / Tab re-runs the rule; closing the keyboard returns the card to its normal placement.
 - **Errors:** placement depends on the content: an InLineMessage fixed between the body and the CTAs, an InLineMessage at the top of the scrolling body, or a field-level error under its field. Whichever is used must be fully visible when it appears.
@@ -293,8 +293,8 @@ From `modals-center.tokens.json`. References point at system tokens (`tokens/cor
 - Icons inside a labelled control are decorative (`aria-hidden`); an icon-only control needs an accessible name (`aria-label`).
 - **Screen readers** (2026-11-05): the card is `role="dialog"` with `aria-modal="true"`, named by its title (`aria-labelledby`) and described by the subtitle when there is one (`aria-describedby`). The title is a heading (`h2`). Use `role="alertdialog"` only for a short message that needs an answer (confirm / cancel).
 - **Behind the modal:** everything outside the card (masthead, page, ads) is `inert`, so neither Tab nor a screen reader's reading cursor can reach it, and the page is scroll-locked. Render the modal outside that content (a direct child of `body`) so it isn't made inert with it.
-- **Opening:** focus moves into the card, to the title (`tabindex="-1"`), so the screen reader announces it and reads on, and a phone doesn't open the on-screen keyboard before the reader has seen the modal.
-- **Keyboard:** Tab and Shift+Tab move through the card in reading order (title area, body and its fields, InLineMessage links, CTAs, then the close button) and wrap from last to first, never leaving the card. Esc closes, the same as the close button. Enter in a field submits the form; Enter or Space activates buttons.
+- **Opening:** focus moves into the card, to the title (`tabindex="-1"`), so the screen reader announces it and reads on, and a phone doesn't open the on-screen keyboard before the reader has seen the modal (confirmed by Karl, 2026-12-03).
+- **Keyboard:** Tab and Shift+Tab move through the card in reading order (title area, body and its fields, InLineMessage links, CTAs, then the close button, last: confirmed by Karl, 2026-12-03) and wrap from last to first, never leaving the card. Esc closes, the same as the close button. Enter in a field submits the form; Enter or Space activates buttons.
 - **Close button:** a real `button` named "Close" (`aria-label`), icon `aria-hidden`; its 40×40 target passes WCAG 2.5.8 (24px minimum). Clicking the overlay is an extra for pointers only: not in the Tab order, not announced.
 - **Closing:** focus goes back to the control that opened the modal. If that control is gone (after signing in, Sign In becomes the account menu), focus goes to its replacement, or to the start of the main content.
 - **Visible focus:** every control shows its focus state (Form Field Focus, the buttons' InFocus), and the focused control is never hidden behind the fixed CTA area, the masthead or the on-screen keyboard (WCAG 2.4.11; the Focus rule in Behavior scrolls it into view).
@@ -317,9 +317,8 @@ Reader Dashboard modal (`react-modal`, `.ReactModal__Content`).
 
 ## Known issues
 
-1. Open question for DigiScrum and CMS (2026-11-04): can the overlay and card cover the (sticky) masthead while the keyboard is open? (The other 2026-11-04 question, the close button with an 8px gap, is settled: since 2026-11-10 the close button sits inside the card.)
-2. Production (Reader Dashboard) differences: design-vs-production entry 31.
-3. **Values not bound to a token** (literal in the component tokens): `base` root background = #000000 @ 0.5.
+1. Production (Reader Dashboard) differences: design-vs-production entry 31.
+2. **Values not bound to a token** (literal in the component tokens): `base` root background = #000000 @ 0.5.
 
 ## Files
 
@@ -327,4 +326,4 @@ Reader Dashboard modal (`react-modal`, `.ReactModal__Content`).
 - `modals-center.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-03 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

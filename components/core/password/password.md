@@ -9,7 +9,7 @@ component_key: 718d7b5dad76274badeee4d3bb8ac0566a18c547
 variants: 2
 tokens: password.tokens.json
 skeleton: password.html
-exported: 2026-11-25
+exported: 2026-12-03
 ---
 
 # Form Field Assembly / Password
@@ -88,7 +88,7 @@ From `password.tokens.json`. References point at system tokens (`tokens/core/`, 
 
 *Same switch as Form Field (production breakpoint not re-checked for this export, Karl 2026-11-04).*
 
-- **Order:** Password (no error row: its Error Message Container is hidden), the requirements list directly under it, then Confirm Password with the only error row (Karl, 2026-11-04).
+- **Order:** Password (no error row: its Error Message Container is hidden), the requirements list directly under it, then Confirm Password with the only error row (Karl, 2026-11-04). The requirements stay between the two fields, not below both as in Auth0 (Karl, 2026-12-03).
 - Built from Form Field instances (exposed: set each field's State, Label, Value and Placeholder on the instance). Use Show icon = off inside assemblies.
 - **Requirements:** a list of 3 Password Requirement rows (DS | Office Hours, 2026-11-23): Minimum length is 6 / Include at least 1 letter / Include at least 1 number. Each row's State (Not met / Met) is exposed on the assembly. They start near-black and turn green when met (Karl, 2026-11-25); see Password Requirement. The list is the same height as the old hint (Desktop 54px, Mobile 48px). Show requirements turns it off.
 - **Errors:** an error for either field (empty, rules not met, passwords don't match) shows in the one row under Confirm Password, and the field in error gets the red outline; this is the one exception to "message under the field". Point the field in error's `aria-describedby` at that message, and the Password field's at the requirements list too.
@@ -125,4 +125,4 @@ Not checked against production for this export (Karl, 2026-11-04).
 - `password.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-03 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

@@ -383,7 +383,7 @@
       "variants": 2,
       "instances": 10,
       "knownIssues": 1,
-      "exported": "2026-11-25"
+      "exported": "2026-12-03"
     },
     {
       "slug": "password-requirement",
@@ -510,8 +510,8 @@
       },
       "variants": 6,
       "instances": 12,
-      "knownIssues": 3,
-      "exported": "2026-11-25"
+      "knownIssues": 2,
+      "exported": "2026-12-03"
     },
     {
       "slug": "modals-offset",
@@ -527,7 +527,7 @@
       "variants": 9,
       "instances": 0,
       "knownIssues": 2,
-      "exported": "2026-11-25"
+      "exported": "2026-12-03"
     },
     {
       "slug": "popover",
