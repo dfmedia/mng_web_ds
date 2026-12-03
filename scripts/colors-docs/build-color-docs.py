@@ -103,17 +103,19 @@ GRAY_ALERT = [  # design-vs-production entry 3, audited 2026-10-19; identical on
     ('alert high-error', 'MISSING', '#cc2b27', 'Add the high-error alert color #cc2b27.'),
 ]
 THEME_CSS = {'Bold Coastal': 'boldcoastal.css', 'Modern Earthy': 'modernearthy.css', 'Measured Vibrant': 'measuredvibrant.css'}
+OBIT_WIDGET = ("The obituaries widget is retired and won't be in production (Karl, 2026-12-03): remove its whole --*-obit color set "
+               "and map nothing to it. Obituary pages use only the Endless Tributes palette.")
 OBITS = [  # design-vs-production entry 4 (rechecked 2026-10-19); obituaries look the same on every site
     ('primary-lighter (tributes)', 'MISSING', '#f15f87', 'Add Endless Tributes primary-lighter #f15f87.'),
     ('primary-dark (tributes)', 'MISSING', '#770000', 'Add Endless Tributes primary-dark #770000 (rgb 119, 0, 0).'),
     ('primary-darker (tributes)', 'MISSING', '#4d0000', 'Add Endless Tributes primary-darker #4d0000.'),
     ('tan-light (tributes)', '#ecede7', '#e8e6e2', 'Change tan-light from #ecede7 to #e8e6e2.'),
-    ('--primary-obit', '#8d092d', 'remove (use tributes primary #8d092d)', 'Remove the old widget variable --primary-obit; use the Endless Tributes primary #8d092d instead (same color).'),
-    ('--primary-obit-light', '#c00c3d', 'remove (use tributes primary-light #c00c3d)', 'Remove --primary-obit-light; use the Endless Tributes primary-light #c00c3d instead (same color).'),
-    ('--secondary-obit', '#946c82', 'remove', 'Remove --secondary-obit (not part of the Endless Tributes palette; no replacement).'),
+    ('--primary-obit', '#8d092d', 'remove (widget retired)', 'Remove --primary-obit. '+OBIT_WIDGET),
+    ('--primary-obit-light', '#c00c3d', 'remove (widget retired)', 'Remove --primary-obit-light. '+OBIT_WIDGET),
+    ('--secondary-obit', '#946c82', 'remove (widget retired)', 'Remove --secondary-obit. '+OBIT_WIDGET),
     ('tertiary (tributes)', '#3a252b', '#2d84bb', 'Change the Endless Tributes tertiary from Brown #3a252b to #2d84bb (hard-coded on .obits-homepage-service-*). Design changed 2026-12-03 (Karl) so dark text passes on it.'),
-    ('--tertiary-obit', '#227db4', 'remove (use tributes tertiary #2d84bb)', 'Remove --tertiary-obit; use the Endless Tributes tertiary #2d84bb instead (the closest blue to #227db4 where dark text passes).'),
-    ('--quaternary-obit', '#b3bc9c', 'remove (use tributes secondary Sage #b3bc9c)', 'Remove --quaternary-obit; use the Endless Tributes secondary (Sage) #b3bc9c instead (same color).'),
+    ('--tertiary-obit', '#227db4', 'remove (widget retired)', 'Remove --tertiary-obit. '+OBIT_WIDGET),
+    ('--quaternary-obit', '#b3bc9c', 'remove (widget retired)', 'Remove --quaternary-obit. '+OBIT_WIDGET),
     ('beige #ccc7bc (article pages)', '#ccc7bc', '#e8e6e2', 'Replace #ccc7bc with tan-light #e8e6e2 on the Send Flowers banner (.obit-tribute-wrapper), the guestbook submit button and the Upcoming events / Sign Guestbook buttons (styleArticleObit.min.css).'),
 ]
 def where(fix):
@@ -128,7 +130,8 @@ for t in ['Bold Coastal', 'Modern Earthy', 'Measured Vibrant']:
                         THEME_CSS[t], 'theme file: fix once', fix, '3', ''])
 for tok, prod, des, fix in OBITS:
     fixrows.append(['Endless Tributes', '(all clusters)', '', '(obituaries)', '(every site)', tok, prod, des,
-                    'obituaries widget CSS', 'platform: fix once', fix, '4', ''])
+                    'obituaries widget CSS (widget retired)' if tok.endswith('-obit') or tok.endswith('-obit-light') else 'obituaries pages CSS (Endless Tributes)',
+                    'platform: fix once', fix, '4', ''])
 cur_theme = None
 for x in sites:
     if x['theme'] != cur_theme:

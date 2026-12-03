@@ -170,18 +170,18 @@ The same two stacks apply on every theme; each theme only chooses which one its 
 
 | Color | Live | Fix |
 |---|---|---|
-| primary `#8d092d` | Rendered, through the old widget variable `--primary-obit` | Keep the color; replace `--primary-obit` with the Endless Tributes primary. |
-| primary-light `#c00c3d` | Hover state of the primary button, through `--primary-obit-light` | Keep the color; replace `--primary-obit-light` with the Endless Tributes primary-light. |
+| primary `#8d092d` | Rendered, through the old widget variable `--primary-obit` | Remove `--primary-obit` (obituaries widget retired; see below). |
+| primary-light `#c00c3d` | Hover state of the primary button, through `--primary-obit-light` | Remove `--primary-obit-light` (obituaries widget retired; see below). |
 | primary-lighter `#f15f87` | Not in any stylesheet | Add it. |
 | primary-dark `#770000` | Not in any stylesheet | Add it. |
 | primary-darker `#4d0000` | Not in any stylesheet | Add it. |
-| Sage `#b3bc9c` | Declared as `--quaternary-obit`, not used on the pages checked | Replace `--quaternary-obit` with the Endless Tributes secondary (Sage). |
+| Sage `#b3bc9c` | Declared as `--quaternary-obit`, not used on the pages checked | Remove `--quaternary-obit` (obituaries widget retired; see below). |
 | tertiary `#2d84bb` (was Brown `#3a252b`) | Brown `#3a252b` hard-coded on `.obits-homepage-*`, not on the pages checked | Change the hard-coded `#3a252b` to `#2d84bb` (design changed 2026-12-03 so dark text passes on tertiary). |
 | tan `#a39c8a` | Hard-coded (search filter button) | None. |
 | tan-light `#e8e6e2` | Renders `#ecede7` | Change to `#e8e6e2`. |
-| `--secondary-obit` `#946c82`, `--tertiary-obit` `#227db4` | Declared at `:root`, not part of the palette | Remove both; use the Endless Tributes tertiary `#2d84bb` where `--tertiary-obit` was used (`#2d84bb` is the closest blue to `#227db4` where dark text passes). |
+| `--secondary-obit` `#946c82`, `--tertiary-obit` `#227db4` | Declared at `:root`, not part of the palette | Remove both (obituaries widget retired; see below). |
 
-**Remove the old obituaries widget variables from the code** (Figma: Shared Platform Reference style guide, "Obituaries Widget Colors (--*-obit vars) - NEED TO REMOVE THESE FROM CODE"). All five are still declared at `:root` on every site: `--primary-obit`, `--primary-obit-light`, `--secondary-obit`, `--tertiary-obit`, `--quaternary-obit`. Delete them all; the three that carry palette colors (`--primary-obit`, `--primary-obit-light`, `--quaternary-obit`) are replaced by the Endless Tributes colors above (same values), `--tertiary-obit` is replaced by the Endless Tributes tertiary `#2d84bb` (close to its `#227db4`; changed 2026-12-03), and `--secondary-obit` has no replacement.
+**Remove the old obituaries widget colors from the code: the widget is retired** (Karl, 2026-12-03: the obituaries widget won't be in production anymore; Figma: Shared Platform Reference style guide, "Obituaries Widget Colors (--*-obit vars) - NEED TO REMOVE THESE FROM CODE"). All five are still declared at `:root` on every site: `--primary-obit`, `--primary-obit-light`, `--secondary-obit`, `--tertiary-obit`, `--quaternary-obit`. Delete the whole set and map nothing to it. Obituary pages use only the Endless Tributes palette (the `color/tributes/*` colors above, tertiary now Blue `#2d84bb`).
 
 **Beige `#ccc7bc` on obituary article pages:** not a palette color, still live on Denver Post obituary articles (rechecked 2026-10-19 on two articles): the "Click here to Send Flowers" banner (`.obit-tribute-wrapper`, black text), the guestbook "Post Your Message" button (`.guestbook-form-submit`), and the "Upcoming events" and "Sign Guestbook" buttons when they show. Set in `styleArticleObit.min.css`. **Fix:** replace it with tan-light `#e8e6e2` (Karl, 2026-10-19).
 
