@@ -54,6 +54,6 @@ The variants are auto-layout frames with 2px padding around the badge (66.48 × 
 
 Brand marks keep the brands' own colors. Measured anyway: Visa Blue #1434CB on white 8.8:1; white letters on American Express #0071CE 4.9:1; Discover black on white 21:1; the card border #D6DCE5 on white 1.4:1 (decorative, as before).
 
-## Known issue
+## Discover fits the existing sizes (decided)
 
-Discover's new acceptance mark is wider than the old one (25:16), so at the unchanged 58 × 40 it's 58 × 37.1, centered, a little smaller than the other three. A 62.5 × 40 badge would match their height; that's a size change for Karl to decide.
+Discover's new acceptance mark is wider than the old one (25:16). Karl, 2026-12-04: fit it into the existing sizes, no size change. So it fills the width of its 58 × 40 and 35 × 24 badges and is centered top to bottom: 58 × 37.1 (1.4px above and below) and 35 × 22.4 (0.8px). Never stretched to fill the height.

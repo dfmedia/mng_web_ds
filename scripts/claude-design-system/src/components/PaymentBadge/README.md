@@ -44,5 +44,5 @@ The Figma variants add 2px of padding around the badge (66.48 × 44, 42 × 28, 4
 
 ## Known issues
 
-- The Discover acceptance mark is wider than the old one (25:16), so at the unchanged 58 × 40 size it's 58 × 37.1, centered, and reads a little smaller than the other three. Widening Discover's badge to 62.5 × 40 would match the others' height (a size change: Karl to decide).
+- Discover's new acceptance mark is wider than the old one (25:16). It's fitted into the existing sizes, as decided (Karl, 2026-12-04): full width, centered top to bottom, 58 × 37.1 in the 58 × 40 badge and 35 × 22.4 in the 35 × 24 one. Never stretched.
 - The Figma variants' own backgrounds differ (white with 5px corners on Visa, AmEx and the small ones; none on MasterCard; white square on Discover). This component leaves the 2px padding transparent.
