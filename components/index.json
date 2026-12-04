@@ -1314,6 +1314,22 @@
       "exported": "2026-12-03"
     },
     {
+      "slug": "trending-bar",
+      "name": "Trending Bar",
+      "group": "navigation",
+      "layer": "wordpress",
+      "path": "components/wordpress/trending-bar/",
+      "figma": {
+        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
+        "node": "3965:51490",
+        "set": "Trending Bar"
+      },
+      "variants": 1,
+      "instances": 21,
+      "knownIssues": 3,
+      "exported": "2026-12-04"
+    },
+    {
       "slug": "weather-bug",
       "name": "Weather Bug",
       "group": "navigation",

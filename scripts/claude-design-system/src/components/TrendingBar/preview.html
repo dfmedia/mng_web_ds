@@ -1,0 +1,17 @@
+<!-- @dsCard group="WordPress Elements" height=420 subtitle="Figma: Trending Bar · 1 variant" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>TrendingBar</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(I.SpecimenSection, { title: 'Trending Bar at 1040px', note: 'As drawn in Figma: 8px sides, the page content column’s edge at this width. The fourth link is clipped at the column’s right edge.' },
+      h(I.Specimen, { items: [{ label: 'Default (1040px bar)', width: 1072, white: true, node: h(NS.TrendingBar, null) }] })),
+    h(I.SpecimenSection, { title: 'Wider screens', note: 'The sides move in with the page content column (1280px, centered, 8px sides): 88px at 1440px. Shown here at 1440px wide.' },
+      h(I.Specimen, { items: [{ label: '1440px bar: "TRENDING:" 88px from the left', width: 1472, white: true, node: h(NS.TrendingBar, null) }] }))));
+</script>
+</body>
+</html>

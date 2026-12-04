@@ -123,12 +123,6 @@ function mastheadCondensed(page, device, common, x) {
   return h(MastheadBar, common);
 }
 
-function mastheadLink(item, i, cls) {
-  var it = typeof item === 'string' ? { label: item } : item;
-  return h('li', { key: it.id || i, className: cls + '-item' },
-    h('a', { className: cls + '-link', href: it.href || '#', onClick: it.onClick }, it.label));
-}
-
 /* SectionMenu, View = Closed: the hamburger, with "All Sections" at 1040px and up. */
 function MastheadSectionToggle(p) {
   var showTitle = p.device === 'XL-Desktop';
@@ -289,9 +283,7 @@ function Masthead(props) {
         mastheadSponsorship(props, showAds, 'Sponsorship 1 320x50')),
       h(TopNav, { className: 'mngds-masthead__nav', items: nav, label: props.navLabel || (sectionFront ? sectionName : 'Main') }),
       h('div', { className: 'mngds-masthead__rule' }),
-      h('div', { className: 'mngds-masthead__trending' },
-        h('span', { className: 'mngds-masthead__trending-label', id: props.id ? props.id + '-trending' : undefined }, props.trendingLabel || 'Trending:'),
-        h('ul', { className: 'mngds-masthead__trending-list', 'aria-label': 'Trending' }, trending.map(function (it, i) { return mastheadLink(it, i, 'mngds-masthead__trending'); }))));
+      h(TrendingBar, { className: 'mngds-masthead__trending', items: trending, label: props.trendingLabel, labelId: props.id ? props.id + '-trending' : undefined }));
   } else {
     top = h(React.Fragment, null, h(MastheadBar, common), h('div', { className: 'mngds-masthead__rule' }));
   }

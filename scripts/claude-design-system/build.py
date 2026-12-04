@@ -115,6 +115,7 @@ COMPONENTS = [
     ("social-buttons", "SocialButtons", "SocialButtons", "WordPress Elements"),
     ("top-nav-item", "TopNavItem", "Top Nav Item", "WordPress Elements"),
     ("top-nav", "TopNav", "Top Nav", "WordPress Elements"),
+    ("trending-bar", "TrendingBar", "Trending Bar", "WordPress Elements"),
     ("account-menu", "AccountMenu", "AccountMenu", "WordPress Elements"),
     ("masthead", "Masthead", "Masthead", "WordPress Elements"),
     ("footer", "Footer", "Footer", "WordPress Elements"),

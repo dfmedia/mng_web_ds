@@ -807,6 +807,14 @@
      "component": "TopNav"
     },
     {
+     "name": "Trending Bar",
+     "where": "Menus and Parts, 3965:51490",
+     "status": "In system",
+     "note": "New 2026-12-04 (Karl): the \"TRENDING:\" row of links under the desktop masthead's nav (1040px and wider), now its own component. Its edges line up with the page content at every width.",
+     "updated": "2026-12-04",
+     "component": "TrendingBar"
+    },
+    {
      "name": "Top Nav Item",
      "where": "Menus and Parts, 3949:47039",
      "status": "In system",

@@ -1,4 +1,4 @@
-> **Compiled by Karl Kuschold**, UX/UI Design Lead, MediaNews Group, with Claude (Anthropic). Questions, corrections or requests: kuschold@medianewsgroup.com.
+> **Compiled by Karl Uschold**, UX/UI Design Lead, MediaNews Group, with Claude (Anthropic). Questions, corrections or requests: kuschold@medianewsgroup.com or Slack @kuschold.
 >
 > **Updated {{UPDATED}}.**
 

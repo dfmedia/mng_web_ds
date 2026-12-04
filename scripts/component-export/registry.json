@@ -1053,6 +1053,31 @@
       "production": "`.nav-wrapper-primary .nav-primary` (WordPress themes, all 6 review sites)."
     },
     {
+     "slug": "trending-bar",
+     "name": "Trending Bar",
+     "group": "navigation",
+     "layer": "wordpress",
+     "order": 3,
+     "file": "b1iZxkFwtAYq9rElmnCAzd",
+     "node": "3965:51490",
+     "documentationFrame": null,
+     "description": "The Masthead's Trending row (1040px and up): \"TRENDING:\" and the trending links, under the rule. Inside the XL-Desktop Home, Article, Section Front and BestReviews variants (Default and AdFree). Its own component since 2026-12-04 (Karl; it was a frame in each variant). Documented in the Masthead's container.",
+     "rules": [
+      "**Layout:** a horizontal row, 8px (`spacing/100`) top and bottom, the label and items 32px (`spacing/400`) apart, `color/gray/max` fill; it fills the Masthead's width and clips what doesn't fit.",
+      "**Alignment** (Karl, 2026-12-04): its sides line up with the page content column (1280px, centered, 8px `spacing/100` sides, as the Tab Nav): side padding `max(spacing/100, (100% − 1280px) / 2 + spacing/100)`, so 8px at 1040 and 1280px, 88px at 1440px, 328px at 1920px. The component is drawn at 1040px, so it shows 8px. The list is clipped at the column's right edge.",
+      "**Type:** label \"Trending:\" Noto Sans Bold 14 (`font/size/14`), uppercase, `color/theme/primary` (4.75:1 or more on every site; 5.5:1 Bold Coastal); items Noto Sans Regular 15 (`font/size/15`), `color/gray/min` (18.4:1), underlined on hover.",
+      "**Properties:** Label and Item 1–4 (text).",
+      "**Accessibility:** the items are links in a list (aria-label \"Trending\"); every link in the Tab order."
+     ],
+     "breakpoints": "| Device | Viewport | Shown |\n|---|---|---|\n| XL-Desktop | 1040px and up | yes (built at 1040px) |\n| LG-TabletH and narrower | below 1040px | no (production hides `.trending-bar` below 1040px) |",
+     "knownIssues": [
+      "Figma clips the row at the frame's edge, not at its 8px side padding, so the last item runs 8px further right in the drawing than in code.",
+      "The 1280px column width has no layout token; code uses `breakpoint/wordpress-grid/xl` (the WordPress grid's 1280 container).",
+      "Production's Trending has its own 1280px wrapper with 5px sides, centered on the window, 5–12.5px off the content column (design-vs-production 9.8)."
+     ],
+     "production": "`.trending-bar .trending-bar-wrapper` (WordPress themes, all 6 review sites; hidden below 1040px)."
+    },
+    {
       "slug": "top-nav-item",
       "name": "Top Nav Item",
       "group": "navigation",

@@ -189,12 +189,7 @@ Default variant `Default / XL-Desktop (≥1040px) / SectionFront` (hidden layers
     - **Container** `FRAME`: 1040×48, vertical, gap 0, padding 0/0/0/0, fill×hug
       - **Top Nav** `INSTANCE`: 1071×48, horizontal, gap 32, padding 0/0/0/0, hug×fixed, instance of Top Nav ()
       - **Divider** `LINE`: 1040×0, fill×fixed
-    - **Trending** `FRAME`: 1040×36, horizontal, gap 32, padding 8/8/8/8, fill×hug
-      - **Trending Label** `TEXT`: 78×19, hug×hug, "Trending:", Noto Sans Bold 14px
-      - **Trending Item** `TEXT`: 261×20, hug×hug, "Dragon sightings near Fakeville shire", Noto Sans Regular 15px
-      - **Trending Item** `TEXT`: 139×20, hug×hug, "Pseudonyms up 3-1", Noto Sans Regular 15px
-      - **Trending Item** `TEXT`: 185×20, hug×hug, "Fire Storms in the forecast", Noto Sans Regular 15px
-      - **Trending Item** `TEXT`: 258×20, hug×hug, "New Castle Complex Building Stalled", Noto Sans Regular 15px
+    - **Trending Bar** `INSTANCE`: 1040×36, horizontal, gap 32, padding 8/8/8/8, fill×hug, instance of Trending Bar ()
     - **Ad Container** `FRAME`: 1040×282, vertical, gap 8, padding 16/0/16/0, fill×hug
       - **Ad Blocks** `INSTANCE`: 970×250, vertical, gap 8, padding 0/0/0/0, fixed×fixed, instance of Ad Blocks (Device=Desktop, Name=Top Leaderboard 970x250)
   - **Skip Link** `INSTANCE`: 198×35, horizontal, gap 0, padding 8/32/8/32, hug×hug, absolute, instance of Skip Link (State=Focus), **hidden**
@@ -596,54 +591,12 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.masthead-container.top-nav-container.divider.height` | 0px |
 | `masthead.base.masthead-container.top-nav-container.top-nav.height` | 48px |
 | `masthead.base.masthead-container.top-nav-container.top-nav.icon-color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.top-nav-container.trending.background` | `{color.gray.max}` |
-| `masthead.base.masthead-container.top-nav-container.trending.gap` | `{spacing.400}` |
-| `masthead.base.masthead-container.top-nav-container.trending.padding-bottom` | `{spacing.100}` |
-| `masthead.base.masthead-container.top-nav-container.trending.padding-left` | `{spacing.100}` |
-| `masthead.base.masthead-container.top-nav-container.trending.padding-right` | `{spacing.100}` |
-| `masthead.base.masthead-container.top-nav-container.trending.padding-top` | `{spacing.100}` |
-| `masthead.base.masthead-container.top-nav-container.trending.trending-item.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.top-nav-container.trending.trending-item.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.top-nav-container.trending.trending-item.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.top-nav-container.trending.trending-item.font-weight` | `{font.weight.regular}` |
-| `masthead.base.masthead-container.top-nav-container.trending.trending-label.color` | `{color.theme.primary}` |
-| `masthead.base.masthead-container.top-nav-container.trending.trending-label.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.top-nav-container.trending.trending-label.font-size` | `{font.size.14}` |
-| `masthead.base.masthead-container.top-nav-container.trending.trending-label.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.trending.background` | `{color.gray.max}` |
-| `masthead.base.masthead-container.trending.gap` | `{spacing.400}` |
-| `masthead.base.masthead-container.trending.padding-bottom` | `{spacing.100}` |
-| `masthead.base.masthead-container.trending.padding-left` | `{spacing.100}` |
-| `masthead.base.masthead-container.trending.padding-right` | `{spacing.100}` |
-| `masthead.base.masthead-container.trending.padding-top` | `{spacing.100}` |
-| `masthead.base.masthead-container.trending.dragon-sightings-near-fakeville-shire.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.trending.dragon-sightings-near-fakeville-shire.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.trending.dragon-sightings-near-fakeville-shire.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.trending.dragon-sightings-near-fakeville-shire.font-weight` | `{font.weight.regular}` |
-| `masthead.base.masthead-container.trending.fire-storms-in-the-forecast.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.trending.fire-storms-in-the-forecast.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.trending.fire-storms-in-the-forecast.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.trending.fire-storms-in-the-forecast.font-weight` | `{font.weight.regular}` |
-| `masthead.base.masthead-container.trending.new-castle-complex-building-stalled.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.trending.new-castle-complex-building-stalled.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.trending.new-castle-complex-building-stalled.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.trending.new-castle-complex-building-stalled.font-weight` | `{font.weight.regular}` |
-| `masthead.base.masthead-container.trending.pseudonyms-up-3-1.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.trending.pseudonyms-up-3-1.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.trending.pseudonyms-up-3-1.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.trending.pseudonyms-up-3-1.font-weight` | `{font.weight.regular}` |
-| `masthead.base.masthead-container.trending.trending.color` | `{color.theme.primary}` |
-| `masthead.base.masthead-container.trending.trending.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.trending.trending.font-size` | `{font.size.14}` |
-| `masthead.base.masthead-container.trending.trending.font-weight` | `{font.weight.bold}` |
-| `masthead.base.masthead-container.trending.trending-item.color` | `{color.gray.min}` |
-| `masthead.base.masthead-container.trending.trending-item.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.trending.trending-item.font-size` | `{font.size.15}` |
-| `masthead.base.masthead-container.trending.trending-item.font-weight` | `{font.weight.regular}` |
-| `masthead.base.masthead-container.trending.trending-label.color` | `{color.theme.primary}` |
-| `masthead.base.masthead-container.trending.trending-label.font-family` | `{font.family.noto-sans}` |
-| `masthead.base.masthead-container.trending.trending-label.font-size` | `{font.size.14}` |
-| `masthead.base.masthead-container.trending.trending-label.font-weight` | `{font.weight.bold}` |
+| `masthead.base.masthead-container.top-nav-container.trending-bar.height` | 36px |
+| `masthead.base.masthead-container.top-nav-container.trending-bar.icon-color` | `{color.theme.primary}` |
+| `masthead.base.masthead-container.top-nav-container.trending-bar.width` | 1040px |
+| `masthead.base.masthead-container.trending-bar.height` | 36px |
+| `masthead.base.masthead-container.trending-bar.icon-color` | `{color.theme.primary}` |
+| `masthead.base.masthead-container.trending-bar.width` | 1040px |
 | `masthead.base.masthead-container.weather-ad-row.background` | `{color.gray.max}` |
 | `masthead.base.masthead-container.weather-ad-row.gap` | 14px |
 | `masthead.base.masthead-container.weather-ad-row.height` | 64px |
@@ -1259,7 +1212,7 @@ Scope: instances in the Figma file **WordPress Elements** only (other files that
 
 Placed on pages: Menus and Parts ×51, Homepage ×6, Article Page ×4, Section Front ×2.
 
-**Built from:** SectionMenu ×110, AccountMenu ×108, Icons ×40, Ad Blocks ×35, Weather Bug ×14, Top Nav ×8, NavMenu ×6, SocialButtons ×2
+**Built from:** SectionMenu ×110, AccountMenu ×108, Icons ×40, Ad Blocks ×35, Weather Bug ×14, Top Nav ×8, Trending Bar ×8, NavMenu ×6, SocialButtons ×2
 Icon variants: `search` ×20, `equalizer2` ×20.
 
 ## Production
