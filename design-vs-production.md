@@ -2494,6 +2494,22 @@ Only one instance of the disclosure pattern (Login Methods on Profile) was found
 
 **Status:** Open, URGENT: design fixed 2026-10-30; production change next.
 
+
+### 36.1 Subscribe Now button — the design is Button Primary
+
+**Found:** 2026-12-04, computed styles of `.site-footer #footer-menu .subscribe-button` on all 6 review sites at 1728px (identical except the fill). **Team:** CMS. Figma: WordPress Elements ▸ Menus and Parts ▸ Footer (`354:1282`) and Blocks Footer (`801:1755`), a Button Primary instance.
+
+**Design (Karl, 2026-12-04: keep Button Primary for footer buttons):** Button Primary: `color/theme/primary` fill, white Noto Sans SemiBold 16 in Title Case ("Subscribe Now"), 8px / 16px padding, 40px tall, 4px corners (`radius/sm`).
+
+**Production (differs from the design):**
+- **Type:** Noto Sans 600 15px / 16px, uppercase ("SUBSCRIBE NOW"). It renders Bold (no 600 face loads, 9.4).
+- **Size:** 300 × 44px, padding 14px / 10px (the design hugs its label, 40px tall, 8px / 16px).
+- **Fill:** `color/theme/primary` on ocregister (#007580), denverpost (#8E1024), orlandosentinel (#1776C4) and canoncitydailyrecord (#3F51B5); `color/theme/primary-dark` on mcall (#014B78); #3F51B5 on chicagotribune, which is none of Chicago Tribune's colors (its primary is #1063A5).
+- Matches: white text, 4px corners, no border.
+
+**Fix:** make the footer's Subscribe Now a Button Primary on every theme: 16px, Title Case with no `text-transform`, 8px / 16px padding, 40px tall, `color/theme/primary` fill (mcall and chicagotribune included). The 300px width can stay if the footer column needs it.
+
+**Status:** Open. Added 2026-12-04.
 ---
 
 ## 37. Check box — white checkmark on primary-lighter fails 3:1 (The Mercury News + East Bay Times)
