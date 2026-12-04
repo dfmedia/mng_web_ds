@@ -1,7 +1,7 @@
 # MNG Web Design System — Project Status
 
 > **Updated 2026-12-04 (latest)** for **spec text as bullets, and the time in the Claude design system's Updated line** (Karl).
-> - **Claude design system:** the Overview and cover now read "Updated December 4th, 2026 at 8:14am MT" (the last commit's date and time in Mountain Time; `build.py`). CLAUDE.md and the build README say so. Republished.
+> - **Claude design system:** the Overview and cover now read "Updated December 4th, 2026 at 8:14am MT" (the last commit's date and time in Mountain Time; `build.py`). CLAUDE.md and the build README say so. Republished (version `1796397786-2469`, from main@0d49f59; "Updated December 4th, 2026 at 8:22am MT").
 > - **Figma, WordPress Elements:** dense Specifications text made readable, as Karl asked for the Masthead's Spec List (`3676:41848`). Each item is a bullet with its lead label in bold; long items are split into sub-bullets, one sentence (or one part of a list) each. Text, colors and links are unchanged. Done: the Spec Lists of Masthead, Breaking News Banner, Tab Nav, Footer, AccountMenu, Blocks Footer, Blocks Top Nav, Blocks Tab Nav With Breadcrumb and Ad Blocks, and the red-dashed "Production differences" boxes (Masthead 9.5–9.8, AccountMenu 11.x, section menu 10.4–10.8, Breaking News 13.x).
 > - **Figma, main library:** done for Tooltip, CheckBox and the two Loading Animation spec lists. Still to do (the Desktop Bridge disconnected from the main file mid-run): Embedded Login panel loading screen, Dropdown Menu, Button Social-Login, the Button Pay proposal, Radio Button, UserImage, ModalsCenter, ModalsOffset and InLineMessage. Both files need publishing (Karl).
 
