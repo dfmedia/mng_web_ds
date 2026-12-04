@@ -232,13 +232,18 @@ def clamp(s, n):
     return s if len(s) <= n else s[: n - 1].rsplit(" ", 1)[0] + "…"
 
 def updated_date():
-    """Date of the repo's last commit, e.g. "October 30, 2026": when the system was last updated."""
+    """Date and time of the repo's last commit in Mountain Time, e.g. "December 4th, 2026 at 8:14am MT": when the
+    system was last updated (Karl, 2026-12-04: the time too). Mountain Time whatever zone the commit was made in."""
+    from zoneinfo import ZoneInfo
     try:
-        d = subprocess.check_output(["git", "-C", str(REPO), "log", "-1", "--format=%cs"], text=True).strip()
-        dt = datetime.date.fromisoformat(d)
+        iso = subprocess.check_output(["git", "-C", str(REPO), "log", "-1", "--format=%cI"], text=True).strip()
+        dt = datetime.datetime.fromisoformat(iso).astimezone(ZoneInfo("America/Denver"))
     except Exception:
-        dt = datetime.date.today()
-    return f"{dt.strftime('%B')} {dt.day}, {dt.year}"
+        dt = datetime.datetime.now(ZoneInfo("America/Denver"))
+    d = dt.day
+    suffix = "th" if 11 <= d % 100 <= 13 else {1: "st", 2: "nd", 3: "rd"}.get(d % 10, "th")
+    hour = dt.hour % 12 or 12
+    return f"{dt.strftime('%B')} {d}{suffix}, {dt.year} at {hour}:{dt.minute:02d}{'am' if dt.hour < 12 else 'pm'} MT"
 
 
 def git_ref():
