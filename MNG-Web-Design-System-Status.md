@@ -223,7 +223,7 @@ The component specs in `components/` (modal, disclosure, empty-state-status-badg
      - [x] (d) ~~Read the new Overview as a non-developer~~ done 2026-12-03 (Karl: the Overview should be readable to anyone using the DS): rewritten in plain language (see the update note at the top).
    - **Decisions**
      - [ ] (e) **Gallery Icon Badge**: stays in WordPress Elements for now (Karl). Later: should the badge itself be in Core? (In Figma that means a new set in the main file, never moving the existing one.)
-     - [ ] (f) **Logos**: decided 2026-12-03 (Karl): the Logo component is part of the main DS (Core). Waiting on Karl to move the set into the main library (CLAUDE.md, second move exception); then export it and build `Logo` in the Claude design system.
+     - [ ] (f) **Logos**: decided 2026-12-03 (Karl): the Logo component is part of the main DS (Core). Waiting on Karl to move the set into the main library (CLAUDE.md, second move exception); then export it and build `Logo` in the Claude design system. **On hold until February 2027** (Karl, 2026-12-04).
      - [ ] (g) **Page version**: the system runs on the Design System page's contract 0.2.47; the newest is 0.2.92. A newer page might show groups or wrap names. Upgrading changes how the page behaves, so only with Karl's OK; check it on a copy first.
      - [ ] (h) **Unused logo uploads**: the 248 publication logo SVGs uploaded earlier are still in the artifact's file store, no longer shown. Delete them only if Karl wants (can't be undone).
    - **Build-out (from the Inventory)**
