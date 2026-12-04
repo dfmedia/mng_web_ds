@@ -6,6 +6,7 @@
 > - **70-character lines, no hyphenation:** documentation text in both Figma files (spec lists, descriptions, captions, notes, "Production differences" boxes) is at most about 70 characters a line (text boxes 368–496px, by font size); Gherkin boxes keep their width (monospace tables). Figma never hyphenates. Claude design system: preview labels and notes `max-width: 70ch`, `hyphens: manual`. The guidance pages' (README) text width is set by Claude's design system page, not by this system's files.
 > - **Spec lists as bullets:** finished in the main library (the 9 left over) and every other Spec List in both files.
 > - **Name and Slack handle:** the Overview's first line and the cover now say Karl Uschold (was "Karl Kuschold"), with Slack @kuschold beside the email.
+> - **Claude design system** republished (version `1796400218-0d0d`, from main@f73835c; "Updated December 4th, 2026 at 9:03am MT").
 > - Both Figma files need publishing (Karl).
 
 > **Earlier, 2026-12-04,** for **spec text as bullets, and the time in the Claude design system's Updated line** (Karl).
