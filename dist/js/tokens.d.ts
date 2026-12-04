@@ -68,6 +68,7 @@ export declare const core: {
       bold: number;
       medium: number;
       semibold: number;
+      extrabold: number;
     };
   };
   shared: {

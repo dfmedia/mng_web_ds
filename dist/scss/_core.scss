@@ -49,6 +49,7 @@ $mng-font-weight-regular: 400;
 $mng-font-weight-bold: 700;
 $mng-font-weight-medium: 500;
 $mng-font-weight-semibold: 600;
+$mng-font-weight-extrabold: 800;
 $mng-shared-buttons-utility-size: 12px;
 $mng-shared-buttons-small-size: 13px;
 $mng-shared-buttons-medium-size: 14px;
@@ -127,6 +128,7 @@ $mng-core: (
   "font-weight-bold": $mng-font-weight-bold,
   "font-weight-medium": $mng-font-weight-medium,
   "font-weight-semibold": $mng-font-weight-semibold,
+  "font-weight-extrabold": $mng-font-weight-extrabold,
   "shared-buttons-utility-size": $mng-shared-buttons-utility-size,
   "shared-buttons-small-size": $mng-shared-buttons-small-size,
   "shared-buttons-medium-size": $mng-shared-buttons-medium-size,

@@ -93,6 +93,7 @@
   "font.weight.bold": "700",
   "font.weight.medium": "500",
   "font.weight.semibold": "600",
+  "font.weight.extrabold": "800",
   "shared.buttons.utility.size": "12px",
   "shared.buttons.utility.size.rem": "0.75rem",
   "shared.buttons.small.size": "13px",
