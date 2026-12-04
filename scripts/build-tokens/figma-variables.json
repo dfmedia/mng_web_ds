@@ -1,11 +1,11 @@
 {
  "$description": "Snapshot of the MNG Web Design System Figma variables and shadow/* effect styles (file jFHYqhZbJjvWQmDI4myCsd), from one full read with scripts/build-tokens/extract.js through the Desktop Bridge plugin, saved by scripts/build-tokens/save-snapshot.py; never edit by hand. \"read\" is the date of that read; \"counts\" and \"hashes\" are what the read reported, and the saved data matches them. Input for make-tokens.py. Dashboard Typography is not included yet (Reader Dashboard tokens are added to core when ready).",
  "file": "jFHYqhZbJjvWQmDI4myCsd",
- "read": "2026-12-03",
+ "read": "2026-12-04",
  "counts": {
   "collections": {
    "Colors": 33,
-   "Type Primitives": 31,
+   "Type Primitives": 33,
    "Typeography Tokens": 110,
    "Typography Theme": 7,
    "Spacing & Radius": 14
@@ -15,7 +15,7 @@
  "hashes": {
   "collections": {
    "Colors": "0f620e8d19d02a",
-   "Type Primitives": "03e9b7706ae082",
+   "Type Primitives": "077f2b7148a7ab",
    "Typeography Tokens": "0b5b4326362dd5",
    "Typography Theme": "003945fc31d96f",
    "Spacing & Radius": "1ee232b556ebf5"
@@ -1353,6 +1353,28 @@
      "Mode 1": 15.199999809265137
     },
     "description": "Article breadcrumb type-of-work label and its \" • \" bullet (.breadcrumb-type-wrapper a, 0.95em, line height 15.2). Confirmed on ocregister.com 2026-10-08 (Karl approved). Production renders it in Helvetica; design is Noto Sans.",
+    "scopes": [
+     "ALL_SCOPES"
+    ]
+   },
+   {
+    "name": "font/weight/extrabold",
+    "type": "FLOAT",
+    "values": {
+     "Mode 1": 800
+    },
+    "description": "Weight 800 (ExtraBold). Production's CSS asks for 800 on the Trending label (.trending-bar-wrapper > p) and a few template elements; Karl, 2026-12-04: use 800 where production asks for it.",
+    "scopes": [
+     "ALL_SCOPES"
+    ]
+   },
+   {
+    "name": "font/style/extrabold",
+    "type": "STRING",
+    "values": {
+     "Mode 1": "ExtraBold"
+    },
+    "description": "\"ExtraBold\" (weight 800; Karl, 2026-12-04). Figma companion to the matching font weight. In Figma, bind this to a text layer's font style instead of binding the numeric weight: binding the weight makes Figma pick the Noto Sans / Noto Serif Display styles, which production never uses. Code and the token exports keep using the weight.",
     "scopes": [
      "ALL_SCOPES"
     ]

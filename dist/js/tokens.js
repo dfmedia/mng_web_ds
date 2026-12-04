@@ -68,7 +68,8 @@ export const core = {
       "regular": 400,
       "bold": 700,
       "medium": 500,
-      "semibold": 600
+      "semibold": 600,
+      "extrabold": 800
     }
   },
   "shared": {
@@ -1988,6 +1989,7 @@ export const cssVars = {
   "font.weight.bold": "var(--mng-font-weight-bold)",
   "font.weight.medium": "var(--mng-font-weight-medium)",
   "font.weight.semibold": "var(--mng-font-weight-semibold)",
+  "font.weight.extrabold": "var(--mng-font-weight-extrabold)",
   "shared.buttons.utility.size": "var(--mng-shared-buttons-utility-size)",
   "shared.buttons.small.size": "var(--mng-shared-buttons-small-size)",
   "shared.buttons.medium.size": "var(--mng-shared-buttons-medium-size)",

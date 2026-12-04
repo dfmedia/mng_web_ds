@@ -104,7 +104,8 @@ module.exports = {
         "regular": "400",
         "bold": "700",
         "medium": "500",
-        "semibold": "600"
+        "semibold": "600",
+        "extrabold": "800"
       },
       "spacing": {
         "mng-050": "4px",

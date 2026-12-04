@@ -94,6 +94,7 @@
   --mng-font-weight-bold: 700;
   --mng-font-weight-medium: 500;
   --mng-font-weight-semibold: 600;
+  --mng-font-weight-extrabold: 800;
   --mng-shared-buttons-utility-size: var(--mng-font-size-12);
   --mng-shared-buttons-small-size: var(--mng-font-size-13);
   --mng-shared-buttons-medium-size: var(--mng-font-size-14);
