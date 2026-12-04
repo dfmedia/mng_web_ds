@@ -164,7 +164,7 @@
 .mngds-masthead__obits-submit {
   display: flex; align-items: center; justify-content: center; flex: 1 1 auto; min-height: 38px; padding: var(--mng-spacing-100) 0;
   border-radius: var(--mng-radius-utility); background: var(--mng-color-theme-primary); color: var(--mng-color-gray-max); text-decoration: none;
-  font-size: var(--mng-font-size-16); font-weight: var(--mng-font-weight-bold); line-height: normal;
+  font-size: var(--mng-font-size-16); font-weight: var(--mng-font-weight-semibold); line-height: normal; /* SemiBold: production's .obits-button is 600 (Karl, 2026-12-04) */
 }
 .mngds-masthead--sm-mobile .mngds-masthead__obits-submit, .mngds-masthead--xs-fold .mngds-masthead__obits-submit { min-height: 49px; }
 .mngds-masthead__obits-submit:hover { background: var(--mng-color-theme-primary-dark); }
