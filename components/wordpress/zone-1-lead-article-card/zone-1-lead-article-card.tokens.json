@@ -157,13 +157,12 @@
         "relate-articles-zone-1-container": {
           "gap": {
             "$type": "dimension",
-            "$value": {
-              "value": 4,
-              "unit": "px"
-            },
+            "$value": "{spacing.100}",
             "$extensions": {
               "com.mng": {
-                "unbound": true
+                "figma": {
+                  "variable": "Spacing & Radius/spacing/100"
+                }
               }
             }
           },
@@ -218,11 +217,11 @@
             },
             "border-color": {
               "$type": "color",
-              "$value": "{color.gray.200}",
+              "$value": "{color.gray.400}",
               "$extensions": {
                 "com.mng": {
                   "figma": {
-                    "variable": "Colors/color/gray/200"
+                    "variable": "Colors/color/gray/400"
                   }
                 }
               }
@@ -230,6 +229,17 @@
             "border-style": {
               "$type": "strokeStyle",
               "$value": "solid"
+            },
+            "padding-bottom": {
+              "$type": "dimension",
+              "$value": "{spacing.050}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Spacing & Radius/spacing/050"
+                  }
+                }
+              }
             },
             "header": {
               "color": {
@@ -245,11 +255,11 @@
               },
               "font-family": {
                 "$type": "fontFamily",
-                "$value": "{font.family.noto-serif}",
+                "$value": "{font.theme.heading-family}",
                 "$extensions": {
                   "com.mng": {
                     "figma": {
-                      "variable": "Type Primitives/font/family/noto-serif"
+                      "variable": "Typography Theme/font/theme/heading-family"
                     }
                   }
                 }
@@ -770,13 +780,12 @@
       "relate-articles-zone-1-container": {
         "gap": {
           "$type": "dimension",
-          "$value": {
-            "value": 4,
-            "unit": "px"
-          },
+          "$value": "{spacing.100}",
           "$extensions": {
             "com.mng": {
-              "unbound": true
+              "figma": {
+                "variable": "Spacing & Radius/spacing/100"
+              }
             }
           }
         },
@@ -843,11 +852,11 @@
           },
           "border-color": {
             "$type": "color",
-            "$value": "{color.gray.200}",
+            "$value": "{color.gray.400}",
             "$extensions": {
               "com.mng": {
                 "figma": {
-                  "variable": "Colors/color/gray/200"
+                  "variable": "Colors/color/gray/400"
                 }
               }
             }
@@ -855,6 +864,17 @@
           "border-style": {
             "$type": "strokeStyle",
             "$value": "solid"
+          },
+          "padding-bottom": {
+            "$type": "dimension",
+            "$value": "{spacing.050}",
+            "$extensions": {
+              "com.mng": {
+                "figma": {
+                  "variable": "Spacing & Radius/spacing/050"
+                }
+              }
+            }
           },
           "header": {
             "color": {
@@ -870,11 +890,11 @@
             },
             "font-family": {
               "$type": "fontFamily",
-              "$value": "{font.family.noto-serif}",
+              "$value": "{font.theme.heading-family}",
               "$extensions": {
                 "com.mng": {
                   "figma": {
-                    "variable": "Type Primitives/font/family/noto-serif"
+                    "variable": "Typography Theme/font/theme/heading-family"
                   }
                 }
               }

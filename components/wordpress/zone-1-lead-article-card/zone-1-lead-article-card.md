@@ -34,26 +34,26 @@ exported: 2026-12-04
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `Standard / Desktop / Image` | 700×366 | [3336:46155](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3336-46155) | 2 | ![](previews/zone-1-lead-article-card--standard-desktop-image.png) |
+| `Standard / Desktop / Image` | 700×374 | [3336:46155](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3336-46155) | 2 | ![](previews/zone-1-lead-article-card--standard-desktop-image.png) |
 | `Standard / Desktop / Slideshow` | 700×375 | [3640:50328](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3640-50328) | 0 | ![](previews/zone-1-lead-article-card--standard-desktop-slideshow.png) |
-| `Standard / Mobile / Image` | 340×620.01 | [3336:46156](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3336-46156) | 7 | ![](previews/zone-1-lead-article-card--standard-mobile-image.png) |
-| `Standard / Mobile / Slideshow` | 340×702.01 | [3640:50288](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3640-50288) | 0 | ![](previews/zone-1-lead-article-card--standard-mobile-slideshow.png) |
-| `Standard / Tablet / Image` | 748×366 | [3383:46111](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3383-46111) | 2 | ![](previews/zone-1-lead-article-card--standard-tablet-image.png) |
-| `Standard / Tablet / Slideshow` | 748×366 | [3640:50388](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3640-50388) | 0 | ![](previews/zone-1-lead-article-card--standard-tablet-slideshow.png) |
+| `Standard / Mobile / Image` | 340×628.01 | [3336:46156](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3336-46156) | 7 | ![](previews/zone-1-lead-article-card--standard-mobile-image.png) |
+| `Standard / Mobile / Slideshow` | 340×710.01 | [3640:50288](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3640-50288) | 0 | ![](previews/zone-1-lead-article-card--standard-mobile-slideshow.png) |
+| `Standard / Tablet / Image` | 748×374 | [3383:46111](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3383-46111) | 2 | ![](previews/zone-1-lead-article-card--standard-tablet-image.png) |
+| `Standard / Tablet / Slideshow` | 748×374 | [3640:50388](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3640-50388) | 0 | ![](previews/zone-1-lead-article-card--standard-tablet-slideshow.png) |
 
 ## Anatomy
 
 Default variant `Standard / Desktop / Image` (hidden layers marked):
 
-- **Style=Standard, Device=Desktop, Gallery=Image** `COMPONENT`: 700×366, horizontal, gap 20, padding 0/0/16/0, hug×hug
-  - **1st Col** `FRAME`: 296×350, vertical, gap 4, padding 0/0/0/0, fixed×hug
+- **Style=Standard, Device=Desktop, Gallery=Image** `COMPONENT`: 700×374, horizontal, gap 20, padding 0/0/16/0, hug×hug
+  - **1st Col** `FRAME`: 296×358, vertical, gap 4, padding 0/0/0/0, fixed×hug
     - **Article Status Badge** `INSTANCE`: 0.01×0.01, horizontal, gap 0, padding 0/0/0/0, hug×hug, instance of Article Status Badge (Type=None), **hidden**
     - **Headline Container** `FRAME`: 296×132, horizontal, gap 8, padding 0/0/0/0, fill×hug
       - **Man charged with murder after fatal attack on bicycling doctor in Dana Point** `TEXT`: 296×132, fill×hug, "Man charged with murder after fatal atta", Noto Serif Bold 29px
     - **Excerpt Container** `FRAME`: 296×38, horizontal, gap 8, padding 0/0/0/0, fill×hug
       - **Vanroy Evan Smith, 39, of Long Beach is being held on $1 million bail.** `TEXT`: 296×38, fill×hug, "Vanroy Evan Smith, 39, of Long Beach is ", Noto Sans Regular 15px
-    - **Relate Articles Zone 1 Container** `FRAME`: 296×172, vertical, gap 4, padding 0/0/0/0, fill×hug
-      - **Related Articles Header** `FRAME`: 296×16, horizontal, gap 8, padding 0/0/0/0, fill×hug
+    - **Relate Articles Zone 1 Container** `FRAME`: 296×180, vertical, gap 8, padding 0/0/0/0, fill×hug
+      - **Related Articles Header** `FRAME`: 296×20, horizontal, gap 8, padding 0/0/4/0, fill×hug
         - **Header** `TEXT`: 45×16, hug×hug, "Related", Noto Serif SemiBold 12px
       - **Related Articles Body** `FRAME`: 296×152, vertical, gap 4, padding 0/0/0/0, fill×hug
         - **Related Article List Item** `INSTANCE`: 295×41, horizontal, gap 0, padding 0/0/0/0, fixed×hug, instance of Related Article List Item ()
@@ -80,16 +80,17 @@ From `zone-1-lead-article-card.tokens.json`. References point at system tokens (
 | `zone-1-lead-article-card.base.1st-col.headline-container.man-charged-with-murder-after-fatal-attack-on-bicycling-doctor-in-dana-point.font-weight` | `{font.weight.bold}` |
 | `zone-1-lead-article-card.base.1st-col.headline-container.man-charged-with-murder-after-fatal-attack-on-bicycling-doctor-in-dana-point.letter-spacing` | -0.87px |
 | `zone-1-lead-article-card.base.1st-col.headline-container.man-charged-with-murder-after-fatal-attack-on-bicycling-doctor-in-dana-point.line-height` | 33px |
-| `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.gap` | 4px |
+| `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.gap` | `{spacing.100}` |
 | `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-body.gap` | 4px |
 | `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-body.related-article-list-item.height` | 62px |
 | `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-body.related-article-list-item.icon-color` | `{color.gray.black}` |
 | `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-body.related-article-list-item.width` | 295px |
 | `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-header.border-bottom-width` | 1px |
-| `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-header.border-color` | `{color.gray.200}` |
+| `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-header.border-color` | `{color.gray.400}` |
 | `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-header.border-style` | solid |
+| `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-header.padding-bottom` | `{spacing.050}` |
 | `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-header.header.color` | `{color.gray.200}` |
-| `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-header.header.font-family` | `{font.family.noto-serif}` |
+| `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-header.header.font-family` | `{font.theme.heading-family}` |
 | `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-header.header.font-size` | `{font.size.12}` |
 | `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-header.header.font-weight` | `{font.weight.semibold}` |
 | `zone-1-lead-article-card.base.2nd-col.article-image-placeholder.icon-color` | `{color.gray.min}` |
@@ -138,17 +139,18 @@ From `zone-1-lead-article-card.tokens.json`. References point at system tokens (
 | `zone-1-lead-article-card.device-mobile.headline-container.man-charged-with-murder-after-fatal-attack-on-bicycling-doctor-in-dana-point.font-weight` | `{font.weight.bold}` |
 | `zone-1-lead-article-card.device-mobile.headline-container.man-charged-with-murder-after-fatal-attack-on-bicycling-doctor-in-dana-point.letter-spacing` | -0.75px |
 | `zone-1-lead-article-card.device-mobile.headline-container.man-charged-with-murder-after-fatal-attack-on-bicycling-doctor-in-dana-point.line-height` | 29px |
-| `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.gap` | 4px |
+| `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.gap` | `{spacing.100}` |
 | `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.padding-bottom` | 16px |
 | `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-body.gap` | 4px |
 | `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-body.related-article-list-item.height` | 41px |
 | `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-body.related-article-list-item.icon-color` | `{color.gray.black}` |
 | `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-body.related-article-list-item.width` | 340px |
 | `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-header.border-bottom-width` | 1px |
-| `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-header.border-color` | `{color.gray.200}` |
+| `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-header.border-color` | `{color.gray.400}` |
 | `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-header.border-style` | solid |
+| `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-header.padding-bottom` | `{spacing.050}` |
 | `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-header.header.color` | `{color.gray.200}` |
-| `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-header.header.font-family` | `{font.family.noto-serif}` |
+| `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-header.header.font-family` | `{font.theme.heading-family}` |
 | `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-header.header.font-size` | `{font.size.12}` |
 | `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-header.header.font-weight` | `{font.weight.semibold}` |
 | `zone-1-lead-article-card.device-mobile.root.gap` | 8px |
@@ -194,7 +196,7 @@ Production `.feature-primary .feature-large` (Zone 1 lead).
 
 1. Column gap 20px (`spacing/250`) is a raw value in Figma (not bound to the variable).
 2. Fixed 2026-11-03: the Tablet image (391px) was wider than its 358px column.
-3. **Values not bound to a token** (literal in the component tokens): `base` 1st-col gap = 4px; `base` 1st-col.relate-articles-zone-1-container gap = 4px; `base` 1st-col.relate-articles-zone-1-container.related-articles-body gap = 4px; `base` 2nd-col.zone-1-slideshow icon-color = #e1a1ff; `device-mobile` excerpt-container padding-bottom = 16px; `device-mobile` relate-articles-zone-1-container gap = 4px; `device-mobile` relate-articles-zone-1-container padding-bottom = 16px; `device-mobile` relate-articles-zone-1-container.related-articles-body gap = 4px; `device-desktop` root gap = 20px; `device-mobile` root gap = 8px; `device-tablet` root gap = 20px; `base` root padding-bottom = 16px; and 1 more.
+3. **Values not bound to a token** (literal in the component tokens): `base` 1st-col gap = 4px; `base` 1st-col.relate-articles-zone-1-container.related-articles-body gap = 4px; `base` 2nd-col.zone-1-slideshow icon-color = #e1a1ff; `device-mobile` excerpt-container padding-bottom = 16px; `device-mobile` relate-articles-zone-1-container padding-bottom = 16px; `device-mobile` relate-articles-zone-1-container.related-articles-body gap = 4px; `device-desktop` root gap = 20px; `device-mobile` root gap = 8px; `device-tablet` root gap = 20px; `base` root padding-bottom = 16px; `base` slideshow.zone-1-slideshow icon-color = #e1a1ff.
 
 ## Files
 

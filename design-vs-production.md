@@ -1402,10 +1402,11 @@ The headline's flex/width allocation fails to shrink correctly relative to the f
 
 **Production differs from the design:**
 - **Weight:** CSS 600, rendered 700 because the 600 face isn't loaded. The design is SemiBold (Karl, 2026-12-03), so the CSS is right; load the face: add 600 to the themes' Google Fonts request (`family=Noto+Sans:400,600,700,800`). Until then readers see Bold. (Before 2026-12-03 the fix asked for `font-weight: 700`.)
+- **Other text that renders Bold for the same reason** (CSS 600 on all three themes, read 2026-12-04 on ocregister, chicagotribune and mcall, homepage and an article; SemiBold in the design): the section menu drawer's items, "All Sections", the weather date, the footer's Subscribe Now button (15px; the design is SemiBold 16), the article page's Related Articles widget title (18px) and its titles (16px), the Zone 1 Related header (16.11), Latest Headlines (16.5), the section rails' headlines (16.7), the Photos Block thumbnails (16.8), the Related list (16.10) and the Blueconic headlines (19.3). Not in the design yet: "More in <section>" (21px title, 18px headlines) and the promotion widget titles (17px). Loading the 600 face fixes all of them at once.
 - ~~**Row height:**~~ resolved 2026-11-03 (Karl): the design's row is now production's 48px (fixed height, items centered). Production keeps the row at 48px even when items wrap to two lines (52px), at every width measured (1046, 1234, 1286, 1920px).
 - **Wrapping at 1040–1279px:** items wrap onto two lines (52px tall; the nav row stays 48px). At 1046px: "Chicago / Magazine" on chicagotribune.com; "Local / News", "Photos and / Videos" and "Public / Notices" on mcall.com; nothing on ocregister.com (8 items). At 1234px only "Chicago Magazine" still wraps; at 1286px nothing wraps. The design doesn't show wrapping. Related to 9.1 (the row is still 1102px wide at 1046px on chicagotribune.com).
 
-**Fix:** load Noto Sans 600 (SemiBold) in the themes' Google Fonts request, so `.nav-primary .menu > li > a { font-weight: 600 }` renders SemiBold; add `white-space: nowrap` to the nav links together with the overflow fix in 9.1. SemiBold text is narrower than Bold, so the row gets a little shorter.
+**Fix:** load Noto Sans 600 and Noto Serif 600 (SemiBold) in the themes' Google Fonts request (`family=Noto+Sans:400,600,700,800|Noto+Serif:400,600,700`), so `.nav-primary .menu > li > a { font-weight: 600 }` and every other 600 rule above renders SemiBold; add `white-space: nowrap` to the nav links together with the overflow fix in 9.1. SemiBold text is narrower than Bold, so the row gets a little shorter.
 
 **Status:** Open. Added 2026-11-02; design changed to SemiBold 2026-12-03.
 
@@ -2001,24 +2002,23 @@ Everything else matches: spacing (16px `li` padding + 16px block padding, 12px p
 
 **Status:** Open. Added 2026-11-02; weight changed to SemiBold in the design 2026-12-03.
 
-### 16.11 Zone 1 Lead Article Card — "Related" header: weight, family, rule color and spacing
+### 16.11 Zone 1 Lead Article Card — "Related" header: weight and text color
 
-**Found:** 2026-12-04. CSS `.feature-primary .primary-related-title` read on all 6 review sites at 1728px (the same rule everywhere; only the family changes by theme); computed styles and the full rule (border, padding, margin) on ocregister.com, the only homepage with a Related list that day. **Team:** CMS. Figma: WordPress Elements ▸ Homepage ▸ Zone 1 Lead Article Card (`3336:46157`), layer "Related Articles Header".
+**Found:** 2026-12-04. CSS `.feature-primary .primary-related-title` read on all 6 review sites at 1728px (the same rule everywhere; only the family changes by theme); computed styles and the full rule on ocregister.com, the only homepage with a Related list that day. **Team:** CMS. Figma: WordPress Elements ▸ Homepage ▸ Zone 1 Lead Article Card (`3336:46157`), layer "Related Articles Header".
 
-**Design:** "Related" in Noto Serif SemiBold 12 (`font/family/noto-serif`, `font/style/semibold`, `font/size/12`; Karl, 2026-12-03; was Bold), auto line height (16px), `color/gray/200` (#5E5D5C), a 1px `color/gray/200` rule under it with no padding, 4px to the first item.
+**Design (changed 2026-12-04 to match production, Karl):** "Related" in `font/theme/heading-family` SemiBold 12 (Noto Serif on Bold Coastal and Measured Vibrant, Noto Sans on Modern Earthy, as production; was fixed to Noto Serif), `color/gray/200` (#5E5D5C); 4px (`spacing/050`) to a 1px `color/gray/400` rule (production #AAA7A4; was `color/gray/200`), 8px (`spacing/100`) to the first Related item. Production's 3px and 9px are rounded to the 4 / 8 grid (was 0 and 4px).
 
-**Production (differs from the design):**
-- **Weight:** CSS `font-weight: 600` on all 6, but no site loads a 600 face (Noto Sans 400 / 700 / 800 and Noto Serif 400 / 700), so it renders Bold. The design is SemiBold, so the CSS is right; load the 600 face (as 16.5 and 16.10).
-- **Family:** Noto Serif on Bold Coastal (ocregister, denverpost) and Measured Vibrant (chicagotribune, orlandosentinel), Noto Sans on Modern Earthy (canoncitydailyrecord, mcall): the theme heading family, like the Related titles in 16.10. Figma is fixed to Noto Serif. To decide (Karl): bind the header to `font/theme/heading-family`.
-- **Rule color #AAA7A4** (production's `--site-branding-gray-400`; read on ocregister): the design's rule is `color/gray/200` (#5E5D5C), much darker. The nearest token is `color/gray/400` (#A7A6A3). To decide (Karl): which one the design keeps.
-- **Spacing:** 3px (`padding-bottom: 0.25em`) between the text and the rule and 9px (`margin-bottom: 0.75em`) from the rule to the first item; line height 15px (`1.25`). On the 4 / 8 grid that's 4px (`spacing/050`) and 8px (`spacing/100`); the design has 0 and 4px. To decide (Karl): move Figma to 4 / 8.
-- **Text color #5D5B5A:** the design is `color/gray/200` (#5E5D5C); 6.6:1 on white either way.
+**Production (still different):**
+- **Weight:** CSS `font-weight: 600` on all 6, but no site loads a 600 face (Noto Sans 400 / 700 / 800 and Noto Serif 400 / 700), so it renders Bold. The design is SemiBold, so the CSS is right; load the 600 face (9.4).
+- **Spacing:** `padding-bottom: 0.25em` (3px) and `margin-bottom: 0.75em` (9px); the design is 4px and 8px.
+- **Rule:** #AAA7A4 (`--site-branding-gray-400`); the design is `color/gray/400` (#A7A6A3), the same step (entry 3 asks for the gray-400 value).
+- **Text color #5D5B5A:** the design is `color/gray/200` (#5E5D5C).
 
 **Contrast:** `color/gray/200` on white 6.6:1 (passes AA for 12px text).
 
-**Fix:** keep `.primary-related-title` at 600 and load the 600 (SemiBold) faces of Noto Sans and Noto Serif; text color #5E5D5C (`color/gray/200`). The rule color and spacing wait on Karl's decision above.
+**Fix:** keep `.primary-related-title` at 600 and load the 600 (SemiBold) faces (9.4); `padding-bottom: 0.25rem` (4px), `margin-bottom: 0.5rem` (8px); text color #5E5D5C (`color/gray/200`).
 
-**Status:** Open. Added 2026-12-04.
+**Status:** Open. Added 2026-12-04; Figma changed to match production the same day (Karl).
 
 ---
 

@@ -66,7 +66,7 @@
   color: var(--mng-zone-1-lead-article-card-device-mobile-excerpt-container-vanroy-evan-smith-39-of-long-beach-is-being-held-on-1-million-bail-color);
 }
 
-/* Related list: header (Noto Serif SemiBold 12, Karl 2026-12-03, color/gray/200, 1px color/gray/200 underline), then the items, 4px apart.
+/* Related list: header (theme heading family SemiBold 12, color/gray/200; 4px to a 1px color/gray/400 rule; Karl 2026-12-04, as production), 8px, then the items, 4px apart.
    Mobile: 16px below the list. */
 .mngds-zone-1-lead-article-card__related { display: flex; flex-direction: column; align-items: stretch; min-width: 0; gap: var(--mng-zone-1-lead-article-card-base-1st-col-relate-articles-zone-1-container-gap); }
 .mngds-zone-1-lead-article-card--mobile .mngds-zone-1-lead-article-card__related {
@@ -75,6 +75,7 @@
 }
 .mngds-zone-1-lead-article-card__related-header {
   display: flex; align-items: flex-start;
+  padding-bottom: var(--mng-zone-1-lead-article-card-base-1st-col-relate-articles-zone-1-container-related-articles-header-padding-bottom);
   border-bottom: var(--mng-zone-1-lead-article-card-base-1st-col-relate-articles-zone-1-container-related-articles-header-border-bottom-width) var(--mng-zone-1-lead-article-card-base-1st-col-relate-articles-zone-1-container-related-articles-header-border-style) var(--mng-zone-1-lead-article-card-base-1st-col-relate-articles-zone-1-container-related-articles-header-border-color);
 }
 .mngds-zone-1-lead-article-card__related-title {
