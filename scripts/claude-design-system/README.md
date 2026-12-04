@@ -17,6 +17,7 @@ writes `<out>/project/` in the Design System artifact's file format, plus `<out>
 | Colors (3 themes, Bold Coastal first), spacing, radius, shadow, breakpoints, font sizes and weights | `tokens/core/`, `tokens/themes/{bold-coastal,measured-vibrant,modern-earthy}.tokens.json`, `tokens/wordpress/breakpoint.tokens.json` |
 | Editorial type styles, per-theme font roles and eyebrow | `tokens/wordpress/typography-editorial.tokens.json`, `tokens/wordpress/type-theme/` |
 | Icon font and names | `tokens/icons/icomoon.woff2`, `tokens/icons/icons.json` |
+| Payment badges (PaymentBadge component and the Payment Badges asset group; 2026-12-04) | `tokens/icons/payment-badges/payment-badges.json` and `badges/` |
 | Placeholder logos (publication logos are linked from the Overview, not included; Karl, 2026-10-29) | `logos/logos.json` placeholders and their SVGs; `tokens/icons/svg-missing/` (next font build) |
 | Components | `components/<layer>/<slug>/` (`<slug>.md` spec, `<slug>.tokens.json`, `<slug>.html` skeleton, `previews/`) |
 

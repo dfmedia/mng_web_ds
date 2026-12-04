@@ -124,7 +124,7 @@ COMPONENTS = [
 ]
 # ModalsOffset is left out on purpose (Karl, 2026-10-29: not part of the design system).
 # Not an exported component set: the icon font as a component (icons.json names).
-EXTRA = [("Icon", "Icon", "Core")]
+EXTRA = [("Icon", "Icon", "Core"), ("PaymentBadge", "PaymentBadge", "Core")]
 
 # Figma files (CLAUDE.md, "Figma files"). Links open the component set or page in Figma.
 FIGMA_FILES = {
@@ -132,6 +132,7 @@ FIGMA_FILES = {
     "wordpress": ("b1iZxkFwtAYq9rElmnCAzd", "WordPress Elements"),
 }
 ICONS_PAGE = ("jFHYqhZbJjvWQmDI4myCsd", "1082:55553")  # main file, Icons page
+ICONS_SET = ("jFHYqhZbJjvWQmDI4myCsd", "4693:5")  # main file, Icons component set (payment badge variants at the end)
 
 def figma_url(key, node=None):
     return f"https://www.figma.com/design/{key}/" + (f"?node-id={node.replace(':', '-')}" if node else "")
@@ -389,7 +390,7 @@ def build_tokens(notes):
         "name": TITLE, "version": 1,
         "meta": {"source": "github", "repo": "dfmedia/mng_web_ds", "ref": "main@" + git_ref(),
                  "paths": {"tokens": ["tokens/core/", "tokens/themes/", "tokens/wordpress/"],
-                           "fonts": ["tokens/icons/icomoon.woff2"], "assets": ["logos/", "tokens/icons/svg-missing/"],
+                           "fonts": ["tokens/icons/icomoon.woff2"], "assets": ["logos/", "tokens/icons/svg-missing/", "tokens/icons/payment-badges/"],
                            "docs": ["components/"]},
                  "components": {ident: f"components/{lay}/{slug}/" for slug, ident, _, lay in
                                 [(s, i, f, "core" if sec == "Core" else "wordpress") for s, i, f, sec in COMPONENTS]},
@@ -573,6 +574,20 @@ def next_icons_svg(d):
         out[i["name"]] = svg
     return out
 
+def payment_badges_payload():
+    """The payment badges (tokens/icons/payment-badges/badges/, built from the brands' official files by
+    scripts/payment-badges/build.py), as inline SVG for PaymentBadge: brand[-small] -> svg, size, name."""
+    d = load("tokens/icons/payment-badges/payment-badges.json")
+    out = {}
+    for b in d["badges"]:
+        svg = (REPO / "tokens/icons/payment-badges" / b["file"]).read_text().strip()
+        svg = re.sub(r"<title>.*?</title>", "", svg)
+        svg = re.sub(r'\s(role|aria-label)="[^"]*"', "", svg)
+        svg = svg.replace("<svg ", '<svg aria-hidden="true" focusable="false" ', 1)
+        out[b["brand"] + ("-small" if b["size"] == "small" else "")] = {
+            "svg": svg, "w": b["width"], "h": b["height"], "name": d["brands"][b["brand"]]["name"]}
+    return out
+
 def icons_payload():
     d = load("tokens/icons/icons.json")
     icons = {i["name"]: i["codepoint"].replace("U+", "").lower() for i in d["icons"]}
@@ -689,18 +704,21 @@ def main():
     wanted = set(a.only) if a.only else None
     comps = [c for c in COMPONENTS if (SRC / "components" / c[1] / "component.js").exists()
              and (wanted is None or c[1] in wanted)]
-    order = [("Icon", "Core")] + [(c[1], c[3]) for c in comps]
+    order = [("Icon", "Core"), ("PaymentBadge", "Core")] + [(c[1], c[3]) for c in comps]
     js = [(SRC / "runtime.js").read_text()
           .replace("/*ICONS*/{}", json.dumps(icons, separators=(",", ":")))
           .replace("/*ICON_CATEGORIES*/{}", json.dumps(cats, separators=(",", ":")))
           .replace("/*ICON_META*/{}", json.dumps(imeta, separators=(",", ":"), ensure_ascii=False))
           .replace("/*NEXT_ICONS*/{}", json.dumps(next_icons_svg(idoc), separators=(",", ":")))
-          .replace("/*PLACEHOLDER_LOGO*/''", json.dumps(placeholder_logo_svg()))]
+          .replace("/*PLACEHOLDER_LOGO*/''", json.dumps(placeholder_logo_svg())),
+          "/* ---- PaymentBadge (Icons set, payment variants) */\n" + (SRC / "components/PaymentBadge/component.js").read_text()
+          .replace("/*PAYMENT_BADGES*/{}", json.dumps(payment_badges_payload(), separators=(",", ":")))]
     css = [(SRC / "base.css").read_text(), theme_css(role_map, type_theme)]
     ctcss, ntok = component_tokens_css()
     css.append(ctcss)
     css.append((SRC / "components/Icon/component.css").read_text())
-    dts = [(SRC / "index.d.ts").read_text()]
+    css.append((SRC / "components/PaymentBadge/component.css").read_text())
+    dts = [(SRC / "index.d.ts").read_text(), (SRC / "components/PaymentBadge/types.d.ts").read_text()]
     for slug, ident, figma, sec in comps:
         d = SRC / "components" / ident
         js.append(f"/* ---- {ident} ({figma}) */\n" + (d / "component.js").read_text())
@@ -708,7 +726,7 @@ def main():
             css.append(f"/* ---- {ident} ({figma}) */\n" + (d / "component.css").read_text())
         if (d / "types.d.ts").exists():
             dts.append((d / "types.d.ts").read_text())
-    exports = ", ".join(["Icon"] + [c[1] for c in comps])
+    exports = ", ".join(["Icon", "PaymentBadge"] + [c[1] for c in comps])
     header = "/* @ds-bundle: " + json.dumps({"format": 4, "namespace": NAMESPACE,
                                              "components": [{"name": n} for n, _ in order]}, separators=(",", ":")) + " */\n"
     bundle = header + "(function () {\n'use strict';\n" + "\n".join(js) + \
@@ -743,6 +761,11 @@ def main():
     shutil.copy(SRC / "components/Icon/README.md", icd / "README.md")
     prev = (SRC / "components/Icon/preview.html").read_text()
     (icd / "preview.html").write_text(with_card_head(prev, card_head("Core", "Icons (icon font)", "Icon", figma_url(*ICONS_PAGE))))
+    pbd = proj / "components/PaymentBadge"
+    pbd.mkdir()
+    shutil.copy(SRC / "components/PaymentBadge/README.md", pbd / "README.md")
+    prev = (SRC / "components/PaymentBadge/preview.html").read_text()
+    (pbd / "preview.html").write_text(with_card_head(prev, card_head("Core", "Payment badges (Icons set)", "PaymentBadge", figma_url(*ICONS_SET))))
     cov = proj / "components/Cover"
     if (SRC / "cover.html").exists():
         cov.mkdir()
@@ -754,6 +777,7 @@ def main():
         rows = ["| Component | Name in Claude | Figma |", "|---|---|---|"]
         if section == "Core":
             rows.append(f"| Icons (icon font) | `Icon` | [Icons page]({figma_url(*ICONS_PAGE)}) |")
+            rows.append(f"| Payment badges (Icons set: AmEx, MasterCard, Visa, Discover) | `PaymentBadge` | [Open in Figma]({figma_url(*ICONS_SET)}) |")
         for slug, i, f, sec in comps:
             if sec == section:
                 layer = "core" if sec == "Core" else "wordpress"
@@ -776,7 +800,9 @@ def main():
                         assets.append({"group": g, "name": Path(f).name, "src": f"logos/{f}"})
     for f in sorted((REPO / "tokens/icons/svg-missing").glob("*.svg")):
         assets.append({"group": "Icons Next Build", "name": f.name, "src": f"tokens/icons/svg-missing/{f.name}"})
-    for g in ("Placeholder Logos", "Icons Next Build"):
+    for b in load("tokens/icons/payment-badges/payment-badges.json")["badges"]:
+        assets.append({"group": "Payment Badges", "name": Path(b["file"]).name, "src": f"tokens/icons/payment-badges/{b['file']}"})
+    for g in ("Placeholder Logos", "Icons Next Build", "Payment Badges"):
         rd = SRC / "assets" / g / "README.md"
         if rd.exists():
             (proj / "assets" / g).mkdir(parents=True, exist_ok=True)
@@ -784,7 +810,7 @@ def main():
     (out / "assets.json").write_text(json.dumps(assets, indent=1))
     print(f"wrote {proj}: {len(tokens['color']['tokens'])} colors x {len(THEMES)} themes, "
           f"{len(tokens['type']['groups'][0]['styles'])} type styles, {ntok} component tokens, "
-          f"{len(comps)} components + Icon, {len(assets)} assets to upload")
+          f"{len(comps)} components + Icon + PaymentBadge, {len(assets)} assets to upload")
 
 if __name__ == "__main__":
     main()

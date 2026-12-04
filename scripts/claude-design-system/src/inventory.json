@@ -78,6 +78,14 @@
      "component": "Icon"
     },
     {
+     "name": "Payment badges (American Express, Mastercard, Visa, Discover)",
+     "where": "Main file, Icons | 2026.08.28, Icons set 4693:5 (8 payment variants)",
+     "status": "In system",
+     "note": "Built 2026-12-04 with each brand's official vector artwork (Visa Brand Center, Mastercard Brand Center, American Express Checkout Logos, Discover Acceptance Marks), at the sizes the Figma variants already had. Default and Small. Apple Pay, Google Pay, PayPal and the other wallet marks in the same set aren't built here.",
+     "updated": "2026-12-04",
+     "component": "PaymentBadge"
+    },
+    {
      "name": "Icons, next font build (25 new, 2 redrawn)",
      "where": "Icons page, Pending Updates",
      "status": "Partial",

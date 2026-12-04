@@ -115,7 +115,7 @@ The breakpoints are on the [Breakpoints and Page Templates page in Figma](https:
 
 The icons are on the [Icons page in Figma](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1082-55553).
 
-The icons are the same set the live sites use: 171 icons in 6 groups, shown on the Components page under Icons. Icons keep the names the sites use; only brand-new icons get new names. New icons for the next update of the set are in **Assets › Icons Next Build**; they aren't on the sites yet. Payment card logos aren't part of the icon set.
+The icons are the same set the live sites use: 171 icons in 6 groups, shown on the Components page under Icons. Icons keep the names the sites use; only brand-new icons get new names. New icons for the next update of the set are in **Assets › Icons Next Build**; they aren't on the sites yet. Payment card logos aren't part of the icon set: the credit card badges (American Express, Mastercard, Visa, Discover) are the **PaymentBadge** component, drawn with each brand's official artwork, and their SVG files are in **Assets › Payment Badges**.
 
 ## Logos
 
@@ -151,5 +151,6 @@ Everything here is generated from the exports in [dfmedia/mng_web_ds](https://gi
 - **Props mirror Figma.** Each Figma variant property is a prop with the Figma values, camel-cased: `breakpoint: 'Desktop' | 'Mobile'`, `icon: 'None' | 'Left' | 'Right'`, `state: 'Default' | 'Hover' | …`. `state` forces a state for documentation and mock-ups; leave it unset in real layouts so hover, pressed and keyboard focus happen on their own.
 - **Images:** card components take `image` (a URL) and `imageAlt`. Without `image` they draw WordPress Elements' Article Image Placeholder.
 - **Icons:** `h(Icon, { name: 'access-time', size: 13 })`. Names are the production class names (without `icon-`) in `tokens/icons/icons.json`.
+- **Payment badges:** `h(PaymentBadge, { brand: 'Visa' })` (`'AmEx'`, `'MasterCard'`, `'Visa'`, `'Discover'`; `size: 'Small'` for 24px). Official brand artwork from `tokens/icons/payment-badges/`.
 - **Stacking order** (Karl, 2026-11-18): five layers in `bundle.css`, code only (not design tokens): `--mngds-layer-page` 1 (page content; keep its own z-index between 0 and 10), `--mngds-layer-ad` 90 (the Mobile Adhesion bar), `--mngds-layer-masthead` 100 (the sticky condensed masthead), `--mngds-layer-menu` 200 (open menus and drawers: AccountMenu lifts itself here when open; a canvas that builds its own push menu, dropdown panel or their dark overlays puts them here too), `--mngds-layer-modal` 1000 (ModalsCenter). Same order as production, where the ad sits under the login modal (2026-11-17). Use `z-index: var(--mngds-layer-menu)` rather than a number.
 - **Focus rings in code:** `outline: 2px solid var(--mng-color-gray-black); outline-offset: 1px`.

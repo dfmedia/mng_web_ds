@@ -1,0 +1,28 @@
+<!-- @dsCard group="Core" height=560 subtitle="Figma: Icons set, payment variants · 8 (4 brands × Default, Small) · official artwork 2026-12-04" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>PaymentBadge</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  var PB = NS.PaymentBadge;
+  function items(size) {
+    return PB.brands.map(function (b) {
+      var s = PB.sizes[size][b];
+      return { label: 'Name=' + (size === 'Small' ? { AmEx: 'AmExSMALL', MasterCard: 'MastcardSMALL', Visa: 'VisaSMALL', Discover: 'DiscoverSMALL' }[b] : b) + ' · ' + (Math.round(s[0] * 100) / 100) + ' × ' + s[1],
+        node: h(PB, { brand: b, size: size }) };
+    });
+  }
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(I.SpecimenSection, { title: 'Default (40px badge)', note: 'Each brand\'s official artwork, never redrawn or recolored. Visa and Mastercard sit on a white card with a 1px #D6DCE5 border; American Express and Discover are their own badge shapes. Sizes are the Figma variants\' (2px padding included in Figma, around the badge).' },
+      h(I.Specimen, { items: items('Default') })),
+    h(I.SpecimenSection, { title: 'Small (24px badge)' },
+      h(I.Specimen, { items: items('Small') })),
+    h(I.SpecimenSection, { title: 'Accepted cards row', note: 'Badges side by side, 8px apart (spacing/100), as the Payment Options row in Figma. Apple Pay, when shown, goes last (Apple\'s rule).' },
+      h(I.Specimen, { items: [{ label: 'Checkout: cards we accept', white: true, node: h('div', { className: 'mngds-payment-row', role: 'list', 'aria-label': 'Cards we accept' },
+        PB.brands.map(function (b) { return h('span', { key: b, role: 'listitem' }, h(PB, { brand: b })); })) }] }))));
+</script>
+</body>
+</html>

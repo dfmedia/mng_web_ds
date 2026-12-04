@@ -3,7 +3,7 @@
 - Error and Success always show their status icon in the right frame (warning in `color/feedback/high-error`, `checkmark3` in `color/feedback/low-success`), whatever `showRightIcon` says, as in Figma.
 - The warning icon has no accessible name by default (the error message, linked with `aria-describedby`, says what's wrong); the checkmark is named "Valid" so success isn't only a color. Rename with `errorIconLabel` / `successIconLabel`.
 - Error row heights (25px Desktop, 22px Mobile) come from the spec; there's no token for them. The row is a `<p>` linked from the input only while there is an error.
-- Card badges (Visa, MasterCard, AmEx, Discover, PayPal) aren't in the icon font, so `cardBadge` takes the consumer's element.
+- Card badges aren't in the icon font, so `cardBadge` takes the consumer's element: `h(PaymentBadge, { brand: 'Visa', label: null })` for American Express, Mastercard, Visa and Discover (the Figma default, Name=Visa, is the 40px badge; 2026-12-04). PayPal has no `PaymentBadge` yet.
 - The Figma cursor layers are a documentation drawing of the text caret; the real caret comes from the input.
 
 ### Behavior (Gherkin)

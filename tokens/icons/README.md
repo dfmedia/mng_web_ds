@@ -50,7 +50,7 @@ Karl updated the MNG IcoMoon project and exported it on 2026-10-22 (187 icons), 
 ## Not included
 
 - Third-party vendor icons (cookies, weather, commenting) and the "Need to source/make/add" list (Obituary, Funeral Home, Find Your School): out of scope for this package.
-- Payment marks (Visa, AmEx, Apple Pay…): kept out of the icon font on purpose (see `components/icons.md`).
+- Payment marks (Visa, AmEx, Apple Pay…): kept out of the icon font on purpose (see `components/icons.md`). The credit card badges (American Express, Mastercard, Visa, Discover), with the brands' official artwork, are in `payment-badges/` (2026-12-04).
 - Production-only classes with no Figma entry: `icon-google-plus` (no glyph), `icon-mng-podcast1` (duplicate of android), `icon-users4` (duplicate of user4). Listed in `icons.json`.
 
 ## How it was made
