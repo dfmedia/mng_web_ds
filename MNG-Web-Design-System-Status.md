@@ -7,7 +7,8 @@
 > - **Spec lists as bullets:** finished in the main library (the 9 left over) and every other Spec List in both files.
 > - **Name and Slack handle:** the Overview's first line and the cover now say Karl Uschold (was "Karl Kuschold"), with Slack @kuschold beside the email.
 > - **Claude design system** republished (version `1796400218-0d0d`, from main@f73835c; "Updated December 4th, 2026 at 9:03am MT").
-> - Both Figma files need publishing (Karl).
+> - **Seth (CRUX) told** in a Slack DM about the new Trending Bar token file and the 48 Masthead Trending paths that moved into it.
+> - **Publishing** (checked with Figma's publish status, 2026-12-04): **WordPress Elements** has unpublished changes in Masthead, SocialButtons and AccountMenu (Menus and Parts) and in Zone 1 Lead Article Card, Latest Headlines, TOP ZONE Block, Feature + List Content Block, Section Rail Card Narrow, Photos Block and Section Rail Card Wide (Homepage); Trending Bar reads as current. **Main library**: every component current, nothing to publish for components (the text and layout changes on its pages aren't part of the library). Not urgent (Karl).
 
 > **Earlier, 2026-12-04,** for **spec text as bullets, and the time in the Claude design system's Updated line** (Karl).
 > - **Claude design system:** the Overview and cover now read "Updated December 4th, 2026 at 8:14am MT" (the last commit's date and time in Mountain Time; `build.py`). CLAUDE.md and the build README say so. Republished (version `1796397786-2469`, from main@0d49f59; "Updated December 4th, 2026 at 8:22am MT").
