@@ -9,7 +9,7 @@ component_key: cacae1ac5989962a718f1950312d985fba767ec1
 variants: 2
 tokens: blueconic-list-item.tokens.json
 skeleton: blueconic-list-item.html
-exported: 2026-11-25
+exported: 2026-12-04
 ---
 
 # Blueconic List Item
@@ -43,7 +43,7 @@ Default variant `(≤1039px)` (hidden layers marked):
   - **Bullet Number** `FRAME`: 32×32, vertical, gap 8, padding 0/0/0/0, fixed×fixed
     - **Number** `TEXT`: 13×15, hug×hug, "1", Noto Sans SemiBold 21px
   - **Headline Container** `FRAME`: 298×40, horizontal, gap 8, padding 0/0/5/0, fill×hug
-    - **Headline** `TEXT`: 298×35, fill×hug, "Dear Abby: My clothes make her cry, and ", Noto Serif Bold 16px
+    - **Headline** `TEXT`: 298×35, fill×hug, "Dear Abby: My clothes make her cry, and ", Noto Serif SemiBold 16px
 
 ## Component tokens
 
@@ -64,7 +64,7 @@ From `blueconic-list-item.tokens.json`. References point at system tokens (`toke
 | `blueconic-list-item.base.headline-container.headline.color` | `{color.gray.black}` |
 | `blueconic-list-item.base.headline-container.headline.font-family` | `{font.theme.heading-family}` |
 | `blueconic-list-item.base.headline-container.headline.font-size` | `{font.size.16}` |
-| `blueconic-list-item.base.headline-container.headline.font-weight` | `{font.weight.bold}` |
+| `blueconic-list-item.base.headline-container.headline.font-weight` | `{font.weight.semibold}` |
 | `blueconic-list-item.base.root.background` | `{color.gray.max}` |
 | `blueconic-list-item.base.root.gap` | 10px |
 | `blueconic-list-item.base.root.padding-bottom` | 5px |
@@ -122,4 +122,4 @@ Production Blueconic "Most Popular" / "Recommended For You" list (`.landing-thre
 - `blueconic-list-item.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-04 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

@@ -20,7 +20,7 @@
   flex: 1 1 0; min-width: 0; text-align: left;
   line-height: var(--mng-related-article-list-item-base-content-headline-and-time-line-height);
 }
-/* Title: theme heading family (Noto Serif in Bold Coastal and Measured Vibrant, Noto Sans in Modern Earthy) Bold 12 / 19,
+/* Title: theme heading family (Noto Serif in Bold Coastal and Measured Vibrant, Noto Sans in Modern Earthy) SemiBold 12 / 19,
    -1% letter spacing, color/gray/black. */
 .mngds-related-article-list-item__headline {
   display: inline; margin: 0;

@@ -9,7 +9,7 @@ component_key: 20dc946d8602b998c7cb522bb6e28d102459bf66
 variants: 6
 tokens: zone-1-lead-article-card.tokens.json
 skeleton: zone-1-lead-article-card.html
-exported: 2026-11-25
+exported: 2026-12-04
 ---
 
 # Zone 1 Lead Article Card
@@ -54,7 +54,7 @@ Default variant `Standard / Desktop / Image` (hidden layers marked):
       - **Vanroy Evan Smith, 39, of Long Beach is being held on $1 million bail.** `TEXT`: 296×38, fill×hug, "Vanroy Evan Smith, 39, of Long Beach is ", Noto Sans Regular 15px
     - **Relate Articles Zone 1 Container** `FRAME`: 296×172, vertical, gap 4, padding 0/0/0/0, fill×hug
       - **Related Articles Header** `FRAME`: 296×16, horizontal, gap 8, padding 0/0/0/0, fill×hug
-        - **Header** `TEXT`: 47×16, hug×hug, "Related", Noto Serif Bold 12px
+        - **Header** `TEXT`: 45×16, hug×hug, "Related", Noto Serif SemiBold 12px
       - **Related Articles Body** `FRAME`: 296×152, vertical, gap 4, padding 0/0/0/0, fill×hug
         - **Related Article List Item** `INSTANCE`: 295×41, horizontal, gap 0, padding 0/0/0/0, fixed×hug, instance of Related Article List Item ()
         - **Related Article List Item** `INSTANCE`: 295×41, horizontal, gap 0, padding 0/0/0/0, fixed×hug, instance of Related Article List Item ()
@@ -91,7 +91,7 @@ From `zone-1-lead-article-card.tokens.json`. References point at system tokens (
 | `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-header.header.color` | `{color.gray.200}` |
 | `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-header.header.font-family` | `{font.family.noto-serif}` |
 | `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-header.header.font-size` | `{font.size.12}` |
-| `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-header.header.font-weight` | `{font.weight.bold}` |
+| `zone-1-lead-article-card.base.1st-col.relate-articles-zone-1-container.related-articles-header.header.font-weight` | `{font.weight.semibold}` |
 | `zone-1-lead-article-card.base.2nd-col.article-image-placeholder.icon-color` | `{color.gray.min}` |
 | `zone-1-lead-article-card.base.2nd-col.zone-1-slideshow.icon-color` | #e1a1ff |
 | `zone-1-lead-article-card.base.featured-image.height` | 227px |
@@ -150,7 +150,7 @@ From `zone-1-lead-article-card.tokens.json`. References point at system tokens (
 | `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-header.header.color` | `{color.gray.200}` |
 | `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-header.header.font-family` | `{font.family.noto-serif}` |
 | `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-header.header.font-size` | `{font.size.12}` |
-| `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-header.header.font-weight` | `{font.weight.bold}` |
+| `zone-1-lead-article-card.device-mobile.relate-articles-zone-1-container.related-articles-header.header.font-weight` | `{font.weight.semibold}` |
 | `zone-1-lead-article-card.device-mobile.root.gap` | 8px |
 | `zone-1-lead-article-card.device-mobile.root.width` | 340px |
 
@@ -202,4 +202,4 @@ Production `.feature-primary .feature-large` (Zone 1 lead).
 - `zone-1-lead-article-card.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-04 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

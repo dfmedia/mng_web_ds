@@ -3,7 +3,7 @@
    Desktop / Tablet: two columns (text | image or Zone 1 Slideshow), 20 / 32px apart. Mobile: one column, 8px apart:
    headline, image, excerpt, Related list (or headline, excerpt, Related list, slideshow), then a 1px color/gray/500 rule.
    Text column: headline (Noto Serif Bold 29/33, Mobile 25/29), excerpt (Noto Sans 15/19), Related list (header + up to
-   three RelatedArticleListItem: bullet, heading-family Bold 12/19 title with the Noto Sans 11 time inline). The headline and each
+   three RelatedArticleListItem: bullet, heading-family SemiBold 12/19 title with the Noto Sans 11 time inline). The headline and each
    related title are links when they have an `href`. */
 function Zone1LeadArticleCard(props) {
   /* Figma sample Related items (Related Article List Item 3334:43017, drawn by RelatedArticleListItem since 2026-11-02). */

@@ -1,5 +1,5 @@
 - **Built to match production** (Karl, 2026-10-30), checked on all 6 review sites: the time sits inline right after the headline, the headline is 15 / 19px in `color/gray/black`, and Standard / Sponsored draw a 1px rule on top with 16px below it. Figma was changed the same day to match.
-- **Headline weight:** production's CSS says 600, but the sites load only the 400 and 700 faces of Noto Sans and Noto Serif, so readers see Bold. This component uses Bold (`font/weight/bold`) so it looks the same even where a 600 face is available.
+- **Headline weight:** SemiBold (600, as production's CSS; Karl, 2026-12-03; the sites load only the 400 and 700 faces today, so they render it Bold).
 - **Headline family follows the theme** (`font/theme/heading-family`): Noto Serif in Bold Coastal and Measured Vibrant, Noto Sans in Modern Earthy, as production renders it.
 - **The rule stays `color/gray/500`** (#CCCAC7), the nearest token; production uses #D7D6D2 / #C8C4C0 / #DDD8D5 by theme (design-vs-production 16.5).
 - **Time values aren't in the component tokens** (the exporter reads the first text run of Figma's "Headline and Time" layer), so the time uses system variables: Noto Sans Regular 13 (`font/size/13`), 23px line height, `color/gray/200` (6.6:1).

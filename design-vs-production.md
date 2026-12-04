@@ -1612,7 +1612,7 @@ Lines: the drawer's top border (under the header, the full 300px) and the divide
 
 | Property | Production | Design |
 |---|---|---|
-| Button | `color/theme/primary-dark` fill, white Noto Sans SemiBold 15 / 26px, padding 10 / 7px, 120 × 45, 4px corners | Button Primary: `color/theme/primary`, Noto Sans Bold 16, 40px tall, 4px corners |
+| Button | `color/theme/primary-dark` fill, white Noto Sans SemiBold 15 / 26px, padding 10 / 7px, 120 × 45, 4px corners | Button Primary: `color/theme/primary`, Noto Sans SemiBold 16 (Bold until 2026-12-03), 40px tall, 4px corners |
 | Space to the avatar | 15px | 16px (`spacing/200`) |
 
 **Action needed:** style the header Subscribe link as Button Primary (the same fix as the `.subscribe-button` CTA in entry 6) and set the gap to 16px.
@@ -1701,7 +1701,7 @@ Lines: the drawer's top border (under the header, the full 300px) and the divide
 
 **Production (Orlando Sentinel, a "Limited Access" account):** `.digisubs-subscribe-now-button` is 254 × 43px, Noto Sans Bold 14, 12px top and bottom padding, 4px corners, inset 8px inside a 270px wrapper (`.digisubs-user-information-subscribe-button`) that overflows the 268px column by 2px.
 
-**Design:** Button Primary (Noto Sans Bold 16, 40px tall, 4px corners), 8px (`spacing/100`) below the email; Button Primary's 8px margins put its edges 24px from the panel's sides, the same as production (252px wide).
+**Design:** Button Primary (Noto Sans SemiBold 16 since 2026-12-03, 40px tall, 4px corners), 8px (`spacing/100`) below the email; Button Primary's 8px margins put its edges 24px from the panel's sides, the same as production (252px wide).
 
 **Action needed:** style the link as Button Primary and remove the 270px wrapper width.
 
@@ -1906,13 +1906,13 @@ Sizes, gaps and type otherwise match Figma at both widths (L: 507 card, 280×157
 **Production (still different):**
 - **Title to the first item:** the title's `margin-bottom` is 15px on Bold Coastal (ocregister, denverpost), 17px on Measured Vibrant (chicagotribune, orlandosentinel) and 21px on Modern Earthy (mcall, canoncitydailyrecord). The design is 16px (`spacing/200`) on every theme.
 - **Rule between items:** #D7D6D2 (Bold Coastal), #C8C4C0 (Measured Vibrant), #DDD8D5 (Modern Earthy). The design is `color/gray/500` (#CCCAC7). The Bold Coastal value is also entry 3 (`--site-branding-gray-500`).
-- **Headline weight:** CSS `font-weight: 600`, but the sites load only the 400 and 700 faces of Noto Sans and Noto Serif, so it renders Bold. The design is Bold (`font/weight/bold`).
+- **Headline weight:** CSS `font-weight: 600`, but the sites load only the 400 and 700 faces of Noto Sans and Noto Serif, so it renders Bold. The design is SemiBold (`font/weight/semibold`; Karl, 2026-12-03; was Bold), the weight the CSS asks for.
 
 Everything else matches: one column at every width (capped at 540px below 640px, full width at 640–799px, a 40% / 30.77% / 25% side column from 800px), 12px between items, 1px top rule with 16px below it, headline 15 / 19px #000000 in the theme heading family, time Noto Sans 13 #5D5B5A inline after the headline.
 
-**Fix:** set `.headline-list-title` `margin-bottom` to 16px on every theme; set the rule to `color/gray/500`; set the headline weight to 700 (or load a 600 face and confirm the lighter weight is wanted).
+**Fix:** set `.headline-list-title` `margin-bottom` to 16px on every theme; set the rule to `color/gray/500`; keep the headline at 600 and load the 600 (SemiBold) faces of Noto Sans and Noto Serif in the themes' Google Fonts request, so it renders SemiBold (before 2026-12-03 the fix asked for 700).
 
-**Status:** Open. Added 2026-10-30.
+**Status:** Open. Added 2026-10-30; headline weight changed to SemiBold in the design 2026-12-03.
 
 ### 16.6 Newsletter Signup (end of Latest Headlines) — button style, block color and prompt color
 
@@ -1928,7 +1928,7 @@ Everything else matches: one column at every width (capped at 540px below 640px,
 
 Everything else matches: spacing (16px `li` padding + 16px block padding, 12px prompt margin), the prompt's family, size, weight and 16px line height, centered text. The theme rule `.newsletter-simple .newsletter-item { padding: 1em 0 }` below 1040px is overridden inside Latest Headlines (0 at 900 and 700px), so the block has no breakpoint there.
 
-**Fix:** make the Sign Up link the Button Primary style on every theme (Title Case, 16px Bold, 8px / 16px padding, 40px tall, `color/theme/primary` fill); set the block to `color/gray/600` and the prompt to `color/gray/min` on every theme.
+**Fix:** make the Sign Up link the Button Primary style on every theme (Title Case, 16px SemiBold, 8px / 16px padding, 40px tall, `color/theme/primary` fill); set the block to `color/gray/600` and the prompt to `color/gray/min` on every theme.
 
 **Status:** Open. Added 2026-11-02.
 
@@ -1987,19 +1987,19 @@ Everything else matches: spacing (16px `li` padding + 16px block padding, 12px p
 
 **Found:** 2026-11-02. CSS `.feature-primary .primary-related` read on all 6 review sites (identical item rules; the title follows each theme's heading family: Noto Serif in Bold Coastal and Measured Vibrant, Noto Sans in Modern Earthy); measured on ocregister.com at 360, 778, 900, 1100, 1280 and 1371px. orlandosentinel.com and mcall.com read from their stylesheets (their homepages had no Related list that day). **Team:** CMS. Figma: WordPress Elements ▸ Homepage ▸ Related Article List Item (`3334:43017`), used in Zone 1 Lead Article Card (`3336:46157`) and TOP ZONE Block (`3352:19482`).
 
-**Design:** matches production on the 4 / 8 grid (`CLAUDE.md`, Design vs. production): a 16px bullet column (`spacing/200`) with a 4px `color/gray/black` dot, the title (`font/theme/heading-family` Bold 12, 19px line height, −1%, `color/gray/black`) with the time inline after it (Noto Sans Regular 11, 20.625px line height, `color/gray/200`), items 4px (`spacing/050`) apart and hugging their text. Before 2026-11-02 Figma had a 22px bullet column, a 6px `color/gray/min` dot and fixed 41 / 45px items.
+**Design:** matches production on the 4 / 8 grid (`CLAUDE.md`, Design vs. production): a 16px bullet column (`spacing/200`) with a 4px `color/gray/black` dot, the title (`font/theme/heading-family` SemiBold 12 (Karl, 2026-12-03; was Bold), 19px line height, −1%, `color/gray/black`) with the time inline after it (Noto Sans Regular 11, 20.625px line height, `color/gray/200`), items 4px (`spacing/050`) apart and hugging their text. Before 2026-11-02 Figma had a 22px bullet column, a 6px `color/gray/min` dot and fixed 41 / 45px items.
 
 **Production (differs from the design):**
 - **Title size 12.25px** (`0.875em` of the list's `0.625em`): the design is 12px (`font/size/12`).
 - **Item spacing 4.375px** (`li { margin-bottom: 0.4375em }`): the design is 4px (`spacing/050`).
-- **Weight:** the title link is CSS 600, but the themes load only the 400, 700 and 800 faces, so it renders Bold, as the design is.
+- **Weight:** the title link is CSS 600, but the themes load only the 400, 700 and 800 faces, so it renders Bold. The design is SemiBold (Karl, 2026-12-03), so the CSS is right; load the 600 face.
 - **Time color #5D5B5A:** the design is `color/gray/200` (#5E5D5C). Both pass (6.6:1).
 - **Bullet:** production draws the browser's `disc` marker (about 3.3px) in a 1rem indent; the design draws a 4px dot in a 16px column.
 - **Hover:** production turns the title `--primary`; Figma has no hover state.
 
-**Fix:** in `.feature-primary .primary-related`: title 12px (`0.75rem`) at weight 700, `li` margin-bottom 4px (`0.25rem`), time color #5E5D5C (`color/gray/200`). Keep the disc marker or draw the 4px dot, either is fine.
+**Fix:** in `.feature-primary .primary-related`: title 12px (`0.75rem`) at weight 600 with the 600 (SemiBold) faces of Noto Sans and Noto Serif loaded, `li` margin-bottom 4px (`0.25rem`), time color #5E5D5C (`color/gray/200`). Keep the disc marker or draw the 4px dot, either is fine.
 
-**Status:** Open. Added 2026-11-02.
+**Status:** Open. Added 2026-11-02; weight changed to SemiBold in the design 2026-12-03.
 
 ---
 
@@ -2083,6 +2083,8 @@ The gaps of **11, 19, 21 and 22** px come from production's fluid layout and are
 | | Production (all widths) | Design (`Most Popular List Item`) |
 |---|---|---|
 | Headline | Noto Serif **600**, 16px / **17.07px** | Noto Serif **Bold (700)**, 16px / **auto (~22px)** |
+
+**Update 2026-12-03 (Karl):** the Blueconic List Item headline (`Editorial/Titles/BlueconicItem`) is now **SemiBold**, the weight production's CSS asks for, so the design matches production's CSS. Readers see Bold until the sites load the Noto Serif 600 face (as 9.4).
 
 One-line items are unaffected (the 44px height holds), but every extra line adds about 5px more in design than in production. Two-line rows are 66px plus the gap in design versus 77px in production, and three-line rows grow further apart. **Decision (Karl, 2026-10-07): keep the Figma item as is** — 44px tall, Noto Serif Bold 16 / auto. This is a known difference, not a Figma bug; production should move to the design's type if it's ever aligned.
 

@@ -9,7 +9,7 @@ component_key: 6bd2bc0fe1532df6beb4cd56593b624012dbe8c4
 variants: 36
 tokens: button-primary.tokens.json
 skeleton: button-primary.html
-exported: 2026-12-01
+exported: 2026-12-04
 ---
 
 # Button Primary
@@ -76,21 +76,21 @@ exported: 2026-12-01
 Default variant `Desktop / None / Default` (hidden layers marked):
 
 - **Icon=None, State=Default, Breakpoint=Desktop** `COMPONENT`: 323.75×40, vertical, gap 8, padding 0/8/0/8, fill×hug
-  - **Button** `FRAME`: 156×40, horizontal, gap 16, padding 8/16/8/16, hug×hug
-    - **Content** `FRAME`: 124×22, horizontal, gap 8, padding 0/0/0/0, hug×hug
+  - **Button** `FRAME`: 153×40, horizontal, gap 16, padding 8/16/8/16, hug×hug
+    - **Content** `FRAME`: 121×22, horizontal, gap 8, padding 0/0/0/0, hug×hug
       - **Icon Left** `INSTANCE`: 16×16, horizontal, gap 8, padding 0/0/0/0, hug×fixed, instance of Icons (Name=new-tab), **hidden**
-      - **Label** `TEXT`: 124×22, hug×hug, "Primary Button", Noto Sans Bold 16px
+      - **Label** `TEXT`: 121×22, hug×hug, "Primary Button", Noto Sans SemiBold 16px
       - **Icon Right** `INSTANCE`: 16×16, horizontal, gap 8, padding 0/0/0/0, hug×fixed, instance of Icons (Name=new-tab), **hidden**
 
 InFocus variant `Desktop / None / InFocus`:
 
 - **Icon=None, State=InFocus, Breakpoint=Desktop** `COMPONENT`: 323.75×40, vertical, gap 8, padding 0/8/0/8, fill×hug
-  - **Button** `FRAME`: 156×40, horizontal, gap 16, padding 8/16/8/16, hug×hug
-    - **Content** `FRAME`: 124×22, horizontal, gap 8, padding 0/0/0/0, hug×hug
+  - **Button** `FRAME`: 153×40, horizontal, gap 16, padding 8/16/8/16, hug×hug
+    - **Content** `FRAME`: 121×22, horizontal, gap 8, padding 0/0/0/0, hug×hug
       - **Icon Left** `INSTANCE`: 16×16, horizontal, gap 8, padding 0/0/0/0, hug×fixed, instance of Icons (Name=new-tab), **hidden**
-      - **Label** `TEXT`: 124×22, hug×hug, "Primary Button", Noto Sans Bold 16px
+      - **Label** `TEXT`: 121×22, hug×hug, "Primary Button", Noto Sans SemiBold 16px
       - **Icon Right** `INSTANCE`: 16×16, horizontal, gap 8, padding 0/0/0/0, hug×fixed, instance of Icons (Name=new-tab), **hidden**
-    - **Focus Ring** `FRAME`: 158×42, fixed×fixed, absolute
+    - **Focus Ring** `FRAME`: 155×42, fixed×fixed, absolute
 
 ## Component tokens
 
@@ -153,7 +153,7 @@ From `button-primary.tokens.json`. References point at system tokens (`tokens/co
 | `button-primary.base.button.content.icon-right.width` | 16px |
 | `button-primary.base.button.content.label.font-family` | `{font.family.noto-sans}` |
 | `button-primary.base.button.content.label.font-size` | `{font.size.16}` |
-| `button-primary.base.button.content.label.font-weight` | `{font.weight.bold}` |
+| `button-primary.base.button.content.label.font-weight` | `{font.weight.semibold}` |
 | `button-primary.base.root.padding-left` | `{spacing.100}` |
 | `button-primary.base.root.padding-right` | `{spacing.100}` |
 
@@ -204,4 +204,4 @@ None open.
 - `button-primary.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-01 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-04 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

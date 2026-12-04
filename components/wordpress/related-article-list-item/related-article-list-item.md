@@ -9,7 +9,7 @@ component_key: b713574ec2e2bb93789c51812dfb4f34cb971a71
 variants: 1
 tokens: related-article-list-item.tokens.json
 skeleton: related-article-list-item.html
-exported: 2026-11-25
+exported: 2026-12-04
 ---
 
 # Related Article List Item
@@ -40,7 +40,7 @@ Default variant `Related Article List Item` (hidden layers marked):
   - **Bullet** `FRAME`: 16×41, vertical, gap 0, padding 4/0/0/0, fixed×fill
     - **Bullet Dot** `VECTOR`: 4×4, fixed×fixed
   - **Content** `FRAME`: 279×41, vertical, gap 0, padding 0/0/0/0, fill×hug
-    - **Headline and Time** `TEXT`: 279×41, fill×hug, "Game Day: Turning LeBron James’ record n", Noto Serif Bold 12px
+    - **Headline and Time** `TEXT`: 279×41, fill×hug, "Game Day: Turning LeBron James’ record n", Noto Serif SemiBold 12px
 
 ## Component tokens
 
@@ -56,7 +56,7 @@ From `related-article-list-item.tokens.json`. References point at system tokens 
 | `related-article-list-item.base.content.headline-and-time.color` | `{color.gray.black}` |
 | `related-article-list-item.base.content.headline-and-time.font-family` | `{font.theme.heading-family}` |
 | `related-article-list-item.base.content.headline-and-time.font-size` | `{font.size.12}` |
-| `related-article-list-item.base.content.headline-and-time.font-weight` | `{font.weight.bold}` |
+| `related-article-list-item.base.content.headline-and-time.font-weight` | `{font.weight.semibold}` |
 | `related-article-list-item.base.content.headline-and-time.letter-spacing` | -0.12px |
 | `related-article-list-item.base.content.headline-and-time.line-height` | 19px |
 | `related-article-list-item.base.root.width` | 295px |
@@ -106,4 +106,4 @@ Production `.feature-primary ul.primary-related li` (homepage Zone 1 lead, Relat
 - `related-article-list-item.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-04 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

@@ -11,7 +11,7 @@
       },
       "production": "Production `.feature-primary .feature-large` (Zone 1 lead).",
       "layer": "wordpress",
-      "exported": "2026-11-25"
+      "exported": "2026-12-04"
     }
   },
   "zone-1-lead-article-card": {
@@ -267,11 +267,11 @@
               },
               "font-weight": {
                 "$type": "fontWeight",
-                "$value": "{font.weight.bold}",
+                "$value": "{font.weight.semibold}",
                 "$extensions": {
                   "com.mng": {
                     "figma": {
-                      "variable": "Type Primitives/font/style/bold"
+                      "variable": "Type Primitives/font/style/semibold"
                     }
                   }
                 }
@@ -892,11 +892,11 @@
             },
             "font-weight": {
               "$type": "fontWeight",
-              "$value": "{font.weight.bold}",
+              "$value": "{font.weight.semibold}",
               "$extensions": {
                 "com.mng": {
                   "figma": {
-                    "variable": "Type Primitives/font/style/bold"
+                    "variable": "Type Primitives/font/style/semibold"
                   }
                 }
               }

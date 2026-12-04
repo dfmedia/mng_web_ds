@@ -9,7 +9,7 @@ component_key: 264c00580f01ace3ec1483efbb4da877a0238766
 variants: 3
 tokens: latest-headlines-list-item.tokens.json
 skeleton: latest-headlines-list-item.html
-exported: 2026-11-25
+exported: 2026-12-04
 ---
 
 # Latest Headlines List Item
@@ -43,7 +43,7 @@ Default variant `First` (hidden layers marked):
 - **Type=First** `COMPONENT`: 226×64, vertical, gap 4, padding 0/0/0/0, fixed×hug
   - **Article Status Badge** `INSTANCE`: 0.01×0.01, horizontal, gap 0, padding 0/0/0/0, hug×hug, instance of Article Status Badge (Type=None), **hidden**
   - **Headline Container** `FRAME`: 226×64, horizontal, gap 8, padding 0/0/0/0, fill×hug
-    - **Headline and Time** `TEXT`: 226×64, fill×hug, "Latest headlines Number ONE: This wraps ", Noto Serif Bold 15px
+    - **Headline and Time** `TEXT`: 226×64, fill×hug, "Latest headlines Number ONE: This wraps ", Noto Serif SemiBold 15px
 
 ## Component tokens
 
@@ -65,7 +65,7 @@ From `latest-headlines-list-item.tokens.json`. References point at system tokens
 | `latest-headlines-list-item.type-sponsored.content-card.headline-container.headline.color` | `{color.gray.black}` |
 | `latest-headlines-list-item.type-sponsored.content-card.headline-container.headline.font-family` | `{font.theme.heading-family}` |
 | `latest-headlines-list-item.type-sponsored.content-card.headline-container.headline.font-size` | `{font.size.15}` |
-| `latest-headlines-list-item.type-sponsored.content-card.headline-container.headline.font-weight` | `{font.weight.bold}` |
+| `latest-headlines-list-item.type-sponsored.content-card.headline-container.headline.font-weight` | `{font.weight.semibold}` |
 | `latest-headlines-list-item.type-sponsored.content-card.headline-container.headline.line-height` | 19px |
 | `latest-headlines-list-item.type-sponsored.content-card.meta-container.gap` | `{spacing.100}` |
 | `latest-headlines-list-item.type-sponsored.content-card.meta-container.byline.color` | `{color.gray.200}` |
@@ -77,12 +77,12 @@ From `latest-headlines-list-item.tokens.json`. References point at system tokens
 | `latest-headlines-list-item.type-standard.content-card.headline-container.headline-and-time.color` | `{color.gray.black}` |
 | `latest-headlines-list-item.type-standard.content-card.headline-container.headline-and-time.font-family` | `{font.theme.heading-family}` |
 | `latest-headlines-list-item.type-standard.content-card.headline-container.headline-and-time.font-size` | `{font.size.15}` |
-| `latest-headlines-list-item.type-standard.content-card.headline-container.headline-and-time.font-weight` | `{font.weight.bold}` |
+| `latest-headlines-list-item.type-standard.content-card.headline-container.headline-and-time.font-weight` | `{font.weight.semibold}` |
 | `latest-headlines-list-item.type-standard.content-card.headline-container.headline-and-time.line-height` | 19px |
 | `latest-headlines-list-item.type-first.headline-container.headline-and-time.color` | `{color.gray.black}` |
 | `latest-headlines-list-item.type-first.headline-container.headline-and-time.font-family` | `{font.theme.heading-family}` |
 | `latest-headlines-list-item.type-first.headline-container.headline-and-time.font-size` | `{font.size.15}` |
-| `latest-headlines-list-item.type-first.headline-container.headline-and-time.font-weight` | `{font.weight.bold}` |
+| `latest-headlines-list-item.type-first.headline-container.headline-and-time.font-weight` | `{font.weight.semibold}` |
 | `latest-headlines-list-item.type-first.headline-container.headline-and-time.line-height` | 19px |
 
 ## Behavior and breakpoints
@@ -129,4 +129,4 @@ Production `.headline-list ul > li > article.headline-only` (homepage Zone 1, al
 - `latest-headlines-list-item.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-04 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
