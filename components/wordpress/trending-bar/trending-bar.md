@@ -25,18 +25,26 @@ exported: 2026-12-04
 
 No variant properties (single component).
 
+| Other property | Type | Default |
+|---|---|---|
+| Label | text | Trending: |
+| Item 1 | text | Dragon sightings near Fakeville shire |
+| Item 2 | text | Pseudonyms up 3-1 |
+| Item 3 | text | Fire Storms in the forecast |
+| Item 4 | text | New Castle Complex Building Stalled |
+
 ## Variants
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `Trending Bar` | 1040×36 | [3965:51490](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3965-51490) | 21 | ![](previews/trending-bar--default.png) |
+| `Trending Bar` | 1040×36 | [3965:51490](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3965-51490) | 17 | ![](previews/trending-bar--default.png) |
 
 ## Anatomy
 
 Default variant `Trending Bar` (hidden layers marked):
 
 - **Trending Bar** `COMPONENT`: 1040×36, horizontal, gap 32, padding 8/8/8/8, fixed×hug
-  - **Trending Label** `TEXT`: 78×19, hug×hug, "Trending:", Noto Sans Bold 14px
+  - **Trending Label** `TEXT`: 79×19, hug×hug, "Trending:", Noto Sans ExtraBold 14px
   - **Trending Item** `TEXT`: 261×20, hug×hug, "Dragon sightings near Fakeville shire", Noto Sans Regular 15px
   - **Trending Item** `TEXT`: 139×20, hug×hug, "Pseudonyms up 3-1", Noto Sans Regular 15px
   - **Trending Item** `TEXT`: 185×20, hug×hug, "Fire Storms in the forecast", Noto Sans Regular 15px
@@ -62,7 +70,7 @@ From `trending-bar.tokens.json`. References point at system tokens (`tokens/core
 | `trending-bar.base.trending-label.color` | `{color.theme.primary}` |
 | `trending-bar.base.trending-label.font-family` | `{font.family.noto-sans}` |
 | `trending-bar.base.trending-label.font-size` | `{font.size.14}` |
-| `trending-bar.base.trending-label.font-weight` | `{font.weight.bold}` |
+| `trending-bar.base.trending-label.font-weight` | `{font.weight.extrabold}` |
 
 ## Behavior and breakpoints
 
@@ -73,7 +81,7 @@ From `trending-bar.tokens.json`. References point at system tokens (`tokens/core
 
 - **Layout:** a horizontal row, 8px (`spacing/100`) top and bottom, the label and items 32px (`spacing/400`) apart, `color/gray/max` fill; it fills the Masthead's width and clips what doesn't fit.
 - **Alignment** (Karl, 2026-12-04): its sides line up with the page content column (1280px, centered, 8px `spacing/100` sides, as the Tab Nav): side padding `max(spacing/100, (100% − 1280px) / 2 + spacing/100)`, so 8px at 1040 and 1280px, 88px at 1440px, 328px at 1920px. The component is drawn at 1040px, so it shows 8px. The list is clipped at the column's right edge.
-- **Type:** label "Trending:" Noto Sans Bold 14 (`font/size/14`), uppercase, `color/theme/primary` (4.75:1 or more on every site; 5.5:1 Bold Coastal); items Noto Sans Regular 15 (`font/size/15`), `color/gray/min` (18.4:1), underlined on hover.
+- **Type:** label "Trending:" Noto Sans ExtraBold 14, the weight production's CSS asks for (`.trending-bar-wrapper > p`, 800; Karl, 2026-12-04: use 800 where production asks for it; `font/weight/extrabold` is new, pull request #18) (`font/size/14`), uppercase, `color/theme/primary` (4.75:1 or more on every site; 5.5:1 Bold Coastal); items Noto Sans Regular 15 (`font/size/15`), `color/gray/min` (18.4:1), underlined on hover.
 - **Properties:** Label and Item 1–4 (text).
 - **Accessibility:** the items are links in a list (aria-label "Trending"); every link in the Tab order.
 
@@ -85,10 +93,10 @@ From `trending-bar.tokens.json`. References point at system tokens (`tokens/core
 
 ## Where it is used
 
-Scope: instances in the Figma file **WordPress Elements** only (other files that use the library are not counted). Total: **21**.
+Scope: instances in the Figma file **WordPress Elements** only (other files that use the library are not counted). Total: **17**.
 
 Inside components: Masthead ×8.
-Placed on pages: Menus and Parts ×8, Homepage ×2, Article Page ×2, Section Front ×1.
+Placed on pages: Menus and Parts ×8, Article Page ×1.
 
 **Built from:** no nested components.
 

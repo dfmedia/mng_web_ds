@@ -173,11 +173,11 @@
         },
         "font-weight": {
           "$type": "fontWeight",
-          "$value": "{font.weight.bold}",
+          "$value": "{font.weight.extrabold}",
           "$extensions": {
             "com.mng": {
               "figma": {
-                "variable": "Type Primitives/font/style/bold"
+                "variable": "Type Primitives/font/style/extrabold"
               }
             }
           }
