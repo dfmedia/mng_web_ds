@@ -218,7 +218,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.button-frame.button.about.color` | `{color.gray.max}` |
 | `masthead.base.button-frame.button.about.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.button-frame.button.about.font-size` | `{font.size.16}` |
-| `masthead.base.button-frame.button.about.font-weight` | `{font.weight.bold}` |
+| `masthead.base.button-frame.button.about.font-weight` | `{font.weight.semibold}` |
 | `masthead.base.button-frame.powered-by-container.gap` | 2px |
 | `masthead.base.button-frame.powered-by-container.endless-tributes-black-logo-horizontal-1.height` | 20px |
 | `masthead.base.button-frame.powered-by-container.endless-tributes-black-logo-horizontal-1.width` | 74.9px |
@@ -274,7 +274,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.container.button-frame.button.about.color` | `{color.gray.max}` |
 | `masthead.base.container.button-frame.button.about.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.container.button-frame.button.about.font-size` | `{font.size.16}` |
-| `masthead.base.container.button-frame.button.about.font-weight` | `{font.weight.bold}` |
+| `masthead.base.container.button-frame.button.about.font-weight` | `{font.weight.semibold}` |
 | `masthead.base.container.container.height` | 42px |
 | `masthead.base.container.container.container.background` | `{color.gray.max}` |
 | `masthead.base.container.container.container.padding-left` | `{spacing.200}` |
@@ -658,7 +658,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.obits-nav.button-frame.button.about.color` | `{color.gray.max}` |
 | `masthead.base.obits-nav.button-frame.button.about.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.obits-nav.button-frame.button.about.font-size` | `{font.size.16}` |
-| `masthead.base.obits-nav.button-frame.button.about.font-weight` | `{font.weight.bold}` |
+| `masthead.base.obits-nav.button-frame.button.about.font-weight` | `{font.weight.semibold}` |
 | `masthead.base.obits-nav.et-logo.endless-tributes-logo.padding-bottom` | `{spacing.100}` |
 | `masthead.base.obits-nav.et-logo.endless-tributes-logo.padding-left` | `{spacing.100}` |
 | `masthead.base.obits-nav.et-logo.endless-tributes-logo.padding-right` | `{spacing.100}` |
@@ -734,7 +734,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.obits-nav-what-it-is.button-frame.button.about.color` | `{color.gray.max}` |
 | `masthead.base.obits-nav-what-it-is.button-frame.button.about.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.obits-nav-what-it-is.button-frame.button.about.font-size` | `{font.size.16}` |
-| `masthead.base.obits-nav-what-it-is.button-frame.button.about.font-weight` | `{font.weight.bold}` |
+| `masthead.base.obits-nav-what-it-is.button-frame.button.about.font-weight` | `{font.weight.semibold}` |
 | `masthead.base.obits-nav-what-it-is.container.background` | `{color.gray.max}` |
 | `masthead.base.obits-nav-what-it-is.container.height` | 102px |
 | `masthead.base.obits-nav-what-it-is.container.padding-left` | `{spacing.200}` |
@@ -883,7 +883,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.search-section.button-frame.button.about.color` | `{color.gray.max}` |
 | `masthead.base.search-section.button-frame.button.about.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.search-section.button-frame.button.about.font-size` | `{font.size.16}` |
-| `masthead.base.search-section.button-frame.button.about.font-weight` | `{font.weight.bold}` |
+| `masthead.base.search-section.button-frame.button.about.font-weight` | `{font.weight.semibold}` |
 | `masthead.base.search-section.powered-by-container.logo-container.padding-bottom` | `{spacing.100}` |
 | `masthead.base.search-section.powered-by-container.logo-container.padding-left` | `{spacing.100}` |
 | `masthead.base.search-section.powered-by-container.logo-container.padding-right` | `{spacing.100}` |
