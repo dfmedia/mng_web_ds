@@ -9,7 +9,7 @@ component_key: 5cf04e3021e4ccd5357b9d77f3d03e02ed41dc28
 variants: 110
 tokens: masthead.tokens.json
 skeleton: masthead.html
-exported: 2026-12-03
+exported: 2026-12-04
 ---
 
 # Masthead
@@ -179,7 +179,7 @@ Default variant `Default / XL-Desktop (≥1040px) / SectionFront` (hidden layers
             - **Vector** `VECTOR`: 31.91×22.5, fixed×fixed
             - **Vector** `VECTOR`: 15.79×22.89, fixed×fixed
         - **AccountMenu Container** `FRAME`: 300×64, horizontal, gap 16, padding 0/40/0/0, fixed×fixed
-          - **AccountMenu** `INSTANCE`: 294×64, horizontal, gap 8, padding 0/8/0/8, hug×fixed, instance of AccountMenu (Status=loggedOut, View=Closed, Device=(1040px and up), UserType=loggedOut)
+          - **AccountMenu** `INSTANCE`: 291×64, horizontal, gap 8, padding 0/8/0/8, hug×fixed, instance of AccountMenu (Status=loggedOut, View=Closed, Device=(1040px and up), UserType=loggedOut)
     - **Container** `FRAME`: 1040×66, horizontal, gap 0, padding 8/40/8/40, fill×hug
       - **Left column** `FRAME`: 320×40.73, horizontal, gap 0, padding 0/0/0/0, fill×hug
         - **Weather Bug** `INSTANCE`: 285.78×40.73, horizontal, gap 12, padding 0/0/0/0, hug×hug, instance of Weather Bug (Location=Masthead, Evening e-Edition=Off)
@@ -189,7 +189,7 @@ Default variant `Default / XL-Desktop (≥1040px) / SectionFront` (hidden layers
     - **Container** `FRAME`: 1040×48, vertical, gap 0, padding 0/0/0/0, fill×hug
       - **Top Nav** `INSTANCE`: 1071×48, horizontal, gap 32, padding 0/0/0/0, hug×fixed, instance of Top Nav ()
       - **Divider** `LINE`: 1040×0, fill×fixed
-    - **Trending** `FRAME`: 1040×36, horizontal, gap 32, padding 8/40/8/40, fill×hug
+    - **Trending** `FRAME`: 1040×36, horizontal, gap 32, padding 8/8/8/8, fill×hug
       - **Trending Label** `TEXT`: 78×19, hug×hug, "Trending:", Noto Sans Bold 14px
       - **Trending Item** `TEXT`: 261×20, hug×hug, "Dragon sightings near Fakeville shire", Noto Sans Regular 15px
       - **Trending Item** `TEXT`: 139×20, hug×hug, "Pseudonyms up 3-1", Noto Sans Regular 15px
@@ -599,8 +599,8 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.masthead-container.top-nav-container.trending.background` | `{color.gray.max}` |
 | `masthead.base.masthead-container.top-nav-container.trending.gap` | `{spacing.400}` |
 | `masthead.base.masthead-container.top-nav-container.trending.padding-bottom` | `{spacing.100}` |
-| `masthead.base.masthead-container.top-nav-container.trending.padding-left` | `{spacing.500}` |
-| `masthead.base.masthead-container.top-nav-container.trending.padding-right` | `{spacing.500}` |
+| `masthead.base.masthead-container.top-nav-container.trending.padding-left` | `{spacing.100}` |
+| `masthead.base.masthead-container.top-nav-container.trending.padding-right` | `{spacing.100}` |
 | `masthead.base.masthead-container.top-nav-container.trending.padding-top` | `{spacing.100}` |
 | `masthead.base.masthead-container.top-nav-container.trending.trending-item.color` | `{color.gray.min}` |
 | `masthead.base.masthead-container.top-nav-container.trending.trending-item.font-family` | `{font.family.noto-sans}` |
@@ -613,8 +613,8 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.masthead-container.trending.background` | `{color.gray.max}` |
 | `masthead.base.masthead-container.trending.gap` | `{spacing.400}` |
 | `masthead.base.masthead-container.trending.padding-bottom` | `{spacing.100}` |
-| `masthead.base.masthead-container.trending.padding-left` | `{spacing.500}` |
-| `masthead.base.masthead-container.trending.padding-right` | `{spacing.500}` |
+| `masthead.base.masthead-container.trending.padding-left` | `{spacing.100}` |
+| `masthead.base.masthead-container.trending.padding-right` | `{spacing.100}` |
 | `masthead.base.masthead-container.trending.padding-top` | `{spacing.100}` |
 | `masthead.base.masthead-container.trending.dragon-sightings-near-fakeville-shire.color` | `{color.gray.min}` |
 | `masthead.base.masthead-container.trending.dragon-sightings-near-fakeville-shire.font-family` | `{font.family.noto-sans}` |
@@ -1054,29 +1054,29 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.state-default.masthead-container.container.ad-blocks.height` | 250px |
 | `masthead.state-default.masthead-container.container.ad-blocks.width` | 970px |
 | `masthead.state-default.masthead-container.container.weather-bug.width` | 285.78px |
-| `masthead.state-default.masthead-container.menus-container.accountmenu-container.accountmenu.width` | 294px |
+| `masthead.state-default.masthead-container.menus-container.accountmenu-container.accountmenu.width` | 291px |
 | `masthead.state-default.masthead-container.top-nav-container.top-nav.width` | 1271px |
 | `masthead.state-default.section-menu.navmenu.width` | 366px |
 | `masthead.state-scrolled.masthead-container.container.height` | 48px |
-| `masthead.state-scrolled.masthead-container.masthead-container.section-menu-desktop.accountmenu.width` | 294px |
+| `masthead.state-scrolled.masthead-container.masthead-container.section-menu-desktop.accountmenu.width` | 291px |
 | `masthead.state-scrolled.section-menu.navmenu.width` | 768px |
 | `masthead.state-adfree-scrolled.masthead-container.container.height` | 48px |
 | `masthead.state-adfree-scrolled.masthead-container.masthead-container.section-menu-desktop.accountmenu.width` | 112px |
 | `masthead.state-default.page-sectionfront.masthead-container.container.padding-bottom` | `{spacing.100}` |
 | `masthead.state-default.page-sectionfront.masthead-container.container.padding-top` | `{spacing.100}` |
 | `masthead.state-default.page-sectionfront.masthead-container.container.top-nav.width` | 1071px |
-| `masthead.state-default.page-sectionfront.masthead-container.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 294px |
+| `masthead.state-default.page-sectionfront.masthead-container.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 291px |
 | `masthead.state-default.page-dashboard.masthead-container.container.padding-bottom` | `{spacing.100}` |
 | `masthead.state-default.page-dashboard.masthead-container.container.padding-top` | `{spacing.100}` |
 | `masthead.state-default.page-dashboard.masthead-container.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 112px |
 | `masthead.state-default.page-article.masthead-container.container.padding-bottom` | `{spacing.200}` |
 | `masthead.state-default.page-article.masthead-container.container.padding-top` | `{spacing.200}` |
 | `masthead.state-default.page-article.masthead-container.container.top-nav.width` | 1271px |
-| `masthead.state-default.page-article.masthead-container.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 294px |
+| `masthead.state-default.page-article.masthead-container.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 291px |
 | `masthead.state-default.page-bestreviews.masthead-container.container.padding-bottom` | `{spacing.100}` |
 | `masthead.state-default.page-bestreviews.masthead-container.container.padding-top` | `{spacing.100}` |
 | `masthead.state-default.page-bestreviews.masthead-container.container.top-nav.width` | 1625px |
-| `masthead.state-default.page-bestreviews.masthead-container.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 256px |
+| `masthead.state-default.page-bestreviews.masthead-container.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 253px |
 | `masthead.state-adfree.page-sectionfront.masthead-container.container.padding-bottom` | `{spacing.100}` |
 | `masthead.state-adfree.page-sectionfront.masthead-container.container.padding-top` | `{spacing.100}` |
 | `masthead.state-adfree.page-sectionfront.masthead-container.container.top-nav.width` | 1071px |
@@ -1213,9 +1213,9 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.device-lg-tableth-800-1039px.page-obituaries.root.width` | 1024px |
 | `masthead.device-md-tabletv-640-799px.page-obituaries.masthead-container.sectionmenu.width` | 88px |
 | `masthead.device-md-tabletv-640-799px.page-obituaries.root.width` | 768px |
-| `masthead.state-scrolled.page-sectionfront.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 294px |
-| `masthead.state-scrolled.page-home.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 294px |
-| `masthead.state-scrolled.page-bestreviews.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 256px |
+| `masthead.state-scrolled.page-sectionfront.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 291px |
+| `masthead.state-scrolled.page-home.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 291px |
+| `masthead.state-scrolled.page-bestreviews.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 253px |
 | `masthead.state-adfree-scrolled.page-sectionfront.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 112px |
 | `masthead.state-adfree-scrolled.page-home.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 112px |
 | `masthead.state-adfree-scrolled.page-bestreviews.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 66px |
@@ -1236,7 +1236,8 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 
 - **Bar:** `color/gray/max`; every variant ends in a 1px `color/gray/400` rule (production #9D9A98, design-vs-production 9.3).
 - **Below 1040px:** one 64px row: hamburger (SectionMenu) left, logo centered, account icon or avatar (AccountMenu) and search right. The Top Leaderboard sits under the rule: 970x250 at 800–1039px and 728x90 at 640–799px with 16px (`spacing/200`) around it; 320x50 at 360px and 320x100 at 340px with 8px (`spacing/100`) around it.
-- **1040px and up, top of the page:** a 64px menus row (All Sections left; Subscribe / Log In or the avatar, then search, 40px `spacing/500` right padding); the weather, date and logo row with Sponsorship 1 320x50 (8px `spacing/100` top and bottom, 40px `spacing/500` sides); the Top Nav (the Top Nav component: 48px tall with the items centered in it, as production; items 32px `spacing/400` apart, centered; on Section Front and BestReviews it lists the section's sub-sections); the rule; the Trending row (8px top and bottom, 40px sides, 32px apart); then the Top Leaderboard 970x250 with 16px above and below.
+- **1040px and up, top of the page:** a 64px menus row (All Sections left; Subscribe / Log In or the avatar, then search, 40px `spacing/500` right padding); the weather, date and logo row with Sponsorship 1 320x50 (8px `spacing/100` top and bottom, 40px `spacing/500` sides); the Top Nav (the Top Nav component: 48px tall with the items centered in it, as production; items 32px `spacing/400` apart, centered; on Section Front and BestReviews it lists the section's sub-sections); the rule; the Trending row (8px `spacing/100` top and bottom, items 32px `spacing/400` apart, its sides lined up with the page content: see Trending alignment); then the Top Leaderboard 970x250 with 16px above and below.
+- **Trending alignment** (Karl, 2026-12-04): at 1040px and up the Trending row lines up with the page content column (1280px, centered, 8px `spacing/100` sides, as the Tab Nav). "TRENDING:" starts `max(spacing/100, (100% − 1280px) / 2 + spacing/100)` from the left edge, and the list is clipped the same distance from the right edge: 8px at 1040 and 1280px, 88px at 1440px, 328px at 1920px. The Figma variants are drawn at 1040px, so 8px there. Only the Trending row moves: the Top Nav stays centered and clipped at both edges, and the rule and the scrolled bar don't change. Production's Trending has its own 1280px wrapper with 5px sides, centered on the window, so it misses its 1300px / 10px content column by 5–12.5px on all 6 review sites (design-vs-production 9.8).
 - **Type:** Top Nav items Noto Sans SemiBold 15 (`font/size/15`, `font/style/semibold`), 26px line height, `color/gray/min` (18.4:1) (Karl, 2026-12-03; Bold from 2026-11-02, Bold 16 before). Production's CSS asks for 600, but the themes load only the 400, 700 and 800 Noto Sans faces, so it renders Bold until the 600 face is loaded (design-vs-production 9.4). Trending label Noto Sans Bold 14 uppercase `color/theme/primary` (4.75:1 or more on every site; 5.5:1 Bold Coastal); Trending items Noto Sans Regular 15 `color/gray/min`. Section front: the section name under the logo. Section name (Section Front, Article, BestReviews at 1040px and up): Noto Serif Bold 40, line height 100%, as production (40px / 40px on the 6 review sites, 2026-11-25). The weather row with the Sponsorship is 66px on every page (8px, `spacing/100`, above and below the ad).
 - **Top Nav overflow:** the row keeps its natural width and is clipped at both edges when a site has more items than fit (11 on Chicago Tribune and Orlando Sentinel), as production does (design-vs-production 9.1).
 - **Scroll (Scrolled / AdFree-Scrolled):** after 55px of scrolling at 1040px and up (production's headroom offset: `.headroom--not-top` and `position: fixed` at 56px; checked 2026-11-16 on denverpost.com and mcall.com) and from the first pixel below 1040px, the masthead becomes a 64px bar fixed to the top of the viewport, with the rule and `shadow/masthead` (0 3px 3px, black 25%, production's value). The ads under it scroll away. No shadow at the top of the page. It stays shown scrolling down and back up (production's `headroom--unpinned` / `--pinned` don't hide it). On articles at 1040px and up the bar shows the section name, headline and share buttons instead of All Sections / Subscribe / Log In.
@@ -1267,17 +1268,18 @@ WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / 
 
 ## Known issues
 
-1. The Top Nav overflow at 1040–1322px is built in on purpose to match production (design-vs-production 9.1).
-2. The Top Nav row is a fixed 48px with the 26px items centered (11px above and below), as production (Karl, 2026-11-03; was 58px with 16px padding). The 48px height and 26px line height have no tokens.
-3. At 1040–1279px production wraps long nav items onto two lines (Chicago Tribune "Chicago Magazine"; Morning Call "Local News", "Photos and Videos", "Public Notices" at 1046px). The design doesn't show wrapping (design-vs-production 9.4).
-4. Article, Scrolled, XL-Desktop: the logo touches the section name and the row is wider than the bar, as in production (logo 20% and headline 62% with no gap, on all 6 review sites, measured 2026-12-03). A bug for production to fix (Karl, 2026-12-03): design-vs-production 9.7; the headline running under the share buttons is 9.2. Found 2026-10-30.
-5. Obituaries and Dashboard variants aren't audited for the design system yet (open item 17): they keep raw 14px and 2px gaps and 3px / 5px radii.
-6. The 7px top and bottom padding of the weather row (Home, Section Front, Article, Dashboard) was rounded to 8px (`spacing/100`) on 2026-10-30; the row height didn't change. Production not measured.
-7. The logo is the Fakeville Daily News placeholder drawn as vectors, not an instance of the Logo component (status open item 10(d)).
-8. The search bar's own shadow (production 0 3px 3px, 25%) hasn't been checked.
-9. Production's skip link (`a.sr-only`) sits outside `#page`, so it shows the theme's default primary instead of the site's on Denver Post (#007580, site #8E1024), Orlando Sentinel (#3F51B5, site #1776C4) and The Morning Call (#BC3B10, site #014B78); its padding is 10 / 30px and its type Helvetica 19.2px (design-vs-production 9.5).
-10. Skip link keyboard behavior in production (focus doesn't move, no scroll padding for the pinned bar, the jump lands on the Top Leaderboard ad): design-vs-production 9.6.
-11. **Values not bound to a token** (literal in the component tokens): `base` button-frame.button border-radius = 5px; `base` button-frame.powered-by-container gap = 2px; `base` button-frame.search-container.search-field gap = 8px; `base` container.button-frame.button border-radius = 5px; `base` container.container.container.search-field border-radius = 3px; `base` container.container.container.search-field gap = 8px; `base` masthead-container gap = 14px; `base` masthead-container.container gap = 14px; `base` masthead-container.header gap = 14px; `base` masthead-container.masthead-container gap = 14px; `base` masthead-container.mastheadtop.menus-container gap = 14px; `base` masthead-container.menus-container gap = 14px; and 17 more.
+1. Trending: Figma clips the row at the frame's edge, not at its 8px side padding, so the last item runs 8px further right in the drawing than in code, which clips the list at the content column's right edge (Karl, 2026-12-04). The 1280px column width has no layout token; code uses the WordPress grid's xl breakpoint (`breakpoint/wordpress-grid/xl`, the grid's 1280 container).
+2. The Top Nav overflow at 1040–1322px is built in on purpose to match production (design-vs-production 9.1).
+3. The Top Nav row is a fixed 48px with the 26px items centered (11px above and below), as production (Karl, 2026-11-03; was 58px with 16px padding). The 48px height and 26px line height have no tokens.
+4. At 1040–1279px production wraps long nav items onto two lines (Chicago Tribune "Chicago Magazine"; Morning Call "Local News", "Photos and Videos", "Public Notices" at 1046px). The design doesn't show wrapping (design-vs-production 9.4).
+5. Article, Scrolled, XL-Desktop: the logo touches the section name and the row is wider than the bar, as in production (logo 20% and headline 62% with no gap, on all 6 review sites, measured 2026-12-03). A bug for production to fix (Karl, 2026-12-03): design-vs-production 9.7; the headline running under the share buttons is 9.2. Found 2026-10-30.
+6. Obituaries and Dashboard variants aren't audited for the design system yet (open item 17): they keep raw 14px and 2px gaps and 3px / 5px radii.
+7. The 7px top and bottom padding of the weather row (Home, Section Front, Article, Dashboard) was rounded to 8px (`spacing/100`) on 2026-10-30; the row height didn't change. Production not measured.
+8. The logo is the Fakeville Daily News placeholder drawn as vectors, not an instance of the Logo component (status open item 10(d)).
+9. The search bar's own shadow (production 0 3px 3px, 25%) hasn't been checked.
+10. Production's skip link (`a.sr-only`) sits outside `#page`, so it shows the theme's default primary instead of the site's on Denver Post (#007580, site #8E1024), Orlando Sentinel (#3F51B5, site #1776C4) and The Morning Call (#BC3B10, site #014B78); its padding is 10 / 30px and its type Helvetica 19.2px (design-vs-production 9.5).
+11. Skip link keyboard behavior in production (focus doesn't move, no scroll padding for the pinned bar, the jump lands on the Top Leaderboard ad): design-vs-production 9.6.
+12. **Values not bound to a token** (literal in the component tokens): `base` button-frame.button border-radius = 5px; `base` button-frame.powered-by-container gap = 2px; `base` button-frame.search-container.search-field gap = 8px; `base` container.button-frame.button border-radius = 5px; `base` container.container.container.search-field border-radius = 3px; `base` container.container.container.search-field gap = 8px; `base` masthead-container gap = 14px; `base` masthead-container.container gap = 14px; `base` masthead-container.header gap = 14px; `base` masthead-container.masthead-container gap = 14px; `base` masthead-container.mastheadtop.menus-container gap = 14px; `base` masthead-container.menus-container gap = 14px; and 17 more.
 
 ## Files
 
@@ -1285,4 +1287,4 @@ WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / 
 - `masthead.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-03 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-04 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

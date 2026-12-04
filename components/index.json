@@ -1150,8 +1150,8 @@
       },
       "variants": 110,
       "instances": 68,
-      "knownIssues": 11,
-      "exported": "2026-12-03"
+      "knownIssues": 12,
+      "exported": "2026-12-04"
     },
     {
       "slug": "search-bar",

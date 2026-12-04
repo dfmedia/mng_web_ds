@@ -786,8 +786,8 @@
      "name": "Masthead",
      "where": "Menus and Parts, 456:2572 (110 variants)",
      "status": "In system",
-     "note": "The site header, on every page type (Home, Section Front, BestReviews, Article, Obituaries, Dashboard), at every screen width, at the top of the page and as the slim bar that stays at the top once the reader scrolls (from 55px of scrolling on desktop, as the live sites). Subscribers see no ads. Its parts are their own components: the section menu, account menu, weather, Top Nav and share buttons. \"Skip to content\" is the first thing keyboard users reach (since 2026-12-01). 2026-12-03: the Top Nav is its own component, its links in SemiBold. Not built here: the search field.",
-     "updated": "2026-12-03",
+     "note": "The site header, on every page type (Home, Section Front, BestReviews, Article, Obituaries, Dashboard), at every screen width, at the top of the page and as the slim bar that stays at the top once the reader scrolls (from 55px of scrolling on desktop, as the live sites). Subscribers see no ads. Its parts are their own components: the section menu, account menu, weather, Top Nav and share buttons. \"Skip to content\" is the first thing keyboard users reach (since 2026-12-01). 2026-12-03: the Top Nav is its own component, its links in SemiBold. 2026-12-04: the Trending row lines up with the page content at every desktop width. Not built here: the search field.",
+     "updated": "2026-12-04",
      "component": "Masthead"
     },
     {

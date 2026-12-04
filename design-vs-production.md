@@ -20,7 +20,7 @@
   - [7. Radius — buttons are 4px; 5px on a button is drift](#7-radius--buttons-are-4px-5px-on-a-button-is-drift)
   - [8. Breakpoints off the official sets — WordPress themes, trust indicators, digisubs (all 6 sites)](#8-breakpoints-off-the-official-sets--wordpress-themes-trust-indicators-digisubs-all-6-sites)
 - **Masthead and navigation**
-  - [9. Masthead — nav overflow, article scrolled-state headline and logo, nav bottom border and skip link](#9-masthead--nav-overflow-article-scrolled-state-headline-and-logo-nav-bottom-border-and-skip-link)
+  - [9. Masthead — nav overflow, article scrolled-state headline and logo, nav bottom border, skip link and Trending alignment](#9-masthead--nav-overflow-article-scrolled-state-headline-and-logo-nav-bottom-border-skip-link-and-trending-alignment)
   - [10. Navigation menus — section menu drawer, avatar, hidden duplicate links and device-class timing](#10-navigation-menus--section-menu-drawer-avatar-hidden-duplicate-links-and-device-class-timing)
   - [11. Account menu — shadow, keyboard, width, position and missing parts](#11-account-menu--shadow-keyboard-width-position-and-missing-parts)
   - [12. Tab Nav (World Cup tabs) — font, colors, spacing and breakpoint off the design system](#12-tab-nav-world-cup-tabs--font-colors-spacing-and-breakpoint-off-the-design-system)
@@ -1266,7 +1266,7 @@ Ordered theme > cluster > sub-theme > site, as above.
 | Where | Live value | Fix |
 |---|---|---|
 | `.subscribe-button` (header, footer and article paywall CTA) | padding 14px / 10px | Use Button Primary Default: 16px / 20px (`spacing/200` / `spacing/250`). Same fix as entry 26. |
-| Main content wrapper (left/right page gutter) | padding 0 10px | Use `spacing/100` (8px) or `spacing/150` (12px); confirm with design which one. |
+| Main content wrapper (left/right page gutter) | padding 0 10px | Use `spacing/100` (8px) (Karl, 2026-12-04; the Tab Nav and the Trending row already use it): a 1280px column with 8px sides. |
 | `ul.footer-menus`, `div.colophon` | padding 0 10px | Same as the page gutter. |
 
 **Context:** on that page 10px appears 17 times. The grid values are far more common (16px 79, 12px 46, 32px 36, 8px 34, 4px 28). Other off-grid values also appear (15px 38, 17px 20, 19px 17, 3px 28) and should be reviewed in a later pass.
@@ -1280,18 +1280,18 @@ Ordered theme > cluster > sub-theme > site, as above.
   font-size: 14px;      /* was 15px */
 }
 
-/* 6b. Page gutter. GUTTER = 8px (spacing/100) or 12px (spacing/150), pending Karl */
+/* 6b. Page gutter: 8px (spacing/100), Karl 2026-12-04 */
 .main-content-wrapper,   /* placeholder: the wrapper with padding: 0 10px today */
 ul.footer-menus,
 div.colophon {
-  padding-left: GUTTER;  /* was 10px */
-  padding-right: GUTTER; /* was 10px */
+  padding-left: 8px;  /* was 10px */
+  padding-right: 8px; /* was 10px */
 }
 ```
 
 Check after the change: the subscribe CTA keeps its 44px min height and its fill color per masthead, and the header, body and footer edges still line up with each other.
 
-**Status:** Open. 6a is ready for Engineering. 6b needs one design decision first (8px or 12px).
+**Status:** Open. 6a and 6b are ready for Engineering (6b decided 2026-12-04: 8px, Karl; the Trending row has to follow it, 9.8).
 
 ---
 
@@ -1332,7 +1332,7 @@ Check after the change: the subscribe CTA keeps its 44px min height and its fill
 
 ---
 
-## 9. Masthead — nav overflow, article scrolled-state headline and logo, nav bottom border and skip link
+## 9. Masthead — nav overflow, article scrolled-state headline and logo, nav bottom border, skip link and Trending alignment
 
 ### 9.1 Top nav bar overflows its container at the 1040–1279px (Tier 4) breakpoint
 
@@ -1460,6 +1460,28 @@ The headline's flex/width allocation fails to shrink correctly relative to the f
 **Fix:** keep the parts inside the bar with a gap between them: for example a flex row with `gap: 16px` (`spacing/200`), the logo and share buttons at their own width (`flex: none`), and the headline taking the rest (`flex: 1 1 auto; min-width: 0`) with one line and an ellipsis (`white-space: nowrap; overflow: hidden; text-overflow: ellipsis`). That also fixes 9.2.
 
 **Status:** Open. Added 2026-12-03.
+
+### 9.8 Trending row — doesn't line up with the page content (1040px and up)
+
+**Found:** 2026-12-04, measured on the homepage of all 6 review sites (identical CSS and results on all 6) at 1040, 1280, 1440 and 1920px (fixed-width same-site frames inside the page, no window resizing; Chrome with 15px classic scrollbars) and in a 1728px window. **Team:** CMS. Figma: WordPress Elements ▸ Masthead container ▸ "Production differences".
+
+**What happens now:** the Trending bar (`.trending-bar`, hidden below 1040px) is `width: 100vw` (at 1040–1279px `left: 10px; width: calc(100vw - 20px)`), and its `.trending-bar-wrapper` is centered inside it with `padding: 0 5px` and `max-width: 1280px` (80em, from 1280px; 1300px below). The page content is `#content`: `max-width: 1300px` (81.25em), `padding: 0 10px`, centered in the page, which doesn't include the scrollbar. So the two use different columns, different side padding and different centering widths:
+
+| Window | Content starts (`#primary`) | "TRENDING:" starts | Off by |
+|---|---|---|---|
+| 1040px | 10px | 15px | 5px right |
+| 1280px | 10px | 5px | 5px left |
+| 1440px | 72.5px | 85px | 12.5px right |
+| 1920px | 312.5px | 325px | 12.5px right |
+| 1728px window | 216.5px | 229px | 12.5px right |
+
+With overlay scrollbars (macOS default) the last three are 5px right. At 1040px the list also runs 10px past the content's right edge, under the scrollbar.
+
+**Design:** at 1040px and up the Trending row lines up with the page content column, the same column as the Tab Nav (12): 1280px, centered, 8px (`spacing/100`) sides. "TRENDING:" starts `max(8px, (100% − 1280px) / 2 + 8px)` from the left edge of the page and the list is clipped the same distance from the right: 8px at 1040 and 1280px, 88px at 1440px, 328px at 1920px (Karl, 2026-12-04; it was a fixed 40px, `spacing/500`). Production's 10px page gutter (6b) is 8px in the design (Karl, 2026-12-04), and the content column is 1280px with the gutter inside it, not 1300px with the gutter added.
+
+**Fix:** give the Trending wrapper the page content's column, centered on the page (not the window): for example `.trending-bar { width: 100%; left: auto; }` and `.trending-bar .trending-bar-wrapper { max-width: 1280px; margin: 0 auto; padding: 0 8px; }`, with `#content` on the same column (6b). The list keeps `overflow: hidden`, so it's clipped at the column's right edge.
+
+**Status:** Open. Added 2026-12-04.
 
 ---
 

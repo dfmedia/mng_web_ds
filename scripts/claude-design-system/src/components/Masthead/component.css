@@ -49,11 +49,21 @@
 .mngds-masthead__trending-item { margin: 0; padding: 0; }
 .mngds-masthead__trending-link:hover { text-decoration: underline; }
 .mngds-masthead__rule { height: 1px; background: var(--mng-color-gray-400); }
+/* Trending lines up with the page content column at 1040px and up (Karl, 2026-12-04): the column is 1280px
+   (the WordPress grid's xl container), centered, with 8px (spacing/100) sides, as the Tab Nav. "TRENDING:" starts at
+   max(spacing/100, (100% - 1280px) / 2 + spacing/100), 100% being the masthead's width, and the list is clipped the same
+   distance from the right. The Top Nav, the rule and the condensed bar don't change. */
 .mngds-masthead__trending {
-  display: flex; align-items: center; gap: var(--mng-spacing-400); padding: var(--mng-spacing-100) var(--mng-spacing-500); overflow: hidden; white-space: nowrap;
+  --mngds-masthead-column-inset: max(var(--mng-spacing-100), calc((100% - var(--mng-breakpoint-wordpress-grid-xl)) / 2 + var(--mng-spacing-100)));
+  display: flex; align-items: center; gap: var(--mng-spacing-400);
+  padding: var(--mng-spacing-100) var(--mngds-masthead-column-inset); overflow: hidden; white-space: nowrap;
 }
 .mngds-masthead__trending-label { font-size: var(--mng-font-size-14); font-weight: var(--mng-font-weight-bold); line-height: normal; text-transform: uppercase; color: var(--mng-color-theme-primary); flex-shrink: 0; }
-.mngds-masthead__trending-list { display: flex; gap: var(--mng-spacing-400); margin: 0; padding: 0; list-style: none; }
+/* Clipped at the column's right edge only; the 8px kept on the other sides leaves the links' focus outline whole. */
+.mngds-masthead__trending-list {
+  display: flex; gap: var(--mng-spacing-400); min-width: 0; margin: 0; padding: 0; list-style: none;
+  clip-path: inset(calc(-1 * var(--mng-spacing-100)) 0 calc(-1 * var(--mng-spacing-100)) calc(-1 * var(--mng-spacing-100)));
+}
 .mngds-masthead__trending-link { font-size: var(--mng-font-size-15); font-weight: var(--mng-font-weight-regular); line-height: normal; color: var(--mng-color-gray-min); text-decoration: none; }
 
 /* Top Leaderboard under the rule: 16px around it at 640px and up, 8px below */
