@@ -2001,6 +2001,25 @@ Everything else matches: spacing (16px `li` padding + 16px block padding, 12px p
 
 **Status:** Open. Added 2026-11-02; weight changed to SemiBold in the design 2026-12-03.
 
+### 16.11 Zone 1 Lead Article Card — "Related" header: weight, family, rule color and spacing
+
+**Found:** 2026-12-04. CSS `.feature-primary .primary-related-title` read on all 6 review sites at 1728px (the same rule everywhere; only the family changes by theme); computed styles and the full rule (border, padding, margin) on ocregister.com, the only homepage with a Related list that day. **Team:** CMS. Figma: WordPress Elements ▸ Homepage ▸ Zone 1 Lead Article Card (`3336:46157`), layer "Related Articles Header".
+
+**Design:** "Related" in Noto Serif SemiBold 12 (`font/family/noto-serif`, `font/style/semibold`, `font/size/12`; Karl, 2026-12-03; was Bold), auto line height (16px), `color/gray/200` (#5E5D5C), a 1px `color/gray/200` rule under it with no padding, 4px to the first item.
+
+**Production (differs from the design):**
+- **Weight:** CSS `font-weight: 600` on all 6, but no site loads a 600 face (Noto Sans 400 / 700 / 800 and Noto Serif 400 / 700), so it renders Bold. The design is SemiBold, so the CSS is right; load the 600 face (as 16.5 and 16.10).
+- **Family:** Noto Serif on Bold Coastal (ocregister, denverpost) and Measured Vibrant (chicagotribune, orlandosentinel), Noto Sans on Modern Earthy (canoncitydailyrecord, mcall): the theme heading family, like the Related titles in 16.10. Figma is fixed to Noto Serif. To decide (Karl): bind the header to `font/theme/heading-family`.
+- **Rule color #AAA7A4** (production's `--site-branding-gray-400`; read on ocregister): the design's rule is `color/gray/200` (#5E5D5C), much darker. The nearest token is `color/gray/400` (#A7A6A3). To decide (Karl): which one the design keeps.
+- **Spacing:** 3px (`padding-bottom: 0.25em`) between the text and the rule and 9px (`margin-bottom: 0.75em`) from the rule to the first item; line height 15px (`1.25`). On the 4 / 8 grid that's 4px (`spacing/050`) and 8px (`spacing/100`); the design has 0 and 4px. To decide (Karl): move Figma to 4 / 8.
+- **Text color #5D5B5A:** the design is `color/gray/200` (#5E5D5C); 6.6:1 on white either way.
+
+**Contrast:** `color/gray/200` on white 6.6:1 (passes AA for 12px text).
+
+**Fix:** keep `.primary-related-title` at 600 and load the 600 (SemiBold) faces of Noto Sans and Noto Serif; text color #5E5D5C (`color/gray/200`). The rule color and spacing wait on Karl's decision above.
+
+**Status:** Open. Added 2026-12-04.
+
 ---
 
 ## 17. Zone 1 slideshow (gallery lead) — type, spacing and colors off the design tokens; slide count not announced
