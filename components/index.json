@@ -642,6 +642,22 @@
       "exported": "2026-11-25"
     },
     {
+      "slug": "related-article-card",
+      "name": "RelatedArticleCard",
+      "group": "article-parts",
+      "layer": "wordpress",
+      "path": "components/wordpress/related-article-card/",
+      "figma": {
+        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
+        "node": "1252:4225",
+        "set": "RelatedArticleCard"
+      },
+      "variants": 16,
+      "instances": 40,
+      "knownIssues": 3,
+      "exported": "2026-12-04"
+    },
+    {
       "slug": "related-article-list-item",
       "name": "Related Article List Item",
       "group": "article-parts",
@@ -655,6 +671,22 @@
       "variants": 1,
       "instances": 75,
       "knownIssues": 5,
+      "exported": "2026-12-04"
+    },
+    {
+      "slug": "related-articles-images",
+      "name": "RelatedArticlesImages",
+      "group": "article-parts",
+      "layer": "wordpress",
+      "path": "components/wordpress/related-articles-images/",
+      "figma": {
+        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
+        "node": "1232:2925",
+        "set": "RelatedArticlesImages"
+      },
+      "variants": 8,
+      "instances": 0,
+      "knownIssues": 3,
       "exported": "2026-12-04"
     },
     {
