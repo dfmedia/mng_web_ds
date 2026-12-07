@@ -298,6 +298,76 @@
      "note": "Older modal on the same page."
     },
     {
+     "name": "OverlayContainers",
+     "where": "Embedded Login | 2026.11.20, 7654:903 (12 variants)",
+     "status": "To add",
+     "note": "The sign-in panel: Header, Body and Footer for every device, placement (bottom-docked on phones, centered, or near login for Social One Tap) and keyboard state (compact mode under 560px).",
+     "updated": "2026-12-07"
+    },
+    {
+     "name": "Header STICKY",
+     "where": "Embedded Login, 7654:642",
+     "status": "To add",
+     "note": "Site logo and close button; fixed at the top of the panel.",
+     "updated": "2026-12-07"
+    },
+    {
+     "name": "Body",
+     "where": "Embedded Login, 7654:675 (10 variants)",
+     "status": "To add",
+     "note": "The panel's scrolling content. Content = Log In, Register, Social One Tap, Reset 1 Email · Link, Reset 1 Email · Code, Reset 2 Link sent, Reset 3 New password, Reset 4 Password updated, Reset Alt Enter code, Loading. Properties: Show error banner, Show scroll indicator, Message.",
+     "updated": "2026-12-07"
+    },
+    {
+     "name": "Footer STICKY",
+     "where": "Embedded Login, 7654:664",
+     "status": "To add",
+     "note": "Main button + \"or\" question and link, and the Terms row, set by properties; compact mode keeps only the main button.",
+     "updated": "2026-12-07"
+    },
+    {
+     "name": "Social buttons",
+     "where": "Embedded Login, 7654:783 (2 variants)",
+     "status": "To add",
+     "note": "Apple, Facebook and Google sign-in buttons; Layout = Full width (panel) or Icons only (regiwall).",
+     "updated": "2026-12-07"
+    },
+    {
+     "name": "Error banner",
+     "where": "Embedded Login, 7654:792 (16 variants)",
+     "status": "To add",
+     "note": "The panel's single error slot (wraps InLineMessage): sign-in, sign-up, password reset and connection messages. Social sign-in failed comes per provider (Apple, Facebook, Google) for Log In and Register, and as a One Tap version for the Social One Tap panel (\"Please try again or log in with a different method.\", the link opens the Log In panel; 2026-12-07).",
+     "updated": "2026-12-07"
+    },
+    {
+     "name": "Scroll indicator",
+     "where": "Embedded Login, 7654:809 (3 variants)",
+     "status": "To add",
+     "note": "4px track on the panel body when it overflows; Position Top / Middle / Bottom.",
+     "updated": "2026-12-07"
+    },
+    {
+     "name": "Regiwall",
+     "where": "In-Line Content Containers | 2026.01.02, 7654:18867 (5 variants)",
+     "status": "To add",
+     "note": "Inline registration wall in articles: Subscribe, email field and icon-only social sign-in (\"Or continue with:\").",
+     "updated": "2026-12-07"
+    },
+    {
+     "name": "Keyboard",
+     "where": "Icons | 2026.08.28, 7654:988 (9 variants)",
+     "status": "Not a component",
+     "note": "Mock-ups of phone and iPad on-screen keyboards, used only to draw keyboard-open screens.",
+     "updated": "2026-12-07"
+    },
+    {
+     "name": "Account Activation panel content",
+     "where": "(none yet; Embedded Login file, Flow · Account Activation)",
+     "status": "To design",
+     "note": "A Body content for linking a print subscription (DSUB-2907), in design.",
+     "updated": "2026-12-07"
+    },
+    {
      "name": "InLineMessage",
      "where": "In-Line Content Containers | 2026.01.02, 2776:2 (114 variants)",
      "status": "Partial",
@@ -346,7 +416,7 @@
      "name": "Form Field",
      "where": "Form Fields | 2026.11.04, 6963:6863",
      "status": "In system",
-     "note": "An older Form Field set (used by the Embedded Login file) isn't part of the system.",
+     "note": "The Embedded Login file uses this main-library set (checked 2026-12-07).",
      "updated": "2026-11-24",
      "component": "FormField"
     },
@@ -355,40 +425,35 @@
      "where": "Form Fields | 2026.11.04, 7003:28636",
      "status": "In system",
      "updated": "2026-11-04",
-     "component": "NamePair",
-     "note": "An older Form Field set (used by the Embedded Login file) isn't part of the system."
+     "component": "NamePair"
     },
     {
      "name": "Form Field Assembly / Zip + Street #",
      "where": "Form Fields | 2026.11.04, 7003:28651",
      "status": "In system",
      "updated": "2026-11-04",
-     "component": "ZipStreet",
-     "note": "An older Form Field set (used by the Embedded Login file) isn't part of the system."
+     "component": "ZipStreet"
     },
     {
      "name": "Form Field Assembly / Zip + Phone",
      "where": "Form Fields | 2026.11.04, 7003:28666",
      "status": "In system",
      "updated": "2026-11-04",
-     "component": "ZipPhone",
-     "note": "An older Form Field set (used by the Embedded Login file) isn't part of the system."
+     "component": "ZipPhone"
     },
     {
      "name": "Form Field Assembly / Address block",
      "where": "Form Fields | 2026.11.04, 7003:28741",
      "status": "In system",
      "updated": "2026-11-04",
-     "component": "AddressBlock",
-     "note": "An older Form Field set (used by the Embedded Login file) isn't part of the system."
+     "component": "AddressBlock"
     },
     {
      "name": "Form Field Assembly / CC details",
      "where": "Form Fields | 2026.11.04, 7003:28816",
      "status": "In system",
      "updated": "2026-11-04",
-     "component": "CcDetails",
-     "note": "An older Form Field set (used by the Embedded Login file) isn't part of the system."
+     "component": "CcDetails"
     },
     {
      "name": "Password Requirement",
@@ -403,7 +468,7 @@
      "status": "In system",
      "updated": "2026-11-25",
      "component": "Password",
-     "note": "An older Form Field set (used by the Embedded Login file) isn't part of the system."
+     "note": "The Embedded Login file uses this main-library set (checked 2026-12-07)."
     },
     {
      "name": "Form Field Assembly / Verification Code",
@@ -411,15 +476,14 @@
      "status": "In system",
      "updated": "2026-11-24",
      "component": "VerificationCode",
-     "note": "An older Form Field set (used by the Embedded Login file) isn't part of the system."
+     "note": "The Embedded Login file uses this main-library set (checked 2026-12-07)."
     },
     {
      "name": "Form Field Assembly / Checkbox + Terms",
      "where": "Form Fields | 2026.11.04, 7003:29236",
      "status": "In system",
      "updated": "2026-11-04",
-     "component": "CheckboxTerms",
-     "note": "An older Form Field set (used by the Embedded Login file) isn't part of the system."
+     "component": "CheckboxTerms"
     },
     {
      "name": "Code Box",

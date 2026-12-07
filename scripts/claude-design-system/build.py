@@ -604,7 +604,7 @@ def icons_payload():
 
 # ---------------------------------------------------------------- inventory
 
-# Figma pages, for links in the Inventory's "In Figma" column (page ids read 2026-10-29).
+# Figma pages, for links in the Inventory's "In Figma" column (page ids read 2026-10-29; Embedded Login 2026-12-07).
 MAIN, WP, RD, LOGOS = "jFHYqhZbJjvWQmDI4myCsd", "b1iZxkFwtAYq9rElmnCAzd", "PhXogWaQcnNSnQqxyRu4b2", "oXaN4tEoa4GsH4x7kWpAFZ"
 FIGMA_PAGES = [  # (text at the start of an Inventory "where", file, page node)
     ("Main file, Colors collection; Color Pallets", MAIN, "2321:5"), ("Main file, Shadows", MAIN, "7376:25745"),
@@ -612,7 +612,7 @@ FIGMA_PAGES = [  # (text at the start of an Inventory "where", file, page node)
     ("Buttons", MAIN, "1079:34282"), ("Tooltips", MAIN, "7372:25702"), ("Modal Panels", MAIN, "1079:12064"),
     ("In-Line Content Containers", MAIN, "1079:15767"), ("Check Boxes", MAIN, "1079:30579"),
     ("Toggle Switches", MAIN, "1235:46"), ("Style Guide | Radio Buttons", MAIN, "1415:3442"),
-    ("Form Fields", MAIN, "1079:19470"), ("*** Dropdown Menus", MAIN, "1079:23173"), ("Icons", MAIN, "1082:55553"),
+    ("Form Fields", MAIN, "1079:19470"), ("Embedded Login", MAIN, "7651:2"), ("*** Dropdown Menus", MAIN, "1079:23173"), ("Icons", MAIN, "1082:55553"),
     ("Style Guide | Themes", MAIN, "1079:955"), ("Slider Carousel", MAIN, "1079:41688"),
     ("***Breakpoints and Page Templates", MAIN, "1782:1151"), ("Elements to be detailed still", MAIN, "0:1"),
     ("Menus and Parts", WP, "14:499"), ("Homepage", WP, "0:1"), ("Article Page", WP, "14:1697"),
