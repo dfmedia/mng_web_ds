@@ -12,7 +12,7 @@ h(Icon, { name: 'close', size: 16, label: 'Close' })    // meaningful on its own
 
 | Prop | Type | Default | |
 |---|---|---|---|
-| `name` | string | required | Production name, e.g. `close`, `arrow-right`, `access-time`, `new-tab`, `hamburger`, or a new icon's name, e.g. `arrow-right8`, `circle-left2`, `filter3`. `Icon.names` lists all 196: the production font's 171, then the next font build's 25. `Icon.categories` groups the 171 like the Figma Icon Categories page and puts the 25 in **New: next font build**. |
+| `name` | string | required | Production name, e.g. `close`, `arrow-right`, `access-time`, `new-tab`, `hamburger`, or a new icon's name, e.g. `arrow-right8`, `circle-left2`, `filter3`. `Icon.names` lists every icon: the production font's, then the next font build's 25. `Icon.categories` groups the 171 like the Figma Icon Categories page and puts the 25 in **New: next font build**. |
 | `size` | number or CSS length | `16` | Font size; the glyph is drawn on a 1em square. |
 | `color` | CSS color | inherits | Use a token: `var(--mng-color-gray-min)`, `var(--mng-color-theme-primary)`. |
 | `label` | string | none | Only for an icon that carries meaning with no visible text. |

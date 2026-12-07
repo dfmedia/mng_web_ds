@@ -115,7 +115,7 @@ The breakpoints are on the [Breakpoints and Page Templates page in Figma](https:
 
 The icons are on the [Icons page in Figma](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1082-55553).
 
-The icons are the set the live sites use, 171 icons in 6 groups, plus the 25 new icons of the next update of the set (the new arrows, circle arrows, sorts, filters and others), 196 in all, shown on the Components page under Icons. The 25 new ones are in their own group, **New: next font build**: use them like any other icon, by name; they aren't on the live sites until the new icon font ships. Their SVG files are also in **Assets › Icons Next Build**. Icons keep the names the sites use; only brand-new icons get new names. Payment card logos aren't part of the icon set: the credit card badges (American Express, Mastercard, Visa, Discover) are the **PaymentBadge** component, drawn with each brand's official artwork, and their SVG files are in **Assets › Payment Badges**.
+The icons are the set the live sites use, 171 icons in 6 groups, plus the 25 new icons of the next update of the set (the new arrows, circle arrows, sorts, filters and others), all shown on the Components page under Icons. The 25 new ones are in their own group, **New: next font build**: use them like any other icon, by name; they aren't on the live sites until the new icon font ships. Their SVG files are also in **Assets › Icons Next Build**. Icons keep the names the sites use; only brand-new icons get new names. Payment card logos aren't part of the icon set: the credit card badges (American Express, Mastercard, Visa, Discover) are the **PaymentBadge** component, drawn with each brand's official artwork, and their SVG files are in **Assets › Payment Badges**.
 
 ## Logos
 
