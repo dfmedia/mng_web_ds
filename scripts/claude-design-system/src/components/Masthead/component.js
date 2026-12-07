@@ -136,7 +136,7 @@ function MastheadSectionToggle(p) {
 function MastheadAccount(p) {
   var xl = p.device === 'XL-Desktop';
   return h(AccountMenu, { className: 'mngds-masthead__account-menu', status: p.adFree ? 'loggedIn' : 'loggedOut',
-    device: p.adFree ? '(all widths)' : (xl ? '(1040px and up)' : '(up to 1039px)'), user: p.user, accountLabel: p.accountLabel,
+    device: p.adFree ? '(all widths)' : (xl ? '(1040px and up)' : '(up to 1039px)'), user: p.user, accountLabel: p.accountLabel, panelLabel: p.panelLabel, items: p.items,
     onOpenChange: p.onAccountClick, showSearch: p.showSearch, onSearchClick: p.onSearchClick, searchLabel: p.searchLabel,
     subscribeHref: p.subscribeHref, onSubscribe: p.onSubscribe, logInHref: p.logInHref, onLogIn: p.onLogIn,
     subscribeLabel: p.subscribeLabel, logInLabel: p.logInLabel });
@@ -161,7 +161,7 @@ function MastheadBar(p) {
 
 var MASTHEAD_PROPS = ['page', 'device', 'state', 'adFree', 'ads', 'sticky', 'scrollRoot', 'scrollThreshold', 'navItems', 'navLabel', 'trending', 'trendingLabel',
   'date', 'temperature', 'eEditionLabel', 'eEditionHref', 'sectionsLabel', 'onMenuClick', 'menuOpen', 'menuId', 'onSearchClick', 'onSubscribe', 'onLogIn',
-  'subscribeHref', 'logInHref', 'onAccountClick', 'user', 'logo', 'siteName', 'homeHref', 'renderAd', 'className', 'sectionName', 'articleTitle',
+  'subscribeHref', 'logInHref', 'onAccountClick', 'accountLabel', 'panelLabel', 'accountItems', 'user', 'logo', 'siteName', 'homeHref', 'renderAd', 'className', 'sectionName', 'articleTitle',
   'onShare', 'onSave', 'saved', 'shareTheme', 'shareNetworks', 'pageTitle', 'showSearch', 'obitsSearchPlaceholder', 'onObitsSearch', 'onObitsFilter', 'submitObituaryHref', 'onSubmitObituary',
   'dashboardLabel', 'onDashboardMenuClick', 'dashboardMenuOpen', 'skipTo', 'skipLabel', 'onSkip', 'showSkipLink', 'skipLinkFocused', 'sectionHref', 'onSectionClick'];
 
@@ -213,7 +213,8 @@ function Masthead(props) {
     device: device, siteName: siteName, logo: props.logo, homeHref: props.homeHref,
     toggle: { device: device, label: props.sectionsLabel || 'All Sections', onClick: props.onMenuClick, menuOpen: props.menuOpen, menuId: props.menuId },
     account: { device: device, adFree: adFree, user: props.user, showSearch: showSearch, onSearchClick: props.onSearchClick, onSubscribe: props.onSubscribe, onLogIn: props.onLogIn,
-      subscribeHref: props.subscribeHref, logInHref: props.logInHref, onAccountClick: props.onAccountClick }
+      subscribeHref: props.subscribeHref, logInHref: props.logInHref, onAccountClick: props.onAccountClick,
+      accountLabel: props.accountLabel, panelLabel: props.panelLabel, items: props.accountItems }
   };
   var extra = {
     article: { sectionName: sectionName, sectionHref: props.sectionHref, onSectionClick: props.onSectionClick, articleTitle: props.articleTitle != null ? props.articleTitle : 'Roughly forty characters of the article title',

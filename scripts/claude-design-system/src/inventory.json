@@ -794,8 +794,8 @@
      "name": "Masthead",
      "where": "Menus and Parts, 456:2572 (110 variants)",
      "status": "In system",
-     "note": "The site header, on every page type (Home, Section Front, BestReviews, Article, Obituaries, Dashboard), at every screen width, at the top of the page and as the slim bar that stays at the top once the reader scrolls (from 55px of scrolling on desktop, as the live sites). Subscribers see no ads. Its parts are their own components: the section menu, account menu, weather, Top Nav and share buttons. \"Skip to content\" is the first thing keyboard users reach (since 2026-12-01). 2026-12-03: the Top Nav is its own component, its links in SemiBold. 2026-12-04: the Trending row lines up with the page content at every desktop width. Not built here: the search field.",
-     "updated": "2026-12-04",
+     "note": "The site header, on every page type (Home, Section Front, BestReviews, Article, Obituaries, Dashboard), at every screen width, at the top of the page and as the slim bar that stays at the top once the reader scrolls (from 55px of scrolling on desktop, as the live sites). Subscribers see no ads. Its parts are their own components: the section menu, account menu, weather, Top Nav and share buttons. \"Skip to content\" is the first thing keyboard users reach (since 2026-12-01). 2026-12-03: the Top Nav is its own component, its links in SemiBold. 2026-12-04: the Trending row lines up with the page content at every desktop width. 2026-12-07: a page can name the account button and add rows to the account menu. Not built here: the search field.",
+     "updated": "2026-12-07",
      "component": "Masthead"
     },
     {
@@ -873,10 +873,10 @@
     {
      "name": "AccountMenu",
      "where": "Menus and Parts, 910:16425 (7 variants)",
-     "note": "Built 2026-11-16: the account button (logged in or out), the open menu (subscriber, non-subscriber, payment problem) and the logged-out slide-in panel. 7 variants. On Obituaries and BestReviews it has no search button.",
+     "note": "Built 2026-11-16: the account button (logged in or out), the open menu (subscriber, non-subscriber, payment problem) and the logged-out slide-in panel. 7 variants. On Obituaries and BestReviews it has no search button. 2026-12-07: the button is named \"Account menu\" without the reader's name, and a page can add rows at the top of the menu (such as \"For You\").",
      "component": "AccountMenu",
      "status": "In system",
-     "updated": "2026-11-25"
+     "updated": "2026-12-07"
     },
     {
      "name": "SearchBar",

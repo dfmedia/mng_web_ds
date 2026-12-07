@@ -44,6 +44,12 @@ export interface MastheadProps extends React.HTMLAttributes<HTMLElement> {
   subscribeHref?: string;
   logInHref?: string;
   onAccountClick?: (e: React.MouseEvent) => void;
+  /** The account button's accessible name (AccountMenu's `accountLabel`). Default: logged in "Account menu", logged out "Log in or subscribe". */
+  accountLabel?: string;
+  /** The open account menu's accessible name (AccountMenu's `panelLabel`). Default "Account". */
+  panelLabel?: string;
+  /** Extra rows at the top of the logged-in account menu (AccountMenu's `items`): { label, href, onClick }. */
+  accountItems?: AccountMenuItem[];
   user?: MastheadUser;
   /** Replaces the Fakeville Daily News placeholder logo. */
   logo?: React.ReactNode;

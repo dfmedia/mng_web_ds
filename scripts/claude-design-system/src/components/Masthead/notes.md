@@ -22,6 +22,7 @@
 - The Weather Bug temperature is a third-party widget and stays Helvetica Bold, in Figma and here (Karl, 2026-10-30): `Helvetica, Arial, sans-serif` (Arial where Helvetica isn't installed). The date and E Edition link are Noto Sans.
 - **Fixed 2026-10-30:** the 800–1039px and 640–799px rules never applied (the CSS used `--lg-tableth` / `--md-tabletv`; the class names are `--lg-tablet-h` / `--md-tablet-v`). The 800–1039px bar now spreads its three columns and the 640–799px hamburger is 88px, as in Figma.
 - **Raw values on the other pages:** the 3px search-field radius (no radius token; `radius/sm` is 4px), the 10% "Powered by" tracking (no letter-spacing token), the 14px title-row gap and the 2px gap in the small "Powered by" lockup, all from Figma.
+- 2026-12-07 (For You prototype): `accountLabel`, `panelLabel` and `accountItems` reach the AccountMenu (the account props object never had `accountLabel`, so a page couldn't name the button, and React warned about an unknown `accountLabel` attribute on the header). Found, not fixed: the object also leaves out `searchLabel`, `subscribeLabel` and `logInLabel`, which the account area reads, and none of the menu's row links or handlers (`readerDashboardHref` … `logOutHref`, `onLogOut`), so in the Masthead every fixed row goes to `#` and Log Out does nothing.
 
 ### Behavior (Gherkin)
 

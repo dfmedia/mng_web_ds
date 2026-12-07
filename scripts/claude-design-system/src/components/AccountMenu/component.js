@@ -15,7 +15,8 @@ function accountMenuStr(v, d) { return v == null ? d : String(v); }
 function AccountMenuRow(p) {
   var Tag = p.href ? 'a' : 'button';
   var attrs = { className: cx('mngds-account-menu__row', p.state && 'is-' + p.state), role: 'menuitem' };
-  if (p.href) attrs.href = p.href; else { attrs.type = 'button'; attrs.onClick = p.onClick; }
+  /* onChoose (the extra `items` rows, 2026-12-07): runs on a link or a button and closes the menu. */
+  if (p.href) { attrs.href = p.href; if (p.onChoose) attrs.onClick = p.onChoose; } else { attrs.type = 'button'; attrs.onClick = p.onChoose || p.onClick; }
   return h('li', { role: 'none' },
     h(Tag, attrs,
       h('span', { className: 'mngds-account-menu__row-text' },
@@ -33,7 +34,9 @@ function AccountMenuNewsletter(p) {
 
 function AccountMenuTrigger(p) {
   var loggedOut = p.status === 'loggedOut';
-  var name = p.label || (loggedOut ? 'Log in or subscribe' : 'Account menu' + (p.user && p.user.name ? ', ' + p.user.name : ''));
+  /* Logged in, the name is "Account menu" without the reader's name (2026-12-07; production: "Account menu dropdown", but
+     aria-haspopup and aria-expanded already say it opens a menu). The avatar is decorative to the name. `label` overrides. */
+  var name = p.label || (loggedOut ? 'Log in or subscribe' : 'Account menu');
   var u = p.user || {};
   return h('button', { type: 'button', ref: p.triggerRef, className: 'mngds-account-menu__trigger', 'aria-haspopup': 'true',
       'aria-expanded': p.open ? 'true' : 'false', 'aria-controls': p.panelId, 'aria-label': name, onClick: p.onClick, onKeyDown: p.onKeyDown },
@@ -121,14 +124,20 @@ function AccountMenu(props) {
         h(AccountMenuNewsletter, { prompt: props.newsletterPrompt, href: props.newsletterHref, onClick: props.onNewsletter })));
   } else if (open) {
     var nonSub = userType === 'nonSub';
-    var rows = [
+    /* `items` (2026-12-07, For You prototype gap F8): extra rows before the fixed ones, drawn with the same row markup.
+       Choosing one runs its onClick and closes the menu as Esc does (focus back to the trigger). */
+    var extraRows = (props.items || []).filter(Boolean).map(function (it, i) {
+      return { key: 'item-' + i, label: it.label, href: it.href,
+        onChoose: function (e) { if (it.onClick) it.onClick(e); setOpen(false); } };
+    });
+    var rows = extraRows.concat([
       { label: 'Reader Dashboard', href: props.readerDashboardHref || '#' },
       { label: 'Subscription', sub: subType, href: props.subscriptionHref || '#' },
       { label: 'Gifted Articles', sub: nonSub ? (props.giftedPrompt || 'Subscribe for access') : props.giftedNote, subLink: nonSub, href: props.giftedHref || '#' },
       { label: 'Saved Articles', sub: nonSub ? (props.savedPrompt || 'Subscribe to Premium for access') : props.savedNote, subLink: nonSub, href: props.savedHref || '#' },
       { label: 'Contact us', href: props.contactHref || '#' },
       { label: 'Log Out', chevron: false, href: props.logOutHref, onClick: props.onLogOut }
-    ];
+    ]);
     panel = h('div', { id: panelId, ref: panelRef, className: 'mngds-account-menu__panel mngds-account-menu__panel--dropdown', onKeyDown: onPanelKey },
       h('div', { className: 'mngds-account-menu__header' },
         h('p', { className: 'mngds-account-menu__name' }, userName),
@@ -140,7 +149,7 @@ function AccountMenu(props) {
             h('p', { className: 'mngds-account-menu__alert-text' }, props.alertText || 'We’re having trouble processing the payment for your subscription. To keep reading uninterrupted, please update your payment information today.')),
           h(ButtonPrimary, { label: props.alertButtonLabel || 'Update Payment Info', href: props.updatePaymentHref, onClick: props.onUpdatePayment })) : null),
       h('ul', { className: 'mngds-account-menu__rows', role: 'menu', 'aria-label': props.panelLabel || 'Account' },
-        rows.map(function (r, i) { return h(AccountMenuRow, Object.assign({ key: i, state: props.rowState && props.rowState[r.label] }, r)); })),
+        rows.map(function (r, i) { return h(AccountMenuRow, Object.assign({ key: r.key || i, state: props.rowState && props.rowState[r.label] }, r)); })),
       props.marketing ? h('div', { className: 'mngds-account-menu__marketing' }, props.marketing) : null,
       props.showNewsletter === false ? null : h(AccountMenuNewsletter, { prompt: props.newsletterPrompt, href: props.newsletterHref, onClick: props.onNewsletter }));
   }
@@ -149,7 +158,7 @@ function AccountMenu(props) {
     'onOpenChange', 'fullWidth', 'showSearch', 'onSearchClick', 'searchLabel', 'accountLabel', 'panelLabel', 'subscribeHref', 'onSubscribe', 'logInHref',
     'onLogIn', 'subscribeLabel', 'logInLabel', 'subscribeNowLabel', 'readerDashboardHref', 'subscriptionHref', 'giftedHref', 'savedHref', 'contactHref',
     'logOutHref', 'onLogOut', 'giftedPrompt', 'savedPrompt', 'giftedNote', 'savedNote', 'marketing', 'showNewsletter', 'newsletterPrompt', 'newsletterHref',
-    'onNewsletter', 'alertTitle', 'alertText', 'alertButtonLabel', 'updatePaymentHref', 'onUpdatePayment', 'rowState', 'className', 'id']), {
+    'onNewsletter', 'alertTitle', 'alertText', 'alertButtonLabel', 'updatePaymentHref', 'onUpdatePayment', 'rowState', 'items', 'className', 'id']), {
     ref: rootRef,
     className: cx('mngds-account-menu', 'mngds-account-menu--' + slug(status), open && 'is-open', inline && 'mngds-account-menu--inline',
       props.fullWidth && 'mngds-account-menu--full-width', wide && 'mngds-account-menu--wide', props.className)

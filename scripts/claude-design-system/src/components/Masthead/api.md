@@ -4,6 +4,7 @@ The site header for every WordPress page type (`page`: Home, SectionFront, Artic
 const { Masthead } = window.mng_web_design_system;
 h(Masthead, { onMenuClick: openSections, onSearchClick: openSearch })               // anonymous: ads, Subscribe / Log In
 h(Masthead, { adFree: true, user: { name: 'Gina Moreno' }, onAccountClick: open })  // subscriber: no ads, avatar
+h(Masthead, { adFree: true, user, accountItems: [{ label: 'For You', href: '/for-you' }] })  // an extra first row in the account menu
 h(Masthead, { page: 'Article', sectionName: 'Sports', articleTitle: headline, onShare: share })  // article page
 h(Masthead, { page: 'Obituaries', onObitsSearch: findObit, submitObituaryHref: '/submit' })     // Endless Tributes obituaries (search hidden, its space kept)
 h(Masthead, { page: 'BestReviews', adFree: true, navItems: categoryLinks })                   // BestReviews: categories as sub-sections, search hidden, its space kept
@@ -38,9 +39,12 @@ h(Masthead, { state: 'Scrolled', device: 'XL-Desktop' })                        
 | `navItems`, `trending` | strings or `{ label, href, onClick }`. On Section Front and BestReviews, `navItems` are the sub-section list items | the Figma sample (Section Front: its sub-sections; BestReviews: its categories, then Deals) |
 | `date`, `temperature`, `eEditionLabel`, `eEditionHref` | weather bug text (1040px and up; `WeatherBug`, Location = Masthead) | the Figma sample |
 | `eveningEdition`, `eveningLabel`, `eveningHref` | the second e-Edition link (several markets) | off |
-| `user` | `{ name, initials, imageSrc, status, alert }`: the subscriber's avatar (UserPic Small, 30px); `status: 'Active'` and `alert` show its dots | initials of "Reader" |
+| `user` | `{ name, initials, imageSrc, status, alert }`: the subscriber's avatar (UserPic Small, 30px); `status: 'Active'` and `alert` show its dots. The picture or initials come from the reader's login email, outside our platform (when nothing is found, the head-and-shoulders outline); the avatar is decorative to the account button's name | initials of "Reader" |
 | `onMenuClick`, `menuOpen`, `menuId` | the All Sections / hamburger button (`aria-expanded`, `aria-controls`) | |
 | `onSearchClick`, `onSubscribe`, `onLogIn`, `subscribeHref`, `logInHref`, `onAccountClick` | actions | |
+| `accountLabel` | the account button's accessible name (AccountMenu's `accountLabel`; since 2026-12-07 the Masthead passes it on) | logged in `'Account menu'` (no reader name), logged out `'Log in or subscribe'` |
+| `panelLabel` | the open account menu's accessible name (AccountMenu's `panelLabel`) | `'Account'` |
+| `accountItems` | extra rows at the top of the logged-in account menu, before Reader Dashboard (AccountMenu's `items`): `[{ label, href, onClick }]`. The first one gets focus when the menu opens; choosing one closes the menu as Esc does | none |
 | `logo`, `siteName`, `homeHref` | replace the Fakeville Daily News placeholder | placeholder |
 
 Renders "Skip to content" first (an `a` to `skipTo`, visually hidden until focused, at the top left of the full masthead), then `header` (top of the page, with the Top Nav as `nav aria-label="Main"`, or the section name and its sub-section nav, labelled with the section name, on a Section Front or BestReviews) and the sticky bar after it. While the bar is hidden it has `visibility: hidden` and `aria-hidden`, so keyboard and screen-reader users meet one set of controls at a time.

@@ -12,6 +12,14 @@ export interface AccountMenuUser {
   background?: string;
   color?: string;
 }
+export interface AccountMenuItem {
+  /** The row's text. */
+  label: string;
+  /** The row is a link (a role="menuitem"); without href it's a button, as Log Out. */
+  href?: string;
+  /** Runs when the reader chooses the row; the menu then closes as with Esc. */
+  onClick?: (e: React.MouseEvent) => void;
+}
 export interface AccountMenuProps extends React.HTMLAttributes<HTMLDivElement> {
   /** Figma Status. Default 'loggedIn'. */
   status?: 'loggedOut' | 'loggedIn' | 'alert';
@@ -33,6 +41,12 @@ export interface AccountMenuProps extends React.HTMLAttributes<HTMLDivElement> {
   defaultOpen?: boolean;
   onOpenChange?: (open: boolean) => void;
   /** false: hide the search button but keep its space, empty (production's obituaries). Default true. */
+  /** The trigger's accessible name. Default: logged in "Account menu" (no reader name; 2026-12-07), logged out "Log in or subscribe". */
+  accountLabel?: string;
+  /** The open menu's accessible name (the logged-in menu list, the logged-out dialog). Default "Account". */
+  panelLabel?: string;
+  /** Extra rows at the top of the logged-in menu, before Reader Dashboard (For You prototype, 2026-12-07). Logged-out readers see no rows. */
+  items?: AccountMenuItem[];
   showSearch?: boolean;
   onSearchClick?: () => void;
   readerDashboardHref?: string;
