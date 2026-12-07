@@ -125,24 +125,22 @@ The same two stacks apply on every theme; each theme only chooses which one its 
 
 ### 2.1 Arvo, Droid Serif, Droid Sans, Source Sans Pro and Open Sans — replace with Noto
 
-**Found:** 2026-12-07, every `font-family` in the CSS read on the homepages of all 6 review sites (Chrome). **Team:** CMS for our stylesheets; Ad Ops and the vendors for third-party widgets. **Rule (Karl, 2026-12-07):** Arvo, Droid Sans, Source Sans Pro and Open Sans don't belong in production anywhere or in the design system; every place that points to them uses Noto instead. Droid Serif is included with Droid Sans (it's the Droid face our own CSS names).
+**Found:** 2026-12-07, every `font-family` in the CSS read on the homepages of all 6 review sites (Chrome). **Team:** CMS. **Rule (Karl, 2026-12-07):** Arvo, Droid Sans, Droid Serif, Source Sans Pro and Open Sans don't belong in production anywhere or in the design system; every place in our code that points to them uses Noto instead. Third-party widgets and ads that set their own fonts are outside our control and aren't part of this fix.
 
 **Production:** none of these fonts is loaded on any of the 6 sites except Arvo, so text set in them falls back to Helvetica / Arial (or Georgia).
 
-| Font | Where (all 6 review sites unless noted) | Replace with |
+| Font | Where (all 6 review sites) | Replace with |
 |---|---|---|
 | Arvo | Bold Coastal's Google Fonts request (`…\|Arvo:400,400i,700,700i`, ocregister and denverpost); no CSS rule on the homepages names it | Remove it from the request |
-| Droid Serif | `mng-digisubs.styles.css`: `#article-sharing-title` and `.explainer-text, .info-icon`; also a fallback in two Bold Coastal stacks | Noto Serif stack (`"Noto Serif", Georgia, "Times New Roman", serif`, entry 2) |
+| Droid Serif | `mng-digisubs.styles.css` (digisubs plugin): `#article-sharing-title` and `.explainer-text, .info-icon`; also a fallback in two Bold Coastal stacks | Noto Serif stack (`"Noto Serif", Georgia, "Times New Roman", serif`, entry 2) |
 | Source Sans Pro | `.subscriber-only-tag` in all three theme stylesheets (22.1) | Noto Sans stack (`"Noto Sans", "Helvetica Neue", Arial, sans-serif`, entry 2) |
-| Open Sans | `.publication-text` in the theme stylesheets; `.wx-widget-hdr` (weather widget header) | Noto Sans stack |
-| Open Sans (third party) | the video player's inline styles (`.vp-…` classes); Cañon City's scores widget (`.csGWrap`, which loads Open Sans 400 / 700 itself); the CitySpark "Sponsored" chips (22) | Noto Sans, in each vendor's template or settings |
-| Droid Sans (third party) | the Nativo sponsored unit's inline styles (`.ntv-box .ntv-disc`, `.ntv-box time`; seen on ocregister, orlandosentinel and mcall) | Noto Sans, in the Nativo template (Ad Ops, as 22) |
+| Open Sans | `.publication-text` in the theme stylesheets; `.wx-widget-hdr` (weather widget header, in the WordPress CSS bundle `/_static/`) | Noto Sans stack |
 
-**Design system:** none of these fonts is used by any token, by any component in WordPress Elements or the main library, or by the Claude design system (checked 2026-12-07). The main library still has them in documentation and legacy frames: the Fonts page's TribPub specimens, the older `Button` sets in `Frame 13001` on the Buttons page, the Style Guide | Themes and OLD Color Pallets pages, and "Elements to be detailed still".
+Droid Sans isn't named anywhere in our CSS on the 6 sites.
 
-**Not in this entry:** Poppins (the video player and Nativo bylines, third party) and Roboto Condensed (CitySpark, entry 21) aren't Noto either.
+**Design system:** no token, component or Claude design system file uses these fonts. Figma (2026-12-07): the main library's Style Guide | Themes page (documentation; 340 text layers) moved to Noto Sans (from Source Sans Pro and Open Sans) and Noto Serif (from Droid Serif and Arvo), same styles; WordPress Elements had none. The labels there still name the production CSS fonts in their text.
 
-**Fix:** remove Arvo from Bold Coastal's Google Fonts request; in our stylesheets set `#article-sharing-title`, `.explainer-text` and `.info-icon` to the Noto Serif stack and `.subscriber-only-tag`, `.publication-text` and `.wx-widget-hdr` to the Noto Sans stack; ask the video player, scores widget, CitySpark and Nativo vendors to use Noto Sans. Every weight these elements use is loaded once 9.4 ships.
+**Fix:** remove Arvo from Bold Coastal's Google Fonts request; set `#article-sharing-title`, `.explainer-text` and `.info-icon` to the Noto Serif stack and `.subscriber-only-tag`, `.publication-text` and `.wx-widget-hdr` to the Noto Sans stack. Every weight these elements use is loaded once 9.4 ships.
 
 **Status:** Open. Added 2026-12-07.
 
