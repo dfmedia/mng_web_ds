@@ -81,7 +81,7 @@ From `password-requirement.tokens.json`. References point at system tokens (`tok
 - The icon shape changes with the state, so met is never shown by color alone.
 - Icon and text 4px apart (`spacing/050`), centered. Text Noto Sans Regular 13 (Desktop) or 12 (Mobile), line height auto.
 - Used only inside Form Field Assembly / Password, three rows stacked with no gap; set each row's State from the assembly's exposed properties.
-- **Screen readers:** each row is read with its state (met or not met); announce changes politely, not on every keystroke.
+- **Screen readers:** each row is read with its state (met or not met). A requirement is announced once when it becomes met; other keystrokes aren't announced (Karl, 2026-12-07).
 
 ## Accessibility
 

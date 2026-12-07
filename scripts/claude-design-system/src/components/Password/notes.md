@@ -3,7 +3,7 @@
 
 ### Behavior (Gherkin)
 
-The same Gherkin as the Figma spec (2026-11-25). Behavior only; sizes, colors and tokens are in the spec above.
+The same Gherkin as the Figma spec (2026-11-25; screen reader announcements 2026-12-07). Behavior only; sizes, colors and tokens are in the spec above.
 
 ```gherkin
 Feature: Password requirements
@@ -32,6 +32,12 @@ Feature: Password requirements
     Given a screen reader is on
     When the reader moves to the requirements list
     Then each requirement is read with its state, met or not met
-    # Announce changes politely, not on every keystroke. Met is never shown by color alone.
+    # Met is never shown by color alone.
+
+  Scenario: A requirement becomes met while a screen reader is on
+    Given a screen reader is on
+    When the reader types a password that meets a requirement
+    Then the screen reader announces that requirement once, as met
+    And no other keystroke is announced
 ```
 - **Masked value:** the dots that show while the password is hidden have 10% letter spacing on the 16px value (CSS `letter-spacing: 0.1em`, 1.6px), so they don't run together; the same in Reader Dashboard (Karl, 2026-11-24: no token needed, documented in the spec).
