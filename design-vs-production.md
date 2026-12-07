@@ -138,7 +138,7 @@ The same two stacks apply on every theme; each theme only chooses which one its 
 
 Droid Sans isn't named anywhere in our CSS on the 6 sites.
 
-**Design system:** no token, component or Claude design system file uses these fonts. Figma (2026-12-07): the main library's Style Guide | Themes page (documentation; 340 text layers) moved to Noto Sans (from Source Sans Pro and Open Sans) and Noto Serif (from Droid Serif and Arvo), same styles; WordPress Elements had none. The labels there still name the production CSS fonts in their text.
+**Design system:** no token, component, Figma documentation or Claude design system file uses these fonts (checked 2026-12-07).
 
 **Fix:** remove Arvo from Bold Coastal's Google Fonts request; set `#article-sharing-title`, `.explainer-text` and `.info-icon` to the Noto Serif stack and `.subscriber-only-tag`, `.publication-text` and `.wx-widget-hdr` to the Noto Sans stack. Every weight these elements use is loaded once 9.4 ships.
 
