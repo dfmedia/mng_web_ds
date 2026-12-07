@@ -70,11 +70,11 @@
      "updated": "2026-10-29"
     },
     {
-     "name": "Icon font (171 icons)",
+     "name": "Icon font (171 icons) and the next font build's 25 new icons",
      "where": "Main file, Icons | 2026.08.28",
      "status": "In system",
-     "note": "Icon component.",
-     "updated": "2026-10-29",
+     "note": "Icon component. The 25 new icons are in its card under New: next font build (2026-12-07), drawn from their SVG until the new font ships.",
+     "updated": "2026-12-07",
      "component": "Icon"
     },
     {
@@ -88,9 +88,10 @@
     {
      "name": "Icons, next font build (25 new, 2 redrawn)",
      "where": "Icons page, Pending Updates",
-     "status": "Partial",
-     "note": "New icon artwork for the next update of the icon set; here as pictures until the sites get it. 8 new arrows added 2026-12-02.",
-     "updated": "2026-12-02"
+     "status": "In system",
+     "note": "The 25 new icons are in the Icon component (2026-12-07; drawn from their SVG until the sites get the new font) and in Assets › Icons Next Build. 8 new arrows added 2026-12-02. The 2 redrawn icons (notification, notification2) still draw the production glyphs.",
+     "updated": "2026-12-07",
+     "component": "Icon"
     },
     {
      "name": "Placeholder logos (Fakeville Daily News, Newspaper Town Times, Newspaper Town News)",

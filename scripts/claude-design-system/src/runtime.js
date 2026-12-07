@@ -60,7 +60,8 @@ function Icon(props) {
       return h('span', { key: i, className: 'mngds-icon__layer', style: { color: l[1] } }, String.fromCodePoint(parseInt(l[0], 16)));
     }) : cp ? String.fromCodePoint(parseInt(cp, 16)) : '');
 }
-Icon.names = Object.keys(ICONS);
+/* Every icon in the system: the production font's, then the next font build's (Karl, 2026-12-07). */
+Icon.names = Object.keys(ICONS).concat(Object.keys(NEXT_ICONS).filter(function (n) { return !ICONS[n]; }));
 Icon.categories = ICON_CATEGORIES;
 Icon.meta = ICON_META;
 

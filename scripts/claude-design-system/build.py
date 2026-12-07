@@ -588,6 +588,8 @@ def payment_badges_payload():
             "svg": svg, "w": b["width"], "h": b["height"], "name": d["brands"][b["brand"]]["name"]}
     return out
 
+NEXT_CATEGORY = "New: next font build"
+
 def icons_payload():
     d = load("tokens/icons/icons.json")
     icons = {i["name"]: i["codepoint"].replace("U+", "").lower() for i in d["icons"]}
@@ -599,6 +601,15 @@ def icons_payload():
     for i in d["icons"]:
         if i.get("layers"):  # multi-color glyphs (google-color): stacked pieces with their own colors
             meta[i["name"]]["layers"] = [[l["codepoint"].replace("U+", "").lower(), l["color"].lower()] for l in i["layers"]]
+    # The next font build's new icons are part of the system (Karl, 2026-12-07), in their own category until the
+    # font ships (CI-14848): listed with the others (Icon.names, Icon.categories, the Icon card), drawn from their SVG.
+    nxt = [i for i in d.get("nextFontBuild", {}).get("add", []) if (REPO / "tokens/icons" / i.get("artwork", "")).is_file()]
+    if nxt:
+        cats[NEXT_CATEGORY] = sorted((i["name"] for i in nxt), key=str.lower)
+        for i in nxt:
+            meta[i["name"]] = {"status": "next-build", "artwork": i.get("artworkSource"), "icomoon": i.get("icomoonName"),
+                               "codepoint": i.get("codepoint"),
+                               "description": i.get("description") or "Next font build (CI-14848): not on the live sites yet"}
     return icons, cats, meta, d
 
 
