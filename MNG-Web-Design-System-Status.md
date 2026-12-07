@@ -9,6 +9,7 @@
 > - **WordPress Elements is Noto Sans and Noto Serif**: checked every text layer; the only other fonts are the Weather Bug temperature (Helvetica, 58, a standing exception) and the Gherkin boxes (Noto Sans Mono, the Gherkin rule).
 > - **Embedded Login, library text:** Ad Blocks stay as they are (Noto Serif, Karl: fine as long as it's Noto). Regiwall (`171:81239`, Row · Default, one of 9 instances; brought into view for Karl): the article placeholder and "Thanks for reading!" / "Unlock this story…" are Noto Serif 15 / 20 / 15px; the three share circles under the card are typed placeholders in Inter Regular 16px ("f", "X" and a gift emoji), not icons. Waiting on Karl.
 > - **Reader Dashboard v2.0 font pass** added to its to-do list (open item 2), not started.
+> - **Style Guide | Themes out of scope** for all design system work unless Karl says otherwise (`CLAUDE.md`, Figma files).
 > - **Repo:** drift 2.1 and 9.4, `dist/README.md` (one line, from `build.py`), `CLAUDE.md`; build and validate pass.
 >
 > **Earlier, 2026-12-07 (Embedded Login),** for **Embedded Login: two behavior decisions, the social sign-in failure banner for every provider and in Social One Tap, and the Embedded Login components in the Inventory** (Karl; items 7–9 of the Embedded Login list). All Figma work is in the main library; **it needs publishing, then Karl accepts the update in Embedded Login** (`TNNwY1VzAbexGLLFglO4EM`).
