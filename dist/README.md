@@ -18,3 +18,13 @@ CSS variables are `--mng-` + the token path (`--mng-color-theme-primary`, `--mng
 Sizes are px, with a `-rem` twin (16px base). Colors are hex, with an `-rgb` twin (`0 117 128`) for `rgb(var(...) / 50%)`.
 Shadows are complete `box-shadow` values (`--mng-shadow-lg`); in CSS their offsets and blur stay `var(--mng-spacing-*)`.
 Tailwind: `shadow-mng-sm` / `-md` / `-lg` (prefixed so Tailwind's own `shadow-sm` etc. still work).
+
+## Fonts
+
+These files set font families and weights; they don't load the font files. Load them with this Google Fonts request, the same on every theme; production doesn't load the 600 and 800 faces yet (UX, 2026-12-07; `design-vs-production.md` 9.4, Jira CI-14848):
+
+```html
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&family=Noto+Serif:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700&family=Noto+Sans+Mono:wght@400;600;700;800&display=swap">
+```
+
+`--mng-font-weight-semibold` (600) and `--mng-font-weight-extrabold` (800) render Bold if their faces aren't loaded. `--mng-font-weight-medium` (500) isn't in the request yet, so it renders Regular. Bold Coastal sites also load Arvo today (`&family=Arvo:ital,wght@0,400;0,700;1,400;1,700`).
