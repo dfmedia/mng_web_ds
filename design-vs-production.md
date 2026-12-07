@@ -123,6 +123,29 @@ The same two stacks apply on every theme; each theme only chooses which one its 
 
 **Status:** Open.
 
+### 2.1 Arvo, Droid Serif, Droid Sans, Source Sans Pro and Open Sans — replace with Noto
+
+**Found:** 2026-12-07, every `font-family` in the CSS read on the homepages of all 6 review sites (Chrome). **Team:** CMS for our stylesheets; Ad Ops and the vendors for third-party widgets. **Rule (Karl, 2026-12-07):** Arvo, Droid Sans, Source Sans Pro and Open Sans don't belong in production anywhere or in the design system; every place that points to them uses Noto instead. Droid Serif is included with Droid Sans (it's the Droid face our own CSS names).
+
+**Production:** none of these fonts is loaded on any of the 6 sites except Arvo, so text set in them falls back to Helvetica / Arial (or Georgia).
+
+| Font | Where (all 6 review sites unless noted) | Replace with |
+|---|---|---|
+| Arvo | Bold Coastal's Google Fonts request (`…\|Arvo:400,400i,700,700i`, ocregister and denverpost); no CSS rule on the homepages names it | Remove it from the request |
+| Droid Serif | `mng-digisubs.styles.css`: `#article-sharing-title` and `.explainer-text, .info-icon`; also a fallback in two Bold Coastal stacks | Noto Serif stack (`"Noto Serif", Georgia, "Times New Roman", serif`, entry 2) |
+| Source Sans Pro | `.subscriber-only-tag` in all three theme stylesheets (22.1) | Noto Sans stack (`"Noto Sans", "Helvetica Neue", Arial, sans-serif`, entry 2) |
+| Open Sans | `.publication-text` in the theme stylesheets; `.wx-widget-hdr` (weather widget header) | Noto Sans stack |
+| Open Sans (third party) | the video player's inline styles (`.vp-…` classes); Cañon City's scores widget (`.csGWrap`, which loads Open Sans 400 / 700 itself); the CitySpark "Sponsored" chips (22) | Noto Sans, in each vendor's template or settings |
+| Droid Sans (third party) | the Nativo sponsored unit's inline styles (`.ntv-box .ntv-disc`, `.ntv-box time`; seen on ocregister, orlandosentinel and mcall) | Noto Sans, in the Nativo template (Ad Ops, as 22) |
+
+**Design system:** none of these fonts is used by any token, by any component in WordPress Elements or the main library, or by the Claude design system (checked 2026-12-07). The main library still has them in documentation and legacy frames: the Fonts page's TribPub specimens, the older `Button` sets in `Frame 13001` on the Buttons page, the Style Guide | Themes and OLD Color Pallets pages, and "Elements to be detailed still".
+
+**Not in this entry:** Poppins (the video player and Nativo bylines, third party) and Roboto Condensed (CitySpark, entry 21) aren't Noto either.
+
+**Fix:** remove Arvo from Bold Coastal's Google Fonts request; in our stylesheets set `#article-sharing-title`, `.explainer-text` and `.info-icon` to the Noto Serif stack and `.subscriber-only-tag`, `.publication-text` and `.wx-widget-hdr` to the Noto Sans stack; ask the video player, scores widget, CitySpark and Nativo vendors to use Noto Sans. Every weight these elements use is loaded once 9.4 ships.
+
+**Status:** Open. Added 2026-12-07.
+
 ---
 
 ## 3. Color Tokens — Universal Grays and Alert colors (all three themes)
@@ -1396,7 +1419,7 @@ The headline's flex/width allocation fails to shrink correctly relative to the f
 
 **Found:** 2026-11-02. CSS read on all 6 review sites (identical rules); what renders measured in Chrome on one site per theme (ocregister.com Bold Coastal, chicagotribune.com Measured Vibrant, mcall.com Modern Earthy) at 1046px (1040–1279 tier) and 1286px (1280 and up), plus ocregister.com at 1920px. **Team:** CMS. Figma: WordPress Elements ▸ Menus and Parts ▸ `Top Nav` (`3949:47041`) and `Top Nav Item` (`3949:47039`), inside the XL-Desktop Home, SectionFront, Article and BestReviews variants of `Masthead` (`456:2572`), Default and AdFree (its own component since 2026-12-03; it was a frame in each variant).
 
-**Production:** `.nav-primary .menu > li > a { font: 600 0.9375em/1.73333 "Noto Sans" }` = 15px, weight 600, 26px line height, at every desktop width (an earlier `700 1em/1` rule is overridden; the `max-width: 79.9375em` rule keeps 15px). But the themes' Google Fonts request loads no 600 face, so the browser draws weight 600 with the **700 (Bold)** file. The request, read on all 6 review sites 2026-12-07 (all `display=swap`): **Bold Coastal** (ocregister, denverpost) `family=Noto+Sans:400,700|Noto+Serif:400,400i,700,700i|Arvo:400,400i,700,700i`, no 600 and no 800; **Measured Vibrant** (chicagotribune, orlandosentinel) and **Modern Earthy** (canoncitydailyrecord, mcall) `family=Noto+Sans:400,700,800|Noto+Serif:400,400i,700,700i,800`, no 600. (Before 2026-12-07 this entry said every theme loads Noto Sans 400 / 700 / 800 and Noto Serif 400 / 700; Bold Coastal has no 800 face and the other two themes do load Noto Serif 800.) Checked two ways on all three themes: `document.fonts.load('600 15px "Noto Sans"')` returns the 700 face, and every nav item's rendered width equals Bold's to the hundredth of a pixel (e.g. "Entertainment" 109.88px Bold vs. 101.82px Regular). Same pattern as the Headline List Item and Related Article List Item (600 in CSS, rendered Bold).
+**Production:** `.nav-primary .menu > li > a { font: 600 0.9375em/1.73333 "Noto Sans" }` = 15px, weight 600, 26px line height, at every desktop width (an earlier `700 1em/1` rule is overridden; the `max-width: 79.9375em` rule keeps 15px). But the themes' Google Fonts request loads no 600 face, so the browser draws weight 600 with the **700 (Bold)** file. The request, read on all 6 review sites 2026-12-07 (all `display=swap`): **Bold Coastal** (ocregister, denverpost) `family=Noto+Sans:400,700|Noto+Serif:400,400i,700,700i|Arvo:400,400i,700,700i`, no 600 and no 800; **Measured Vibrant** (chicagotribune, orlandosentinel) and **Modern Earthy** (canoncitydailyrecord, mcall) `family=Noto+Sans:400,700,800|Noto+Serif:400,400i,700,700i,800`, no 600. (Before 2026-12-07 this entry said every theme loads Noto Sans 400 / 700 / 800 and Noto Serif 400 / 700; Bold Coastal has no 800 face and the other two themes do load Noto Serif 800. Arvo doesn't belong in production, 2.1.) Checked two ways on all three themes: `document.fonts.load('600 15px "Noto Sans"')` returns the 700 face, and every nav item's rendered width equals Bold's to the hundredth of a pixel (e.g. "Entertainment" 109.88px Bold vs. 101.82px Regular). Same pattern as the Headline List Item and Related Article List Item (600 in CSS, rendered Bold).
 
 **Design (Karl, 2026-12-03: SemiBold; was Bold from 2026-11-02):** the nav items are Noto Sans **SemiBold 15** (`font/size/15`, `font/style/semibold`), the weight production's CSS asks for, **26px** line height (no line-height token), `color/gray/min` on `color/gray/max` (18.4:1). Was Bold 16 (`font/size/16`) with auto line height (22px). The row is a fixed **48px** with the items centered, as production (Karl, 2026-11-03; it was 54px, then 58px for a day with 16px `spacing/200` padding).
 
@@ -1419,7 +1442,7 @@ The headline's flex/width allocation fails to shrink correctly relative to the f
 https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Noto+Serif:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700&family=Noto+Sans+Mono:wght@400;600;700;800&display=swap
 ```
 
-Checked against Google Fonts 2026-12-07: all 16 faces return. In each theme's request the Noto families become exactly these; anything else in the request stays as it is (this fix doesn't cover other families). Then `.nav-primary .menu > li > a { font-weight: 600 }` and every other 600 rule above renders SemiBold, the Trending label renders ExtraBold on every theme, the e-Edition links render Medium and Noto Sans italic is a real italic. Add `white-space: nowrap` to the nav links together with the overflow fix in 9.1. SemiBold text is narrower than Bold, so the row gets a little shorter. Jira: CI-14848 (Wes; description, AC and a comment, 2026-12-07; Karl: the ticket names only Noto faces).
+Checked against Google Fonts 2026-12-07: all 16 faces return. In each theme's request the Noto families become exactly these. Arvo comes out of Bold Coastal's request (2.1). Then `.nav-primary .menu > li > a { font-weight: 600 }` and every other 600 rule above renders SemiBold, the Trending label renders ExtraBold on every theme, the e-Edition links render Medium and Noto Sans italic is a real italic. Add `white-space: nowrap` to the nav links together with the overflow fix in 9.1. SemiBold text is narrower than Bold, so the row gets a little shorter. Jira: CI-14848 (Wes; description, AC and a comment, 2026-12-07; Karl: the ticket's fonts are the Noto faces and DM Serif Display, Regular and Italic, for Special Article templates only).
 
 **Status:** Open. Added 2026-11-02; design changed to SemiBold 2026-12-03; 2026-12-07: the requests read on all 6 sites, and the fix asks for every Noto Sans and Noto Serif face the sites ask for (400, 400 italic, 500, 600, 700, 700 italic, 800 as listed) plus Noto Sans Mono 400–800 (CI-14848).
 

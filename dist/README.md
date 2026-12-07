@@ -27,4 +27,4 @@ These files set font families and weights; they don't load the font files. Load 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Noto+Serif:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700&family=Noto+Sans+Mono:wght@400;600;700;800&display=swap">
 ```
 
-That's Noto Sans 400, 400 italic, 500, 600, 700, 800; Noto Serif 400, 400 italic, 600, 700, 700 italic, 800; Noto Sans Mono 400, 600, 700, 800. Without a face the browser draws the nearest one it has: `--mng-font-weight-semibold` (600) and `--mng-font-weight-extrabold` (800) render Bold, `--mng-font-weight-medium` (500) renders Regular.
+That's Noto Sans 400, 400 italic, 500, 600, 700, 800; Noto Serif 400, 400 italic, 600, 700, 700 italic, 800; Noto Sans Mono 400, 600, 700, 800. Without a face the browser draws the nearest one it has: `--mng-font-weight-semibold` (600) and `--mng-font-weight-extrabold` (800) render Bold, `--mng-font-weight-medium` (500) renders Regular. Arvo, Droid Sans / Droid Serif, Source Sans Pro and Open Sans aren't part of the design system (`design-vs-production.md` 2.1).
