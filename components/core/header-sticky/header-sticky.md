@@ -87,7 +87,7 @@ From `header-sticky.tokens.json`. References point at system tokens (`tokens/cor
 The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; OverlayContainers places the panel per device.
 
 - **Size:** 324px wide, 64px tall; compact mode (visible area under 560px) 48px, logo row only.
-- **Look:** `color/gray/max` background, a 1px `color/gray/500` bottom border, top corners 8px (`radius/lg`), bottom 0px; drop shadow blur 8px, #000000 at 25%.
+- **Look:** `color/gray/max` background, a 1px `color/gray/500` bottom border, top corners 8px (`radius/lg`), bottom 0px; drop shadow blur 8px, #000000 at 25%. The header keeps its own shadow inside the panel, and the panel has its own (Karl, 2026-12-08).
 - **Layout:** 16px top and bottom (compact mode 8px), 32px left and right in the component; the logo (`Logo Container`, the site logo, 32px tall) is centered across the header; the close button (Button In-Line Close, 40×40) sits at the right.
 - **Behavior:** stays in place while the body scrolls; shrinks to 48px when the keyboard opens and the visible area is under 560px, and returns to 64px when it closes.
 
@@ -115,8 +115,7 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 ## Known issues
 
 1. The drop shadow (blur 8px, #000000 at 25%) is a raw value, not a shadow token.
-2. The spec text on the Embedded Login page puts the corners and shadow on the panel; in Figma they are on the header itself.
-3. **Values not bound to a token** (literal in the component tokens): `base` root padding-bottom = 16px; `base` root padding-left = 32px; `base` root padding-right = 32px; `base` root padding-top = 16px.
+2. **Values not bound to a token** (literal in the component tokens): `base` root padding-bottom = 16px; `base` root padding-left = 32px; `base` root padding-right = 32px; `base` root padding-top = 16px.
 
 ## Files
 

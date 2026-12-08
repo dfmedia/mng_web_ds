@@ -14,7 +14,7 @@ exported: 2026-12-08
 
 # Regiwall
 
-> The registration wall (regwall) inline in an article: a card with "Thanks for reading!", a subtext, the email field, "Or continue with:" and the icon-only social sign-in buttons, and the Subscribe button. Breakpoint = Narrow Mobile, Mobile, Tablet Vertical, Tablet Horizontal, Desktop; each variant is a whole screen with a placeholder paragraph above the card.
+> The registration wall (regwall) inline in an article: a card with "Thanks for reading!", a subtext, the email field, "Or continue with:" and the icon-only social sign-in buttons, and the Subscribe button. Breakpoint = Narrow Mobile, Mobile, Tablet Vertical, Tablet Horizontal, Desktop; each variant is a whole screen with a placeholder paragraph above the card. Context only (Karl, 2026-12-08): these screens are here to show the circular social sign-in buttons in the existing regwall; the regwall design itself isn't part of the system work for now, so its known issues are noted, not worked.
 
 ## Figma
 

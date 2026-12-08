@@ -191,7 +191,7 @@ From `overlay-containers.tokens.json`. References point at system tokens (`token
 
 *Screens narrower than 340px: the panel is the screen width minus 16px. Compact mode (header 48px, footer = main button only) whenever the visible area is under 560px, which is every phone with the keyboard open and iPad landscape.*
 
-- **Panel** (Modal Frame): 324px wide on every device and placement (screens narrower than 340px: screen width minus 16px), white, 8px corners (`radius/lg`; top corners only when bottom-docked), drop shadow blur 16px, offset 6 / 8px, #000000 at 25%, clips its content. Height hugs the content; when it is taller than the visible area the panel fills it and only the body scrolls.
+- **Panel** (Modal Frame): 324px wide on every device and placement (screens narrower than 340px: screen width minus 16px), white, 8px corners (`radius/lg`; top corners only when bottom-docked), drop shadow blur 16px, offset 6 / 8px, #000000 at 25%, clips its content. Header STICKY and Footer STICKY keep their own shadows (blur 8px, 25%) inside it, drawn over the body (Karl, 2026-12-08). Height hugs the content; when it is taller than the visible area the panel fills it and only the body scrolls.
 - **Placement:** phones (XS, SM) bottom-docked; tablets and desktop centered. Social One Tap view on tablets and desktop: 80px from the top of the viewport, right-aligned with a 40px margin (so the account menu stays visible behind it).
 - **Margins:** at least 16px top and bottom, 8px left and right.
 - **Overlay:** covers the whole viewport, #000000 at 25%. Configurable (2026-11-17): footer items, overlay opacity, and tapping the overlay to close: Never, Always, or Only when the form is empty (default).

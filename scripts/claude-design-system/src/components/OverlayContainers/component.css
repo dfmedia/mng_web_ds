@@ -25,7 +25,7 @@
 }
 .mngds-overlay-containers--inline .mngds-overlay-containers__panel { max-width: 100%; }
 .mngds-overlay-containers__panel--bottom-docked { border-radius: var(--mng-overlay-containers-base-modal-frame-border-radius) var(--mng-overlay-containers-base-modal-frame-border-radius) 0 0; }
-.mngds-overlay-containers__panel > .mngds-header-sticky, .mngds-overlay-containers__panel > .mngds-footer-sticky { flex: none; max-width: none; box-shadow: none; }
+.mngds-overlay-containers__panel > .mngds-header-sticky, .mngds-overlay-containers__panel > .mngds-footer-sticky { flex: none; max-width: none; position: relative; z-index: 1; } /* both keep their own shadow inside the panel, over the body (Figma; Karl, 2026-12-08) */
 .mngds-overlay-containers__panel > .mngds-header-sticky { padding-left: 0; padding-right: 0; }
 .mngds-overlay-containers__panel--bottom-docked > .mngds-footer-sticky { border-radius: 0; }
 .mngds-overlay-containers__body { flex: 0 1 auto; max-width: none; }

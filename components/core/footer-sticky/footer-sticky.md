@@ -90,11 +90,11 @@ From `footer-sticky.tokens.json`. References point at system tokens (`tokens/cor
 The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; OverlayContainers places the panel per device.
 
 - **Size:** 324px wide; height hugs the content (157px with all parts).
-- **Look:** `color/gray/max` background, a 1px `color/gray/600` top border, bottom corners 8px (`radius/lg`); drop shadow blur 8px, #000000 at 25%.
+- **Look:** `color/gray/max` background, a 1px `color/gray/600` top border, bottom corners 8px (`radius/lg`); drop shadow blur 8px, #000000 at 25%. The footer keeps its own shadow inside the panel, and the panel has its own (Karl, 2026-12-08).
 - **Button container:** 8px padding, 8px between the main button and the link row.
 - **Main button:** Button Tertiary or Button Primary (Mobile); the label is the button's own text (Title Case: "Continue", "Create Account", "Send Link", "Send Code", "Verify Code", "Save Password"). Tertiary while every field is empty, Primary once any field has a value.
 - **Link row:** the "Link question" text ("Need an account?", Noto Sans Regular 14px, `color/gray/min`) and a Button Linkstyle link ("Sign Up Now"), centered, 8px apart.
-- **Terms row:** `color/gray/200` background, 16px top and bottom, 8px between; "Terms of Service • Privacy Policy" as Hyperlinks in `color/gray/max` (6.5:1 on `color/gray/200`).
+- **Terms row:** `color/gray/200` background, 16px top and bottom, 8px between; "Terms of Service • Privacy Policy" as Hyperlinks in `color/gray/max`, white on dark gray (6.5:1 on `color/gray/200`; Karl, 2026-12-08).
 - **Properties:** Show main button, Show link, Link question, Show Terms. Compact mode (visible area under 560px): the footer keeps only the main button (56px); the link and the Terms row move to the end of the body.
 - **Waiting for a response:** the main button shows State=Loading (Spinner, waiting label such as "Logging In…"); every other button and link in the panel is disabled, the sign-in buttons included (Button Social-Login State=Disabled), and the close button stays visible but disabled.
 
@@ -122,8 +122,7 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 ## Known issues
 
 1. The drop shadow (blur 8px, #000000 at 25%) is a raw value, not a shadow token.
-2. The spec text says the Terms links are `color/gray/min`; in Figma they are `color/gray/max` on `color/gray/200`.
-3. **Values not bound to a token** (literal in the component tokens): `base` button-container padding-bottom = 8px; `base` button-container padding-left = 8px; `base` button-container padding-right = 8px; `base` button-container padding-top = 8px; `base` button-container.main-button-link gap = 8px; `base` button-container.main-button-link.or-alternative gap = 8px; `base` button-container.main-button-link.or-alternative.need-an-account font-family = Noto Sans; `base` button-container.main-button-link.or-alternative.need-an-account font-size = 14px; `base` button-container.main-button-link.or-alternative.need-an-account font-weight = 400; `base` tos gap = 8px; `base` tos padding-bottom = 16px; `base` tos padding-top = 16px; and 3 more.
+2. **Values not bound to a token** (literal in the component tokens): `base` button-container padding-bottom = 8px; `base` button-container padding-left = 8px; `base` button-container padding-right = 8px; `base` button-container padding-top = 8px; `base` button-container.main-button-link gap = 8px; `base` button-container.main-button-link.or-alternative gap = 8px; `base` button-container.main-button-link.or-alternative.need-an-account font-family = Noto Sans; `base` button-container.main-button-link.or-alternative.need-an-account font-size = 14px; `base` button-container.main-button-link.or-alternative.need-an-account font-weight = 400; `base` tos gap = 8px; `base` tos padding-bottom = 16px; `base` tos padding-top = 16px; and 3 more.
 
 ## Files
 

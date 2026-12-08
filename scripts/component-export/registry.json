@@ -2240,14 +2240,13 @@
       "description": "The Embedded Login panel header: the site logo and the close button, fixed at the top of the panel while the body scrolls.",
       "rules": [
         "**Size:** 324px wide, 64px tall; compact mode (visible area under 560px) 48px, logo row only.",
-        "**Look:** `color/gray/max` background, a 1px `color/gray/500` bottom border, top corners 8px (`radius/lg`), bottom 0px; drop shadow blur 8px, #000000 at 25%.",
+        "**Look:** `color/gray/max` background, a 1px `color/gray/500` bottom border, top corners 8px (`radius/lg`), bottom 0px; drop shadow blur 8px, #000000 at 25%. The header keeps its own shadow inside the panel, and the panel has its own (Karl, 2026-12-08).",
         "**Layout:** 16px top and bottom (compact mode 8px), 32px left and right in the component; the logo (`Logo Container`, the site logo, 32px tall) is centered across the header; the close button (Button In-Line Close, 40×40) sits at the right.",
         "**Behavior:** stays in place while the body scrolls; shrinks to 48px when the keyboard opens and the visible area is under 560px, and returns to 64px when it closes."
       ],
       "breakpoints": "The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; OverlayContainers places the panel per device.",
       "knownIssues": [
-        "The drop shadow (blur 8px, #000000 at 25%) is a raw value, not a shadow token.",
-        "The spec text on the Embedded Login page puts the corners and shadow on the panel; in Figma they are on the header itself."
+        "The drop shadow (blur 8px, #000000 at 25%) is a raw value, not a shadow token."
       ],
       "production": "Embedded Login design (main library page \"Embedded Login\", and the Embedded Login file `TNNwY1VzAbexGLLFglO4EM`, where every screen uses these components). Not checked against production.",
       "accessibility": [
@@ -2301,18 +2300,17 @@
       "description": "The Embedded Login panel footer: the main button, the \"Need an account?\" question and link, and the Terms row, fixed at the bottom of the panel while the body scrolls.",
       "rules": [
         "**Size:** 324px wide; height hugs the content (157px with all parts).",
-        "**Look:** `color/gray/max` background, a 1px `color/gray/600` top border, bottom corners 8px (`radius/lg`); drop shadow blur 8px, #000000 at 25%.",
+        "**Look:** `color/gray/max` background, a 1px `color/gray/600` top border, bottom corners 8px (`radius/lg`); drop shadow blur 8px, #000000 at 25%. The footer keeps its own shadow inside the panel, and the panel has its own (Karl, 2026-12-08).",
         "**Button container:** 8px padding, 8px between the main button and the link row.",
         "**Main button:** Button Tertiary or Button Primary (Mobile); the label is the button's own text (Title Case: \"Continue\", \"Create Account\", \"Send Link\", \"Send Code\", \"Verify Code\", \"Save Password\"). Tertiary while every field is empty, Primary once any field has a value.",
         "**Link row:** the \"Link question\" text (\"Need an account?\", Noto Sans Regular 14px, `color/gray/min`) and a Button Linkstyle link (\"Sign Up Now\"), centered, 8px apart.",
-        "**Terms row:** `color/gray/200` background, 16px top and bottom, 8px between; \"Terms of Service • Privacy Policy\" as Hyperlinks in `color/gray/max` (6.5:1 on `color/gray/200`).",
+        "**Terms row:** `color/gray/200` background, 16px top and bottom, 8px between; \"Terms of Service • Privacy Policy\" as Hyperlinks in `color/gray/max`, white on dark gray (6.5:1 on `color/gray/200`; Karl, 2026-12-08).",
         "**Properties:** Show main button, Show link, Link question, Show Terms. Compact mode (visible area under 560px): the footer keeps only the main button (56px); the link and the Terms row move to the end of the body.",
         "**Waiting for a response:** the main button shows State=Loading (Spinner, waiting label such as \"Logging In…\"); every other button and link in the panel is disabled, the sign-in buttons included (Button Social-Login State=Disabled), and the close button stays visible but disabled."
       ],
       "breakpoints": "The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; OverlayContainers places the panel per device.",
       "knownIssues": [
-        "The drop shadow (blur 8px, #000000 at 25%) is a raw value, not a shadow token.",
-        "The spec text says the Terms links are `color/gray/min`; in Figma they are `color/gray/max` on `color/gray/200`."
+        "The drop shadow (blur 8px, #000000 at 25%) is a raw value, not a shadow token."
       ],
       "production": "Embedded Login design (main library page \"Embedded Login\", and the Embedded Login file `TNNwY1VzAbexGLLFglO4EM`, where every screen uses these components). Not checked against production.",
       "accessibility": [
@@ -2331,7 +2329,7 @@
       "documentationFrame": "7654:875",
       "description": "The Embedded Login panel on screen: Header STICKY, Body and Footer STICKY over a 25% black overlay, for every Device (XS-Fold, SM-Mobile, MD-TabletVertical, LG-TabletHorizontal, XL-Desktop), Position (CenterScreen, NearLogin for Social One Tap, BottomDocked on phones) and Keyboard (Closed, Open). Body, Footer and Keyboard are exposed nested instances.",
       "rules": [
-        "**Panel** (Modal Frame): 324px wide on every device and placement (screens narrower than 340px: screen width minus 16px), white, 8px corners (`radius/lg`; top corners only when bottom-docked), drop shadow blur 16px, offset 6 / 8px, #000000 at 25%, clips its content. Height hugs the content; when it is taller than the visible area the panel fills it and only the body scrolls.",
+        "**Panel** (Modal Frame): 324px wide on every device and placement (screens narrower than 340px: screen width minus 16px), white, 8px corners (`radius/lg`; top corners only when bottom-docked), drop shadow blur 16px, offset 6 / 8px, #000000 at 25%, clips its content. Header STICKY and Footer STICKY keep their own shadows (blur 8px, 25%) inside it, drawn over the body (Karl, 2026-12-08). Height hugs the content; when it is taller than the visible area the panel fills it and only the body scrolls.",
         "**Placement:** phones (XS, SM) bottom-docked; tablets and desktop centered. Social One Tap view on tablets and desktop: 80px from the top of the viewport, right-aligned with a 40px margin (so the account menu stays visible behind it).",
         "**Margins:** at least 16px top and bottom, 8px left and right.",
         "**Overlay:** covers the whole viewport, #000000 at 25%. Configurable (2026-11-17): footer items, overlay opacity, and tapping the overlay to close: Never, Always, or Only when the form is empty (default).",
@@ -2432,7 +2430,7 @@
       "file": "jFHYqhZbJjvWQmDI4myCsd",
       "node": "7654:18867",
       "documentationFrame": "7654:26981",
-      "description": "The registration wall (regwall) inline in an article: a card with \"Thanks for reading!\", a subtext, the email field, \"Or continue with:\" and the icon-only social sign-in buttons, and the Subscribe button. Breakpoint = Narrow Mobile, Mobile, Tablet Vertical, Tablet Horizontal, Desktop; each variant is a whole screen with a placeholder paragraph above the card.",
+      "description": "The registration wall (regwall) inline in an article: a card with \"Thanks for reading!\", a subtext, the email field, \"Or continue with:\" and the icon-only social sign-in buttons, and the Subscribe button. Breakpoint = Narrow Mobile, Mobile, Tablet Vertical, Tablet Horizontal, Desktop; each variant is a whole screen with a placeholder paragraph above the card. Context only (Karl, 2026-12-08): these screens are here to show the circular social sign-in buttons in the existing regwall; the regwall design itself isn't part of the system work for now, so its known issues are noted, not worked.",
       "rules": [
         "**Card:** white, 1px #D0D0D0 border, 4px corners, drop shadow blur 8px, offset 0 / 2px, #000000 at 15%. Padding and gaps by breakpoint: Narrow Mobile 20px / 20px, Mobile 28 × 24px / 22px, Tablet Vertical 32 × 28px / 24px, Tablet Horizontal and Desktop 40 × 32px / 24px. Card width: the column (308, 320, 720px), 600px on Tablet Horizontal, 640px on Desktop.",
         "**Text:** \"Thanks for reading!\" Noto Serif Bold 20 / 24 / 26 / 26 / 28px; \"Unlock this story by subscribing to our newsletter.\" Noto Serif Regular 15 / 16 / 16 / 17 / 17px; both #1F1E1C. The article placeholder above it is Noto Serif Regular in #3A3A3A.",
