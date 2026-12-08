@@ -140,8 +140,8 @@
         "node": "6516:5394",
         "set": "Button Social-Login"
       },
-      "variants": 50,
-      "instances": 100,
+      "variants": 44,
+      "instances": 112,
       "knownIssues": 2,
       "exported": "2026-12-08"
     },

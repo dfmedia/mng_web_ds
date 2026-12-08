@@ -5,7 +5,7 @@
    brand (Karl, 2026-11-17): 'None' is our gray button; 'Apple', 'Google' and 'Facebook' are drawn the way each vendor
    requires, with their own logo and label ("Continue with ..."), and take iconPosition 'left' or 'only'.
    `state` (Figma State, 2026-12-07: Default, Hover, Pressed, InFocus, Disabled) forces documentation states; real :hover,
-   :active and :focus-visible apply the same. Disabled (or `disabled`): Button Tertiary's Disabled look on every brand; the
+   :active and :focus-visible apply the same. Disabled (or `disabled`; Brand None only): Button Tertiary's Disabled look; the
    older `interaction` / `inFocus` props still work. */
 var SL_BRANDS = { Apple: 'appleinc', Google: 'google-color', Facebook: 'facebook' };
 function ButtonSocialLogin(props) {
@@ -13,8 +13,10 @@ function ButtonSocialLogin(props) {
   var pos = props.iconPosition || (brand === 'None' ? 'None' : 'left');
   if (brand !== 'None' && pos !== 'only') pos = 'left';
   var st = props.state || (props.inFocus === true || props.inFocus === 'True' ? 'InFocus' : props.interaction ? props.interaction.charAt(0).toUpperCase() + props.interaction.slice(1) : 'Default');
-  var off = !!props.disabled || st === 'Disabled';
-  if (off) st = 'Disabled';
+  /* Disabled: Brand None only (Karl, 2026-12-08: the Apple, Google and Facebook buttons never show disabled, so a brand
+     ignores state 'Disabled' and `disabled` and draws Default). */
+  var off = brand === 'None' && (!!props.disabled || st === 'Disabled');
+  if (st === 'Disabled' && !off) st = 'Default';
   var iconName = brand !== 'None' ? SL_BRANDS[brand] : (props.icon || 'new-tab');
   var label = props.label != null ? props.label : props.children != null ? props.children : brand !== 'None' ? 'Continue with ' + brand : 'Social Button';
   var Tag = props.href ? 'a' : 'button';

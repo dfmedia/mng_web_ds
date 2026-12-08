@@ -7,7 +7,7 @@ h(ButtonSocialLogin, { brand: 'Apple', label: 'Sign in with Apple', fill: true }
 h(ButtonSocialLogin, { brand: 'Facebook', iconPosition: 'only', 'aria-label': 'Continue with Facebook' })
 h(ButtonSocialLogin, { iconPosition: 'only', icon: 'email', 'aria-label': 'Continue with email' })
 h(ButtonSocialLogin, { label: 'Continue', fill: true })
-h(ButtonSocialLogin, { brand: 'Apple', fill: true, disabled: true })   // while a request runs
+h(ButtonSocialLogin, { label: 'Continue', fill: true, disabled: true })   // while a request runs
 ```
 
 | Prop | Values | Default |
@@ -18,8 +18,8 @@ h(ButtonSocialLogin, { brand: 'Apple', fill: true, disabled: true })   // while 
 | `iconColor` | a CSS color for the icon (Brand None only) | inherits `color/gray/min` |
 | `label` / children | the text | `'Social Button'`; brands `'Continue with <Brand>'` (Apple also allows Sign in / Sign up with Apple) |
 | `fill` | the button fills its container (inside the 8px side margin) | `false` (hugs the label) |
-| `state` | `'Default'`, `'Hover'`, `'Pressed'`, `'InFocus'`, `'Disabled'` (forces the look; Disabled also disables the control) | `'Default'` |
-| `disabled` | same as `state: 'Disabled'` (Embedded Login disables these buttons while a request runs) | `false` |
+| `state` | `'Default'`, `'Hover'`, `'Pressed'`, `'InFocus'`, `'Disabled'` (forces the look; Disabled also disables the control, Brand None only) | `'Default'` |
+| `disabled` | same as `state: 'Disabled'`; Brand None only (the Apple, Google and Facebook buttons never show disabled, so a brand ignores it) | `false` |
 | `href`, `target` | renders a link instead of a button | |
 | `onClick`, `type`, `aria-label` | passed to the control | |
 

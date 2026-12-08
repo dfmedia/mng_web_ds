@@ -213,7 +213,7 @@
      "status": "In system",
      "updated": "2026-12-08",
      "component": "ButtonSocialLogin",
-     "note": "The \"Continue with Apple / Google / Facebook\" sign-in buttons, drawn the way each company requires, plus a plain version. 50 variants: one State property (Default, Hover, Pressed, InFocus, Disabled) since 2026-12-07; Disabled added for Embedded Login, which disables these buttons while a request runs. Rebuilt 2026-11-11; brand versions added 2026-11-17."
+     "note": "The \"Continue with Apple / Google / Facebook\" sign-in buttons, drawn the way each company requires, plus a plain version. 44 variants: one State property (Default, Hover, Pressed, InFocus, Disabled) since 2026-12-07; Disabled on the plain version only (the brand buttons never show disabled, Karl 2026-12-08). Rebuilt 2026-11-11; brand versions added 2026-11-17."
     },
     {
      "name": "SocialButtons",

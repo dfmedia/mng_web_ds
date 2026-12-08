@@ -6,7 +6,7 @@ figma_file: jFHYqhZbJjvWQmDI4myCsd
 figma_set: "Button Social-Login"
 figma_node: "6516:5394"
 component_key: fd1547f6e1150e102fa02d22d6cf83d8b865a0c3
-variants: 50
+variants: 44
 tokens: button-social-login.tokens.json
 skeleton: button-social-login.html
 exported: 2026-12-08
@@ -14,7 +14,7 @@ exported: 2026-12-08
 
 # Button Social-Login
 
-> Social sign-in and secondary pill button (Embedded Login: the Apple, Google and Facebook sign-in buttons, the round icon buttons, Continue, Create Account; ModalsOffset: Sign in with Apple). Brand = None (our gray button), Apple, Google, Facebook, each drawn the way the vendor requires (Karl, 2026-11-17; merged in from the Button Social-Login Vendor proposal). Icon position = None, left, right, only (round, icon only); brands have left and only. State = Default, Hover, Pressed, InFocus (adds the focus ring), Disabled: one property like the other buttons (2026-12-07; it was `interaction` + `inFocus`, same variants renamed in place, so instances kept their look). Rebuilt in place 2026-11-11 so Embedded Login's instances keep their labels and icons. Renamed from Button Social 2026-11-11 (Karl).
+> Social sign-in and secondary pill button (Embedded Login: the Apple, Google and Facebook sign-in buttons, the round icon buttons, Continue, Create Account; ModalsOffset: Sign in with Apple). Brand = None (our gray button), Apple, Google, Facebook, each drawn the way the vendor requires (Karl, 2026-11-17; merged in from the Button Social-Login Vendor proposal). Icon position = None, left, right, only (round, icon only); brands have left and only. State = Default, Hover, Pressed, InFocus (adds the focus ring), Disabled (Brand=None only; Karl, 2026-12-08: the brand buttons never show disabled): one property like the other buttons (2026-12-07; it was `interaction` + `inFocus`, same variants renamed in place, so instances kept their look). Rebuilt in place 2026-11-11 so Embedded Login's instances keep their labels and icons. Renamed from Button Social 2026-11-11 (Karl).
 
 ## Figma
 
@@ -43,11 +43,11 @@ exported: 2026-12-08
 | `Default / None / left` | 171×40 | [6516:5401](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5401) | 4 | ![](previews/button-social-login--default-none-left.png) |
 | `Default / None / right` | 171×40 | [6516:5425](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5425) | 0 | ![](previews/button-social-login--default-none-right.png) |
 | `Default / None / only` | 56×40 | [7557:31815](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31815) | 6 | ![](previews/button-social-login--default-none-only.png) |
-| `Default / Apple / left` | 234×40 | [7624:22193](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22193) | 33 | ![](previews/button-social-login--default-apple-left.png) |
+| `Default / Apple / left` | 234×40 | [7624:22193](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22193) | 37 | ![](previews/button-social-login--default-apple-left.png) |
 | `Default / Apple / only` | 56×40 | [7624:22214](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22214) | 4 | ![](previews/button-social-login--default-apple-only.png) |
-| `Default / Google / left` | 217×40 | [7624:22235](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22235) | 24 | ![](previews/button-social-login--default-google-left.png) |
+| `Default / Google / left` | 217×40 | [7624:22235](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22235) | 28 | ![](previews/button-social-login--default-google-left.png) |
 | `Default / Google / only` | 56×40 | [7624:22264](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22264) | 4 | ![](previews/button-social-login--default-google-only.png) |
-| `Default / Facebook / left` | 253×40 | [7624:22293](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22293) | 18 | ![](previews/button-social-login--default-facebook-left.png) |
+| `Default / Facebook / left` | 253×40 | [7624:22293](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22293) | 22 | ![](previews/button-social-login--default-facebook-left.png) |
 | `Default / Facebook / only` | 56×40 | [7624:22314](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22314) | 4 | ![](previews/button-social-login--default-facebook-only.png) |
 | `Hover / None / None` | 147×40 | [6516:5407](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5407) | 0 | ![](previews/button-social-login--hover-none-none.png) |
 | `Hover / None / left` | 171×40 | [6516:5413](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5413) | 0 | ![](previews/button-social-login--hover-none-left.png) |
@@ -83,12 +83,6 @@ exported: 2026-12-08
 | `Disabled / None / left` | 171×40 | [7826:2292](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7826-2292) | 0 | ![](previews/button-social-login--disabled-none-left.png) |
 | `Disabled / None / right` | 171×40 | [7826:2300](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7826-2300) | 0 | ![](previews/button-social-login--disabled-none-right.png) |
 | `Disabled / None / only` | 56×40 | [7826:2308](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7826-2308) | 0 | ![](previews/button-social-login--disabled-none-only.png) |
-| `Disabled / Apple / left` | 234×40 | [7826:2316](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7826-2316) | 0 | ![](previews/button-social-login--disabled-apple-left.png) |
-| `Disabled / Apple / only` | 56×40 | [7826:2322](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7826-2322) | 0 | ![](previews/button-social-login--disabled-apple-only.png) |
-| `Disabled / Google / left` | 217×40 | [7826:2328](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7826-2328) | 0 | ![](previews/button-social-login--disabled-google-left.png) |
-| `Disabled / Google / only` | 56×40 | [7827:2338](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7827-2338) | 0 | ![](previews/button-social-login--disabled-google-only.png) |
-| `Disabled / Facebook / left` | 253×40 | [7827:2348](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7827-2348) | 0 | ![](previews/button-social-login--disabled-facebook-left.png) |
-| `Disabled / Facebook / only` | 56×40 | [7827:2354](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7827-2354) | 0 | ![](previews/button-social-login--disabled-facebook-only.png) |
 
 ## Anatomy
 
@@ -173,18 +167,6 @@ From `button-social-login.tokens.json`. References point at system tokens (`toke
 | `button-social-login.state-disabled.brand-none.button.border-color` | `{color.gray.500}` |
 | `button-social-login.state-disabled.brand-none.button.content.icon-left.icon-color` | `{color.gray.300}` |
 | `button-social-login.state-disabled.brand-none.button.content.label.color` | `{color.gray.300}` |
-| `button-social-login.state-disabled.brand-apple.button.background` | `{color.gray.600}` |
-| `button-social-login.state-disabled.brand-apple.button.border-color` | `{color.gray.500}` |
-| `button-social-login.state-disabled.brand-apple.button.content.icon-left.icon-color` | `{color.gray.300}` |
-| `button-social-login.state-disabled.brand-apple.button.content.label.color` | `{color.gray.300}` |
-| `button-social-login.state-disabled.brand-google.button.background` | `{color.gray.600}` |
-| `button-social-login.state-disabled.brand-google.button.border-color` | `{color.gray.500}` |
-| `button-social-login.state-disabled.brand-google.button.content.icon-left.icon-color` | #4285f4 |
-| `button-social-login.state-disabled.brand-google.button.content.label.color` | `{color.gray.300}` |
-| `button-social-login.state-disabled.brand-facebook.button.background` | `{color.gray.600}` |
-| `button-social-login.state-disabled.brand-facebook.button.border-color` | `{color.gray.500}` |
-| `button-social-login.state-disabled.brand-facebook.button.content.icon-left.icon-color` | `{color.gray.300}` |
-| `button-social-login.state-disabled.brand-facebook.button.content.label.color` | `{color.gray.300}` |
 | `button-social-login.base.button.border-radius` | 999px |
 | `button-social-login.base.button.border-style` | solid |
 | `button-social-login.base.button.border-width` | 1px |
@@ -263,7 +245,7 @@ No Breakpoint property: one size at every width.
 - **Brand label and logo are fixed in the variant** (not bound to the `Label` or `Icon` property), so they can't be swapped by mistake; the label can still be overridden (ModalsOffset: "Sign in with Apple"). Logos are placeholders from our icon font until the vendors' own artwork is used.
 - **Label case** (Karl, 2026-12-01): Brand = Apple, Google and Facebook labels are sentence case (only the first word and the provider name capitalized): "Continue with Apple", "Continue with Facebook", "Continue with Google". Do not apply `text-transform: capitalize` to these buttons; their label layers use Figma's text case "As typed". Brand=None follows the button rule (Title Case on every word, like Button Primary and Tertiary), which is why only its label has `text-transform: capitalize` in the skeleton.
 - **Focus ring** (State=InFocus): a `Focus Ring` frame 1px outside the button, 2px `color/gray/black`, round like the button. In CSS: `outline: 2px solid var(--mng-color-gray-black); outline-offset: 1px;`.
-- **Disabled** (State=Disabled, every Brand × Icon position; 2026-12-07): Embedded Login disables these buttons while a request runs. Button Tertiary's Disabled treatment: `color/gray/600` fill, 1px inside `color/gray/500` border, `color/gray/300` label (3.3:1; WCAG 1.4.3 exempts disabled controls, Karl's option D3). No hover, pressed or focus ring. Brands stay recognizable: each keeps its logo, label, font and size (Apple 17px; Google Sans Flex 14 / 20 with 12px padding); the Apple and Facebook logos turn `color/gray/300`; Google's multicolor G keeps its colors at 38% opacity, the way Google's own disabled button fades it, because Google doesn't allow recoloring the G. In code: `disabled` on a `<button>` (or `aria-disabled="true"` where it must stay focusable).
+- **Disabled** (State=Disabled, Brand=None only, every Icon position; Karl, 2026-12-08): Button Tertiary's Disabled treatment: `color/gray/600` fill, 1px inside `color/gray/500` border, `color/gray/300` label and icon (3.3:1; WCAG 1.4.3 exempts disabled controls, Karl's option D3). No hover, pressed or focus ring. In code: `disabled` on a `<button>` (or `aria-disabled="true"` where it must stay focusable). **The Apple, Google and Facebook buttons never show disabled**, so they have no Disabled variant (drawn 2026-12-07, removed 2026-12-08).
 - **Accessibility:** a button (or link) named by its label; an icon-only button needs an accessible name (e.g. `aria-label="Continue with Apple"`). Icons and logos are decorative.
 - **Borders:** Brand=None borders are faint on a white page (`color/gray/400` 2.4:1, hover `color/gray/500` 1.6:1), as on Button Tertiary; accepted (Karl, 2026-11-11).
 
@@ -275,14 +257,14 @@ No Breakpoint property: one size at every width.
 
 ## Where it is used
 
-Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **100**.
+Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **112**.
 
 Inside components: ModalsOffset ×6, OverlayContainers ×6, Social buttons ×6, Body ×2.
 Placed on pages: Buttons | 2026.09.30 ×9, Embedded Login | 2026.11.20 ×4, Modal Panels | 2026.11.10 ×2.
-54 instances are nested inside other instances.
+66 instances are nested inside other instances.
 
-**Built from:** Icons ×45
-Icon variants: `new-tab` ×15, `appleinc` ×10, `google-color` ×10, `facebook` ×10.
+**Built from:** Icons ×39
+Icon variants: `new-tab` ×15, `appleinc` ×8, `google-color` ×8, `facebook` ×8.
 
 ## Production
 
@@ -290,7 +272,7 @@ Used in the Embedded Login designs (Apple, Google and Facebook sign-in buttons a
 
 ## Known issues
 
-1. **Values not bound to a token** (literal in the component tokens): `state-default.brand-facebook` button background = #1877f2; `state-hover.brand-google` button background = #ededed; `state-hover.brand-facebook` button background = #166ddf; `state-pressed.brand-apple` button background = #1f1f1f; `state-pressed.brand-google` button background = #e4e4e4; `state-pressed.brand-facebook` button background = #1569d5; `state-infocus.brand-facebook` button background = #1877f2; `state-default.brand-google` button border-color = #747775; `state-hover.brand-google` button border-color = #747775; `state-pressed.brand-google` button border-color = #747775; `state-infocus.brand-google` button border-color = #747775; `base` button border-radius = 999px; and 16 more.
+1. **Values not bound to a token** (literal in the component tokens): `state-default.brand-facebook` button background = #1877f2; `state-hover.brand-google` button background = #ededed; `state-hover.brand-facebook` button background = #166ddf; `state-pressed.brand-apple` button background = #1f1f1f; `state-pressed.brand-google` button background = #e4e4e4; `state-pressed.brand-facebook` button background = #1569d5; `state-infocus.brand-facebook` button background = #1877f2; `state-default.brand-google` button border-color = #747775; `state-hover.brand-google` button border-color = #747775; `state-pressed.brand-google` button border-color = #747775; `state-infocus.brand-google` button border-color = #747775; `base` button border-radius = 999px; and 15 more.
 2. **Fonts outside Noto Sans / Noto Serif:** Google Sans Flex.
 
 ## Files
