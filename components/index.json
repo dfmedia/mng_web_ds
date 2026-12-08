@@ -210,6 +210,118 @@
       "exported": "2026-11-25"
     },
     {
+      "slug": "body",
+      "name": "Body",
+      "group": "embedded-login",
+      "layer": "core",
+      "path": "components/core/body/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7654:675",
+        "set": "Body"
+      },
+      "variants": 10,
+      "instances": 29,
+      "knownIssues": 2,
+      "exported": "2026-12-08"
+    },
+    {
+      "slug": "error-banner",
+      "name": "Error banner",
+      "group": "embedded-login",
+      "layer": "core",
+      "path": "components/core/error-banner/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7654:792",
+        "set": "Error banner"
+      },
+      "variants": 16,
+      "instances": 28,
+      "knownIssues": 1,
+      "exported": "2026-12-08"
+    },
+    {
+      "slug": "footer-sticky",
+      "name": "Footer STICKY",
+      "group": "embedded-login",
+      "layer": "core",
+      "path": "components/core/footer-sticky/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7654:664",
+        "set": "Footer STICKY"
+      },
+      "variants": 1,
+      "instances": 23,
+      "knownIssues": 3,
+      "exported": "2026-12-08"
+    },
+    {
+      "slug": "header-sticky",
+      "name": "Header STICKY",
+      "group": "embedded-login",
+      "layer": "core",
+      "path": "components/core/header-sticky/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7654:642",
+        "set": "Header STICKY"
+      },
+      "variants": 1,
+      "instances": 28,
+      "knownIssues": 3,
+      "exported": "2026-12-08"
+    },
+    {
+      "slug": "overlay-containers",
+      "name": "OverlayContainers",
+      "group": "embedded-login",
+      "layer": "core",
+      "path": "components/core/overlay-containers/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7654:903",
+        "set": "OverlayContainers"
+      },
+      "variants": 12,
+      "instances": 10,
+      "knownIssues": 3,
+      "exported": "2026-12-08"
+    },
+    {
+      "slug": "scroll-indicator",
+      "name": "Scroll indicator",
+      "group": "embedded-login",
+      "layer": "core",
+      "path": "components/core/scroll-indicator/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7654:809",
+        "set": "Scroll indicator"
+      },
+      "variants": 3,
+      "instances": 33,
+      "knownIssues": 0,
+      "exported": "2026-12-08"
+    },
+    {
+      "slug": "social-login-buttons",
+      "name": "Social buttons",
+      "group": "embedded-login",
+      "layer": "core",
+      "path": "components/core/social-login-buttons/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7654:783",
+        "set": "Social buttons"
+      },
+      "variants": 2,
+      "instances": 26,
+      "knownIssues": 1,
+      "exported": "2026-12-08"
+    },
+    {
       "slug": "spinner",
       "name": "Spinner",
       "group": "feedback",
@@ -496,6 +608,22 @@
       "instances": 3,
       "knownIssues": 2,
       "exported": "2026-11-25"
+    },
+    {
+      "slug": "regiwall",
+      "name": "Regiwall",
+      "group": "in-line-content",
+      "layer": "core",
+      "path": "components/core/regiwall/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7654:18867",
+        "set": "Regiwall"
+      },
+      "variants": 5,
+      "instances": 1,
+      "knownIssues": 3,
+      "exported": "2026-12-08"
     },
     {
       "slug": "modals-center",
