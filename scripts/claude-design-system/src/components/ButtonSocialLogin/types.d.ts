@@ -11,13 +11,16 @@ export interface ButtonSocialLoginProps extends React.HTMLAttributes<HTMLDivElem
   label?: React.ReactNode;
   /** Fill the container (inside the 8px side margin). Default false (hug). */
   fill?: boolean;
-  /** Figma interaction; forces the look (real hover / press apply the same). Default 'Default'. */
+  /** Figma State (2026-12-07): forces the look (real hover, press and keyboard focus apply the same). 'Disabled' disables the control. Default 'Default'. */
+  state?: 'Default' | 'Hover' | 'Pressed' | 'InFocus' | 'Disabled';
+  /** @deprecated Before 2026-12-07 Figma had interaction + inFocus; use `state`. */
   interaction?: 'Default' | 'hover' | 'pressed';
-  /** Figma inFocus: forces the focus ring (real keyboard focus shows it too). Default 'False'. */
+  /** @deprecated Use `state: 'InFocus'`. */
   inFocus?: 'True' | 'False' | boolean;
   href?: string;
   target?: string;
   type?: 'button' | 'submit' | 'reset';
+  /** Same as state 'Disabled'. */
   disabled?: boolean;
   onClick?: (e: React.MouseEvent) => void;
   'aria-label'?: string;

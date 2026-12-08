@@ -1,4 +1,4 @@
-/* Password Requirement: 12px icon, 4px (spacing/050) gap, Noto Sans Regular 13 (Desktop) / 12 (Mobile).
+/* Password Requirement: 12px icon, 4px (spacing/050) gap, Noto Sans Regular 13 (Desktop) / 14 (Mobile; 12 until 2026-12-07).
    Not met: icon and text color/gray/min (18.4:1 on white). Met: icon and text color/feedback/low-success (5.0:1). */
 .mngds-password-requirement {
   display: flex; align-items: center; gap: var(--mng-password-requirement-base-root-gap); margin: 0; padding: 0; list-style: none;

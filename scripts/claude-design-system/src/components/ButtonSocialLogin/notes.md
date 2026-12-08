@@ -12,3 +12,5 @@
 - The 1px border is an inset `box-shadow`, so it adds no width. The focus ring is an `outline` with a 1px offset, which follows the round corners.
 - Icon-only buttons take their accessible name from `aria-label` (falls back to `label`).
 - Not checked against production.
+- **State** (2026-12-07): Figma's `interaction` and `inFocus` became one `State` property (Default, Hover, Pressed, InFocus, Disabled), like the other buttons; the variants were renamed in place, so Embedded Login's instances kept their look. The component tokens are now `state-*` (`state-infocus` for the focus ring).
+- **Disabled** (2026-12-07, every Brand × Icon position): Embedded Login disables these buttons while a request runs. Button Tertiary's Disabled look (option D3): `color/gray/600` fill, `color/gray/500` border, `color/gray/300` label (3.3:1; WCAG 1.4.3 exempts disabled controls). Brands keep their logo, label, font and size; the Apple and Facebook logos turn `gray/300`; Google's multicolor G keeps its colors at 38% opacity (Google doesn't allow recoloring the G; no token). No hover, pressed or focus ring. A disabled link gets `aria-disabled="true"` and no `href`.

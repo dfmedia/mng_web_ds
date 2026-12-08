@@ -6,15 +6,15 @@ figma_file: jFHYqhZbJjvWQmDI4myCsd
 figma_set: "Button Social-Login"
 figma_node: "6516:5394"
 component_key: fd1547f6e1150e102fa02d22d6cf83d8b865a0c3
-variants: 40
+variants: 50
 tokens: button-social-login.tokens.json
 skeleton: button-social-login.html
-exported: 2026-12-01
+exported: 2026-12-08
 ---
 
 # Button Social-Login
 
-> Social sign-in and secondary pill button (Embedded Login: the Apple, Google and Facebook sign-in buttons, the round icon buttons, Continue, Create Account; ModalsOffset: Sign in with Apple). Brand = None (our gray button), Apple, Google, Facebook, each drawn the way the vendor requires (Karl, 2026-11-17; merged in from the Button Social-Login Vendor proposal). Icon position = None, left, right, only (round, icon only); brands have left and only. interaction = Default, hover, pressed; inFocus adds the focus ring. Rebuilt in place 2026-11-11 so Embedded Login's instances keep their labels and icons. Renamed from Button Social 2026-11-11 (Karl).
+> Social sign-in and secondary pill button (Embedded Login: the Apple, Google and Facebook sign-in buttons, the round icon buttons, Continue, Create Account; ModalsOffset: Sign in with Apple). Brand = None (our gray button), Apple, Google, Facebook, each drawn the way the vendor requires (Karl, 2026-11-17; merged in from the Button Social-Login Vendor proposal). Icon position = None, left, right, only (round, icon only); brands have left and only. State = Default, Hover, Pressed, InFocus (adds the focus ring), Disabled: one property like the other buttons (2026-12-07; it was `interaction` + `inFocus`, same variants renamed in place, so instances kept their look). Rebuilt in place 2026-11-11 so Embedded Login's instances keep their labels and icons. Renamed from Button Social 2026-11-11 (Karl).
 
 ## Figma
 
@@ -26,8 +26,7 @@ exported: 2026-12-01
 
 | Property | Default | Options |
 |---|---|---|
-| interaction | Default | Default, hover, pressed |
-| inFocus | False | False, True |
+| State | Default | Default, Hover, Pressed, InFocus, Disabled |
 | Brand | None | None, Apple, Google, Facebook |
 | Icon position | None | None, left, right, only |
 
@@ -40,55 +39,73 @@ exported: 2026-12-01
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `Default / False / None / None` | 147×40 | [6516:5395](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5395) | 2 | ![](previews/button-social-login--default-false-none-none.png) |
-| `Default / False / None / left` | 171×40 | [6516:5401](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5401) | 4 | ![](previews/button-social-login--default-false-none-left.png) |
-| `Default / False / None / right` | 171×40 | [6516:5425](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5425) | 0 | ![](previews/button-social-login--default-false-none-right.png) |
-| `Default / False / None / only` | 56×40 | [7557:31815](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31815) | 6 | ![](previews/button-social-login--default-false-none-only.png) |
-| `Default / False / Apple / left` | 234×40 | [7624:22193](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22193) | 37 | ![](previews/button-social-login--default-false-apple-left.png) |
-| `Default / False / Apple / only` | 56×40 | [7624:22214](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22214) | 8 | ![](previews/button-social-login--default-false-apple-only.png) |
-| `Default / False / Google / left` | 217×40 | [7624:22235](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22235) | 28 | ![](previews/button-social-login--default-false-google-left.png) |
-| `Default / False / Google / only` | 56×40 | [7624:22264](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22264) | 8 | ![](previews/button-social-login--default-false-google-only.png) |
-| `Default / False / Facebook / left` | 253×40 | [7624:22293](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22293) | 22 | ![](previews/button-social-login--default-false-facebook-left.png) |
-| `Default / False / Facebook / only` | 56×40 | [7624:22314](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22314) | 8 | ![](previews/button-social-login--default-false-facebook-only.png) |
-| `Default / True / None / None` | 147×40 | [7557:31789](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31789) | 0 | ![](previews/button-social-login--default-true-none-none.png) |
-| `Default / True / None / left` | 171×40 | [7557:31802](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31802) | 0 | ![](previews/button-social-login--default-true-none-left.png) |
-| `Default / True / None / right` | 171×40 | [6516:5431](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5431) | 0 | ![](previews/button-social-login--default-true-none-right.png) |
-| `Default / True / None / only` | 56×40 | [7557:31851](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31851) | 1 | ![](previews/button-social-login--default-true-none-only.png) |
-| `Default / True / Apple / left` | 234×40 | [7624:22203](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22203) | 0 | ![](previews/button-social-login--default-true-apple-left.png) |
-| `Default / True / Apple / only` | 56×40 | [7624:22224](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22224) | 0 | ![](previews/button-social-login--default-true-apple-only.png) |
-| `Default / True / Google / left` | 217×40 | [7624:22249](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22249) | 0 | ![](previews/button-social-login--default-true-google-left.png) |
-| `Default / True / Google / only` | 56×40 | [7624:22278](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22278) | 0 | ![](previews/button-social-login--default-true-google-only.png) |
-| `Default / True / Facebook / left` | 253×40 | [7624:22303](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22303) | 0 | ![](previews/button-social-login--default-true-facebook-left.png) |
-| `Default / True / Facebook / only` | 56×40 | [7624:22324](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22324) | 0 | ![](previews/button-social-login--default-true-facebook-only.png) |
-| `hover / False / None / None` | 147×40 | [6516:5407](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5407) | 0 | ![](previews/button-social-login--hover-false-none-none.png) |
-| `hover / False / None / left` | 171×40 | [6516:5413](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5413) | 0 | ![](previews/button-social-login--hover-false-none-left.png) |
-| `hover / False / None / right` | 171×40 | [6516:5419](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5419) | 0 | ![](previews/button-social-login--hover-false-none-right.png) |
-| `hover / False / None / only` | 56×40 | [7557:31827](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31827) | 0 | ![](previews/button-social-login--hover-false-none-only.png) |
-| `hover / False / Apple / left` | 234×40 | [7624:22335](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22335) | 0 | ![](previews/button-social-login--hover-false-apple-left.png) |
-| `hover / False / Apple / only` | 56×40 | [7624:22355](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22355) | 0 | ![](previews/button-social-login--hover-false-apple-only.png) |
-| `hover / False / Google / left` | 217×40 | [7624:22375](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22375) | 0 | ![](previews/button-social-login--hover-false-google-left.png) |
-| `hover / False / Google / only` | 56×40 | [7624:22403](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22403) | 0 | ![](previews/button-social-login--hover-false-google-only.png) |
-| `hover / False / Facebook / left` | 253×40 | [7624:22431](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22431) | 0 | ![](previews/button-social-login--hover-false-facebook-left.png) |
-| `hover / False / Facebook / only` | 56×40 | [7624:22451](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22451) | 0 | ![](previews/button-social-login--hover-false-facebook-only.png) |
-| `pressed / False / None / None` | 147×40 | [7557:31771](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31771) | 0 | ![](previews/button-social-login--pressed-false-none-none.png) |
-| `pressed / False / None / left` | 171×40 | [7557:31777](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31777) | 0 | ![](previews/button-social-login--pressed-false-none-left.png) |
-| `pressed / False / None / right` | 171×40 | [7557:31783](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31783) | 0 | ![](previews/button-social-login--pressed-false-none-right.png) |
-| `pressed / False / None / only` | 56×40 | [7557:31839](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31839) | 0 | ![](previews/button-social-login--pressed-false-none-only.png) |
-| `pressed / False / Apple / left` | 234×40 | [7624:22345](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22345) | 0 | ![](previews/button-social-login--pressed-false-apple-left.png) |
-| `pressed / False / Apple / only` | 56×40 | [7624:22365](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22365) | 0 | ![](previews/button-social-login--pressed-false-apple-only.png) |
-| `pressed / False / Google / left` | 217×40 | [7624:22389](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22389) | 0 | ![](previews/button-social-login--pressed-false-google-left.png) |
-| `pressed / False / Google / only` | 56×40 | [7624:22417](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22417) | 0 | ![](previews/button-social-login--pressed-false-google-only.png) |
-| `pressed / False / Facebook / left` | 253×40 | [7624:22441](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22441) | 0 | ![](previews/button-social-login--pressed-false-facebook-left.png) |
-| `pressed / False / Facebook / only` | 56×40 | [7624:22461](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22461) | 0 | ![](previews/button-social-login--pressed-false-facebook-only.png) |
+| `Default / None / None` | 147×40 | [6516:5395](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5395) | 2 | ![](previews/button-social-login--default-none-none.png) |
+| `Default / None / left` | 171×40 | [6516:5401](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5401) | 4 | ![](previews/button-social-login--default-none-left.png) |
+| `Default / None / right` | 171×40 | [6516:5425](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5425) | 0 | ![](previews/button-social-login--default-none-right.png) |
+| `Default / None / only` | 56×40 | [7557:31815](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31815) | 6 | ![](previews/button-social-login--default-none-only.png) |
+| `Default / Apple / left` | 234×40 | [7624:22193](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22193) | 33 | ![](previews/button-social-login--default-apple-left.png) |
+| `Default / Apple / only` | 56×40 | [7624:22214](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22214) | 4 | ![](previews/button-social-login--default-apple-only.png) |
+| `Default / Google / left` | 217×40 | [7624:22235](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22235) | 24 | ![](previews/button-social-login--default-google-left.png) |
+| `Default / Google / only` | 56×40 | [7624:22264](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22264) | 4 | ![](previews/button-social-login--default-google-only.png) |
+| `Default / Facebook / left` | 253×40 | [7624:22293](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22293) | 18 | ![](previews/button-social-login--default-facebook-left.png) |
+| `Default / Facebook / only` | 56×40 | [7624:22314](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22314) | 4 | ![](previews/button-social-login--default-facebook-only.png) |
+| `Hover / None / None` | 147×40 | [6516:5407](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5407) | 0 | ![](previews/button-social-login--hover-none-none.png) |
+| `Hover / None / left` | 171×40 | [6516:5413](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5413) | 0 | ![](previews/button-social-login--hover-none-left.png) |
+| `Hover / None / right` | 171×40 | [6516:5419](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5419) | 0 | ![](previews/button-social-login--hover-none-right.png) |
+| `Hover / None / only` | 56×40 | [7557:31827](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31827) | 0 | ![](previews/button-social-login--hover-none-only.png) |
+| `Hover / Apple / left` | 234×40 | [7624:22335](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22335) | 0 | ![](previews/button-social-login--hover-apple-left.png) |
+| `Hover / Apple / only` | 56×40 | [7624:22355](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22355) | 0 | ![](previews/button-social-login--hover-apple-only.png) |
+| `Hover / Google / left` | 217×40 | [7624:22375](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22375) | 0 | ![](previews/button-social-login--hover-google-left.png) |
+| `Hover / Google / only` | 56×40 | [7624:22403](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22403) | 0 | ![](previews/button-social-login--hover-google-only.png) |
+| `Hover / Facebook / left` | 253×40 | [7624:22431](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22431) | 0 | ![](previews/button-social-login--hover-facebook-left.png) |
+| `Hover / Facebook / only` | 56×40 | [7624:22451](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22451) | 0 | ![](previews/button-social-login--hover-facebook-only.png) |
+| `Pressed / None / None` | 147×40 | [7557:31771](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31771) | 0 | ![](previews/button-social-login--pressed-none-none.png) |
+| `Pressed / None / left` | 171×40 | [7557:31777](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31777) | 0 | ![](previews/button-social-login--pressed-none-left.png) |
+| `Pressed / None / right` | 171×40 | [7557:31783](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31783) | 0 | ![](previews/button-social-login--pressed-none-right.png) |
+| `Pressed / None / only` | 56×40 | [7557:31839](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31839) | 0 | ![](previews/button-social-login--pressed-none-only.png) |
+| `Pressed / Apple / left` | 234×40 | [7624:22345](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22345) | 0 | ![](previews/button-social-login--pressed-apple-left.png) |
+| `Pressed / Apple / only` | 56×40 | [7624:22365](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22365) | 0 | ![](previews/button-social-login--pressed-apple-only.png) |
+| `Pressed / Google / left` | 217×40 | [7624:22389](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22389) | 0 | ![](previews/button-social-login--pressed-google-left.png) |
+| `Pressed / Google / only` | 56×40 | [7624:22417](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22417) | 0 | ![](previews/button-social-login--pressed-google-only.png) |
+| `Pressed / Facebook / left` | 253×40 | [7624:22441](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22441) | 0 | ![](previews/button-social-login--pressed-facebook-left.png) |
+| `Pressed / Facebook / only` | 56×40 | [7624:22461](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22461) | 0 | ![](previews/button-social-login--pressed-facebook-only.png) |
+| `InFocus / None / None` | 147×40 | [7557:31789](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31789) | 0 | ![](previews/button-social-login--infocus-none-none.png) |
+| `InFocus / None / left` | 171×40 | [7557:31802](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31802) | 0 | ![](previews/button-social-login--infocus-none-left.png) |
+| `InFocus / None / right` | 171×40 | [6516:5431](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6516-5431) | 0 | ![](previews/button-social-login--infocus-none-right.png) |
+| `InFocus / None / only` | 56×40 | [7557:31851](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7557-31851) | 1 | ![](previews/button-social-login--infocus-none-only.png) |
+| `InFocus / Apple / left` | 234×40 | [7624:22203](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22203) | 0 | ![](previews/button-social-login--infocus-apple-left.png) |
+| `InFocus / Apple / only` | 56×40 | [7624:22224](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22224) | 0 | ![](previews/button-social-login--infocus-apple-only.png) |
+| `InFocus / Google / left` | 217×40 | [7624:22249](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22249) | 0 | ![](previews/button-social-login--infocus-google-left.png) |
+| `InFocus / Google / only` | 56×40 | [7624:22278](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22278) | 0 | ![](previews/button-social-login--infocus-google-only.png) |
+| `InFocus / Facebook / left` | 253×40 | [7624:22303](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22303) | 0 | ![](previews/button-social-login--infocus-facebook-left.png) |
+| `InFocus / Facebook / only` | 56×40 | [7624:22324](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7624-22324) | 0 | ![](previews/button-social-login--infocus-facebook-only.png) |
+| `Disabled / None / None` | 147×40 | [7826:2288](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7826-2288) | 0 | ![](previews/button-social-login--disabled-none-none.png) |
+| `Disabled / None / left` | 171×40 | [7826:2292](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7826-2292) | 0 | ![](previews/button-social-login--disabled-none-left.png) |
+| `Disabled / None / right` | 171×40 | [7826:2300](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7826-2300) | 0 | ![](previews/button-social-login--disabled-none-right.png) |
+| `Disabled / None / only` | 56×40 | [7826:2308](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7826-2308) | 0 | ![](previews/button-social-login--disabled-none-only.png) |
+| `Disabled / Apple / left` | 234×40 | [7826:2316](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7826-2316) | 0 | ![](previews/button-social-login--disabled-apple-left.png) |
+| `Disabled / Apple / only` | 56×40 | [7826:2322](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7826-2322) | 0 | ![](previews/button-social-login--disabled-apple-only.png) |
+| `Disabled / Google / left` | 217×40 | [7826:2328](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7826-2328) | 0 | ![](previews/button-social-login--disabled-google-left.png) |
+| `Disabled / Google / only` | 56×40 | [7827:2338](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7827-2338) | 0 | ![](previews/button-social-login--disabled-google-only.png) |
+| `Disabled / Facebook / left` | 253×40 | [7827:2348](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7827-2348) | 0 | ![](previews/button-social-login--disabled-facebook-left.png) |
+| `Disabled / Facebook / only` | 56×40 | [7827:2354](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7827-2354) | 0 | ![](previews/button-social-login--disabled-facebook-only.png) |
 
 ## Anatomy
 
-Default variant `Default / False / None / None` (hidden layers marked):
+Default variant `Default / None / None` (hidden layers marked):
 
-- **Brand=None, Icon position=None, interaction=Default, inFocus=False** `COMPONENT`: 147×40, vertical, gap 0, padding 0/8/0/8, fixed×hug
+- **Brand=None, Icon position=None, State=Default** `COMPONENT`: 147×40, vertical, gap 0, padding 0/8/0/8, fixed×hug
   - **Button** `FRAME`: 131×40, horizontal, gap 0, padding 0/16/0/16, fill×fixed
     - **Content** `FRAME`: 99×22, horizontal, gap 8, padding 0/0/0/0, hug×hug
       - **Label** `TEXT`: 99×22, hug×hug, "Social Button", Noto Sans Regular 16px
+
+InFocus variant `InFocus / None / None`:
+
+- **Brand=None, Icon position=None, State=InFocus** `COMPONENT`: 147×40, vertical, gap 0, padding 0/8/0/8, fixed×hug
+  - **Button** `FRAME`: 131×40, horizontal, gap 0, padding 0/16/0/16, fill×fixed
+    - **Content** `FRAME`: 99×22, horizontal, gap 8, padding 0/0/0/0, hug×hug
+      - **Label** `TEXT`: 99×22, hug×hug, "Social Button", Noto Sans Regular 16px
+    - **Focus Ring** `FRAME`: 133×42, fixed×fixed, absolute
 
 ## Component tokens
 
@@ -96,24 +113,78 @@ From `button-social-login.tokens.json`. References point at system tokens (`toke
 
 | Token | Value |
 |---|---|
-| `button-social-login.interaction-default.brand-none.button.background` | `{color.gray.600}` |
-| `button-social-login.interaction-default.brand-none.button.border-color` | `{color.gray.400}` |
-| `button-social-login.interaction-default.brand-apple.button.background` | `{color.gray.black}` |
-| `button-social-login.interaction-default.brand-google.button.background` | `{color.gray.max}` |
-| `button-social-login.interaction-default.brand-google.button.border-color` | #747775 |
-| `button-social-login.interaction-default.brand-facebook.button.background` | #1877f2 |
-| `button-social-login.interaction-hover.brand-none.button.background` | `{color.gray.max}` |
-| `button-social-login.interaction-hover.brand-none.button.border-color` | `{color.gray.500}` |
-| `button-social-login.interaction-hover.brand-apple.button.background` | `{color.gray.min}` |
-| `button-social-login.interaction-hover.brand-google.button.background` | #ededed |
-| `button-social-login.interaction-hover.brand-google.button.border-color` | #747775 |
-| `button-social-login.interaction-hover.brand-facebook.button.background` | #166ddf |
-| `button-social-login.interaction-pressed.brand-none.button.background` | `{color.gray.max}` |
-| `button-social-login.interaction-pressed.brand-none.button.border-color` | `{color.gray.500}` |
-| `button-social-login.interaction-pressed.brand-apple.button.background` | #1f1f1f |
-| `button-social-login.interaction-pressed.brand-google.button.background` | #e4e4e4 |
-| `button-social-login.interaction-pressed.brand-google.button.border-color` | #747775 |
-| `button-social-login.interaction-pressed.brand-facebook.button.background` | #1569d5 |
+| `button-social-login.state-default.brand-none.button.background` | `{color.gray.600}` |
+| `button-social-login.state-default.brand-none.button.border-color` | `{color.gray.400}` |
+| `button-social-login.state-default.brand-none.button.content.icon-left.icon-color` | `{color.gray.min}` |
+| `button-social-login.state-default.brand-none.button.content.label.color` | `{color.gray.min}` |
+| `button-social-login.state-default.brand-apple.button.background` | `{color.gray.black}` |
+| `button-social-login.state-default.brand-apple.button.content.icon-left.icon-color` | `{color.gray.max}` |
+| `button-social-login.state-default.brand-apple.button.content.label.color` | `{color.gray.max}` |
+| `button-social-login.state-default.brand-google.button.background` | `{color.gray.max}` |
+| `button-social-login.state-default.brand-google.button.border-color` | #747775 |
+| `button-social-login.state-default.brand-google.button.content.icon-left.icon-color` | #4285f4 |
+| `button-social-login.state-default.brand-google.button.content.label.color` | #1f1f1f |
+| `button-social-login.state-default.brand-facebook.button.background` | #1877f2 |
+| `button-social-login.state-default.brand-facebook.button.content.icon-left.icon-color` | `{color.gray.max}` |
+| `button-social-login.state-default.brand-facebook.button.content.label.color` | `{color.gray.max}` |
+| `button-social-login.state-hover.brand-none.button.background` | `{color.gray.max}` |
+| `button-social-login.state-hover.brand-none.button.border-color` | `{color.gray.500}` |
+| `button-social-login.state-hover.brand-none.button.content.icon-left.icon-color` | `{color.gray.min}` |
+| `button-social-login.state-hover.brand-none.button.content.label.color` | `{color.gray.min}` |
+| `button-social-login.state-hover.brand-apple.button.background` | `{color.gray.min}` |
+| `button-social-login.state-hover.brand-apple.button.content.icon-left.icon-color` | `{color.gray.max}` |
+| `button-social-login.state-hover.brand-apple.button.content.label.color` | `{color.gray.max}` |
+| `button-social-login.state-hover.brand-google.button.background` | #ededed |
+| `button-social-login.state-hover.brand-google.button.border-color` | #747775 |
+| `button-social-login.state-hover.brand-google.button.content.icon-left.icon-color` | #4285f4 |
+| `button-social-login.state-hover.brand-google.button.content.label.color` | #1f1f1f |
+| `button-social-login.state-hover.brand-facebook.button.background` | #166ddf |
+| `button-social-login.state-hover.brand-facebook.button.content.icon-left.icon-color` | `{color.gray.max}` |
+| `button-social-login.state-hover.brand-facebook.button.content.label.color` | `{color.gray.max}` |
+| `button-social-login.state-pressed.brand-none.button.background` | `{color.gray.max}` |
+| `button-social-login.state-pressed.brand-none.button.border-color` | `{color.gray.500}` |
+| `button-social-login.state-pressed.brand-none.button.content.icon-left.icon-color` | `{color.gray.min}` |
+| `button-social-login.state-pressed.brand-none.button.content.label.color` | `{color.gray.min}` |
+| `button-social-login.state-pressed.brand-apple.button.background` | #1f1f1f |
+| `button-social-login.state-pressed.brand-apple.button.content.icon-left.icon-color` | `{color.gray.max}` |
+| `button-social-login.state-pressed.brand-apple.button.content.label.color` | `{color.gray.max}` |
+| `button-social-login.state-pressed.brand-google.button.background` | #e4e4e4 |
+| `button-social-login.state-pressed.brand-google.button.border-color` | #747775 |
+| `button-social-login.state-pressed.brand-google.button.content.icon-left.icon-color` | #4285f4 |
+| `button-social-login.state-pressed.brand-google.button.content.label.color` | #1f1f1f |
+| `button-social-login.state-pressed.brand-facebook.button.background` | #1569d5 |
+| `button-social-login.state-pressed.brand-facebook.button.content.icon-left.icon-color` | `{color.gray.max}` |
+| `button-social-login.state-pressed.brand-facebook.button.content.label.color` | `{color.gray.max}` |
+| `button-social-login.state-infocus.brand-none.button.background` | `{color.gray.600}` |
+| `button-social-login.state-infocus.brand-none.button.border-color` | `{color.gray.400}` |
+| `button-social-login.state-infocus.brand-none.button.content.icon-left.icon-color` | `{color.gray.min}` |
+| `button-social-login.state-infocus.brand-none.button.content.label.color` | `{color.gray.min}` |
+| `button-social-login.state-infocus.brand-apple.button.background` | `{color.gray.black}` |
+| `button-social-login.state-infocus.brand-apple.button.content.icon-left.icon-color` | `{color.gray.max}` |
+| `button-social-login.state-infocus.brand-apple.button.content.label.color` | `{color.gray.max}` |
+| `button-social-login.state-infocus.brand-google.button.background` | `{color.gray.max}` |
+| `button-social-login.state-infocus.brand-google.button.border-color` | #747775 |
+| `button-social-login.state-infocus.brand-google.button.content.icon-left.icon-color` | #4285f4 |
+| `button-social-login.state-infocus.brand-google.button.content.label.color` | #1f1f1f |
+| `button-social-login.state-infocus.brand-facebook.button.background` | #1877f2 |
+| `button-social-login.state-infocus.brand-facebook.button.content.icon-left.icon-color` | `{color.gray.max}` |
+| `button-social-login.state-infocus.brand-facebook.button.content.label.color` | `{color.gray.max}` |
+| `button-social-login.state-disabled.brand-none.button.background` | `{color.gray.600}` |
+| `button-social-login.state-disabled.brand-none.button.border-color` | `{color.gray.500}` |
+| `button-social-login.state-disabled.brand-none.button.content.icon-left.icon-color` | `{color.gray.300}` |
+| `button-social-login.state-disabled.brand-none.button.content.label.color` | `{color.gray.300}` |
+| `button-social-login.state-disabled.brand-apple.button.background` | `{color.gray.600}` |
+| `button-social-login.state-disabled.brand-apple.button.border-color` | `{color.gray.500}` |
+| `button-social-login.state-disabled.brand-apple.button.content.icon-left.icon-color` | `{color.gray.300}` |
+| `button-social-login.state-disabled.brand-apple.button.content.label.color` | `{color.gray.300}` |
+| `button-social-login.state-disabled.brand-google.button.background` | `{color.gray.600}` |
+| `button-social-login.state-disabled.brand-google.button.border-color` | `{color.gray.500}` |
+| `button-social-login.state-disabled.brand-google.button.content.icon-left.icon-color` | #4285f4 |
+| `button-social-login.state-disabled.brand-google.button.content.label.color` | `{color.gray.300}` |
+| `button-social-login.state-disabled.brand-facebook.button.background` | `{color.gray.600}` |
+| `button-social-login.state-disabled.brand-facebook.button.border-color` | `{color.gray.500}` |
+| `button-social-login.state-disabled.brand-facebook.button.content.icon-left.icon-color` | `{color.gray.300}` |
+| `button-social-login.state-disabled.brand-facebook.button.content.label.color` | `{color.gray.300}` |
 | `button-social-login.base.button.border-radius` | 999px |
 | `button-social-login.base.button.border-style` | solid |
 | `button-social-login.base.button.border-width` | 1px |
@@ -125,9 +196,7 @@ From `button-social-login.tokens.json`. References point at system tokens (`toke
 | `button-social-login.brand-none.button.padding-right` | `{spacing.200}` |
 | `button-social-login.brand-none.button.content.gap` | `{spacing.100}` |
 | `button-social-login.brand-none.button.content.icon-left.height` | 16px |
-| `button-social-login.brand-none.button.content.icon-left.icon-color` | `{color.gray.min}` |
 | `button-social-login.brand-none.button.content.icon-left.width` | 16px |
-| `button-social-login.brand-none.button.content.label.color` | `{color.gray.min}` |
 | `button-social-login.brand-none.button.content.label.font-family` | `{font.family.noto-sans}` |
 | `button-social-login.brand-none.button.content.label.font-size` | `{font.size.16}` |
 | `button-social-login.brand-none.button.content.label.font-weight` | `{font.weight.regular}` |
@@ -135,9 +204,7 @@ From `button-social-login.tokens.json`. References point at system tokens (`toke
 | `button-social-login.brand-apple.button.padding-right` | `{spacing.200}` |
 | `button-social-login.brand-apple.button.content.gap` | `{spacing.100}` |
 | `button-social-login.brand-apple.button.content.icon-left.height` | 16px |
-| `button-social-login.brand-apple.button.content.icon-left.icon-color` | `{color.gray.max}` |
 | `button-social-login.brand-apple.button.content.icon-left.width` | 16px |
-| `button-social-login.brand-apple.button.content.label.color` | `{color.gray.max}` |
 | `button-social-login.brand-apple.button.content.label.font-family` | `{font.family.noto-sans}` |
 | `button-social-login.brand-apple.button.content.label.font-size` | 17px |
 | `button-social-login.brand-apple.button.content.label.font-weight` | `{font.weight.regular}` |
@@ -145,9 +212,7 @@ From `button-social-login.tokens.json`. References point at system tokens (`toke
 | `button-social-login.brand-google.button.padding-right` | 12px |
 | `button-social-login.brand-google.button.content.gap` | 10px |
 | `button-social-login.brand-google.button.content.icon-left.height` | 18px |
-| `button-social-login.brand-google.button.content.icon-left.icon-color` | #4285f4 |
 | `button-social-login.brand-google.button.content.icon-left.width` | 18px |
-| `button-social-login.brand-google.button.content.label.color` | #1f1f1f |
 | `button-social-login.brand-google.button.content.label.font-family` | Google Sans Flex |
 | `button-social-login.brand-google.button.content.label.font-size` | `{font.size.14}` |
 | `button-social-login.brand-google.button.content.label.font-weight` | 500 |
@@ -155,20 +220,22 @@ From `button-social-login.tokens.json`. References point at system tokens (`toke
 | `button-social-login.brand-facebook.button.padding-right` | `{spacing.200}` |
 | `button-social-login.brand-facebook.button.content.gap` | `{spacing.100}` |
 | `button-social-login.brand-facebook.button.content.icon-left.height` | 16px |
-| `button-social-login.brand-facebook.button.content.icon-left.icon-color` | `{color.gray.max}` |
 | `button-social-login.brand-facebook.button.content.icon-left.width` | 16px |
-| `button-social-login.brand-facebook.button.content.label.color` | `{color.gray.max}` |
 | `button-social-login.brand-facebook.button.content.label.font-family` | `{font.family.noto-sans}` |
 | `button-social-login.brand-facebook.button.content.label.font-size` | `{font.size.16}` |
 | `button-social-login.brand-facebook.button.content.label.font-weight` | `{font.weight.regular}` |
 | `button-social-login.icon-position-only.button.width` | 40px |
 | `button-social-login.icon-position-right.button.content.icon-right.height` | 16px |
-| `button-social-login.icon-position-right.button.content.icon-right.icon-color` | `{color.gray.min}` |
 | `button-social-login.icon-position-right.button.content.icon-right.width` | 16px |
-| `button-social-login.infocus-true.button.focus-ring.border-color` | `{color.gray.black}` |
-| `button-social-login.infocus-true.button.focus-ring.border-radius` | 999px |
-| `button-social-login.infocus-true.button.focus-ring.border-style` | solid |
-| `button-social-login.infocus-true.button.focus-ring.border-width` | 2px |
+| `button-social-login.state-default.button.content.icon-right.icon-color` | `{color.gray.min}` |
+| `button-social-login.state-hover.button.content.icon-right.icon-color` | `{color.gray.min}` |
+| `button-social-login.state-pressed.button.content.icon-right.icon-color` | `{color.gray.min}` |
+| `button-social-login.state-infocus.button.content.icon-right.icon-color` | `{color.gray.min}` |
+| `button-social-login.state-infocus.button.focus-ring.border-color` | `{color.gray.black}` |
+| `button-social-login.state-infocus.button.focus-ring.border-radius` | 999px |
+| `button-social-login.state-infocus.button.focus-ring.border-style` | solid |
+| `button-social-login.state-infocus.button.focus-ring.border-width` | 2px |
+| `button-social-login.state-disabled.button.content.icon-right.icon-color` | `{color.gray.300}` |
 | `button-social-login.brand-none.icon-position-none.root.width` | 147px |
 | `button-social-login.brand-none.icon-position-left.root.width` | 171px |
 | `button-social-login.brand-none.icon-position-right.root.width` | 171px |
@@ -195,26 +262,27 @@ No Breakpoint property: one size at every width.
 - **Vendor exception** (Karl, 2026-11-17; CLAUDE.md, Design vs. production): the Apple, Google and Facebook variants follow each vendor's branding rules, not the MNG system. Raw vendor values are allowed where the vendor sets them (Google's 12px padding, 10px gap, #747775 border, #1F1F1F text and hover / pressed fills; Apple's 17px label; Facebook blue #1877F2 and its hover / pressed), off the 4 / 8 grid and instead of MNG grays, and so is the vendor font (Google Sans Flex). Tokens only where a vendor value matches one exactly (`color/gray/black` for Apple). The unbound values and the Google Sans Flex font listed under Known issues are this exception, not defects. Brand=None stays fully on the system.
 - **Brand label and logo are fixed in the variant** (not bound to the `Label` or `Icon` property), so they can't be swapped by mistake; the label can still be overridden (ModalsOffset: "Sign in with Apple"). Logos are placeholders from our icon font until the vendors' own artwork is used.
 - **Label case** (Karl, 2026-12-01): Brand = Apple, Google and Facebook labels are sentence case (only the first word and the provider name capitalized): "Continue with Apple", "Continue with Facebook", "Continue with Google". Do not apply `text-transform: capitalize` to these buttons; their label layers use Figma's text case "As typed". Brand=None follows the button rule (Title Case on every word, like Button Primary and Tertiary), which is why only its label has `text-transform: capitalize` in the skeleton.
-- **Focus ring:** a `Focus Ring` frame 1px outside the button, 2px `color/gray/black`, round like the button. In CSS: `outline: 2px solid var(--mng-color-gray-black); outline-offset: 1px;`.
+- **Focus ring** (State=InFocus): a `Focus Ring` frame 1px outside the button, 2px `color/gray/black`, round like the button. In CSS: `outline: 2px solid var(--mng-color-gray-black); outline-offset: 1px;`.
+- **Disabled** (State=Disabled, every Brand × Icon position; 2026-12-07): Embedded Login disables these buttons while a request runs. Button Tertiary's Disabled treatment: `color/gray/600` fill, 1px inside `color/gray/500` border, `color/gray/300` label (3.3:1; WCAG 1.4.3 exempts disabled controls, Karl's option D3). No hover, pressed or focus ring. Brands stay recognizable: each keeps its logo, label, font and size (Apple 17px; Google Sans Flex 14 / 20 with 12px padding); the Apple and Facebook logos turn `color/gray/300`; Google's multicolor G keeps its colors at 38% opacity, the way Google's own disabled button fades it, because Google doesn't allow recoloring the G. In code: `disabled` on a `<button>` (or `aria-disabled="true"` where it must stay focusable).
 - **Accessibility:** a button (or link) named by its label; an icon-only button needs an accessible name (e.g. `aria-label="Continue with Apple"`). Icons and logos are decorative.
 - **Borders:** Brand=None borders are faint on a white page (`color/gray/400` 2.4:1, hover `color/gray/500` 1.6:1), as on Button Tertiary; accepted (Karl, 2026-11-11).
 
 ## Accessibility
 
-- No InFocus state in Figma.
+- Keyboard focus: the `InFocus` variant shows the focus ring (see Behavior). Never remove the focus indicator.
 - Text color on its background must meet WCAG AA contrast (4.5:1 for text under 18px) in every theme; theme colors change per site.
 - Icons inside a labelled control are decorative (`aria-hidden`); an icon-only control needs an accessible name (`aria-label`).
 
 ## Where it is used
 
-Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **124**.
+Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **100**.
 
-Inside components: ModalsOffset ×6, Social buttons ×6, OverlayContainers ×6, Body ×2.
+Inside components: ModalsOffset ×6, OverlayContainers ×6, Social buttons ×6, Body ×2.
 Placed on pages: Buttons | 2026.09.30 ×9, Embedded Login | 2026.11.20 ×4, Modal Panels | 2026.11.10 ×2.
-78 instances are nested inside other instances.
+54 instances are nested inside other instances.
 
-**Built from:** Icons ×36
-Icon variants: `new-tab` ×12, `appleinc` ×8, `google-color` ×8, `facebook` ×8.
+**Built from:** Icons ×45
+Icon variants: `new-tab` ×15, `appleinc` ×10, `google-color` ×10, `facebook` ×10.
 
 ## Production
 
@@ -222,7 +290,7 @@ Used in the Embedded Login designs (Apple, Google and Facebook sign-in buttons a
 
 ## Known issues
 
-1. **Values not bound to a token** (literal in the component tokens): `interaction-default.brand-facebook` button background = #1877f2; `interaction-hover.brand-google` button background = #ededed; `interaction-hover.brand-facebook` button background = #166ddf; `interaction-pressed.brand-apple` button background = #1f1f1f; `interaction-pressed.brand-google` button background = #e4e4e4; `interaction-pressed.brand-facebook` button background = #1569d5; `interaction-default.brand-google` button border-color = #747775; `interaction-hover.brand-google` button border-color = #747775; `interaction-pressed.brand-google` button border-color = #747775; `base` button border-radius = 999px; `brand-google` button padding-left = 12px; `brand-google` button padding-right = 12px; and 7 more.
+1. **Values not bound to a token** (literal in the component tokens): `state-default.brand-facebook` button background = #1877f2; `state-hover.brand-google` button background = #ededed; `state-hover.brand-facebook` button background = #166ddf; `state-pressed.brand-apple` button background = #1f1f1f; `state-pressed.brand-google` button background = #e4e4e4; `state-pressed.brand-facebook` button background = #1569d5; `state-infocus.brand-facebook` button background = #1877f2; `state-default.brand-google` button border-color = #747775; `state-hover.brand-google` button border-color = #747775; `state-pressed.brand-google` button border-color = #747775; `state-infocus.brand-google` button border-color = #747775; `base` button border-radius = 999px; and 16 more.
 2. **Fonts outside Noto Sans / Noto Serif:** Google Sans Flex.
 
 ## Files
@@ -231,4 +299,4 @@ Used in the Embedded Login designs (Apple, Google and Facebook sign-in buttons a
 - `button-social-login.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-01 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-08 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

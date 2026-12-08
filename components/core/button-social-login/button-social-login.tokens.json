@@ -11,11 +11,11 @@
       },
       "production": "Used in the Embedded Login designs (Apple, Google and Facebook sign-in buttons and circles, Continue, Create Account; switched to the brand variants by Karl 2026-11-17) and ModalsOffset; not checked against production. Vendor rules checked 2026-11-11 (Apple Human Interface Guidelines, Google Sign-In branding, Facebook brand guidelines).",
       "layer": "core",
-      "exported": "2026-12-01"
+      "exported": "2026-12-08"
     }
   },
   "button-social-login": {
-    "interaction-default.brand-none": {
+    "state-default.brand-none": {
       "button": {
         "background": {
           "$type": "color",
@@ -38,10 +38,38 @@
               }
             }
           }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.min}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/min"
+                  }
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{color.gray.min}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/min"
+                  }
+                }
+              }
+            }
+          }
         }
       }
     },
-    "interaction-default.brand-apple": {
+    "state-default.brand-apple": {
       "button": {
         "background": {
           "$type": "color",
@@ -53,10 +81,38 @@
               }
             }
           }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.max}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/max"
+                  }
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{color.gray.max}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/max"
+                  }
+                }
+              }
+            }
+          }
         }
       }
     },
-    "interaction-default.brand-google": {
+    "state-default.brand-google": {
       "button": {
         "background": {
           "$type": "color",
@@ -87,10 +143,54 @@
               "unbound": true
             }
           }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.2588,
+                  0.5216,
+                  0.9569
+                ],
+                "alpha": 1,
+                "hex": "#4285f4"
+              },
+              "$extensions": {
+                "com.mng": {
+                  "rgba": "rgba(66, 133, 244, 1)",
+                  "unbound": true
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.1216,
+                  0.1216,
+                  0.1216
+                ],
+                "alpha": 1,
+                "hex": "#1f1f1f"
+              },
+              "$extensions": {
+                "com.mng": {
+                  "rgba": "rgba(31, 31, 31, 1)",
+                  "unbound": true
+                }
+              }
+            }
+          }
         }
       }
     },
-    "interaction-default.brand-facebook": {
+    "state-default.brand-facebook": {
       "button": {
         "background": {
           "$type": "color",
@@ -110,10 +210,38 @@
               "unbound": true
             }
           }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.max}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/max"
+                  }
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{color.gray.max}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/max"
+                  }
+                }
+              }
+            }
+          }
         }
       }
     },
-    "interaction-hover.brand-none": {
+    "state-hover.brand-none": {
       "button": {
         "background": {
           "$type": "color",
@@ -136,10 +264,38 @@
               }
             }
           }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.min}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/min"
+                  }
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{color.gray.min}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/min"
+                  }
+                }
+              }
+            }
+          }
         }
       }
     },
-    "interaction-hover.brand-apple": {
+    "state-hover.brand-apple": {
       "button": {
         "background": {
           "$type": "color",
@@ -151,10 +307,38 @@
               }
             }
           }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.max}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/max"
+                  }
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{color.gray.max}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/max"
+                  }
+                }
+              }
+            }
+          }
         }
       }
     },
-    "interaction-hover.brand-google": {
+    "state-hover.brand-google": {
       "button": {
         "background": {
           "$type": "color",
@@ -193,10 +377,54 @@
               "unbound": true
             }
           }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.2588,
+                  0.5216,
+                  0.9569
+                ],
+                "alpha": 1,
+                "hex": "#4285f4"
+              },
+              "$extensions": {
+                "com.mng": {
+                  "rgba": "rgba(66, 133, 244, 1)",
+                  "unbound": true
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.1216,
+                  0.1216,
+                  0.1216
+                ],
+                "alpha": 1,
+                "hex": "#1f1f1f"
+              },
+              "$extensions": {
+                "com.mng": {
+                  "rgba": "rgba(31, 31, 31, 1)",
+                  "unbound": true
+                }
+              }
+            }
+          }
         }
       }
     },
-    "interaction-hover.brand-facebook": {
+    "state-hover.brand-facebook": {
       "button": {
         "background": {
           "$type": "color",
@@ -216,10 +444,38 @@
               "unbound": true
             }
           }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.max}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/max"
+                  }
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{color.gray.max}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/max"
+                  }
+                }
+              }
+            }
+          }
         }
       }
     },
-    "interaction-pressed.brand-none": {
+    "state-pressed.brand-none": {
       "button": {
         "background": {
           "$type": "color",
@@ -242,10 +498,38 @@
               }
             }
           }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.min}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/min"
+                  }
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{color.gray.min}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/min"
+                  }
+                }
+              }
+            }
+          }
         }
       }
     },
-    "interaction-pressed.brand-apple": {
+    "state-pressed.brand-apple": {
       "button": {
         "background": {
           "$type": "color",
@@ -265,10 +549,38 @@
               "unbound": true
             }
           }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.max}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/max"
+                  }
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{color.gray.max}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/max"
+                  }
+                }
+              }
+            }
+          }
         }
       }
     },
-    "interaction-pressed.brand-google": {
+    "state-pressed.brand-google": {
       "button": {
         "background": {
           "$type": "color",
@@ -307,10 +619,54 @@
               "unbound": true
             }
           }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.2588,
+                  0.5216,
+                  0.9569
+                ],
+                "alpha": 1,
+                "hex": "#4285f4"
+              },
+              "$extensions": {
+                "com.mng": {
+                  "rgba": "rgba(66, 133, 244, 1)",
+                  "unbound": true
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.1216,
+                  0.1216,
+                  0.1216
+                ],
+                "alpha": 1,
+                "hex": "#1f1f1f"
+              },
+              "$extensions": {
+                "com.mng": {
+                  "rgba": "rgba(31, 31, 31, 1)",
+                  "unbound": true
+                }
+              }
+            }
+          }
         }
       }
     },
-    "interaction-pressed.brand-facebook": {
+    "state-pressed.brand-facebook": {
       "button": {
         "background": {
           "$type": "color",
@@ -328,6 +684,484 @@
             "com.mng": {
               "rgba": "rgba(21, 105, 213, 1)",
               "unbound": true
+            }
+          }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.max}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/max"
+                  }
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{color.gray.max}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/max"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "state-infocus.brand-none": {
+      "button": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.gray.600}",
+          "$extensions": {
+            "com.mng": {
+              "figma": {
+                "variable": "Colors/color/gray/600"
+              }
+            }
+          }
+        },
+        "border-color": {
+          "$type": "color",
+          "$value": "{color.gray.400}",
+          "$extensions": {
+            "com.mng": {
+              "figma": {
+                "variable": "Colors/color/gray/400"
+              }
+            }
+          }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.min}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/min"
+                  }
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{color.gray.min}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/min"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "state-infocus.brand-apple": {
+      "button": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.gray.black}",
+          "$extensions": {
+            "com.mng": {
+              "figma": {
+                "variable": "Colors/color/gray/black"
+              }
+            }
+          }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.max}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/max"
+                  }
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{color.gray.max}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/max"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "state-infocus.brand-google": {
+      "button": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.gray.max}",
+          "$extensions": {
+            "com.mng": {
+              "figma": {
+                "variable": "Colors/color/gray/max"
+              }
+            }
+          }
+        },
+        "border-color": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.4549,
+              0.4667,
+              0.4588
+            ],
+            "alpha": 1,
+            "hex": "#747775"
+          },
+          "$extensions": {
+            "com.mng": {
+              "rgba": "rgba(116, 119, 117, 1)",
+              "unbound": true
+            }
+          }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.2588,
+                  0.5216,
+                  0.9569
+                ],
+                "alpha": 1,
+                "hex": "#4285f4"
+              },
+              "$extensions": {
+                "com.mng": {
+                  "rgba": "rgba(66, 133, 244, 1)",
+                  "unbound": true
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.1216,
+                  0.1216,
+                  0.1216
+                ],
+                "alpha": 1,
+                "hex": "#1f1f1f"
+              },
+              "$extensions": {
+                "com.mng": {
+                  "rgba": "rgba(31, 31, 31, 1)",
+                  "unbound": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "state-infocus.brand-facebook": {
+      "button": {
+        "background": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0941,
+              0.4667,
+              0.949
+            ],
+            "alpha": 1,
+            "hex": "#1877f2"
+          },
+          "$extensions": {
+            "com.mng": {
+              "rgba": "rgba(24, 119, 242, 1)",
+              "unbound": true
+            }
+          }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.max}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/max"
+                  }
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{color.gray.max}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/max"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "state-disabled.brand-none": {
+      "button": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.gray.600}",
+          "$extensions": {
+            "com.mng": {
+              "figma": {
+                "variable": "Colors/color/gray/600"
+              }
+            }
+          }
+        },
+        "border-color": {
+          "$type": "color",
+          "$value": "{color.gray.500}",
+          "$extensions": {
+            "com.mng": {
+              "figma": {
+                "variable": "Colors/color/gray/500"
+              }
+            }
+          }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.300}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/300"
+                  }
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{color.gray.300}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/300"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "state-disabled.brand-apple": {
+      "button": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.gray.600}",
+          "$extensions": {
+            "com.mng": {
+              "figma": {
+                "variable": "Colors/color/gray/600"
+              }
+            }
+          }
+        },
+        "border-color": {
+          "$type": "color",
+          "$value": "{color.gray.500}",
+          "$extensions": {
+            "com.mng": {
+              "figma": {
+                "variable": "Colors/color/gray/500"
+              }
+            }
+          }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.300}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/300"
+                  }
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{color.gray.300}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/300"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "state-disabled.brand-google": {
+      "button": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.gray.600}",
+          "$extensions": {
+            "com.mng": {
+              "figma": {
+                "variable": "Colors/color/gray/600"
+              }
+            }
+          }
+        },
+        "border-color": {
+          "$type": "color",
+          "$value": "{color.gray.500}",
+          "$extensions": {
+            "com.mng": {
+              "figma": {
+                "variable": "Colors/color/gray/500"
+              }
+            }
+          }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.2588,
+                  0.5216,
+                  0.9569
+                ],
+                "alpha": 1,
+                "hex": "#4285f4"
+              },
+              "$extensions": {
+                "com.mng": {
+                  "rgba": "rgba(66, 133, 244, 1)",
+                  "unbound": true
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{color.gray.300}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/300"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "state-disabled.brand-facebook": {
+      "button": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.gray.600}",
+          "$extensions": {
+            "com.mng": {
+              "figma": {
+                "variable": "Colors/color/gray/600"
+              }
+            }
+          }
+        },
+        "border-color": {
+          "$type": "color",
+          "$value": "{color.gray.500}",
+          "$extensions": {
+            "com.mng": {
+              "figma": {
+                "variable": "Colors/color/gray/500"
+              }
+            }
+          }
+        },
+        "content": {
+          "icon-left": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.300}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/300"
+                  }
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{color.gray.300}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/300"
+                  }
+                }
+              }
             }
           }
         }
@@ -446,17 +1280,6 @@
                 "unit": "px"
               }
             },
-            "icon-color": {
-              "$type": "color",
-              "$value": "{color.gray.min}",
-              "$extensions": {
-                "com.mng": {
-                  "figma": {
-                    "variable": "Colors/color/gray/min"
-                  }
-                }
-              }
-            },
             "width": {
               "$type": "dimension",
               "$value": {
@@ -466,17 +1289,6 @@
             }
           },
           "label": {
-            "color": {
-              "$type": "color",
-              "$value": "{color.gray.min}",
-              "$extensions": {
-                "com.mng": {
-                  "figma": {
-                    "variable": "Colors/color/gray/min"
-                  }
-                }
-              }
-            },
             "font-family": {
               "$type": "fontFamily",
               "$value": "{font.family.noto-sans}",
@@ -558,17 +1370,6 @@
                 "unit": "px"
               }
             },
-            "icon-color": {
-              "$type": "color",
-              "$value": "{color.gray.max}",
-              "$extensions": {
-                "com.mng": {
-                  "figma": {
-                    "variable": "Colors/color/gray/max"
-                  }
-                }
-              }
-            },
             "width": {
               "$type": "dimension",
               "$value": {
@@ -578,17 +1379,6 @@
             }
           },
           "label": {
-            "color": {
-              "$type": "color",
-              "$value": "{color.gray.max}",
-              "$extensions": {
-                "com.mng": {
-                  "figma": {
-                    "variable": "Colors/color/gray/max"
-                  }
-                }
-              }
-            },
             "font-family": {
               "$type": "fontFamily",
               "$value": "{font.family.noto-sans}",
@@ -674,25 +1464,6 @@
                 "unit": "px"
               }
             },
-            "icon-color": {
-              "$type": "color",
-              "$value": {
-                "colorSpace": "srgb",
-                "components": [
-                  0.2588,
-                  0.5216,
-                  0.9569
-                ],
-                "alpha": 1,
-                "hex": "#4285f4"
-              },
-              "$extensions": {
-                "com.mng": {
-                  "rgba": "rgba(66, 133, 244, 1)",
-                  "unbound": true
-                }
-              }
-            },
             "width": {
               "$type": "dimension",
               "$value": {
@@ -702,25 +1473,6 @@
             }
           },
           "label": {
-            "color": {
-              "$type": "color",
-              "$value": {
-                "colorSpace": "srgb",
-                "components": [
-                  0.1216,
-                  0.1216,
-                  0.1216
-                ],
-                "alpha": 1,
-                "hex": "#1f1f1f"
-              },
-              "$extensions": {
-                "com.mng": {
-                  "rgba": "rgba(31, 31, 31, 1)",
-                  "unbound": true
-                }
-              }
-            },
             "font-family": {
               "$type": "fontFamily",
               "$value": "Google Sans Flex",
@@ -798,17 +1550,6 @@
                 "unit": "px"
               }
             },
-            "icon-color": {
-              "$type": "color",
-              "$value": "{color.gray.max}",
-              "$extensions": {
-                "com.mng": {
-                  "figma": {
-                    "variable": "Colors/color/gray/max"
-                  }
-                }
-              }
-            },
             "width": {
               "$type": "dimension",
               "$value": {
@@ -818,17 +1559,6 @@
             }
           },
           "label": {
-            "color": {
-              "$type": "color",
-              "$value": "{color.gray.max}",
-              "$extensions": {
-                "com.mng": {
-                  "figma": {
-                    "variable": "Colors/color/gray/max"
-                  }
-                }
-              }
-            },
             "font-family": {
               "$type": "fontFamily",
               "$value": "{font.family.noto-sans}",
@@ -888,17 +1618,6 @@
                 "unit": "px"
               }
             },
-            "icon-color": {
-              "$type": "color",
-              "$value": "{color.gray.min}",
-              "$extensions": {
-                "com.mng": {
-                  "figma": {
-                    "variable": "Colors/color/gray/min"
-                  }
-                }
-              }
-            },
             "width": {
               "$type": "dimension",
               "$value": {
@@ -910,8 +1629,80 @@
         }
       }
     },
-    "infocus-true": {
+    "state-default": {
       "button": {
+        "content": {
+          "icon-right": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.min}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/min"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "state-hover": {
+      "button": {
+        "content": {
+          "icon-right": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.min}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/min"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "state-pressed": {
+      "button": {
+        "content": {
+          "icon-right": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.min}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/min"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "state-infocus": {
+      "button": {
+        "content": {
+          "icon-right": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.min}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/min"
+                  }
+                }
+              }
+            }
+          }
+        },
         "focus-ring": {
           "border-color": {
             "$type": "color",
@@ -945,6 +1736,25 @@
             "$value": {
               "value": 2,
               "unit": "px"
+            }
+          }
+        }
+      }
+    },
+    "state-disabled": {
+      "button": {
+        "content": {
+          "icon-right": {
+            "icon-color": {
+              "$type": "color",
+              "$value": "{color.gray.300}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Colors/color/gray/300"
+                  }
+                }
+              }
             }
           }
         }

@@ -3,18 +3,22 @@
 /* Brand (Karl, 2026-11-17): None is our gray button; Apple, Google and Facebook are drawn the way each vendor requires.
    Each brand sets the local --sl-* values below from its component tokens. */
 .mngds-button-social-login--brand-none {
-  --sl-bg: var(--mng-button-social-login-interaction-default-brand-none-button-background); --sl-bd: var(--mng-button-social-login-interaction-default-brand-none-button-border-color);
-  --sl-bg-hover: var(--mng-button-social-login-interaction-hover-brand-none-button-background); --sl-bd-hover: var(--mng-button-social-login-interaction-hover-brand-none-button-border-color);
-  --sl-bg-pressed: var(--mng-button-social-login-interaction-pressed-brand-none-button-background); --sl-bd-pressed: var(--mng-button-social-login-interaction-pressed-brand-none-button-border-color);
+  --sl-bg-off: var(--mng-button-social-login-state-disabled-brand-none-button-background); --sl-bd-off: var(--mng-button-social-login-state-disabled-brand-none-button-border-color);
+  --sl-color-off: var(--mng-button-social-login-state-disabled-brand-none-button-content-label-color); --sl-icon-color-off: var(--mng-button-social-login-state-disabled-brand-none-button-content-icon-left-icon-color);
+  --sl-bg: var(--mng-button-social-login-state-default-brand-none-button-background); --sl-bd: var(--mng-button-social-login-state-default-brand-none-button-border-color);
+  --sl-bg-hover: var(--mng-button-social-login-state-hover-brand-none-button-background); --sl-bd-hover: var(--mng-button-social-login-state-hover-brand-none-button-border-color);
+  --sl-bg-pressed: var(--mng-button-social-login-state-pressed-brand-none-button-background); --sl-bd-pressed: var(--mng-button-social-login-state-pressed-brand-none-button-border-color);
   --sl-pad: var(--mng-button-social-login-brand-none-button-padding-left); --sl-gap: var(--mng-button-social-login-brand-none-button-content-gap);
   --sl-icon: var(--mng-button-social-login-brand-none-button-content-icon-left-width); --sl-icon-color: var(--mng-button-social-login-brand-none-button-content-icon-left-icon-color);
   --sl-color: var(--mng-button-social-login-brand-none-button-content-label-color); --sl-font: var(--mng-button-social-login-brand-none-button-content-label-font-family);
   --sl-size: var(--mng-button-social-login-brand-none-button-content-label-font-size); --sl-weight: var(--mng-button-social-login-brand-none-button-content-label-font-weight); --sl-lh: normal;
 }
 .mngds-button-social-login--brand-apple {
-  --sl-bg: var(--mng-button-social-login-interaction-default-brand-apple-button-background); --sl-bd: transparent;
-  --sl-bg-hover: var(--mng-button-social-login-interaction-hover-brand-apple-button-background); --sl-bd-hover: transparent;
-  --sl-bg-pressed: var(--mng-button-social-login-interaction-pressed-brand-apple-button-background); --sl-bd-pressed: transparent;
+  --sl-bg-off: var(--mng-button-social-login-state-disabled-brand-apple-button-background); --sl-bd-off: var(--mng-button-social-login-state-disabled-brand-apple-button-border-color);
+  --sl-color-off: var(--mng-button-social-login-state-disabled-brand-apple-button-content-label-color); --sl-icon-color-off: var(--mng-button-social-login-state-disabled-brand-apple-button-content-icon-left-icon-color);
+  --sl-bg: var(--mng-button-social-login-state-default-brand-apple-button-background); --sl-bd: transparent;
+  --sl-bg-hover: var(--mng-button-social-login-state-hover-brand-apple-button-background); --sl-bd-hover: transparent;
+  --sl-bg-pressed: var(--mng-button-social-login-state-pressed-brand-apple-button-background); --sl-bd-pressed: transparent;
   --sl-pad: var(--mng-button-social-login-brand-apple-button-padding-left); --sl-gap: var(--mng-button-social-login-brand-apple-button-content-gap);
   --sl-icon: var(--mng-button-social-login-brand-apple-button-content-icon-left-width); --sl-icon-color: var(--mng-button-social-login-brand-apple-button-content-icon-left-icon-color);
   --sl-color: var(--mng-button-social-login-brand-apple-button-content-label-color); --sl-font: var(--mng-button-social-login-brand-apple-button-content-label-font-family);
@@ -22,9 +26,11 @@
 }
 /* Google: Google's Light theme, Google Sans Flex Medium 14 / 20, 12px padding, 10px gap (Google's values, not MNG tokens). */
 .mngds-button-social-login--brand-google {
-  --sl-bg: var(--mng-button-social-login-interaction-default-brand-google-button-background); --sl-bd: var(--mng-button-social-login-interaction-default-brand-google-button-border-color);
-  --sl-bg-hover: var(--mng-button-social-login-interaction-hover-brand-google-button-background); --sl-bd-hover: var(--mng-button-social-login-interaction-hover-brand-google-button-border-color);
-  --sl-bg-pressed: var(--mng-button-social-login-interaction-pressed-brand-google-button-background); --sl-bd-pressed: var(--mng-button-social-login-interaction-pressed-brand-google-button-border-color);
+  --sl-bg-off: var(--mng-button-social-login-state-disabled-brand-google-button-background); --sl-bd-off: var(--mng-button-social-login-state-disabled-brand-google-button-border-color);
+  --sl-color-off: var(--mng-button-social-login-state-disabled-brand-google-button-content-label-color); --sl-icon-color-off: inherit; --sl-icon-opacity-off: 0.38;
+  --sl-bg: var(--mng-button-social-login-state-default-brand-google-button-background); --sl-bd: var(--mng-button-social-login-state-default-brand-google-button-border-color);
+  --sl-bg-hover: var(--mng-button-social-login-state-hover-brand-google-button-background); --sl-bd-hover: var(--mng-button-social-login-state-hover-brand-google-button-border-color);
+  --sl-bg-pressed: var(--mng-button-social-login-state-pressed-brand-google-button-background); --sl-bd-pressed: var(--mng-button-social-login-state-pressed-brand-google-button-border-color);
   --sl-pad: var(--mng-button-social-login-brand-google-button-padding-left); --sl-gap: var(--mng-button-social-login-brand-google-button-content-gap);
   --sl-icon: var(--mng-button-social-login-brand-google-button-content-icon-left-width); --sl-icon-color: inherit;
   --sl-color: var(--mng-button-social-login-brand-google-button-content-label-color); --sl-font: var(--mng-button-social-login-brand-google-button-content-label-font-family);
@@ -33,9 +39,11 @@
 }
 /* Facebook: brand blue #1877F2; white text on it is 4.2:1, fails AA at 16px regular; accepted by Karl (2026-11-17). */
 .mngds-button-social-login--brand-facebook {
-  --sl-bg: var(--mng-button-social-login-interaction-default-brand-facebook-button-background); --sl-bd: transparent;
-  --sl-bg-hover: var(--mng-button-social-login-interaction-hover-brand-facebook-button-background); --sl-bd-hover: transparent;
-  --sl-bg-pressed: var(--mng-button-social-login-interaction-pressed-brand-facebook-button-background); --sl-bd-pressed: transparent;
+  --sl-bg-off: var(--mng-button-social-login-state-disabled-brand-facebook-button-background); --sl-bd-off: var(--mng-button-social-login-state-disabled-brand-facebook-button-border-color);
+  --sl-color-off: var(--mng-button-social-login-state-disabled-brand-facebook-button-content-label-color); --sl-icon-color-off: var(--mng-button-social-login-state-disabled-brand-facebook-button-content-icon-left-icon-color);
+  --sl-bg: var(--mng-button-social-login-state-default-brand-facebook-button-background); --sl-bd: transparent;
+  --sl-bg-hover: var(--mng-button-social-login-state-hover-brand-facebook-button-background); --sl-bd-hover: transparent;
+  --sl-bg-pressed: var(--mng-button-social-login-state-pressed-brand-facebook-button-background); --sl-bd-pressed: transparent;
   --sl-pad: var(--mng-button-social-login-brand-facebook-button-padding-left); --sl-gap: var(--mng-button-social-login-brand-facebook-button-content-gap);
   --sl-icon: var(--mng-button-social-login-brand-facebook-button-content-icon-left-width); --sl-icon-color: var(--mng-button-social-login-brand-facebook-button-content-icon-left-icon-color);
   --sl-color: var(--mng-button-social-login-brand-facebook-button-content-label-color); --sl-font: var(--mng-button-social-login-brand-facebook-button-content-label-font-family);
@@ -70,6 +78,17 @@
 }
 /* Focus: a 2px gray/black ring 1px outside, round like the button (outline follows border-radius). */
 .mngds-button-social-login__button:focus-visible, .mngds-button-social-login__button.is-infocus {
-  outline: var(--mng-button-social-login-infocus-true-button-focus-ring-border-width) var(--mng-button-social-login-infocus-true-button-focus-ring-border-style) var(--mng-button-social-login-infocus-true-button-focus-ring-border-color);
+  outline: var(--mng-button-social-login-state-infocus-button-focus-ring-border-width) var(--mng-button-social-login-state-infocus-button-focus-ring-border-style) var(--mng-button-social-login-state-infocus-button-focus-ring-border-color);
   outline-offset: 1px;
 }
+/* Disabled (State=Disabled, every brand; 2026-12-07): Button Tertiary's Disabled look (option D3): gray/600 fill, gray/500
+   border, gray/300 label (3.3:1; WCAG 1.4.3 exempts disabled controls). Brands keep their logo, label, font and size; the Apple
+   and Facebook logos turn gray/300; Google's multicolor G keeps its colors at 38% opacity (Google doesn't allow recoloring the
+   G; no token). No hover, pressed or focus ring. */
+.mngds-button-social-login__button:disabled, .mngds-button-social-login__button.is-disabled,
+.mngds-button-social-login__button.is-disabled:hover, .mngds-button-social-login__button.is-disabled:active {
+  background: var(--sl-bg-off); box-shadow: inset 0 0 0 var(--mng-button-social-login-base-button-border-width) var(--sl-bd-off);
+  cursor: not-allowed; outline: none;
+}
+.mngds-button-social-login__button.is-disabled .mngds-button-social-login__label { color: var(--sl-color-off); }
+.mngds-button-social-login__button.is-disabled .mngds-button-social-login__icon { color: var(--sl-icon-color-off); opacity: var(--sl-icon-opacity-off, 1); }

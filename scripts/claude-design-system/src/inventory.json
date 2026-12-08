@@ -211,9 +211,9 @@
      "name": "Button Social-Login",
      "where": "Buttons, 6516:5394",
      "status": "In system",
-     "updated": "2026-12-01",
+     "updated": "2026-12-08",
      "component": "ButtonSocialLogin",
-     "note": "The \"Continue with Apple / Google / Facebook\" sign-in buttons, drawn the way each company requires, plus a plain version. 40 variants. Rebuilt 2026-11-11; brand versions added 2026-11-17."
+     "note": "The \"Continue with Apple / Google / Facebook\" sign-in buttons, drawn the way each company requires, plus a plain version. 50 variants: one State property (Default, Hover, Pressed, InFocus, Disabled) since 2026-12-07; Disabled added for Embedded Login, which disables these buttons while a request runs. Rebuilt 2026-11-11; brand versions added 2026-11-17."
     },
     {
      "name": "SocialButtons",
@@ -460,14 +460,15 @@
      "name": "Password Requirement",
      "where": "Form Fields | 2026.11.04, 7672:27628",
      "status": "In system",
-     "updated": "2026-11-25",
-     "component": "PasswordRequirement"
+     "updated": "2026-12-08",
+     "component": "PasswordRequirement",
+     "note": "Mobile text is 14px since 2026-12-07 (no 12px text on mobile); Desktop 13px."
     },
     {
      "name": "Form Field Assembly / Password",
      "where": "Form Fields | 2026.11.04, 7003:28940",
      "status": "In system",
-     "updated": "2026-11-25",
+     "updated": "2026-12-08",
      "component": "Password",
      "note": "The Embedded Login file uses this main-library set (checked 2026-12-07)."
     },

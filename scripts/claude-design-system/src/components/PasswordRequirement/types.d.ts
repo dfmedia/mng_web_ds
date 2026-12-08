@@ -1,5 +1,5 @@
 export interface PasswordRequirementProps extends React.HTMLAttributes<HTMLElement> {
-  /** Figma Size. Default 'Desktop' (13px text); 'Mobile' is 12px. */
+  /** Figma Size. Default 'Desktop' (13px text); 'Mobile' is 14px (12px until 2026-12-07). */
   size?: 'Desktop' | 'Mobile';
   /** Figma State = Met. Default false (Not met). */
   met?: boolean;

@@ -7,6 +7,7 @@ h(ButtonSocialLogin, { brand: 'Apple', label: 'Sign in with Apple', fill: true }
 h(ButtonSocialLogin, { brand: 'Facebook', iconPosition: 'only', 'aria-label': 'Continue with Facebook' })
 h(ButtonSocialLogin, { iconPosition: 'only', icon: 'email', 'aria-label': 'Continue with email' })
 h(ButtonSocialLogin, { label: 'Continue', fill: true })
+h(ButtonSocialLogin, { brand: 'Apple', fill: true, disabled: true })   // while a request runs
 ```
 
 | Prop | Values | Default |
@@ -17,9 +18,9 @@ h(ButtonSocialLogin, { label: 'Continue', fill: true })
 | `iconColor` | a CSS color for the icon (Brand None only) | inherits `color/gray/min` |
 | `label` / children | the text | `'Social Button'`; brands `'Continue with <Brand>'` (Apple also allows Sign in / Sign up with Apple) |
 | `fill` | the button fills its container (inside the 8px side margin) | `false` (hugs the label) |
-| `interaction` | `'Default'`, `'hover'`, `'pressed'` (forces the look) | `'Default'` |
-| `inFocus` | `'True'`, `'False'` (forces the focus ring) | `'False'` |
+| `state` | `'Default'`, `'Hover'`, `'Pressed'`, `'InFocus'`, `'Disabled'` (forces the look; Disabled also disables the control) | `'Default'` |
+| `disabled` | same as `state: 'Disabled'` (Embedded Login disables these buttons while a request runs) | `false` |
 | `href`, `target` | renders a link instead of a button | |
-| `onClick`, `type`, `disabled`, `aria-label` | passed to the control | |
+| `onClick`, `type`, `aria-label` | passed to the control | |
 
-Facebook's blue (#1877F2) with white 16px text is 4.2:1 and fails WCAG AA; accepted by Karl (2026-11-17). The blue Facebook circle isn't allowed by Facebook; kept at Karl's request. Not checked against production; used in the Embedded Login designs.
+Facebook's blue (#1877F2) with white 16px text is 4.2:1 and fails WCAG AA; accepted by Karl (2026-11-17). The blue Facebook circle isn't allowed by Facebook; kept at Karl's request. Not checked against production; used in the Embedded Login designs. `interaction` and `inFocus` (Figma's properties before 2026-12-07) still work but are deprecated.

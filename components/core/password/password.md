@@ -9,7 +9,7 @@ component_key: 718d7b5dad76274badeee4d3bb8ac0566a18c547
 variants: 2
 tokens: password.tokens.json
 skeleton: password.html
-exported: 2026-12-03
+exported: 2026-12-08
 ---
 
 # Form Field Assembly / Password
@@ -37,7 +37,7 @@ exported: 2026-12-03
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
 | `Desktop` | 480×251 | [7003:28878](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7003-28878) | 1 | ![](previews/password--desktop.png) |
-| `Mobile` | 328×196 | [7003:28939](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7003-28939) | 9 | ![](previews/password--mobile.png) |
+| `Mobile` | 328×205 | [7003:28939](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7003-28939) | 9 | ![](previews/password--mobile.png) |
 
 ## Anatomy
 
@@ -69,12 +69,12 @@ From `password.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `password.size-desktop.root.width` | 480px |
 | `password.size-mobile.form-field.height` | 81px |
 | `password.size-mobile.form-field.width` | 328px |
-| `password.size-mobile.requirements.requirement-1-length.height` | 16px |
-| `password.size-mobile.requirements.requirement-1-length.width` | 132px |
-| `password.size-mobile.requirements.requirement-2-letter.height` | 16px |
-| `password.size-mobile.requirements.requirement-2-letter.width` | 146px |
-| `password.size-mobile.requirements.requirement-3-number.height` | 16px |
-| `password.size-mobile.requirements.requirement-3-number.width` | 161px |
+| `password.size-mobile.requirements.requirement-1-length.height` | 19px |
+| `password.size-mobile.requirements.requirement-1-length.width` | 152px |
+| `password.size-mobile.requirements.requirement-2-letter.height` | 19px |
+| `password.size-mobile.requirements.requirement-2-letter.width` | 167px |
+| `password.size-mobile.requirements.requirement-3-number.height` | 19px |
+| `password.size-mobile.requirements.requirement-3-number.width` | 185px |
 | `password.size-mobile.root.gap` | `{spacing.050}` |
 | `password.size-mobile.root.width` | 328px |
 | `password.base.form-field.icon-color` | `{color.gray.min}` |
@@ -90,7 +90,7 @@ From `password.tokens.json`. References point at system tokens (`tokens/core/`, 
 
 - **Order:** Password (no error row: its Error Message Container is hidden), the requirements list directly under it, then Confirm Password with the only error row (Karl, 2026-11-04). The requirements stay between the two fields, not below both as in Auth0 (Karl, 2026-12-03).
 - Built from Form Field instances (exposed: set each field's State, Label, Value and Placeholder on the instance). Use Show icon = off inside assemblies.
-- **Requirements:** a list of 3 Password Requirement rows (DS | Office Hours, 2026-11-23): Minimum length is 6 / Include at least 1 letter / Include at least 1 number. Each row's State (Not met / Met) is exposed on the assembly. They start near-black and turn green when met (Karl, 2026-11-25); see Password Requirement. The list is the same height as the old hint (Desktop 54px, Mobile 48px). Show requirements turns it off.
+- **Requirements:** a list of 3 Password Requirement rows (DS | Office Hours, 2026-11-23): Minimum length is 6 / Include at least 1 letter / Include at least 1 number. Each row's State (Not met / Met) is exposed on the assembly. They start near-black and turn green when met (Karl, 2026-11-25); see Password Requirement. The list is 54px tall on Desktop and 57px on Mobile (three 19px rows; 48px until the 2026-12-07 change to 14px text). Show requirements turns it off.
 - **Errors:** an error for either field (empty, rules not met, passwords don't match) shows in the one row under Confirm Password, and the field in error gets the red outline; this is the one exception to "message under the field". Point the field in error's `aria-describedby` at that message, and the Password field's at the requirements list too.
 - **Success:** on a new password, Password goes to Success on blur once all three rules are met, and Confirm Password once it matches. Never on a sign-in password.
 - **Masked value:** the dots that show while the password is hidden have 10% letter spacing on the 16px value (CSS `letter-spacing: 0.1em`), so they don't run together (Karl, 2026-11-24).
@@ -125,4 +125,4 @@ Not checked against production for this export (Karl, 2026-11-04).
 - `password.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-03 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-08 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
