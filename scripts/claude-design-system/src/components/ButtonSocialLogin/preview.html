@@ -1,4 +1,4 @@
-<!-- @dsCard group="Core" height=1060 subtitle="Figma: Button Social-Login · 44 variants (Brand × Icon position × State)" -->
+<!-- @dsCard group="Core" height=1060 subtitle="Figma: Button Social-Login · 50 variants (Brand × Icon position × State)" -->
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><title>ButtonSocialLogin</title>
@@ -11,12 +11,12 @@
   var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
   var COLS = ['Default', 'Hover', 'Pressed', 'InFocus', 'Disabled'];
   function row(brand, pos) {
-    return COLS.filter(function (c) { return brand === 'None' || c !== 'Disabled'; }).map(function (c) { return { label: (brand === 'None' ? pos : brand + ' · ' + pos) + ' / ' + c, node: h(NS.ButtonSocialLogin, { brand: brand, iconPosition: pos, state: c, 'aria-label': pos === 'only' ? (brand === 'None' ? 'Open' : 'Continue with ' + brand) : undefined }) }; });
+    return COLS.map(function (c) { return { label: (brand === 'None' ? pos : brand + ' · ' + pos) + ' / ' + c, node: h(NS.ButtonSocialLogin, { brand: brand, iconPosition: pos, state: c, 'aria-label': pos === 'only' ? (brand === 'None' ? 'Open' : 'Continue with ' + brand) : undefined }) }; });
   }
   ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
     h(I.SpecimenSection, { title: 'Brand None: Icon position × State', note: '40px tall, fully round ends (half the height), 8px side margin. Default: gray/600 with a 1px gray/400 border (label 16:1). Hover and pressed: white with a gray/500 border (18:1), as on Button Tertiary. Focus: a 2px gray/black ring 1px outside. Icon position=only is a 40x40 circle. Disabled: gray/600 with a gray/500 border, gray/300 label and icon (3.3:1; disabled controls are exempt).' },
       ['None', 'left', 'right', 'only'].map(function (p) { return h(I.Specimen, { key: p, items: row('None', p) }); })),
-    h(I.SpecimenSection, { title: 'Brand: Apple, Google, Facebook', note: 'Drawn the way each vendor requires (Karl, 2026-11-17). Apple: black, 17px label, 21:1. Google: Light theme, #747775 border, Google Sans Flex Medium 14, 16.5:1. Facebook: brand blue #1877F2, white text 4.2:1 (fails AA at 16px; accepted by Karl). The blue Facebook circle is not allowed by Facebook; kept at Karl\u2019s request. Logos are placeholders until the vendors\u2019 artwork is used. No Disabled state: the brand buttons never show disabled (Karl, 2026-12-08).' },
+    h(I.SpecimenSection, { title: 'Brand: Apple, Google, Facebook', note: 'Drawn the way each vendor requires (Karl, 2026-11-17). Apple: black, 17px label, 21:1. Google: Light theme, #747775 border, Google Sans Flex Medium 14, 16.5:1. Facebook: brand blue #1877F2, white text 4.2:1 (fails AA at 16px; accepted by Karl). The blue Facebook circle is not allowed by Facebook; kept at Karl\u2019s request. Logos are placeholders until the vendors\u2019 artwork is used. Disabled (while the panel waits for a response): the same gray look on every brand; Apple and Facebook logos gray/300, Google\u2019s G at 38% opacity.' },
       ['Apple', 'Google', 'Facebook'].reduce(function (a, b) { return a.concat([h(I.Specimen, { key: b + 'l', items: row(b, 'left') }), h(I.Specimen, { key: b + 'o', items: row(b, 'only') })]); }, [])),
     h(I.SpecimenSection, { title: 'Embedded Login', note: 'Sign-in buttons fill the column; the round icon buttons sit 16px apart (two 8px margins); Continue / Create Account and the Email circle are Brand None. Embedded Login no longer uses the Email circle (Karl, 2026-11-17); it stays for future use.' },
       h(I.Specimen, { items: [

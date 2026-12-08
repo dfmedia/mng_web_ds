@@ -11,7 +11,7 @@ export interface ButtonSocialLoginProps extends React.HTMLAttributes<HTMLDivElem
   label?: React.ReactNode;
   /** Fill the container (inside the 8px side margin). Default false (hug). */
   fill?: boolean;
-  /** Figma State (2026-12-07): forces the look (real hover, press and keyboard focus apply the same). 'Disabled' disables the control (Brand None only: the brand buttons never show disabled). Default 'Default'. */
+  /** Figma State (2026-12-07): forces the look (real hover, press and keyboard focus apply the same). 'Disabled' disables the control. Default 'Default'. */
   state?: 'Default' | 'Hover' | 'Pressed' | 'InFocus' | 'Disabled';
   /** @deprecated Before 2026-12-07 Figma had interaction + inFocus; use `state`. */
   interaction?: 'Default' | 'hover' | 'pressed';
@@ -20,7 +20,7 @@ export interface ButtonSocialLoginProps extends React.HTMLAttributes<HTMLDivElem
   href?: string;
   target?: string;
   type?: 'button' | 'submit' | 'reset';
-  /** Same as state 'Disabled'; Brand None only. */
+  /** Same as state 'Disabled'. */
   disabled?: boolean;
   onClick?: (e: React.MouseEvent) => void;
   'aria-label'?: string;
