@@ -9,8 +9,8 @@
   --sl-bg-hover: var(--mng-button-social-login-state-hover-brand-none-button-background); --sl-bd-hover: var(--mng-button-social-login-state-hover-brand-none-button-border-color);
   --sl-bg-pressed: var(--mng-button-social-login-state-pressed-brand-none-button-background); --sl-bd-pressed: var(--mng-button-social-login-state-pressed-brand-none-button-border-color);
   --sl-pad: var(--mng-button-social-login-brand-none-button-padding-left); --sl-gap: var(--mng-button-social-login-brand-none-button-content-gap);
-  --sl-icon: var(--mng-button-social-login-brand-none-button-content-icon-left-width); --sl-icon-color: var(--mng-button-social-login-brand-none-button-content-icon-left-icon-color);
-  --sl-color: var(--mng-button-social-login-brand-none-button-content-label-color); --sl-font: var(--mng-button-social-login-brand-none-button-content-label-font-family);
+  --sl-icon: var(--mng-button-social-login-brand-none-button-content-icon-left-width); --sl-icon-color: var(--mng-button-social-login-state-default-brand-none-button-content-icon-left-icon-color);
+  --sl-color: var(--mng-button-social-login-state-default-brand-none-button-content-label-color); --sl-font: var(--mng-button-social-login-brand-none-button-content-label-font-family);
   --sl-size: var(--mng-button-social-login-brand-none-button-content-label-font-size); --sl-weight: var(--mng-button-social-login-brand-none-button-content-label-font-weight); --sl-lh: normal;
 }
 .mngds-button-social-login--brand-apple {
@@ -20,8 +20,8 @@
   --sl-bg-hover: var(--mng-button-social-login-state-hover-brand-apple-button-background); --sl-bd-hover: transparent;
   --sl-bg-pressed: var(--mng-button-social-login-state-pressed-brand-apple-button-background); --sl-bd-pressed: transparent;
   --sl-pad: var(--mng-button-social-login-brand-apple-button-padding-left); --sl-gap: var(--mng-button-social-login-brand-apple-button-content-gap);
-  --sl-icon: var(--mng-button-social-login-brand-apple-button-content-icon-left-width); --sl-icon-color: var(--mng-button-social-login-brand-apple-button-content-icon-left-icon-color);
-  --sl-color: var(--mng-button-social-login-brand-apple-button-content-label-color); --sl-font: var(--mng-button-social-login-brand-apple-button-content-label-font-family);
+  --sl-icon: var(--mng-button-social-login-brand-apple-button-content-icon-left-width); --sl-icon-color: var(--mng-button-social-login-state-default-brand-apple-button-content-icon-left-icon-color);
+  --sl-color: var(--mng-button-social-login-state-default-brand-apple-button-content-label-color); --sl-font: var(--mng-button-social-login-brand-apple-button-content-label-font-family);
   --sl-size: var(--mng-button-social-login-brand-apple-button-content-label-font-size); --sl-weight: var(--mng-button-social-login-brand-apple-button-content-label-font-weight); --sl-lh: normal;
 }
 /* Google: Google's Light theme, Google Sans Flex Medium 14 / 20, 12px padding, 10px gap (Google's values, not MNG tokens). */
@@ -33,7 +33,7 @@
   --sl-bg-pressed: var(--mng-button-social-login-state-pressed-brand-google-button-background); --sl-bd-pressed: var(--mng-button-social-login-state-pressed-brand-google-button-border-color);
   --sl-pad: var(--mng-button-social-login-brand-google-button-padding-left); --sl-gap: var(--mng-button-social-login-brand-google-button-content-gap);
   --sl-icon: var(--mng-button-social-login-brand-google-button-content-icon-left-width); --sl-icon-color: inherit;
-  --sl-color: var(--mng-button-social-login-brand-google-button-content-label-color); --sl-font: var(--mng-button-social-login-brand-google-button-content-label-font-family);
+  --sl-color: var(--mng-button-social-login-state-default-brand-google-button-content-label-color); --sl-font: var(--mng-button-social-login-brand-google-button-content-label-font-family);
   --sl-size: var(--mng-button-social-login-brand-google-button-content-label-font-size); --sl-weight: var(--mng-button-social-login-brand-google-button-content-label-font-weight);
   --sl-lh: var(--mng-button-social-login-base-button-content-label-line-height);
 }
@@ -45,8 +45,8 @@
   --sl-bg-hover: var(--mng-button-social-login-state-hover-brand-facebook-button-background); --sl-bd-hover: transparent;
   --sl-bg-pressed: var(--mng-button-social-login-state-pressed-brand-facebook-button-background); --sl-bd-pressed: transparent;
   --sl-pad: var(--mng-button-social-login-brand-facebook-button-padding-left); --sl-gap: var(--mng-button-social-login-brand-facebook-button-content-gap);
-  --sl-icon: var(--mng-button-social-login-brand-facebook-button-content-icon-left-width); --sl-icon-color: var(--mng-button-social-login-brand-facebook-button-content-icon-left-icon-color);
-  --sl-color: var(--mng-button-social-login-brand-facebook-button-content-label-color); --sl-font: var(--mng-button-social-login-brand-facebook-button-content-label-font-family);
+  --sl-icon: var(--mng-button-social-login-brand-facebook-button-content-icon-left-width); --sl-icon-color: var(--mng-button-social-login-state-default-brand-facebook-button-content-icon-left-icon-color);
+  --sl-color: var(--mng-button-social-login-state-default-brand-facebook-button-content-label-color); --sl-font: var(--mng-button-social-login-brand-facebook-button-content-label-font-family);
   --sl-size: var(--mng-button-social-login-brand-facebook-button-content-label-font-size); --sl-weight: var(--mng-button-social-login-brand-facebook-button-content-label-font-weight); --sl-lh: normal;
 }
 /* Button: 40px tall, fully round ends at any height (half the height; no token, Karl 2026-11-11). */
