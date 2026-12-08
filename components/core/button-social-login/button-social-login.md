@@ -277,7 +277,7 @@ No Breakpoint property: one size at every width.
 
 Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **124**.
 
-Inside components: ModalsOffset ×6, OverlayContainers ×6, Social buttons ×6, Body ×2.
+Inside components: ModalsOffset ×6, Login Panel ×6, Social buttons ×6, Body ×2.
 Placed on pages: Buttons | 2026.09.30 ×9, Embedded Login | 2026.11.20 ×4, Modal Panels | 2026.11.10 ×2.
 78 instances are nested inside other instances.
 

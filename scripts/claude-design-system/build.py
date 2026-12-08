@@ -52,7 +52,7 @@ COMPONENTS = [
     ("tooltip", "Tooltip", "Tooltip", "Core"),
     ("popover", "Popover", "Popover", "Core"),
     ("modals-center", "ModalsCenter", "ModalsCenter", "Core"),
-    ("overlay-containers", "OverlayContainers", "OverlayContainers", "Core"),
+    ("login-panel", "LoginPanel", "Login Panel", "Core"),
     ("header-sticky", "HeaderSticky", "Header STICKY", "Core"),
     ("body", "Body", "Body", "Core"),
     ("footer-sticky", "FooterSticky", "Footer STICKY", "Core"),

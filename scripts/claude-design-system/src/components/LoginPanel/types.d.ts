@@ -1,4 +1,4 @@
-export interface OverlayContainersProps extends React.HTMLAttributes<HTMLDivElement> {
+export interface LoginPanelProps extends React.HTMLAttributes<HTMLDivElement> {
   /** Draw a whole Figma screen (overlay included) in the page flow, for documentation. Default: fixed over the page. */
   inline?: boolean;
   /** Fixed mode: render the panel (false removes it). Default true. */
@@ -28,5 +28,5 @@ export interface OverlayContainersProps extends React.HTMLAttributes<HTMLDivElem
   /** Every field is empty (including autofill). Default true. */
   formEmpty?: boolean;
 }
-/** Figma "OverlayContainers": the Embedded Login panel (header, body, footer) on screen, every placement and keyboard state. */
-export declare function OverlayContainers(props: OverlayContainersProps): React.ReactElement | null;
+/** Figma "LoginPanel": the Embedded Login panel (header, body, footer) on screen, every placement and keyboard state. */
+export declare function LoginPanel(props: LoginPanelProps): React.ReactElement | null;

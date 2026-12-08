@@ -146,7 +146,7 @@ No Breakpoint property: one size at every width.
 
 Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **129**.
 
-Inside components: OverlayContainers ×21, InLineMessage ×15, ModalsCenter ×12, Modals ×12, Form Field OLD ×6, Body ×5, Footer STICKY ×1.
+Inside components: Login Panel ×21, InLineMessage ×15, ModalsCenter ×12, Modals ×12, Form Field OLD ×6, Body ×5, Footer STICKY ×1.
 Placed on pages: Modal Panels | 2026.11.10 ×30, Embedded Login | 2026.11.20 ×13, In-Line Content Containers | 2026.01.02 ×3, Buttons | 2026.09.30 ×2.
 
 **Built from:** Icons ×20

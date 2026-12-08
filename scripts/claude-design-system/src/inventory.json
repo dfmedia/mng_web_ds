@@ -299,12 +299,12 @@
      "note": "Older modal on the same page."
     },
     {
-     "name": "OverlayContainers",
+     "name": "Login Panel",
      "where": "Embedded Login | 2026.11.20, 7654:903 (12 variants)",
      "status": "In system",
-     "note": "The sign-in panel: Header, Body and Footer for every device, placement (bottom-docked on phones, centered, or near login for Social One Tap) and keyboard state (compact mode under 560px).",
+     "note": "The sign-in panel (renamed from OverlayContainers, Karl, 2026-12-08): Header, Body and Footer for every device, placement (bottom-docked on phones, centered, or near login for Social One Tap) and keyboard state (compact mode under 560px).",
      "updated": "2026-12-08",
-     "component": "OverlayContainers"
+     "component": "LoginPanel"
     },
     {
      "name": "Header STICKY",

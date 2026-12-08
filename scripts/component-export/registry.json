@@ -2244,7 +2244,7 @@
         "**Layout:** 16px top and bottom (compact mode 8px), 32px left and right in the component; the logo (`Logo Container`, the site logo, 32px tall) is centered across the header; the close button (Button In-Line Close, 40×40) sits at the right.",
         "**Behavior:** stays in place while the body scrolls; shrinks to 48px when the keyboard opens and the visible area is under 560px, and returns to 64px when it closes."
       ],
-      "breakpoints": "The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; OverlayContainers places the panel per device.",
+      "breakpoints": "The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; Login Panel places the panel per device.",
       "knownIssues": [
         "The drop shadow (blur 8px, #000000 at 25%) is a raw value, not a shadow token."
       ],
@@ -2275,7 +2275,7 @@
         "**Fields** are DS Form Field instances (Filled, Focus, Error set on them). Register and Reset 3 New password use Form Field Assembly / Password (3 Password Requirement rows between Create Password and Confirm Password).",
         "**Loading** (Karl, 2026-11-24, option A2b): the newspaper glyph, 96 × 96, `color/gray/300`, pulsing (fades to about a third and shrinks slightly, one cycle every 3s); the Message (Noto Sans Regular 18 / 140%, `color/gray/min`, centered) followed by three bold periods that fade in turn (2s cycle). 48px top and bottom, 24px between, 16px at the sides. Shows only if the step is still running after 0.5s. With reduced motion the newspaper stays still and the dots keep fading (Karl, 2026-12-07)."
       ],
-      "breakpoints": "The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; OverlayContainers places the panel per device.",
+      "breakpoints": "The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; Login Panel places the panel per device.",
       "knownIssues": [
         "The Loading screen's pulse and dot animation aren't drawn in Figma (static frames)."
       ],
@@ -2308,7 +2308,7 @@
         "**Properties:** Show main button, Show link, Link question, Show Terms. Compact mode (visible area under 560px): the footer keeps only the main button (56px); the link and the Terms row move to the end of the body.",
         "**Waiting for a response:** the main button shows State=Loading (Spinner, waiting label such as \"Logging In…\"); every other button and link in the panel is disabled, the sign-in buttons included (Button Social-Login State=Disabled), and the close button stays visible but disabled."
       ],
-      "breakpoints": "The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; OverlayContainers places the panel per device.",
+      "breakpoints": "The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; Login Panel places the panel per device.",
       "knownIssues": [
         "The drop shadow (blur 8px, #000000 at 25%) is a raw value, not a shadow token."
       ],
@@ -2319,15 +2319,15 @@
       ]
     },
     {
-      "slug": "overlay-containers",
-      "name": "OverlayContainers",
+      "slug": "login-panel",
+      "name": "Login Panel",
       "group": "embedded-login",
       "layer": "core",
       "order": 4,
       "file": "jFHYqhZbJjvWQmDI4myCsd",
       "node": "7654:903",
       "documentationFrame": "7654:875",
-      "description": "The Embedded Login panel on screen: Header STICKY, Body and Footer STICKY over a 25% black overlay, for every Device (XS-Fold, SM-Mobile, MD-TabletVertical, LG-TabletHorizontal, XL-Desktop), Position (CenterScreen, NearLogin for Social One Tap, BottomDocked on phones) and Keyboard (Closed, Open). Body, Footer and Keyboard are exposed nested instances.",
+      "description": "The Embedded Login panel on screen (renamed from OverlayContainers, Karl, 2026-12-08): Header STICKY, Body and Footer STICKY over a 25% black overlay, for every Device (XS-Fold, SM-Mobile, MD-TabletVertical, LG-TabletHorizontal, XL-Desktop), Position (CenterScreen, NearLogin for Social One Tap, BottomDocked on phones) and Keyboard (Closed, Open). Body, Footer and Keyboard are exposed nested instances.",
       "rules": [
         "**Panel** (Modal Frame): 324px wide on every device and placement (screens narrower than 340px: screen width minus 16px), white, 8px corners (`radius/lg`; top corners only when bottom-docked), drop shadow blur 16px, offset 6 / 8px, #000000 at 25%, clips its content. Header STICKY and Footer STICKY keep their own shadows (blur 8px, 25%) inside it, drawn over the body (Karl, 2026-12-08). Height hugs the content; when it is taller than the visible area the panel fills it and only the body scrolls.",
         "**Placement:** phones (XS, SM) bottom-docked; tablets and desktop centered. Social One Tap view on tablets and desktop: 80px from the top of the viewport, right-aligned with a 40px margin (so the account menu stays visible behind it).",
@@ -2367,7 +2367,7 @@
         "**Labels** stay sentence case: \"Continue with Apple\", \"Continue with Facebook\", \"Continue with Google\"; never `text-transform: capitalize` (Karl, 2026-12-01).",
         "**Waiting:** while the panel waits for a response the buttons show State=Disabled (Karl, 2026-12-08)."
       ],
-      "breakpoints": "The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; OverlayContainers places the panel per device.",
+      "breakpoints": "The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; Login Panel places the panel per device.",
       "knownIssues": [],
       "production": "Embedded Login design (main library page \"Embedded Login\", and the Embedded Login file `TNNwY1VzAbexGLLFglO4EM`, where every screen uses these components). Not checked against production.",
       "accessibility": [
@@ -2390,7 +2390,7 @@
         "**Social sign-in failed** (Log In and Register): \"Couldn't sign in with <provider>\" / \"Try again, or log in with your email and password.\" (second line is placeholder copy until approved).",
         "**Social sign-in failed · One Tap:** \"Couldn't sign in with <provider>\" / \"Please try again or log in with a different method.\", where \"log in with a different method\" is a Hyperlink that opens the Log In panel in the Standard view; 292 × 88px."
       ],
-      "breakpoints": "The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; OverlayContainers places the panel per device.",
+      "breakpoints": "The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; Login Panel places the panel per device.",
       "knownIssues": [
         "Some messages are placeholder copy until approved."
       ],
@@ -2414,7 +2414,7 @@
         "**When:** shown whenever the body has more content than fits; never when the content fits.",
         "In code the thumb follows the scroll position; Top / Middle / Bottom are the three positions drawn in Figma."
       ],
-      "breakpoints": "The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; OverlayContainers places the panel per device.",
+      "breakpoints": "The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; Login Panel places the panel per device.",
       "knownIssues": [],
       "production": "Embedded Login design (main library page \"Embedded Login\", and the Embedded Login file `TNNwY1VzAbexGLLFglO4EM`, where every screen uses these components). Not checked against production.",
       "accessibility": [

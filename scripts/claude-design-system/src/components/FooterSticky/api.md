@@ -1,4 +1,4 @@
-The bottom of the Embedded Login panel: the main button, "Need an account?" with its link, and the Terms row. Pass `hasInput` and the main button turns from Tertiary to Primary as soon as any field has a value; pass `loading` while the request runs. `OverlayContainers` switches it to compact mode (main button only) when the keyboard leaves less than 560px.
+The bottom of the Embedded Login panel: the main button, "Need an account?" with its link, and the Terms row. Pass `hasInput` and the main button turns from Tertiary to Primary as soon as any field has a value; pass `loading` while the request runs. `LoginPanel` switches it to compact mode (main button only) when the keyboard leaves less than 560px.
 
 ```js
 const { FooterSticky } = window.mng_web_design_system;

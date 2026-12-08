@@ -274,15 +274,15 @@
       "exported": "2026-12-08"
     },
     {
-      "slug": "overlay-containers",
-      "name": "OverlayContainers",
+      "slug": "login-panel",
+      "name": "Login Panel",
       "group": "embedded-login",
       "layer": "core",
-      "path": "components/core/overlay-containers/",
+      "path": "components/core/login-panel/",
       "figma": {
         "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
         "node": "7654:903",
-        "set": "OverlayContainers"
+        "set": "Login Panel"
       },
       "variants": 12,
       "instances": 10,

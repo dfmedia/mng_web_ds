@@ -22,4 +22,4 @@ h(Body, { content: 'Loading', message: 'Finishing your purchase' })
 | `showScrollIndicator`, `scrollPosition` | force Figma's thumb (documentation) | |
 | `compactExtras` | the footer's link and Terms rows in compact mode | |
 
-Inside `OverlayContainers` the body gets the space between the header and the footer; on its own it hugs its content (give it a height to make it scroll).
+Inside `LoginPanel` the body gets the space between the header and the footer; on its own it hugs its content (give it a height to make it scroll).

@@ -310,7 +310,7 @@ From `body.tokens.json`. References point at system tokens (`tokens/core/`, `tok
 
 ## Behavior and breakpoints
 
-The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; OverlayContainers places the panel per device.
+The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; Login Panel places the panel per device.
 
 - **Size:** 324px wide; height hugs the content. When the panel is taller than the visible area the panel fills it and only the body scrolls (header and footer stay fixed). Loading is about square (324 × 324).
 - **Padding:** 16px all round (`spacing/200`), 16px between parts; the column inside is 292px.
@@ -337,7 +337,7 @@ The panel is 324px wide in every placement (screens narrower than 340px: screen 
 
 Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **29**.
 
-Inside components: OverlayContainers ×12.
+Inside components: Login Panel ×12.
 Placed on pages: Embedded Login | 2026.11.20 ×15, Loading Animation | 2026.11.25 ×1.
 
 **Built from:** Form Field ×5, Button Linkstyle ×5, Social buttons ×2, Form Field Assembly / Password ×2, Button Social-Login ×2, Form Field Assembly / Verification Code ×1, Button Tertiary ×1, Icons ×1

@@ -236,7 +236,7 @@ From `form-field.tokens.json`. References point at system tokens (`tokens/core/`
 
 Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **190**.
 
-Inside components: InLineMessage ×33, Form Field Assembly  ×32, OverlayContainers ×18, ModalsCenter ×6, Regiwall ×5, Body ×5.
+Inside components: InLineMessage ×33, Form Field Assembly  ×32, Login Panel ×18, ModalsCenter ×6, Regiwall ×5, Body ×5.
 Placed on pages: In-Line Content Containers | 2026.01.02 ×27, Modal Panels | 2026.11.10 ×15, Embedded Login | 2026.11.20 ×12, Form Fields | 2026.11.04 ×9, Buttons | 2026.09.30 ×2.
 26 instances are nested inside other instances.
 

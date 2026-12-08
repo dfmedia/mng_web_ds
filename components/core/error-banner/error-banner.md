@@ -82,7 +82,7 @@ From `error-banner.tokens.json`. References point at system tokens (`tokens/core
 
 ## Behavior and breakpoints
 
-The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; OverlayContainers places the panel per device.
+The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; Login Panel places the panel per device.
 
 - **Look:** InLineMessage High priority on a `color/gray/600` panel: title in `color/feedback/high-error` (4.6:1), message `color/gray/min` (16.0:1), links `color/theme/primary`.
 - **Width:** 292px (the body column). Turned on with "Show error banner" on the Body; one banner at a time.

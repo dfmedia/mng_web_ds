@@ -84,7 +84,7 @@ From `header-sticky.tokens.json`. References point at system tokens (`tokens/cor
 
 ## Behavior and breakpoints
 
-The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; OverlayContainers places the panel per device.
+The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; Login Panel places the panel per device.
 
 - **Size:** 324px wide, 64px tall; compact mode (visible area under 560px) 48px, logo row only.
 - **Look:** `color/gray/max` background, a 1px `color/gray/500` bottom border, top corners 8px (`radius/lg`), bottom 0px; drop shadow blur 8px, #000000 at 25%. The header keeps its own shadow inside the panel, and the panel has its own (Karl, 2026-12-08).
@@ -103,7 +103,7 @@ The panel is 324px wide in every placement (screens narrower than 340px: screen 
 
 Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **28**.
 
-Inside components: OverlayContainers ×12.
+Inside components: Login Panel ×12.
 Placed on pages: Embedded Login | 2026.11.20 ×15.
 
 **Built from:** Button In-Line Close ×1

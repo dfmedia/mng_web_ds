@@ -1,4 +1,4 @@
-/* OverlayContainers (MNG Web Design System, Embedded Login page, 7654:903). The Embedded Login panel on screen:
+/* LoginPanel (MNG Web Design System, Embedded Login page, 7654:903). The Embedded Login panel on screen:
    HeaderSticky, Body and FooterSticky in a 324px panel (Modal Frame: white, 8px corners, top corners only when
    bottom-docked, drop shadow 16 / 6,8 at 25%) over a 25% black overlay. Placement (keyboard closed): phones
    (XS-Fold, SM-Mobile) bottom-docked; tablets and desktop centered (Standard view) or, for the Social One Tap view,
@@ -32,7 +32,7 @@ function useOverlayViewport(active) {
   }, [active]);
   return st[0];
 }
-function OverlayContainers(props) {
+function LoginPanel(props) {
   var inline = !!props.inline;
   var isOpen = props.open !== false;
   var fixed = !inline && isOpen;
@@ -100,7 +100,7 @@ function OverlayContainers(props) {
     }
   }
 
-  var extras = compact && showFooter && (footerProps.showLink !== false || footerProps.showTerms !== false) ? h('div', { className: 'mngds-overlay-containers__extras' },
+  var extras = compact && showFooter && (footerProps.showLink !== false || footerProps.showTerms !== false) ? h('div', { className: 'mngds-login-panel__extras' },
     footerProps.showLink !== false ? h('div', { className: 'mngds-footer-sticky__link-row' },
       h('span', { className: 'mngds-footer-sticky__question' }, footerProps.linkQuestion != null ? footerProps.linkQuestion : 'Need an account?'),
       h(ButtonLinkstyle, { label: footerProps.linkLabel || 'Sign Up Now', href: footerProps.linkHref, onClick: footerProps.onLink, disabled: waiting })) : null,
@@ -108,19 +108,19 @@ function OverlayContainers(props) {
       h(Hyperlink, { label: 'Terms of Service', href: footerProps.termsHref || '#' }), h('span', { className: 'mngds-footer-sticky__dot', 'aria-hidden': 'true' }, '•'),
       h(Hyperlink, { label: 'Privacy Policy', href: footerProps.privacyHref || '#' })) : null) : null;
 
-  var panel = h('div', { ref: panelRef, className: cx('mngds-overlay-containers__panel', 'mngds-overlay-containers__panel--' + slug(position)),
+  var panel = h('div', { ref: panelRef, className: cx('mngds-login-panel__panel', 'mngds-login-panel__panel--' + slug(position)),
       role: inline ? undefined : oneTap ? 'region' : 'dialog', 'aria-modal': modal ? 'true' : undefined, 'aria-labelledby': inline ? undefined : headingId },
     h(HeaderSticky, Object.assign({ compact: compact, onClose: props.onClose, closeDisabled: waiting }, props.header)),
-    h(Body, Object.assign({ waiting: waiting, compactExtras: extras }, bodyProps, { headingId: headingId, className: cx('mngds-overlay-containers__body', bodyProps.className) })),
+    h(Body, Object.assign({ waiting: waiting, compactExtras: extras }, bodyProps, { headingId: headingId, className: cx('mngds-login-panel__body', bodyProps.className) })),
     showFooter ? h(FooterSticky, Object.assign({}, footerProps, { compact: compact })) : null);
 
-  var cls = cx('mngds-overlay-containers', 'mngds-overlay-containers--' + slug(position), keyboard && 'mngds-overlay-containers--keyboard',
-    inline ? 'mngds-overlay-containers--inline' : 'mngds-overlay-containers--fixed', oneTap && 'mngds-overlay-containers--one-tap', props.className);
+  var cls = cx('mngds-login-panel', 'mngds-login-panel--' + slug(position), keyboard && 'mngds-login-panel--keyboard',
+    inline ? 'mngds-login-panel--inline' : 'mngds-login-panel--fixed', oneTap && 'mngds-login-panel--one-tap', props.className);
   var style = inline ? { width: screen[0] + 'px', height: screen[1] + 'px' } : (vp ? { top: vp.top + 'px', height: vp.height + 'px' } : null);
   if (inline && keyboard) style.paddingBottom = (OC_KEYBOARD[device] + 8) + 'px';
   var kids = [panel];
-  if (inline && keyboard && props.showKeyboardGuide !== false) kids.push(h('div', { key: 'kb', className: 'mngds-overlay-containers__keyboard', style: { height: OC_KEYBOARD[device] + 'px' }, 'aria-hidden': 'true' },
-    h('span', { className: 'mngds-overlay-containers__keyboard-label' }, 'On-screen keyboard (' + OC_KEYBOARD[device] + 'px) · visible area ' + visible + 'px' + (compact ? ' · compact mode' : ''))));
+  if (inline && keyboard && props.showKeyboardGuide !== false) kids.push(h('div', { key: 'kb', className: 'mngds-login-panel__keyboard', style: { height: OC_KEYBOARD[device] + 'px' }, 'aria-hidden': 'true' },
+    h('span', { className: 'mngds-login-panel__keyboard-label' }, 'On-screen keyboard (' + OC_KEYBOARD[device] + 'px) · visible area ' + visible + 'px' + (compact ? ' · compact mode' : ''))));
   var root = h('div', Object.assign(rest(props, ['inline', 'open', 'device', 'position', 'keyboard', 'view', 'showKeyboardGuide', 'compact', 'body', 'footer', 'header', 'showFooter',
       'onClose', 'overlayClose', 'formEmpty', 'className', 'style']), { ref: rootRef, className: cls, style: Object.assign({}, style, props.style), onClick: onOverlay }), kids);
   return inline || typeof ReactDOM === 'undefined' || !ReactDOM.createPortal ? root : ReactDOM.createPortal(root, document.body);

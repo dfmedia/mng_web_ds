@@ -57,7 +57,7 @@ From `scroll-indicator.tokens.json`. References point at system tokens (`tokens/
 
 ## Behavior and breakpoints
 
-The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; OverlayContainers places the panel per device.
+The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; Login Panel places the panel per device.
 
 - **Track and thumb:** 4px wide, `color/gray/300` (#838280; 3.84:1 on white, passes the 3:1 non-text check), `radius/sm`; the same as ModalsCenter (2026-11-04). It replaced black at 35% (about 2.4:1).
 - **When:** shown whenever the body has more content than fits; never when the content fits.

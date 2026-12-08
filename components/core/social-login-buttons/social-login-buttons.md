@@ -57,7 +57,7 @@ From `social-login-buttons.tokens.json`. References point at system tokens (`tok
 
 ## Behavior and breakpoints
 
-The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; OverlayContainers places the panel per device.
+The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; Login Panel places the panel per device.
 
 - **Full width:** three Button Social-Login instances stacked, Icon position = left, each filling the 292px column (inside its 8px margin), 8px apart.
 - **Icons only:** three Icon position = only circles in one centered row; the buttons' 8px margins make them 16px apart.

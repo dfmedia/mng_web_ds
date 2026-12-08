@@ -1,7 +1,7 @@
-<!-- @dsCard group="Core" height=3200 subtitle="Figma: OverlayContainers · 12 variants (Device × Position × Keyboard)" -->
+<!-- @dsCard group="Core" height=3200 subtitle="Figma: LoginPanel · 12 variants (Device × Position × Keyboard)" -->
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><title>OverlayContainers</title>
+<head><meta charset="utf-8"><title>LoginPanel</title>
 <style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}</style></head>
 <body>
 <div id="root"></div>
@@ -21,7 +21,7 @@
     var w = React.useState(false), wait = w[0], setWait = w[1];
     return h('div', null,
       h(NS.ButtonPrimary, { label: 'Open the panel', onClick: function () { set(true); } }),
-      open ? h(NS.OverlayContainers, { onClose: function () { set(false); setWait(false); }, formEmpty: !email,
+      open ? h(NS.LoginPanel, { onClose: function () { set(false); setWait(false); }, formEmpty: !email,
         body: { content: 'Log In', emailField: { state: email ? 'Filled' : 'Blank', value: email, onChange: function (e) { setEmail(e.target.value); } } },
         footer: { mainLabel: 'Continue', hasInput: !!email, loading: wait, loadingLabel: 'Logging In…', onMain: function (e) { e.preventDefault(); setWait(true); setTimeout(function () { setWait(false); }, 1500); } } }) : null);
   }
@@ -30,7 +30,7 @@
     h(I.SpecimenSection, { title: 'Device × Position × Keyboard', note: 'Whole Figma screens, scaled. Phones bottom-docked; tablets and desktop centered; Social One Tap near login (80px from the top, 40px from the right). Keyboard open: the panel sits 8px above the keyboard; under 560px visible it is compact (48px header, footer = main button only).' },
       h(I.Specimen, { columns: 3, items: V.map(function (v) {
         return { label: v[0] + ' / ' + v[2] + ' / ' + v[1], node: h('div', { style: { zoom: ZOOM[v[0]] } },
-          h(NS.OverlayContainers, { inline: true, device: v[0], position: v[1], keyboard: v[2], body: { content: v[3] } })) };
+          h(NS.LoginPanel, { inline: true, device: v[0], position: v[1], keyboard: v[2], body: { content: v[3] } })) };
       }) }))));
 </script>
 </body>

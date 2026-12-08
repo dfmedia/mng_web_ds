@@ -185,7 +185,7 @@ From `button-tertiary.tokens.json`. References point at system tokens (`tokens/c
 
 Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **40**.
 
-Inside components: OverlayContainers ×12, InLineMessage ×6, Footer STICKY ×1, Body ×1.
+Inside components: Login Panel ×12, InLineMessage ×6, Footer STICKY ×1, Body ×1.
 Placed on pages: Embedded Login | 2026.11.20 ×9, In-Line Content Containers | 2026.01.02 ×6, Buttons | 2026.09.30 ×1.
 
 **Built from:** Icons ×20, Spinner ×6
