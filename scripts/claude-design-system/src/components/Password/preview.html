@@ -18,7 +18,7 @@
     h(I.SpecimenSection, { title: 'Requirements while typing', note: 'Each rule turns green with a check once it is met; the others stay near-black.' },
       h(I.Specimen, { items: [
         { label: 'One met', width: 512, node: h(NS.Password, { requirements: met1, fields: { password: { state: 'Focus', value: 'abc' }, confirm: { state: 'Blank' } } }) }] })),
-    h(I.SpecimenSection, { title: 'Checked on blur', note: 'Left: both pass (Success). Right: the re-entered password doesn’t match; the message shows in the one error row.' },
+    h(I.SpecimenSection, { title: 'Checked on blur', note: 'Left: both pass (Success): the show / hide buttons stay, the rules are green and "Passwords match" shows in the row under Confirm Password. Right: the re-entered password doesn’t match; the message shows in the same row.' },
       h(I.Specimen, { items: [
         { label: 'Success', width: 512, node: h(NS.Password, { requirements: met3, fields: { password: { state: 'Success', value: 'abc123' }, confirm: { state: 'Success', value: 'abc123' } } }) },
         { label: 'Error on Confirm', width: 512, node: h(NS.Password, { requirements: met3, fields: { password: { state: 'Success', value: 'abc123' }, confirm: { state: 'Error', value: 'abc124' } }, errorMessage: 'Passwords don’t match.' }) }] }))));

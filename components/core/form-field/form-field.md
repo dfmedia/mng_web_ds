@@ -9,7 +9,7 @@ component_key: 65f91c028cc42238d00387a53f812f839bf58969
 variants: 14
 tokens: form-field.tokens.json
 skeleton: form-field.html
-exported: 2026-11-25
+exported: 2026-12-08
 ---
 
 # Form Field
@@ -44,6 +44,9 @@ exported: 2026-11-25
 | Show value | boolean | True |
 | Show placeholder | boolean | False |
 | Placeholder | text | Placeholder text |
+| Show status icon | boolean | True |
+| Show success message | boolean | False |
+| Success message | text | Success message text. |
 
 ## Variants
 
@@ -107,7 +110,6 @@ From `form-field.tokens.json`. References point at system tokens (`tokens/core/`
 | `form-field.base.input-field-container.icon-frame.icons.height` | 16px |
 | `form-field.base.input-field-container.icon-frame.icons.icon-color` | `{color.gray.min}` |
 | `form-field.base.input-field-container.icon-frame.icons.width` | 16px |
-| `form-field.base.input-field-container.icon-frame-right.width` | 40px |
 | `form-field.base.input-field-container.icon-frame-right.icons.height` | 16px |
 | `form-field.base.input-field-container.icon-frame-right.icons.width` | 16px |
 | `form-field.base.input-field-container.input-field.padding-left` | `{spacing.200}` |
@@ -219,12 +221,12 @@ From `form-field.tokens.json`. References point at system tokens (`tokens/core/`
 - **Text:** label Noto Sans Regular 16 (Mobile 14), `color/gray/min`. Typed value Noto Sans Regular 18 (Mobile 16), `color/gray/min`. Placeholder the same size in `color/gray/200` (6.5:1 on white). Error message Noto Sans Regular 18 (Mobile 16), `color/feedback/high-error` (5.3:1).
 - **Value and placeholder:** two text layers. Show value (on by default) shows the typed text (Value); Show placeholder (off) shows the gray hint (Placeholder). Blank always shows the placeholder (a blank field has no typed value); Focus can show either; the other states default to the typed value and can switch to the placeholder for an empty field.
 - **Left icon frame** (Show icon, Icon): 56x56 (Mobile 40x40), `color/gray/600`, a 16px icon centered, padding 20px (`spacing/250`, Mobile 12px `spacing/150`), outer corners `radius/field`. On when a field stands alone; off when several fields appear together. Show label icon adds a 16px icon before the label (8px gap).
-- **Right icon frame** (Show right icon, Right icon) and **card badge** (Show card badge, Card badge: the credit card brand badges). In Error and Error Focus the right frame always shows `warning` in `color/feedback/high-error`; in Success it always shows `checkmark3` in `color/feedback/low-success`; there it ignores Show right icon / Right icon.
+- **Right icon frame** (Show right icon, Right icon) and **card badge** (Show card badge, Card badge: the credit card brand badges). In Error and Error Focus the right frame shows `warning` in `color/feedback/high-error`, and in Success `checkmark3` in `color/feedback/low-success`, while **Show status icon** is on (default); the Right icon shows too while Show right icon is on (both: 12px apart, the frame hugs them). **Password fields** (Karl, 2026-12-08, option B): Show right icon on with `eye-blocked` (the show / hide button) and Show status icon off, so the eye stays in Success and Error; the outline and the message carry the state.
 - **Error row:** always reserved (25px Desktop, 22px Mobile) so the field never changes height; the message is visible only in Error and Error Focus.
-- **States:** Focus: 2px inside `color/gray/black` border. Error: 1px `color/feedback/high-error` border, warning icon, message. Error Focus: the user is back in a field that's in error and hasn't typed yet; same as Error with a 2px border; as soon as they type it goes to Focus. Success: 1px `color/feedback/low-success` border (5.0:1) and the checkmark; same layout as Filled. Disabled: `color/gray/500` border, `color/gray/600` fill, label and value `color/gray/300`; not focusable.
+- **States:** Focus: 2px inside `color/gray/black` border. Error: 1px `color/feedback/high-error` border, warning icon, message. Error Focus: the user is back in a field that's in error and hasn't typed yet; same as Error with a 2px border; as soon as they type it goes to Focus. Success: 1px `color/feedback/low-success` border (5.0:1) and the checkmark (unless Show status icon is off); same layout as Filled. **Success message** (Show success message, Success message; new 2026-12-08): in the reserved message row, a 16px `checkmark3` and the text 8px apart, both `color/feedback/low-success` (5.0:1 on white), same type as the error message (Noto Sans Regular 18, Mobile 16), e.g. "Passwords match". Disabled: `color/gray/500` border, `color/gray/600` fill, label and value `color/gray/300`; not focusable.
 - **When to show Success and Error** (Karl, 2026-11-04): Success only after the value has been checked in the browser, on blur (a valid email format, a new password that meets the rules, a re-entered password that matches); never on a sign-in password or any value only the server can confirm. Field-level Error: an empty required field, a bad format, passwords that don't match; it clears as soon as the user types. Form-level errors (wrong email or password, account already exists, server or network failure, social login failure) are not shown on fields: one InLineMessage (Priority=High, PanelType=Alert) banner above the form fields, below any social login buttons. After a failed submit: keep the email, clear the password, mark the affected fields Error, remove any success checks.
 - **Focus and keyboard:** if the fix means typing, move focus to the first field in error (the on-screen keyboard stays open); for larger errors, move focus to the banner (the keyboard closes).
-- **Accessibility:** `aria-invalid="true"` on fields in error; each field's message (error or helper text) linked with `aria-describedby`; the form-level banner has `role="alert"`. Status is never shown by color alone: Error and Success each have an icon, and errors have a message.
+- **Accessibility:** `aria-invalid="true"` on fields in error; each field's message (error or helper text) linked with `aria-describedby`; the form-level banner has `role="alert"`. Status is never shown by color alone: Error and Success each have an icon or a message (password fields: the error message, the success message or the requirements list, since their status icon is off), and errors always have a message. Link a success message with `aria-describedby` too.
 
 ## Accessibility
 
@@ -258,4 +260,4 @@ Not checked against production for this export (Karl, 2026-11-04).
 - `form-field.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-08 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

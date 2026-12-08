@@ -69,8 +69,8 @@ function Body(props) {
   var text = function (key, children, cls) { return h('p', { key: key, className: cx('mngds-body__text', cls) }, children); };
   var help = text('help', "Can't find it? Check your spam folder for an email from " + site + '. If you usually log in with Apple, Facebook or Google, use that button instead.');
   var link = function (key, label, onClick) { return h(ButtonLinkstyle, { key: key, label: label, onClick: onClick, disabled: waiting }); };
-  var pwFields = { password: Object.assign({ size: 'Mobile', showIcon: true, icon: 'padlock', showRightIcon: true, rightIcon: 'eye-blocked', state: 'Blank', disabled: waiting }, props.password && props.password.fields && props.password.fields.password),
-    confirm: Object.assign({ size: 'Mobile', showRightIcon: true, rightIcon: 'eye-blocked', state: 'Blank', disabled: waiting }, props.password && props.password.fields && props.password.fields.confirm) };
+  var pwFields = { password: Object.assign({ size: 'Mobile', showIcon: true, icon: 'padlock', passwordToggle: true, state: 'Blank', disabled: waiting }, props.password && props.password.fields && props.password.fields.password),
+    confirm: Object.assign({ size: 'Mobile', passwordToggle: true, state: 'Blank', disabled: waiting }, props.password && props.password.fields && props.password.fields.confirm) };
   var passwordAssembly = function (key) { return h(Password, Object.assign({ key: key, size: 'Mobile' }, props.password, { fields: pwFields })); };
 
   var kids;
@@ -88,7 +88,7 @@ function Body(props) {
       h('div', { key: 'f', className: 'mngds-body__fields' }, emailField('e'),
         h('div', { className: 'mngds-body__password-row' },
           h(FormField, Object.assign({ size: 'Mobile', label: 'Password', placeholder: '••••••••••••', icon: 'padlock', type: 'password',
-            autoComplete: 'current-password', showRightIcon: true, rightIcon: 'eye-blocked', state: 'Blank', disabled: waiting }, props.passwordField)),
+            autoComplete: 'current-password', passwordToggle: true, state: 'Blank', disabled: waiting }, props.passwordField)),
           link('reset', 'Reset Password', props.onResetPassword)))];
     else if (content === 'Register') kids = [head, social(), or, banner, h('div', { key: 'f', className: 'mngds-body__fields' }, emailField('e'), passwordAssembly('p'))];
     else if (content === 'Social One Tap') kids = [head, banner, social(['Apple', 'Google'])];

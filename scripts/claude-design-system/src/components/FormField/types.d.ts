@@ -22,11 +22,23 @@ export interface FormFieldProps extends React.HTMLAttributes<HTMLDivElement> {
   /** Figma "Show label icon" / icon before the label. Default false / 'email'. */
   showLabelIcon?: boolean;
   labelIcon?: string;
-  /** Figma "Show right icon" / "Right icon" (ignored in Error, Error Focus and Success, which show their status icon). */
+  /** Figma "Show right icon" / "Right icon". In Error, Error Focus and Success it shows after the status icon (both 12px apart). */
   showRightIcon?: boolean;
   rightIcon?: string;
   /** A trailing action element instead of an icon name (e.g. a show-password button). */
   rightIconNode?: React.ReactNode;
+  /** Show / hide password (Figma: Show right icon on, Right icon eye-blocked; option B, Karl 2026-12-08): a real button
+   *  (aria-label "Show password", aria-pressed) that switches the input between password and text. Turns the status icon off
+   *  unless `showStatusIcon` is set. Default false. */
+  passwordToggle?: boolean;
+  /** The toggle's accessible name. Default 'Show password' (aria-pressed says whether it is shown). */
+  toggleLabel?: string;
+  /** Figma "Show status icon": the warning (Error) or checkmark (Success) in the right frame. Default true, false with passwordToggle. */
+  showStatusIcon?: boolean;
+  /** Figma "Show success message" / "Success message": in Success, a checkmark and this text in the reserved row,
+   *  color/feedback/low-success (5.0:1), e.g. 'Passwords match'. Shown when given; showSuccessMessage false hides it. */
+  successMessage?: React.ReactNode;
+  showSuccessMessage?: boolean;
   /** Figma "Show card badge" / "Card badge": the consumer supplies the card brand badge element. */
   showCardBadge?: boolean;
   cardBadge?: React.ReactNode;

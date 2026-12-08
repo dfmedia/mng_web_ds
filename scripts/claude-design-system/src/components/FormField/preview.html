@@ -29,6 +29,11 @@
       h(I.Specimen, { items: items('Desktop') })),
     h(I.SpecimenSection, { title: 'Mobile', note: 'Mobile and Fold: 40px input, 14px label, 16px value and error text.' },
       h(I.Specimen, { items: items('Mobile') })),
+    h(I.SpecimenSection, { title: 'Password fields (option B, 2026-12-08)', note: 'The show / hide button stays in every state: no checkmark or warning in a password field (passwordToggle turns the status icon off). The outline and the message row carry the state; Success can say what passed. Press the eye to show the password.' },
+      h(I.Specimen, { items: ['Filled', 'Success', 'Error'].map(function (st) {
+        return { label: st + ' / Mobile', width: 360, node: h(NS.FormField, { size: 'Mobile', state: st, label: 'Confirm Password', type: 'password', value: 'secret12',
+          showIcon: false, passwordToggle: true, successMessage: 'Passwords match', errorMessage: 'Passwords don’t match.' }) };
+      }) })),
     h(I.SpecimenSection, { title: 'Try it', note: 'Type an email and leave the field: Success when the format is valid, Error when it isn’t (an empty field shows "Enter your email address."). Typing again clears the state; going back into a field in error shows Error Focus.' },
       h(I.Specimen, { items: [{ label: 'Validated on blur', width: 512, node: h(Demo) }] }))));
 </script>

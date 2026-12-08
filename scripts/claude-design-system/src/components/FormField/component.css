@@ -98,3 +98,19 @@
 .mngds-form-field--state-disabled .mngds-form-field__label,
 .mngds-form-field--state-disabled .mngds-form-field__input,
 .mngds-form-field--state-disabled .mngds-form-field__input::placeholder { color: var(--mng-form-field-state-disabled-label-container-label-text-container-label-color); }
+
+/* Two icons in the right frame (a status icon and the right icon), 12px apart; the frame hugs them
+   (Figma, 2026-12-08). One icon keeps the square frame. */
+.mngds-form-field__icon-frame-right--two { width: auto; gap: 12px; padding: 0 20px; }
+.mngds-form-field--mobile .mngds-form-field__icon-frame-right--two { width: auto; padding: 0 12px; }
+/* Show / hide password: a 40×40 target centered on the 16px eye; focus ring 2px color/gray/black inside it. */
+.mngds-form-field__toggle {
+  display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+  width: 40px; height: 40px; margin: 0 -12px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer;
+  border-radius: var(--mng-radius-field, 3px);
+}
+.mngds-form-field__toggle:focus-visible { outline: 2px solid var(--mng-color-gray-black); outline-offset: -2px; }
+.mngds-form-field__toggle:disabled { cursor: default; color: var(--mng-color-gray-300); }
+/* Success message (Show success message, 2026-12-08): checkmark3 + text 8px apart in color/feedback/low-success
+   (5.0:1 on white), same type as the error message, in the reserved row. */
+.mngds-form-field__error--success { display: flex; align-items: center; gap: var(--mng-spacing-100); color: var(--mng-color-feedback-low-success); }

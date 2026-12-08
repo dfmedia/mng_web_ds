@@ -11,3 +11,6 @@
   font-size: var(--mng-font-size-18); line-height: normal; color: var(--mng-color-feedback-high-error);
 }
 .mngds-password--mobile .mngds-password__error { min-height: 22px; font-size: var(--mng-font-size-16); }
+
+/* "Passwords match" (option B, Karl 2026-12-08): the same row, checkmark3 + text in color/feedback/low-success (5.0:1). */
+.mngds-password__error--success { display: flex; align-items: center; gap: var(--mng-spacing-100); color: var(--mng-color-feedback-low-success); }

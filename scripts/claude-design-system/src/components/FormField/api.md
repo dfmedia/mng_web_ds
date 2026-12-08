@@ -31,3 +31,5 @@ h(FormField, { label: 'First Name', showIcon: false, errorRow: false, size: 'Mob
 | `id`, `name`, `type`, `autoComplete`, `inputMode`, `disabled`, `readOnly`, `onBlur`, `onFocus`, `aria-describedby` | passed to the input | |
 
 When to use Success and Error: Success only after an in-browser check on blur (valid email format, a new password that meets the rules, a matching re-entry), never on a sign-in password or a value only the server can confirm. Error for an empty required field, a bad format, passwords that don't match; set the field back to Blank / Filled as soon as the user types. Show Error Focus when the user is back in a field in error before typing (with `state: 'Error'`, real focus does this). Form-level errors go in one InLineMessage banner above the fields, not on fields.
+
+Password fields (option B, 2026-12-08): `h(FormField, { type: 'password', passwordToggle: true, state: 'Success', successMessage: 'Passwords match' })`: the show / hide button stays in every state and the status icon is off.

@@ -17,10 +17,16 @@ function FormField(props) {
   var value = props.value != null ? props.value : 'Text entered by the user';
   var placeholder = props.placeholder != null ? props.placeholder : 'Placeholder text';
   var errorRow = props.errorRow !== false;
+  // Show / hide password (option B, Karl 2026-12-08): a real button in the right icon frame. It stays in
+  // Success and Error; with it, the status icon is off unless showStatusIcon is set.
+  var toggle = !!props.passwordToggle;
+  var revealedState = React.useState(false), revealed = revealedState[0], setRevealed = revealedState[1];
+  var showStatus = props.showStatusIcon != null ? props.showStatusIcon !== false : !toggle;
+  var successMsg = isSuccess && props.showSuccessMessage !== false && props.successMessage ? props.successMessage : null;
 
-  var described = [isError && errorRow ? msgId : null, props['aria-describedby']].filter(Boolean).join(' ') || undefined;
+  var described = [(isError || successMsg) && errorRow ? msgId : null, props['aria-describedby']].filter(Boolean).join(' ') || undefined;
   var input = {
-    id: id, className: 'mngds-form-field__input', type: props.type || 'text', name: props.name,
+    id: id, className: 'mngds-form-field__input', type: toggle ? (revealed ? 'text' : 'password') : (props.type || 'text'), name: props.name,
     placeholder: showPlaceholder ? placeholder : undefined,
     disabled: disabled, readOnly: props.readOnly,
     autoComplete: props.autoComplete, inputMode: props.inputMode,
@@ -31,15 +37,24 @@ function FormField(props) {
   if (props.onChange) { input.value = showValue ? value : ''; input.onChange = props.onChange; }
   else input.defaultValue = showValue ? value : '';
 
-  var right = null;
-  if (isError) right = h(Icon, { name: 'warning', size: 16, className: 'mngds-form-field__status', label: props.errorIconLabel });
-  else if (isSuccess) right = h(Icon, { name: 'checkmark3', size: 16, className: 'mngds-form-field__status', label: props.successIconLabel || 'Valid' });
-  else if (props.showRightIcon) right = props.rightIconNode || h(Icon, { name: props.rightIcon || 'email', size: 16 });
+  // Right icon frame: the status icon (Error, Error Focus, Success; Show status icon) and the right icon or the
+  // show / hide button (Show right icon), the status icon first.
+  var status = null;
+  if (showStatus && isError) status = h(Icon, { key: 's', name: 'warning', size: 16, className: 'mngds-form-field__status', label: props.errorIconLabel });
+  else if (showStatus && isSuccess) status = h(Icon, { key: 's', name: 'checkmark3', size: 16, className: 'mngds-form-field__status', label: props.successIconLabel || 'Valid' });
+  var action = null;
+  if (toggle) action = h('button', { key: 'a', type: 'button', className: 'mngds-form-field__toggle', disabled: disabled,
+      'aria-label': props.toggleLabel || 'Show password', 'aria-pressed': revealed ? 'true' : 'false', 'aria-controls': id,
+      onClick: function () { setRevealed(!revealed); } },
+    h(Icon, { name: revealed ? 'eye' : 'eye-blocked', size: 16 }));
+  else if (props.showRightIcon) action = props.rightIconNode ? h(React.Fragment, { key: 'a' }, props.rightIconNode) : h(Icon, { key: 'a', name: props.rightIcon || 'email', size: 16 });
+  var right = status || action ? [status, action].filter(Boolean) : null;
 
   return h('div', Object.assign(rest(props, ['size', 'state', 'label', 'value', 'placeholder', 'errorMessage', 'showIcon', 'icon',
       'showLabelIcon', 'labelIcon', 'showRightIcon', 'rightIcon', 'rightIconNode', 'showCardBadge', 'cardBadge', 'showValue', 'showPlaceholder',
       'errorRow', 'id', 'name', 'type', 'onChange', 'onBlur', 'onFocus', 'disabled', 'readOnly', 'autoComplete', 'inputMode',
-      'aria-describedby', 'errorIconLabel', 'successIconLabel', 'className']), {
+      'aria-describedby', 'errorIconLabel', 'successIconLabel', 'className', 'passwordToggle', 'toggleLabel', 'showStatusIcon',
+      'showSuccessMessage', 'successMessage']), {
       className: cx('mngds-form-field', 'mngds-form-field--' + slug(size), 'mngds-form-field--state-' + slug(state),
         (state === 'Focus' || state === 'Error Focus') && 'is-focus', props.className)
     }),
@@ -51,6 +66,8 @@ function FormField(props) {
       h('span', { className: 'mngds-form-field__input-field' },
         h('input', input),
         props.showCardBadge && props.cardBadge ? h('span', { className: 'mngds-form-field__card-badge' }, props.cardBadge) : null),
-      right ? h('span', { className: 'mngds-form-field__icon-frame-right' }, right) : null),
-    errorRow ? h('p', { id: msgId, className: 'mngds-form-field__error' }, isError ? (props.errorMessage != null ? props.errorMessage : 'Error message text.') : null) : null);
+      right ? h('span', { className: cx('mngds-form-field__icon-frame-right', right.length > 1 && 'mngds-form-field__icon-frame-right--two') }, right) : null),
+    errorRow ? h('p', { id: msgId, className: cx('mngds-form-field__error', successMsg && 'mngds-form-field__error--success') },
+      isError ? (props.errorMessage != null ? props.errorMessage : 'Error message text.')
+        : successMsg ? [h(Icon, { key: 'i', name: 'checkmark3', size: 16 }), h('span', { key: 't' }, successMsg)] : null) : null);
 }
