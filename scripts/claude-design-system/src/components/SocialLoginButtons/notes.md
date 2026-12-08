@@ -1,0 +1,5 @@
+- Identifier `SocialLoginButtons` (Figma "Social buttons"; export `components/core/social-login-buttons/`): `SocialButtons` already names the WordPress article share bar.
+- Labels stay sentence case ("Continue with Apple", "Continue with Facebook", "Continue with Google"); never `text-transform: capitalize` (Karl, 2026-12-01). The vendor rules for each brand are in ButtonSocialLogin.
+- Full width: each Button Social-Login fills the 292px column (276px visible inside its 8px margins), 8px apart. Icons only: 40px circles in a centered row, 16px apart (the buttons' 8px margins).
+- While the panel waits for a response the buttons are disabled and show Button Social-Login State=Disabled (Karl, 2026-12-08).
+- The group is `role="group"` named "Sign in with"; icon-only buttons are named "Continue with <provider>".

@@ -1,0 +1,18 @@
+.mngds-header-sticky {
+  position: relative; box-sizing: border-box; width: 100%; max-width: var(--mng-header-sticky-base-root-width);
+  height: var(--mng-header-sticky-base-root-height);
+  display: flex; align-items: center; justify-content: center;
+  padding: var(--mng-header-sticky-base-root-padding-top) var(--mng-header-sticky-base-root-padding-right) var(--mng-header-sticky-base-root-padding-bottom) var(--mng-header-sticky-base-root-padding-left);
+  background: var(--mng-header-sticky-base-root-background);
+  border-bottom: var(--mng-header-sticky-base-root-border-bottom-width) var(--mng-header-sticky-base-root-border-style) var(--mng-header-sticky-base-root-border-color);
+  border-radius: var(--mng-radius-lg) var(--mng-radius-lg) 0 0;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.25); /* Figma: drop shadow blur 8, #000000 25% (no shadow token matches) */
+  z-index: 1;
+}
+/* Compact mode: 48px tall, 8px top and bottom (keyboard open, visible area under 560px). */
+.mngds-header-sticky--compact { height: var(--mng-spacing-600); padding-top: var(--mng-spacing-100); padding-bottom: var(--mng-spacing-100); }
+.mngds-header-sticky__logo { display: flex; align-items: center; justify-content: center; height: 32px; color: var(--mng-header-sticky-base-logo-container-logo-vector-background); }
+.mngds-header-sticky__logo-art, .mngds-header-sticky__logo svg { display: block; height: 32px; width: auto; }
+.mngds-header-sticky__logo-art svg { height: 100%; width: auto; }
+/* The close button sits in the top-right corner (Figma: absolute, right 0, top 0). */
+.mngds-header-sticky__close { position: absolute; top: 0; right: 0; }

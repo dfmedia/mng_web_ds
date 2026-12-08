@@ -1,0 +1,85 @@
+.mngds-regiwall { box-sizing: border-box; display: flex; flex-direction: column; align-items: center; width: 100%; background: var(--mng-regiwall-base-root-background); }
+.mngds-regiwall__article {
+  margin: 0; width: var(--rw-card-w); max-width: 100%; box-sizing: border-box;
+  font-family: var(--mng-regiwall-base-this-is-placeholder-article-body-copy-simulating-the-paragraph-directly-above-the-regiwall-prompt-font-family), serif;
+  font-weight: var(--mng-regiwall-base-this-is-placeholder-article-body-copy-simulating-the-paragraph-directly-above-the-regiwall-prompt-font-weight);
+  font-size: var(--rw-article-size); line-height: normal;
+  color: var(--mng-regiwall-base-this-is-placeholder-article-body-copy-simulating-the-paragraph-directly-above-the-regiwall-prompt-color);
+}
+.mngds-regiwall__article + .mngds-regiwall__card { margin-top: var(--rw-root-gap); }
+/* Card: white, 1px #D0D0D0, 4px corners, drop shadow blur 8 offset 0 / 2 at 15% (raw: Figma values, no tokens). */
+.mngds-regiwall__card {
+  box-sizing: border-box; width: var(--rw-card-w); max-width: 100%; display: flex; flex-direction: column; gap: var(--rw-card-gap);
+  padding: var(--rw-pad-y) var(--rw-pad-x);
+  background: var(--mng-regiwall-base-regiwall-card-background);
+  border: var(--mng-regiwall-base-regiwall-card-border-width) var(--mng-regiwall-base-regiwall-card-border-style) var(--mng-regiwall-base-regiwall-card-border-color);
+  border-radius: var(--mng-regiwall-base-regiwall-card-border-radius); box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+.mngds-regiwall__text { display: flex; flex-direction: column; gap: var(--rw-text-gap); }
+.mngds-regiwall__title {
+  margin: 0; font-family: var(--mng-regiwall-base-regiwall-card-text-block-thanks-for-reading-font-family), serif;
+  font-weight: var(--mng-regiwall-base-regiwall-card-text-block-thanks-for-reading-font-weight); font-size: var(--rw-title-size); line-height: normal;
+  color: var(--mng-regiwall-base-regiwall-card-text-block-thanks-for-reading-color);
+}
+.mngds-regiwall__subtext {
+  margin: 0; font-family: var(--mng-regiwall-base-regiwall-card-text-block-unlock-this-story-by-subscribing-to-our-newsletter-font-family), serif;
+  font-weight: var(--mng-regiwall-base-regiwall-card-text-block-unlock-this-story-by-subscribing-to-our-newsletter-font-weight); font-size: var(--rw-sub-size); line-height: normal;
+  color: var(--mng-regiwall-base-regiwall-card-text-block-unlock-this-story-by-subscribing-to-our-newsletter-color);
+}
+.mngds-regiwall__field { scroll-margin-bottom: 72px; } /* the field and the Subscribe row stay above the keyboard (16px to spare) */
+.mngds-regiwall__or { display: flex; align-items: center; gap: var(--mng-regiwall-base-regiwall-card-or-gap); padding: var(--mng-regiwall-base-regiwall-card-or-padding-top) 0 var(--mng-regiwall-base-regiwall-card-or-padding-bottom); }
+.mngds-regiwall__line { flex: 1 1 0; min-width: 0; border-top: var(--mng-regiwall-base-regiwall-card-or-line-1-border-width) var(--mng-regiwall-base-regiwall-card-or-line-1-border-style) var(--mng-regiwall-base-regiwall-card-or-line-1-border-color); }
+.mngds-regiwall__or-text {
+  flex: none; margin: 0; font-family: var(--mng-regiwall-base-regiwall-card-or-or-continue-with-font-family), sans-serif;
+  font-weight: var(--mng-regiwall-base-regiwall-card-or-or-continue-with-font-weight); font-size: var(--rw-or-size); line-height: normal;
+  color: var(--mng-regiwall-base-regiwall-card-or-or-continue-with-color);
+}
+.mngds-regiwall__social { max-width: none; }
+.mngds-regiwall__button-row { display: flex; justify-content: center; }
+.mngds-regiwall--narrow-mobile .mngds-regiwall__button-row > * { flex: 1 1 auto; }
+/* Breakpoint values (Figma; the card padding is top-bottom / left-right). */
+.mngds-regiwall--narrow-mobile {
+  --rw-card-w: var(--mng-regiwall-breakpoint-narrow-mobile-regiwall-card-width); --rw-card-gap: var(--mng-regiwall-breakpoint-narrow-mobile-regiwall-card-gap);
+  --rw-pad-y: var(--mng-regiwall-breakpoint-narrow-mobile-regiwall-card-padding-top); --rw-pad-x: var(--mng-regiwall-breakpoint-narrow-mobile-regiwall-card-padding-left);
+  --rw-text-gap: var(--mng-regiwall-breakpoint-narrow-mobile-regiwall-card-text-block-gap); --rw-root-gap: var(--mng-regiwall-breakpoint-narrow-mobile-root-gap);
+  --rw-title-size: var(--mng-regiwall-breakpoint-narrow-mobile-regiwall-card-text-block-thanks-for-reading-font-size);
+  --rw-sub-size: var(--mng-regiwall-breakpoint-narrow-mobile-regiwall-card-text-block-unlock-this-story-by-subscribing-to-our-newsletter-font-size);
+  --rw-or-size: var(--mng-regiwall-breakpoint-narrow-mobile-regiwall-card-or-or-continue-with-font-size);
+  --rw-article-size: var(--mng-regiwall-breakpoint-narrow-mobile-this-is-placeholder-article-body-copy-simulating-the-paragraph-directly-above-the-regiwall-prompt-font-size);
+}
+.mngds-regiwall--mobile {
+  --rw-card-w: var(--mng-regiwall-breakpoint-mobile-regiwall-card-width); --rw-card-gap: var(--mng-regiwall-breakpoint-mobile-regiwall-card-gap);
+  --rw-pad-y: var(--mng-regiwall-breakpoint-mobile-regiwall-card-padding-top); --rw-pad-x: var(--mng-regiwall-breakpoint-mobile-regiwall-card-padding-left);
+  --rw-text-gap: var(--mng-regiwall-breakpoint-mobile-regiwall-card-text-block-gap); --rw-root-gap: var(--mng-regiwall-breakpoint-mobile-root-gap);
+  --rw-title-size: var(--mng-regiwall-breakpoint-mobile-regiwall-card-text-block-thanks-for-reading-font-size);
+  --rw-sub-size: var(--mng-regiwall-breakpoint-mobile-regiwall-card-text-block-unlock-this-story-by-subscribing-to-our-newsletter-font-size);
+  --rw-or-size: var(--mng-regiwall-breakpoint-mobile-regiwall-card-or-or-continue-with-font-size);
+  --rw-article-size: var(--mng-regiwall-breakpoint-mobile-this-is-placeholder-article-body-copy-simulating-the-paragraph-directly-above-the-regiwall-prompt-font-size);
+}
+.mngds-regiwall--tablet-vertical {
+  --rw-card-w: var(--mng-regiwall-breakpoint-tablet-vertical-regiwall-card-width); --rw-card-gap: var(--mng-regiwall-breakpoint-tablet-vertical-regiwall-card-gap);
+  --rw-pad-y: var(--mng-regiwall-breakpoint-tablet-vertical-regiwall-card-padding-top); --rw-pad-x: var(--mng-regiwall-breakpoint-tablet-vertical-regiwall-card-padding-left);
+  --rw-text-gap: var(--mng-regiwall-breakpoint-tablet-vertical-regiwall-card-text-block-gap); --rw-root-gap: var(--mng-regiwall-breakpoint-tablet-vertical-root-gap);
+  --rw-title-size: var(--mng-regiwall-breakpoint-tablet-vertical-regiwall-card-text-block-thanks-for-reading-font-size);
+  --rw-sub-size: var(--mng-regiwall-breakpoint-tablet-vertical-regiwall-card-text-block-unlock-this-story-by-subscribing-to-our-newsletter-font-size);
+  --rw-or-size: var(--mng-regiwall-breakpoint-tablet-vertical-regiwall-card-or-or-continue-with-font-size);
+  --rw-article-size: var(--mng-regiwall-breakpoint-tablet-vertical-this-is-placeholder-article-body-copy-simulating-the-paragraph-directly-above-the-regiwall-prompt-font-size);
+}
+.mngds-regiwall--tablet-horizontal {
+  --rw-card-w: var(--mng-regiwall-breakpoint-tablet-horizontal-regiwall-card-width); --rw-card-gap: var(--mng-regiwall-breakpoint-tablet-horizontal-regiwall-card-gap);
+  --rw-pad-y: var(--mng-regiwall-breakpoint-tablet-horizontal-regiwall-card-padding-top); --rw-pad-x: var(--mng-regiwall-breakpoint-tablet-horizontal-regiwall-card-padding-left);
+  --rw-text-gap: var(--mng-regiwall-breakpoint-tablet-horizontal-regiwall-card-text-block-gap); --rw-root-gap: var(--mng-regiwall-breakpoint-tablet-horizontal-root-gap);
+  --rw-title-size: var(--mng-regiwall-breakpoint-tablet-horizontal-regiwall-card-text-block-thanks-for-reading-font-size);
+  --rw-sub-size: var(--mng-regiwall-breakpoint-tablet-horizontal-regiwall-card-text-block-unlock-this-story-by-subscribing-to-our-newsletter-font-size);
+  --rw-or-size: var(--mng-regiwall-breakpoint-tablet-horizontal-regiwall-card-or-or-continue-with-font-size);
+  --rw-article-size: var(--mng-regiwall-breakpoint-tablet-horizontal-this-is-placeholder-article-body-copy-simulating-the-paragraph-directly-above-the-regiwall-prompt-font-size);
+}
+.mngds-regiwall--desktop {
+  --rw-card-w: var(--mng-regiwall-breakpoint-desktop-regiwall-card-width); --rw-card-gap: var(--mng-regiwall-breakpoint-desktop-regiwall-card-gap);
+  --rw-pad-y: var(--mng-regiwall-breakpoint-desktop-regiwall-card-padding-top); --rw-pad-x: var(--mng-regiwall-breakpoint-desktop-regiwall-card-padding-left);
+  --rw-text-gap: var(--mng-regiwall-breakpoint-desktop-regiwall-card-text-block-gap); --rw-root-gap: var(--mng-regiwall-breakpoint-desktop-root-gap);
+  --rw-title-size: var(--mng-regiwall-breakpoint-desktop-regiwall-card-text-block-thanks-for-reading-font-size);
+  --rw-sub-size: var(--mng-regiwall-breakpoint-desktop-regiwall-card-text-block-unlock-this-story-by-subscribing-to-our-newsletter-font-size);
+  --rw-or-size: var(--mng-regiwall-breakpoint-desktop-regiwall-card-or-or-continue-with-font-size);
+  --rw-article-size: var(--mng-regiwall-breakpoint-desktop-this-is-placeholder-article-body-copy-simulating-the-paragraph-directly-above-the-regiwall-prompt-font-size);
+}

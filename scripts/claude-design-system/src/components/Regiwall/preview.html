@@ -1,0 +1,19 @@
+<!-- @dsCard group="Core" height=2300 subtitle="Figma: Regiwall · 5 variants (Breakpoint)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Regiwall</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  var BP = [['Narrow Mobile', 340], ['Mobile', 360], ['Tablet Vertical', 768], ['Tablet Horizontal', 1024], ['Desktop', 1280]];
+  var ART = 'This is placeholder article body copy simulating the paragraph directly above the Regiwall prompt.';
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h(I.SpecimenSection, { title: 'Breakpoint', note: 'The card at each Figma screen width, with the placeholder paragraph above it. "Or continue with:" is 14px on phones, 12px on tablets and desktop. Subscribe fills the card on Narrow Mobile.' },
+      h(I.Specimen, { items: BP.map(function (b) {
+        return { label: 'Breakpoint=' + b[0] + ' (' + b[1] + 'px)', white: true, width: b[1], node: h(NS.Regiwall, { breakpoint: b[0], articleText: ART, style: { padding: '24px 0' } }) };
+      }) })));
+</script>
+</body>
+</html>

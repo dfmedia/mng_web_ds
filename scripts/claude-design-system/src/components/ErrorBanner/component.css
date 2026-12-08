@@ -1,0 +1,20 @@
+/* InLineMessage High priority in the 292px body column: color/gray/600 panel, radius/utility (5px), 8px padding,
+   8px between the title row and the message. */
+.mngds-error-banner {
+  box-sizing: border-box; width: 100%; max-width: var(--mng-error-banner-base-root-width);
+  display: flex; flex-direction: column; gap: var(--mng-spacing-100); padding: var(--mng-spacing-100);
+  background: var(--mng-color-gray-600); border-radius: var(--mng-radius-utility);
+}
+.mngds-error-banner__title-row { display: flex; align-items: flex-start; gap: var(--mng-spacing-100); }
+/* The icon box is 16x22, so the 16px icon centers on the title's first line. */
+.mngds-error-banner__icon-box { flex: none; width: 16px; height: 22px; display: inline-flex; align-items: center; justify-content: center; }
+.mngds-error-banner__icon { color: var(--mng-color-feedback-high-error); }
+.mngds-error-banner__title {
+  margin: 0; font-family: var(--mng-font-family-noto-sans), sans-serif; font-weight: var(--mng-font-weight-bold);
+  font-size: var(--mng-font-size-16); line-height: normal; color: var(--mng-color-feedback-high-error);
+}
+.mngds-error-banner__message {
+  margin: 0; font-family: var(--mng-font-family-noto-sans), sans-serif; font-weight: var(--mng-font-weight-regular);
+  font-size: var(--mng-font-size-14); line-height: normal; color: var(--mng-color-gray-min);
+}
+.mngds-error-banner__link { white-space: nowrap; }

@@ -1,0 +1,16 @@
+<!-- @dsCard group="Core" height=420 subtitle="Figma: Scroll indicator · 3 variants (Position)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>ScrollIndicator</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}
+.demo-track{position:relative;width:60px;height:240px;background:var(--mng-color-gray-max);}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h(I.SpecimenSection, { title: 'Position', note: '4px color/gray/300 thumb (3.84:1 on white), radius/sm, 4px in from the body’s top, bottom and right edges. Shown whenever the body has more content than fits.' },
+      h(I.Specimen, { items: ['Top', 'Middle', 'Bottom'].map(function (p) { return { label: 'Position=' + p, node: h('div', { className: 'demo-track' }, h(NS.ScrollIndicator, { position: p })) }; }) })));
+</script>
+</body>
+</html>

@@ -301,58 +301,66 @@
     {
      "name": "OverlayContainers",
      "where": "Embedded Login | 2026.11.20, 7654:903 (12 variants)",
-     "status": "To add",
+     "status": "In system",
      "note": "The sign-in panel: Header, Body and Footer for every device, placement (bottom-docked on phones, centered, or near login for Social One Tap) and keyboard state (compact mode under 560px).",
-     "updated": "2026-12-07"
+     "updated": "2026-12-08",
+     "component": "OverlayContainers"
     },
     {
      "name": "Header STICKY",
      "where": "Embedded Login, 7654:642",
-     "status": "To add",
+     "status": "In system",
      "note": "Site logo and close button; fixed at the top of the panel.",
-     "updated": "2026-12-07"
+     "updated": "2026-12-08",
+     "component": "HeaderSticky"
     },
     {
      "name": "Body",
      "where": "Embedded Login, 7654:675 (10 variants)",
-     "status": "To add",
+     "status": "In system",
      "note": "The panel's scrolling content. Content = Log In, Register, Social One Tap, Reset 1 Email · Link, Reset 1 Email · Code, Reset 2 Link sent, Reset 3 New password, Reset 4 Password updated, Reset Alt Enter code, Loading. Properties: Show error banner, Show scroll indicator, Message.",
-     "updated": "2026-12-07"
+     "updated": "2026-12-08",
+     "component": "Body"
     },
     {
      "name": "Footer STICKY",
      "where": "Embedded Login, 7654:664",
-     "status": "To add",
+     "status": "In system",
      "note": "Main button + \"or\" question and link, and the Terms row, set by properties; compact mode keeps only the main button.",
-     "updated": "2026-12-07"
+     "updated": "2026-12-08",
+     "component": "FooterSticky"
     },
     {
      "name": "Social buttons",
      "where": "Embedded Login, 7654:783 (2 variants)",
-     "status": "To add",
-     "note": "Apple, Facebook and Google sign-in buttons; Layout = Full width (panel) or Icons only (regiwall).",
-     "updated": "2026-12-07"
+     "status": "In system",
+     "note": "Apple, Facebook and Google sign-in buttons; Layout = Full width (panel) or Icons only (Regiwall). Called SocialLoginButtons here (SocialButtons is the article share bar).",
+     "updated": "2026-12-08",
+     "component": "SocialLoginButtons"
     },
     {
      "name": "Error banner",
      "where": "Embedded Login, 7654:792 (16 variants)",
-     "status": "To add",
+     "status": "In system",
      "note": "The panel's single error slot (wraps InLineMessage): sign-in, sign-up, password reset and connection messages. Social sign-in failed comes per provider (Apple, Facebook, Google) for Log In and Register, and as a One Tap version for the Social One Tap panel (\"Please try again or log in with a different method.\", the link opens the Log In panel; 2026-12-07).",
-     "updated": "2026-12-07"
+     "updated": "2026-12-08",
+     "component": "ErrorBanner"
     },
     {
      "name": "Scroll indicator",
      "where": "Embedded Login, 7654:809 (3 variants)",
-     "status": "To add",
+     "status": "In system",
      "note": "4px track on the panel body when it overflows; Position Top / Middle / Bottom.",
-     "updated": "2026-12-07"
+     "updated": "2026-12-08",
+     "component": "ScrollIndicator"
     },
     {
      "name": "Regiwall",
      "where": "In-Line Content Containers | 2026.01.02, 7654:18867 (5 variants)",
-     "status": "To add",
+     "status": "In system",
      "note": "Inline registration wall in articles: Subscribe, email field and icon-only social sign-in (\"Or continue with:\").",
-     "updated": "2026-12-07"
+     "updated": "2026-12-08",
+     "component": "Regiwall"
     },
     {
      "name": "Keyboard",
