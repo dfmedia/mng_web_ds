@@ -50,6 +50,7 @@
   - [28. Ad slots — sizes, lazy registration, disclosure label and mobile adhesion](#28-ad-slots--sizes-lazy-registration-disclosure-label-and-mobile-adhesion)
   - [29. Main content container width — Chicago Tribune vs. Denver Post](#29-main-content-container-width--chicago-tribune-vs-denver-post)
 - **Subscription checkout (Naviga)**
+  - [42. Payment marks — Google Pay mark scaled to the other marks' size](#42-payment-marks--google-pay-mark-scaled-to-the-other-marks-size)
   - [40. Radio button — payment-method choice: border contrast, no focus, keyboard and states](#40-radio-button--payment-method-choice-border-contrast-no-focus-keyboard-and-states)
 - **Reader Dashboard**
   - [30. Reader Dashboard — Typography (2026-09-10)](#30-reader-dashboard--typography-2026-09-10)
@@ -2716,9 +2717,33 @@ Production has no hover, pressed or disabled styles, and shows selected as a 5px
 
 Not body links: the newsletter sign-up's Terms of Use and Privacy Policy links under articles are Bootstrap's #337AB7 with a text underline on canoncitydailyrecord and mcall (a separate form, not checked further).
 
-**Fix (production):** Denver Post body links to `color/theme/primary` (#8E1024, 8.1:1 on white), or Karl decides that Denver Post keeps its navy links (then the design gets a documented exception, like Greeley Tribune's colors).
+**Fix (production):** Denver Post body links (color and the 1px bottom border) to `color/theme/primary` (#8E1024, 8.1:1 on white). Decided (Karl, 2026-12-09): all links are primary; Denver Post's navy is drift, and the design (Figma and the Claude design system) uses primary for Denver Post too.
 
-**Status:** Open (Karl to decide the Denver Post case).
+**Status:** Open (production fix).
+
+### 41.1 Links on gray panels should be primary-dark (bug)
+
+**Design** (Karl, 2026-12-09; CLAUDE.md): on `color/gray/600` containers (messages, error banners, InLine panels and any other #F1EFEB-family panel) links are `color/theme/primary-dark`, because `color/theme/primary` is under 4.5:1 there on Orlando Sentinel (#1776C4, 4.13:1) and Daily Herald (#0072B4, 4.497:1). `primary-dark` passes in every theme (4.77:1 or more).
+
+**Production:** links use `primary` everywhere, gray panels included.
+
+**Fix (production):** inside gray panels, links (color and the 1px bottom border) use the theme's `--primary-dark`, e.g. `.<gray-panel> a { color: var(--primary-dark); border-bottom-color: var(--primary-dark); }`. Where it matters most: Reader Dashboard messages and the embedded login error banner when they ship.
+
+**Status:** Open (bug; failing contrast on two themes).
+
+## 42. Payment marks — Google Pay mark scaled to the other marks' size
+
+**Found:** 2026-12-09, while sizing the Payment Options marks (Karl: every pay mark fits the badge size we already have, even where a brand asks for a different size).
+
+**Design (Figma):** every payment mark fits the existing badge: 62.48 × 40 (66.48 × 44 with the Icons set's 2px padding; the Payment Badges row's 63 × 40). Google's pill-shaped Google Pay mark is 78 × 41 at 40px tall, so it's scaled down to 62.48 × 32 (Icons set `GooglePay`, `4693:149`) and 63 × 32.3 (Payment Badges row).
+
+**Google's rules:** Google asks that the mark's height be adjusted to match the other brands shown and that it never be smaller than them (Google Pay Web brand guidelines, https://developers.google.com/pay/api/web/guides/brand-guidelines). At 32px tall it is shorter than the 40px card badges, so this is out of Google's spec.
+
+**Fix:** none in production yet (the marks aren't on the sites). If Google's review flags it, show the mark at 40px tall (78px wide) and let it be wider than the others.
+
+**Status:** Open (known vendor-spec gap, accepted by Karl 2026-12-09).
+
+---
 
 ## Notes
 

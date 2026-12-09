@@ -29,13 +29,13 @@ From the Icons page's **Payment Options** (Karl, 2026-12-09: the Figma Icons set
 | Brand | Size | Figma | Drawn as |
 |---|---|---|---|
 | `ApplePay`, `ApplePayMark` | 62.48 × 40 | Name=ApplePay (`4693:152`), Name=ApplePayMARK (`4693:118`), row icon-apple-pay | Apple's Apple Pay mark, pure black #000000 (its own badge shape) |
-| `GooglePay` | 78 × 41 | Name=GooglePay (`4693:149`), row icon-google-pay | Google's pill-shaped Google Pay mark |
+| `GooglePay` | 62.48 × 40 | Name=GooglePay (`4693:149`), row icon-google-pay | Google's pill-shaped Google Pay mark, scaled down to fit the badge (62.48 × 32; Google asks for the same height as the other marks: design-vs-production 42) |
 | `GooglePayLogo` | 56 × 26 | Name=googlepayIconOnly (`5830:4946`) | the G Pay lockup alone, no padding |
 | `PayPal` | 62.48 × 40 | Name=PayPal (`4693:146`), row icon-paypal-1 / -2 | PayPal's current wordmark (paypal-ui, 2026-12-09) on the white card |
-| `PayPalLogo` | 71 × 23.83 | Name=PayPalIcon (`5830:4949`) | PayPal's current wordmark alone |
+| `PayPalLogo` | 71 × 18.95 | Name=PayPalIcon (`5830:4949`) | PayPal's current wordmark alone, fitted to the variant's height |
 | `Venmo`, `AmazonPay`, `Square`, `Stripe` | 63 × 40 | row icon-venmo, icon-amazon-pay, icon-square, icon-stripe | each logo on the white card |
 
-The artwork is Figma's, as Figma exports it (`tokens/icons/payment-badges/source/figma/`); card versions get the card badges' white card and 1px #D6DCE5 inside border. Default size only. In a row of marks, Apple Pay goes last (Apple's rule).
+The artwork is Figma's, as Figma exports it (`tokens/icons/payment-badges/source/figma/`); card versions get the card badges' white card and 1px #D6DCE5 inside border. Default size only; every mark keeps the badge size the Figma variants already had (Karl, 2026-12-09). In a row of marks, Apple Pay goes last (Apple's rule).
 
 ## Sizes (the Figma sizes, unchanged)
 

@@ -269,7 +269,7 @@
   }
  ],
  "wallets": {
-  "description": "Wallet and payment-service marks (Karl, 2026-12-09): the Icons page's Payment Options artwork (Figma Icons set variants and Payment Badges row), as Figma exports it (source/figma/, never edited). Apple Pay is Apple's mark in pure black #000000; PayPal is PayPal's own current wordmark (https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg, 2026-12-09, placed in Figma); Google Pay is Google's pill-shaped mark. Card versions get the card badges' white card with a 1px #D6DCE5 inside border; marks with their own shape (Apple Pay, Google Pay) and the bare logos keep theirs.",
+  "description": "Wallet and payment-service marks (Karl, 2026-12-09): the Icons page's Payment Options artwork (Figma Icons set variants and Payment Badges row), as Figma exports it (source/figma/, never edited). Apple Pay is Apple's mark in pure black #000000; PayPal is PayPal's own current wordmark (https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg, 2026-12-09, placed in Figma); Google Pay is Google's pill-shaped mark. Card versions get the card badges' white card with a 1px #D6DCE5 inside border; marks with their own shape (Apple Pay, Google Pay) and the bare logos keep theirs. Every mark keeps the badge size the Icons set already had (Karl, 2026-12-09): 62.48 × 40 for badges, 56 × 26 and 71 × 18.95 for the bare logos; Google's pill mark is scaled down to fit (design-vs-production 42).",
   "marks": [
    {
     "brand": "applepay",
@@ -308,9 +308,9 @@
      "name": "Name=GooglePay"
     },
     "placement": "mark",
-    "viewBox": "2 2 78 41",
-    "width": 78,
-    "height": 41,
+    "viewBox": "2 2 62.4814 40",
+    "width": 62.4814,
+    "height": 40,
     "file": "badges/googlepay.svg"
    },
    {
@@ -350,9 +350,9 @@
      "name": "Name=PayPalIcon"
     },
     "placement": "mark",
-    "viewBox": "0 0 71 23.8256",
+    "viewBox": "0 0 71 18.9459",
     "width": 71,
-    "height": 23.8256,
+    "height": 18.9459,
     "file": "badges/paypal-logo.svg"
    },
    {
