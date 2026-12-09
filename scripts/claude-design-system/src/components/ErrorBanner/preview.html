@@ -9,7 +9,7 @@
 <script>
   var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
   ReactDOM.createRoot(document.getElementById('root')).render(
-    h(I.SpecimenSection, { title: 'Message', note: 'InLineMessage, High priority, in the 292px body column: color/gray/600 panel, 5px corners, 8px padding. Title Noto Sans Bold 16 in color/feedback/high-error (4.6:1), message Noto Sans Regular 14 in color/gray/min (16.0:1), links color/theme/primary. role="alert".' },
+    h(I.SpecimenSection, { title: 'Message', note: 'InLineMessage, High priority, in the 292px body column: color/gray/600 panel, 5px corners, 8px padding. Title Noto Sans Bold 16 in color/feedback/high-error (4.6:1), message Noto Sans Regular 14 in color/gray/min (16.0:1), links color/theme/primary-dark (links on gray). role="alert".' },
       h(I.Specimen, { columns: 3, items: NS.ErrorBanner.messages.map(function (m) { return { label: 'Message=' + m, node: h('div', { className: 'demo-col' }, h(NS.ErrorBanner, { message: m })) }; }) })));
 </script>
 </body>
