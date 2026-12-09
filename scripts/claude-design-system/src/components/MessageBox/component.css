@@ -1,0 +1,50 @@
+/* Message box: color/gray/600 panel, radius/utility (5px). Spacing matches today's InLineMessage:
+   padding Header / Page Desktop 24, Header / Page Mobile and Menu 16, Modal 8; title to message Page Desktop 16,
+   else 8; text to button Header, Menu and Page Desktop 16, Page Mobile and Modal 8. */
+.mngds-message-box {
+  box-sizing: border-box; width: 100%;
+  --mb-pad: var(--mng-spacing-200); --mb-text-gap: var(--mng-spacing-100); --mb-button-gap: var(--mng-spacing-200);
+  --mb-title: var(--mng-color-gray-min); --mb-icon: var(--mng-color-gray-min); --mb-msg-size: var(--mng-font-size-16);
+  /* Links on gray/600 use primary-dark (Karl, 2026-12-09): 4.77:1 or more in every theme. */
+  --mng-non-button-hyperlink-base-label-color: var(--mng-color-theme-primary-dark);
+  --mng-non-button-hyperlink-base-root-border-color: var(--mng-color-theme-primary-dark);
+  --mng-non-button-hyperlink-state-infocus-underline-border-color: var(--mng-color-theme-primary-dark);
+}
+.mngds-message-box--header { background: var(--mng-color-gray-max); padding: var(--mng-spacing-100) var(--mng-spacing-100) var(--mng-spacing-200); }
+.mngds-message-box--header.mngds-message-box--desktop, .mngds-message-box--page.mngds-message-box--desktop { --mb-pad: var(--mng-spacing-300); }
+.mngds-message-box--page.mngds-message-box--desktop { --mb-text-gap: var(--mng-spacing-200); }
+.mngds-message-box--page.mngds-message-box--mobile, .mngds-message-box--modal { --mb-button-gap: var(--mng-spacing-100); }
+.mngds-message-box--modal { --mb-pad: var(--mng-spacing-100); }
+.mngds-message-box--modal.mngds-message-box--mobile { --mb-msg-size: var(--mng-font-size-14); }
+.mngds-message-box--confirmation { --mb-icon: var(--mng-color-feedback-low-success); }
+.mngds-message-box--low { --mb-title: var(--mng-color-feedback-medium); --mb-icon: var(--mng-color-feedback-medium); }
+.mngds-message-box--high { --mb-title: var(--mng-color-feedback-high-error); --mb-icon: var(--mng-color-feedback-high-error); }
+
+.mngds-message-box__panel {
+  position: relative; box-sizing: border-box; display: flex; align-items: flex-start; gap: var(--mng-spacing-100);
+  padding: var(--mb-pad); background: var(--mng-color-gray-600); border-radius: var(--mng-radius-utility);
+}
+.mngds-message-box__message-icon { flex: none; align-self: center; display: inline-flex; color: var(--mng-color-gray-min); }
+.mngds-message-box__content { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: var(--mb-button-gap); }
+.mngds-message-box--header.mngds-message-box--desktop .mngds-message-box__content { flex-direction: row; }
+.mngds-message-box__text { align-self: stretch; flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: var(--mb-text-gap); }
+/* With a close, the title row keeps room for it: 40px button less the panel padding (16 / 24 / 32). */
+.mngds-message-box__title-row { display: flex; align-items: flex-start; gap: var(--mng-spacing-100); }
+.mngds-message-box__panel--close .mngds-message-box__title-row { padding-right: calc(40px - var(--mb-pad)); }
+/* First-line rule: a 16 × 22 icon box (one title line), icon centered, row top-aligned. */
+.mngds-message-box__icon-box { flex: none; width: 16px; height: 22px; display: inline-flex; align-items: center; justify-content: center; }
+.mngds-message-box__icon { color: var(--mb-icon); }
+.mngds-message-box__title {
+  margin: 0; font-family: var(--mng-font-family-noto-sans), sans-serif; font-weight: var(--mng-font-weight-bold);
+  font-size: var(--mng-font-size-16); line-height: 22px; color: var(--mb-title);
+}
+.mngds-message-box__message {
+  margin: 0; font-family: var(--mng-font-family-noto-sans), sans-serif; font-weight: var(--mng-font-weight-regular);
+  font-size: var(--mb-msg-size); line-height: normal; color: var(--mng-color-gray-min);
+}
+.mngds-message-box--italic .mngds-message-box__message { font-style: italic; }
+.mngds-message-box__details { color: var(--mng-color-gray-min); }
+.mngds-message-box__button { flex: none; display: flex; justify-content: center; }
+.mngds-message-box__close { position: absolute; top: 0; right: 0; }
+/* Links in the message take the message's size (14px in Modal Mobile). */
+.mngds-message-box__message { --mng-non-button-hyperlink-base-label-font-size: var(--mb-msg-size); --mng-non-button-hyperlink-state-infocus-underline-label-font-size: var(--mb-msg-size); }

@@ -1,4 +1,4 @@
-The Embedded Login panel's one error slot. Pick the message; the copy, the red title and the links come with it. It is `role="alert"`, so screen readers announce it when it appears; focus doesn't move. `Body` shows it with `showErrorBanner`.
+The Embedded Login panel's one error slot, drawn with `MessageBox` (High, Modal, Mobile). Pick the message; the copy, the red title and the links come with it. It is `role="alert"`, so screen readers announce it when it appears; focus doesn't move. `Body` shows it with `showErrorBanner`.
 
 ```js
 const { ErrorBanner } = window.mng_web_design_system;

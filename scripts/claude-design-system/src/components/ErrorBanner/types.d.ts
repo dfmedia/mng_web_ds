@@ -11,5 +11,5 @@ export interface ErrorBannerProps extends React.HTMLAttributes<HTMLDivElement> {
   /** The inline links: resetPassword, createSubscription, logIn, differentMethod (opens the Log In panel in the Standard view). */
   links?: { [key in 'resetPassword' | 'createSubscription' | 'logIn' | 'differentMethod']?: { href?: string; onClick?: (e: React.MouseEvent) => void } };
 }
-/** The Embedded Login panel's error slot (InLineMessage, High priority). role="alert". */
+/** The Embedded Login panel's error slot (MessageBox High, Modal, Mobile). role="alert". */
 export declare function ErrorBanner(props: ErrorBannerProps): React.ReactElement;

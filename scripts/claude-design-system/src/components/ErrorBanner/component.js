@@ -1,8 +1,7 @@
-/* Error banner (MNG Web Design System, Embedded Login page, 7654:792). The Embedded Login panel's single error
-   slot: InLineMessage, High priority (Device=Menus, Location=Registration, PanelType=Alert) on a color/gray/600 panel.
-   Message = one of the 16 Figma variants; each has a title (Noto Sans Bold 16, color/feedback/high-error, after the
-   16px yield-filled icon) and a message (Noto Sans Regular 14, color/gray/min) with inline Hyperlinks. The
-   InLineMessage close button is hidden in this slot (0% in Figma). role="alert": announced when it shows. */
+/* Error banner (MNG Web Design System, 7654:792; retired in Figma 2026-12-09). The Embedded Login panel's single
+   error slot, drawn with MessageBox (High, Modal, Mobile), as the Embedded Login screens now use it directly.
+   Message = one of the 16 messages; title in color/feedback/high-error after yield-filled, message Noto Sans
+   Regular 14 with inline Hyperlinks (primary-dark on gray). No close. role="alert": announced when it shows. */
 var EB_MESSAGES = {
   'Wrong email or password': ['We cannot find that email or password', ['Please try again, use social login above, ', ['resetPassword', 'reset your password'], ', or ', ['createSubscription', 'create a new subscription'], '.']],
   'Account already exists': ["We couldn't create your account", ['If you already have one, ', ['logIn', 'log in'], ' or ', ['resetPassword', 'reset your password'], '.']],
@@ -31,12 +30,9 @@ function ErrorBanner(props) {
     var l = links[part[0]] || {};
     return h(Hyperlink, { key: i, label: part[1], href: l.href || '#', onClick: l.onClick, className: 'mngds-error-banner__link' });
   });
-  return h('div', Object.assign(rest(props, ['message', 'title', 'text', 'links', 'children', 'className']), {
-      className: cx('mngds-error-banner', props.className), role: 'alert'
-    }),
-    h('div', { className: 'mngds-error-banner__title-row' },
-      h('span', { className: 'mngds-error-banner__icon-box' }, h(Icon, { name: 'yield-filled', size: 16, className: 'mngds-error-banner__icon' })),
-      h('p', { className: 'mngds-error-banner__title' }, title)),
-    h('p', { className: 'mngds-error-banner__message' }, body));
+  return h(MessageBox, Object.assign(rest(props, ['message', 'title', 'text', 'links', 'children', 'className']), {
+    priority: 'High', placement: 'Modal', size: 'Mobile', announce: true,
+    title: title, message: body, className: cx('mngds-error-banner', props.className)
+  }));
 }
 ErrorBanner.messages = EB_NAMES;

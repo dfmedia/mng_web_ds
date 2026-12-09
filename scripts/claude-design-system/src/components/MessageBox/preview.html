@@ -1,0 +1,28 @@
+<!-- @dsCard group="Core" height=2200 subtitle="Figma: Message box · 42 variants (Priority × Placement × Size × Message style)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>MessageBox</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-500);}
+.w878{width:878px}.w360{width:360px}.w546{width:546px}.w328{width:328px}.w364{width:364px}.w264{width:264px}.w268{width:268px}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  var msg = 'One or two sentences that say what happened and what the reader can do next.';
+  function box(w, p) { return h('div', { className: w }, h(NS.MessageBox, Object.assign({ message: msg, button: { label: 'Button' } }, p))); }
+  var places = [['Header', 'Desktop', 'w878'], ['Header', 'Mobile', 'w360'], ['Page', 'Desktop', 'w546'], ['Page', 'Mobile', 'w328'], ['Modal', 'Desktop', 'w364'], ['Modal', 'Mobile', 'w264'], ['Menu', 'Mobile', 'w268']];
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(I.SpecimenSection, { title: 'Priority', note: 'Page · Desktop. Title colors on gray/600: High feedback/high-error 4.64:1, Low feedback/medium 4.51:1, Neutral and Confirmation gray/min 16.0:1 (Confirmation green on the icon only).' },
+      h(I.Specimen, { columns: 2, items: NS.MessageBox.priorities.map(function (p) { return { label: 'Priority=' + p, node: box('w546', { priority: p, placement: 'Page', title: p + ' message' }) }; }) })),
+    h(I.SpecimenSection, { title: 'Placement × Size', note: 'Widths are the drawn widths; the box fills its container. Header adds the white band.' },
+      h(I.Specimen, { columns: 2, items: places.map(function (x) { return { label: x[0] + ' · ' + x[1], node: box(x[2], { placement: x[0], size: x[1], title: 'Message title', showClose: x[0] !== 'Page' }) }; }) })),
+    h(I.SpecimenSection, { title: 'Message style, message icon, links', note: 'Italic only for wait states. Links on gray use primary-dark.' },
+      h(I.Specimen, { columns: 2, items: [
+        { label: 'Low · Page · Italic', node: h('div', { className: 'w546' }, h(NS.MessageBox, { priority: 'Low', placement: 'Page', messageStyle: 'Italic', title: 'No shares remain', message: 'No shares remain at this time. Your gift article allowance will replenish on January 1st.' })) },
+        { label: 'Neutral · Page · message icon', node: h('div', { className: 'w546' }, h(NS.MessageBox, { placement: 'Page', messageIcon: 'bookmark3', showIcon: false, title: 'Save your first article', message: 'Select the bookmark on any article to read it later.' })) },
+        { label: 'High · Modal · Mobile · links', node: h('div', { className: 'w264' }, h(NS.MessageBox, { priority: 'High', placement: 'Modal', size: 'Mobile', title: 'We cannot find that email or password', message: ['Please try again, ', h(NS.Hyperlink, { key: 1, label: 'reset your password', href: '#' }), '.'] })) },
+        { label: 'Confirmation · Menu', node: h('div', { className: 'w268' }, h(NS.MessageBox, { priority: 'Confirmation', placement: 'Menu', title: 'Changes saved', message: 'Your account is up to date.', showClose: true })) }
+      ] }))));
+</script>
+</body>
+</html>

@@ -1,22 +1,4 @@
-/* InLineMessage High priority in the 292px body column: color/gray/600 panel, radius/utility (5px), 8px padding,
-   8px between the title row and the message. */
-.mngds-error-banner {
-  box-sizing: border-box; width: 100%; max-width: var(--mng-error-banner-base-root-width);
-  display: flex; flex-direction: column; gap: var(--mng-spacing-100); padding: var(--mng-spacing-100);
-  background: var(--mng-color-gray-600); border-radius: var(--mng-radius-utility);
-}
-.mngds-error-banner__title-row { display: flex; align-items: flex-start; gap: var(--mng-spacing-100); }
-/* The icon box is 16x22, so the 16px icon centers on the title's first line. */
-.mngds-error-banner__icon-box { flex: none; width: 16px; height: 22px; display: inline-flex; align-items: center; justify-content: center; }
-.mngds-error-banner__icon { color: var(--mng-color-feedback-high-error); }
-.mngds-error-banner__title {
-  margin: 0; font-family: var(--mng-font-family-noto-sans), sans-serif; font-weight: var(--mng-font-weight-bold);
-  font-size: var(--mng-font-size-16); line-height: normal; color: var(--mng-color-feedback-high-error);
-}
-.mngds-error-banner__message {
-  margin: 0; font-family: var(--mng-font-family-noto-sans), sans-serif; font-weight: var(--mng-font-weight-regular);
-  font-size: var(--mng-font-size-14); line-height: normal; color: var(--mng-color-gray-min);
-}
+/* Drawn by MessageBox (High, Modal, Mobile): color/gray/600, 5px corners, 8px padding and gaps, links in
+   primary-dark. The banner only keeps the body column's width. */
+.mngds-error-banner { max-width: var(--mng-error-banner-base-root-width); }
 .mngds-error-banner__link { white-space: nowrap; }
-/* Links on gray/600 use primary-dark (Karl, 2026-12-09): primary is under 4.5:1 there on Orlando Sentinel and Daily Herald. */
-.mngds-error-banner { --mng-non-button-hyperlink-base-label-color: var(--mng-color-theme-primary-dark); --mng-non-button-hyperlink-base-root-border-color: var(--mng-color-theme-primary-dark); --mng-non-button-hyperlink-state-infocus-underline-border-color: var(--mng-color-theme-primary-dark); }

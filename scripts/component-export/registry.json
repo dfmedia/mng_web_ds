@@ -74,6 +74,22 @@
     "inFocus": [
       "False",
       "True"
+    ],
+    "Priority": [
+      "Neutral",
+      "Confirmation",
+      "Low",
+      "High"
+    ],
+    "Placement": [
+      "Header",
+      "Menu",
+      "Page",
+      "Modal"
+    ],
+    "Message style": [
+      "Regular",
+      "Italic"
     ]
   },
   "propertyOrder": [
@@ -2383,7 +2399,7 @@
       "file": "jFHYqhZbJjvWQmDI4myCsd",
       "node": "7654:792",
       "documentationFrame": "7852:26391",
-      "description": "The Embedded Login panel's single error slot (InLineMessage, High priority). Message = Wrong email or password, Account already exists, Too many attempts, Password needs resetting, Can't sign you in, Can't create account, Can't connect, Social sign-in failed · Apple / Facebook / Google, Social sign-in failed · One Tap · Apple / Facebook / Google, Link expired, Too many code tries, System error. Its component lives on the In-Line Content Containers page (moved from Embedded Login, Karl, 2026-12-09); the Embedded Login page shows it assembled.",
+      "description": "Retired 2026-12-09 (Karl): the Embedded Login screens (main file and the Embedded Login file) use the Message box (High, Modal, Mobile) directly, with each screen's title, message and links. This set (16 messages) stays in Figma unused so nothing breaks; its copy is the reference for the 16 error messages. The Embedded Login panel's single error slot (InLineMessage, High priority). Message = Wrong email or password, Account already exists, Too many attempts, Password needs resetting, Can't sign you in, Can't create account, Can't connect, Social sign-in failed · Apple / Facebook / Google, Social sign-in failed · One Tap · Apple / Facebook / Google, Link expired, Too many code tries, System error. Its component lives on the In-Line Content Containers page (moved from Embedded Login, Karl, 2026-12-09); the Embedded Login page shows it assembled.",
       "rules": [
         "**Look:** InLineMessage High priority on a `color/gray/600` panel: title in `color/feedback/high-error` (4.6:1), message `color/gray/min` (16.0:1), links `color/theme/primary`.",
         "**Width:** 292px (the body column). Turned on with \"Show error banner\" on the Body; one banner at a time.",
@@ -2450,6 +2466,77 @@
         "The icon-only Apple, Facebook and Google buttons are read as \"Continue with Apple\", \"Continue with Facebook\", \"Continue with Google\" (`aria-label`); the logos are decorative.",
         "The email field has a visible label (\"email address\"); `type=\"email\" autocomplete=\"email\" enterkeyhint=\"go\"`."
       ]
+    },
+    {
+      "slug": "message-box",
+      "name": "Message box",
+      "group": "in-line-content",
+      "layer": "core",
+      "order": 3,
+      "file": "jFHYqhZbJjvWQmDI4myCsd",
+      "node": "7870:17287",
+      "documentationFrame": "7870:17288",
+      "description": "A message in a gray panel: an icon and a title, a line or two of text, maybe a button or a close. Priority (Neutral, Confirmation, Low, High; the Alerts and Icons page kinds) × Placement (Header, Menu, Page, Modal) × Size (Desktop, Mobile) × Message style (Regular, Italic). Replaces the old InLineMessage for messages (Karl, 2026-12-09); the Embedded Login error banners are Message boxes (High, Modal, Mobile).",
+      "rules": [
+        "**Panel:** `color/gray/600`, `radius/utility` (5px). Header adds a `color/gray/max` band: 8px (`spacing/100`) top and sides, 16px (`spacing/200`) below. Messages fill their container; widths aren't variants (drawn at Header 878 / 360, Page 546 / 328, Modal 364 / 264, Menu 268).",
+        "**Spacing (matches today's InLineMessage):** padding Header Desktop and Page Desktop 24, Header Mobile, Page Mobile and Menu 16, Modal 8; title to message Page Desktop 16, the rest 8; text to button Header, Menu and Page Desktop 16, Page Mobile and Modal 8. Header Desktop puts text and button in a row, 16px apart; every other variant stacks them and centers the button.",
+        "**Title:** Noto Sans Bold 16 / 22. Icon 16px in a 16 × 22 box, 8px before the title, row top-aligned (first-line rule). Colors: High `color/feedback/high-error` (4.64:1 on gray/600), Low `color/feedback/medium` (4.51:1), Neutral and Confirmation `color/gray/min` (16.0:1). Confirmation's green is on its icon only (`color/feedback/low-success` is 4.35:1).",
+        "**Icons:** Neutral info2 (gray/min), Confirmation checkmark3 (low-success), Low notification2 (medium), High yield-filled (high-error).",
+        "**Message:** Noto Sans Regular 16 (Modal Mobile 14), `color/gray/min`. Message style = Italic only when the reader can't act and just has to wait (\"No shares remain … replenish on [next month] 1st.\"); Regular when they can act. Links in the message: `color/theme/primary-dark`, underlined (links on gray containers).",
+        "**Optional parts:** Show message icon (32px icon beside the message, 8px apart), Show details (Details slot under the message for extra content such as customer-service hours, app-store badges or a QR code), Show button (Button Primary, hugging its label), Show close (Button In-Line Close 40 × 40 pinned top-right; the title row keeps room for it only when it's on).",
+        "**Announced:** a message that appears after something the reader did is announced once (High `role=\"alert\"`, others `role=\"status\"`); focus stays where it was. Messages already on the page when it loads aren't announced."
+      ],
+      "breakpoints": "Size = Desktop / Mobile changes padding and gaps only (Header Desktop also puts the button in a row). Tablet uses Desktop, Fold uses Mobile. Width fills the container.",
+      "knownIssues": [
+        "Production still uses the old InLineMessage and `primary` links on gray panels (design-vs-production 41.1).",
+        "The old InLineMessage set moves to Reader Dashboard v2.0 and its 1,173 instances move to the Message box, InLine Panel and Status Notice (status open item 6)."
+      ],
+      "production": "Reader Dashboard messages (subscription, gift articles, saved articles) and the account menu use today's InLineMessage; the embedded login isn't live yet."
+    },
+    {
+      "slug": "inline-panel",
+      "name": "InLine Panel",
+      "group": "in-line-content",
+      "layer": "core",
+      "order": 4,
+      "file": "jFHYqhZbJjvWQmDI4myCsd",
+      "node": "7870:17486",
+      "documentationFrame": "7870:17487",
+      "description": "A bordered white panel that holds a form or a list (the 7 old InLineMessage form panels): title, optional close, and a Content slot. Size = Desktop / Mobile. New 2026-12-09 (Karl).",
+      "rules": [
+        "**Panel:** `color/gray/max` with a 1px `color/gray/500` border, `radius/utility`; contents padding 24 / 16 (Desktop / Mobile), gap 16 / 8.",
+        "**Title:** Noto Sans Bold 20 (`font/size/20`), `color/gray/min`; Show title; close (Button In-Line Close) pinned top-right with Show close.",
+        "**Content:** an instance-swap slot (`Content`), default InLine Panel content (placeholder); swap in the form or list."
+      ],
+      "breakpoints": "Size = Desktop / Mobile changes padding and gaps only; width fills the container.",
+      "knownIssues": [
+        "The 7 InLineMessage form panels (Reader Dashboard) still use the old component until the migration (status open item 6)."
+      ],
+      "production": "Reader Dashboard subscription and account forms (credit card, address, SMS set-up) are today's InLineMessage form panels."
+    },
+    {
+      "slug": "status-notice",
+      "name": "Status Notice",
+      "group": "in-line-content",
+      "layer": "core",
+      "order": 5,
+      "file": "jFHYqhZbJjvWQmDI4myCsd",
+      "node": "7874:33517",
+      "documentationFrame": "7874:33518",
+      "description": "A one-line status at the bottom of the screen after something the reader did (Unsubscribed, Resubscribed, Saved). Not called a toast: its timer follows the title's length and pauses on hover and focus, it's announced, and it never takes focus. Priority = Neutral, Confirmation, Low, High. New 2026-12-09 (Karl), replacing the InLineMessage OptOutUnsub / OptOutReSub bars.",
+      "rules": [
+        "**Panel:** `color/gray/600`, `radius/utility`, `shadow/lg`; padding 8px (`spacing/100`) top and bottom, 48px each side so the centered title never runs under the close; 56px tall.",
+        "**Title:** Noto Sans Bold 16 / 22, centered; icon 16px in a 16 × 22 box, 8px before it. Colors and icons as the Message box: Neutral gray/min + info2, Confirmation gray/min + checkmark3 (low-success), Low feedback/medium + notification2, High feedback/high-error + yield-filled.",
+        "**Close:** Button In-Line Close (40 × 40), 8px from the right edge.",
+        "**Position:** fixed at the bottom of the screen, centered, 40px (`spacing/500`) above the bottom edge (plus the safe area), or 40px above the Mobile Adhesion ad when it shows. Fills the content column up to 878px; on narrow screens the screen less 16px each side.",
+        "**Timer:** shows for max(6 s, 5 s + 50 ms × characters in the title); pauses while the pointer or focus is on it; fades out in 200ms (no fade with reduced motion).",
+        "**Announced:** `role=\"status\"` (`aria-live=\"polite\"`); focus stays where it was."
+      ],
+      "breakpoints": "No Size variant: only the width changes (column up to 878px; screen less 32px on narrow screens).",
+      "knownIssues": [
+        "Production's Unsubscribed / Resubscribed bars are the old InLineMessage OptOut variants (green Resubscribed title, 4.35:1)."
+      ],
+      "production": "Newsletter opt-out / opt-in confirmations (Unsubscribed, Resubscribed)."
     }
   ]
 }

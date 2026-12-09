@@ -339,11 +339,35 @@
      "component": "SocialLoginButtons"
     },
     {
-     "name": "Error banner",
-     "where": "In-Line Content Containers, 7654:792 (16 variants; moved from Embedded Login 2026-12-09)",
+     "name": "Message box",
+     "where": "In-Line Content Containers, 7870:17287 (42 variants)",
      "status": "In system",
-     "note": "The panel's single error slot (wraps InLineMessage): sign-in, sign-up, password reset and connection messages. Social sign-in failed comes per provider (Apple, Facebook, Google) for Log In and Register, and as a One Tap version for the Social One Tap panel (\"Please try again or log in with a different method.\", the link opens the Log In panel; 2026-12-07).",
-     "updated": "2026-12-08",
+     "note": "New 2026-12-09 (Karl): messages in a gray panel, replacing the old InLineMessage for messages. Priority (Neutral, Confirmation, Low, High) × Placement (Header, Menu, Page, Modal) × Size × Message style (Italic for wait states). Links on gray use primary-dark. The Embedded Login error banners are Message boxes (High, Modal, Mobile).",
+     "updated": "2026-12-09",
+     "component": "MessageBox"
+    },
+    {
+     "name": "InLine Panel",
+     "where": "In-Line Content Containers, 7870:17486 (2 variants)",
+     "status": "In system",
+     "note": "New 2026-12-09 (Karl): a bordered white panel for forms, lists and settings inside a page (the 7 old InLineMessage form panels). Title, close and a Content slot; Size = Desktop / Mobile.",
+     "updated": "2026-12-09",
+     "component": "InLinePanel"
+    },
+    {
+     "name": "Status Notice",
+     "where": "In-Line Content Containers, 7874:33517 (4 variants)",
+     "status": "In system",
+     "note": "New 2026-12-09 (Karl): a one-line status at the bottom of the screen after something the reader did (Unsubscribed, Resubscribed). Not called a toast: timer max(6 s, 5 s + 50 ms × characters), paused on hover and focus, 40px above the bottom of the screen or the Mobile Adhesion ad, role=\"status\", never takes focus.",
+     "updated": "2026-12-09",
+     "component": "StatusNotice"
+    },
+    {
+     "name": "Error banner",
+     "where": "In-Line Content Containers, 7654:792 (16 variants; retired in Figma 2026-12-09)",
+     "status": "In system",
+     "note": "The Embedded Login panel's single error slot. Since 2026-12-09 the Embedded Login screens use Message box (High, Modal, Mobile) instances directly and the Figma set is retired; here ErrorBanner is drawn with MessageBox and keeps the 16 messages' copy and links. Social sign-in failed comes per provider for Log In and Register, and as a One Tap version.",
+     "updated": "2026-12-09",
      "component": "ErrorBanner"
     },
     {
@@ -380,8 +404,8 @@
      "name": "InLineMessage",
      "where": "In-Line Content Containers | 2026.01.02, 2776:2 (114 variants)",
      "status": "Partial",
-     "note": "Only the subscription message panel is built here. The Figma set (114 variants) is being simplified to about 25 first.",
-     "updated": "2026-10-29",
+     "note": "Only the subscription message panel is built here. The old InLineMessage set is replaced by the Message box, InLine Panel and Status Notice (2026-12-09); it moves to Reader Dashboard v2.0 and its instances move over (status open item 6), then this panel is rebuilt on MessageBox.",
+     "updated": "2026-12-09",
      "component": "InLineMessageDashSubsNonSub"
     },
     {

@@ -610,6 +610,38 @@
       "exported": "2026-11-25"
     },
     {
+      "slug": "inline-panel",
+      "name": "InLine Panel",
+      "group": "in-line-content",
+      "layer": "core",
+      "path": "components/core/inline-panel/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7870:17486",
+        "set": "InLine Panel"
+      },
+      "variants": 2,
+      "instances": 0,
+      "knownIssues": 2,
+      "exported": "2026-12-09"
+    },
+    {
+      "slug": "message-box",
+      "name": "Message box",
+      "group": "in-line-content",
+      "layer": "core",
+      "path": "components/core/message-box/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7870:17287",
+        "set": "Message box"
+      },
+      "variants": 42,
+      "instances": 78,
+      "knownIssues": 3,
+      "exported": "2026-12-09"
+    },
+    {
       "slug": "regiwall",
       "name": "Regiwall",
       "group": "in-line-content",
@@ -624,6 +656,22 @@
       "instances": 1,
       "knownIssues": 3,
       "exported": "2026-12-08"
+    },
+    {
+      "slug": "status-notice",
+      "name": "Status Notice",
+      "group": "in-line-content",
+      "layer": "core",
+      "path": "components/core/status-notice/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7874:33517",
+        "set": "Status Notice"
+      },
+      "variants": 4,
+      "instances": 0,
+      "knownIssues": 2,
+      "exported": "2026-12-09"
     },
     {
       "slug": "modals-center",

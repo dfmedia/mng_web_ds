@@ -59,6 +59,7 @@
   - [33. Reader Dashboard masthead — shows the top nav-links row and "TRENDING:" bar, which the design excludes](#33-reader-dashboard-masthead--shows-the-top-nav-links-row-and-trending-bar-which-the-design-excludes)
   - [34. Reader Dashboard — breakpoints (questions for DigiScrum)](#34-reader-dashboard--breakpoints-questions-for-digiscrum)
   - [38. Reader Dashboard — Subscription Access role picker: Button ActionMenu replaced by Dropdown Menu](#38-reader-dashboard--subscription-access-role-picker-button-actionmenu-replaced-by-dropdown-menu)
+  - [43. InLineMessage — replaced by the Message box, InLine Panel and Status Notice](#43-inlinemessage--replaced-by-the-message-box-inline-panel-and-status-notice)
 - [Notes (reading live colors, renumbering, removed entries)](#notes)
 
 ---
@@ -2742,6 +2743,34 @@ Not body links: the newsletter sign-up's Terms of Use and Privacy Policy links u
 **Fix:** none in production yet (the marks aren't on the sites). If Google's review flags it, show the mark at 40px tall (78px wide) and let it be wider than the others.
 
 **Status:** Open (known vendor-spec gap, accepted by Karl 2026-12-09).
+
+---
+
+## 43. InLineMessage — replaced by the Message box, InLine Panel and Status Notice
+
+**Found:** 2026-12-09. A design change, not a production finding: the old InLineMessage (main file, `2776:2`, 114 variants) is replaced by three new components (Karl, 2026-12-09): the **Message box** (`7870:17287`) for messages, the **InLine Panel** (`7870:17486`) for forms, lists and settings shown inside a page, and the **Status Notice** (`7874:33517`) for one-line results at the bottom of the screen. The old set moves to Reader Dashboard v2.0 and its instances move to the new components (status open item 6).
+
+**Where:** Reader Dashboard messages and panels (subscription, gift articles, saved articles, profile, SMS), the account menu, newsletter opt-out / opt-in, and the Embedded Login error banners. Specs: [`components/core/message-box/message-box.md`](components/core/message-box/message-box.md), [`inline-panel.md`](components/core/inline-panel/inline-panel.md), [`status-notice.md`](components/core/status-notice/status-notice.md); live demos: `MessageBox`, `InLinePanel` and `StatusNotice` in the MNG Web Design System in Claude, with each one's behavior in Gherkin.
+
+**Production:** today's InLineMessage; not rebuilt yet. Logged here so the React components can be built from the new specs when the team gets to it (DigiScrum for the Reader Dashboard, CMS for the newsletter pages).
+
+### 43.1 Message box: priorities, icons and title colors
+
+Priorities follow the Alerts and Icons page: Neutral (`info2`, title `color/gray/min`), Confirmation (`checkmark3` in `color/feedback/low-success`, title `color/gray/min`), Low (`notification2`, `color/feedback/medium`, 4.51:1 on `gray/600`) and High (`yield-filled`, `color/feedback/high-error`, 4.64:1). Old names: InLineMessage low is Neutral, Medium is Low. Production's green confirmation titles (4.35:1) fail AA; the green stays on the icon. Message text is Italic only for wait states ("No shares remain …"). Links inside messages: see 41.1.
+
+**Status:** Open (Karl, 2026-12-09).
+
+### 43.2 InLine Panel for the 7 form panels
+
+DashProfileDisplayName, DashSMSEdit, DashSMSSetUpMVP, DashSMSSetUpv2, DashSubsCCupdate, DashSubscriptionCCinfo and DashSubsAcctShareALL (Panel) become an InLine Panel: white (`color/gray/max`) with a 1px `color/gray/500` border, 5px corners, padding 24 / 16, title Noto Sans Bold 20. It's a `role="region"` named by its title; focus moves to the title when the reader opens it and back to the opener when it closes without saving.
+
+**Status:** Open (Karl, 2026-12-09).
+
+### 43.3 Status Notice for Unsubscribed / Resubscribed
+
+The newsletter OptOutUnsub / OptOutReSub bars become a Status Notice: fixed 40px above the bottom of the screen (or the Mobile Adhesion ad), `shadow/lg` (production's 6 / 8 / 16px shadow isn't a token), Resubscribed title in `color/gray/min` with a green icon (production's green title is 4.35:1). It shows for max(6 s, 5 s + 50 ms × title characters), pauses on hover and focus, has a close, is announced with `role="status"` and never takes focus.
+
+**Status:** Open (Karl, 2026-12-09).
 
 ---
 
