@@ -1,2 +1,2 @@
-- **SemiBold** (Karl, 2026-12-03): the weight production's CSS asks for (600). Production renders it Bold because its themes don't load the 600 face (design-vs-production 9.4); this system loads it.
+- **SemiBold** (Karl, 2026-12-03): the weight production's CSS asks for (600). The 600 face is treated as in production (Karl, 2026-12-09; design-vs-production 9.4), and this system loads it.
 - **No states in Figma yet.** Hover underlines the label and keyboard focus shows a 2px `color/gray/black` ring 2px outside, as the Masthead drew them before the component existed. A current-page underline and a dropdown come with the Top Nav work (status open item 24b).

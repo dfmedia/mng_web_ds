@@ -70,27 +70,27 @@
      "updated": "2026-10-29"
     },
     {
-     "name": "Icon font (171 icons) and the next font build's 25 new icons",
+     "name": "Icon font (171 icons) and the next font build (25 new icons, 2 redrawn)",
      "where": "Main file, Icons | 2026.08.28",
      "status": "In system",
-     "note": "Icon component. The 25 new icons are in its card under New: next font build (2026-12-07), drawn from their SVG until the new font ships.",
-     "updated": "2026-12-07",
+     "note": "Icon component. The next font build is treated as production (Karl, 2026-12-09): the 25 new icons are in their regular groups and notification / notification2 draw their new artwork, all from SVG until the new font file replaces icomoon.woff2.",
+     "updated": "2026-12-09",
      "component": "Icon"
     },
     {
-     "name": "Payment badges (American Express, Mastercard, Visa, Discover)",
+     "name": "Payment badges (American Express, Mastercard, Visa, Discover) and wallet marks (Apple Pay, Google Pay, PayPal)",
      "where": "Main file, Icons | 2026.08.28, Icons set 4693:5 (8 payment variants)",
      "status": "In system",
-     "note": "Built 2026-12-04 with each brand's official vector artwork (Visa Brand Center, Mastercard Brand Center, American Express Checkout Logos, Discover Acceptance Marks), at the sizes the Figma variants already had. Default and Small. Apple Pay, Google Pay, PayPal and the other wallet marks in the same set aren't built here.",
-     "updated": "2026-12-04",
+     "note": "Card badges built 2026-12-04 with each brand's official vector artwork (Visa Brand Center, Mastercard Brand Center, American Express Checkout Logos, Discover Acceptance Marks), at the sizes the Figma variants already had; Default and Small. Wallet marks added 2026-12-09 (Karl): Apple Pay, Apple Pay mark, Google Pay, Google Pay logo, PayPal, PayPal logo, from the Figma artwork (not yet checked against the brands' files).",
+     "updated": "2026-12-09",
      "component": "PaymentBadge"
     },
     {
      "name": "Icons, next font build (25 new, 2 redrawn)",
      "where": "Icons page, Pending Updates",
      "status": "In system",
-     "note": "The 25 new icons are in the Icon component (2026-12-07; drawn from their SVG until the sites get the new font) and in Assets › Icons Next Build. 8 new arrows added 2026-12-02. The 2 redrawn icons (notification, notification2) still draw the production glyphs.",
-     "updated": "2026-12-07",
+     "note": "Treated as production (Karl, 2026-12-09): the 25 new icons are in the Icon component's regular groups and the 2 redrawn icons (notification, notification2) draw their new artwork; drawn from SVG (Assets › Icons Next Build) until the new font file is in the repo. 8 new arrows added 2026-12-02.",
+     "updated": "2026-12-09",
      "component": "Icon"
     },
     {

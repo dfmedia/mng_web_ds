@@ -569,17 +569,27 @@ def component_readme(slug, ident, figma, sec, layer):
 
 # ---------------------------------------------------------------- icons
 def next_icons_svg(d):
-    """Icons waiting for the next font build (icons.json nextFontBuild.add): their SVG artwork, black fills
-    turned into currentColor and sized 1em, so Icon can draw them until the font has them."""
-    out = {}
-    for i in d.get("nextFontBuild", {}).get("add", []):
-        f = REPO / "tokens/icons" / i.get("artwork", "")
-        if not f.is_file():
-            continue
+    """The next font build's artwork (icons.json nextFontBuild): the 25 new icons and the redrawn notification /
+    notification2 (pendingChange artwork). Karl, 2026-12-09: treat them as in production, so Icon draws this artwork
+    for those names (black fills turned into currentColor, sized 1em) until the new font replaces icomoon.woff2."""
+    def svg_of(rel):
+        f = REPO / "tokens/icons" / rel
+        if not rel or not f.is_file():
+            return None
         svg = re.sub(r"\s+", " ", f.read_text()).strip()
         svg = re.sub(r'fill="(black|#000000|#000)"', 'fill="currentColor"', svg)
-        svg = re.sub(r'<svg([^>]*?) width="[^"]*" height="[^"]*"', r'<svg\1 width="1em" height="1em" aria-hidden="true" focusable="false"', svg, count=1)
-        out[i["name"]] = svg
+        return re.sub(r'<svg([^>]*?) width="[^"]*" height="[^"]*"', r'<svg\1 width="1em" height="1em" aria-hidden="true" focusable="false"', svg, count=1)
+    out = {}
+    for i in d.get("nextFontBuild", {}).get("add", []):
+        svg = svg_of(i.get("artwork", ""))
+        if svg:
+            out[i["name"]] = svg
+    for i in d["icons"]:
+        pc = i.get("pendingChange") or {}
+        if pc.get("type") == "artwork":
+            svg = svg_of(pc.get("artwork", ""))
+            if svg:
+                out[i["name"]] = svg
     return out
 
 def payment_badges_payload():
@@ -594,9 +604,26 @@ def payment_badges_payload():
         svg = svg.replace("<svg ", '<svg aria-hidden="true" focusable="false" ', 1)
         out[b["brand"] + ("-small" if b["size"] == "small" else "")] = {
             "svg": svg, "w": b["width"], "h": b["height"], "name": d["brands"][b["brand"]]["name"]}
+    for m in d.get("wallets", {}).get("marks", []):  # Apple Pay, Google Pay, PayPal (Karl, 2026-12-09)
+        svg = (REPO / "tokens/icons/payment-badges" / m["file"]).read_text().strip()
+        svg = re.sub(r"<title>.*?</title>", "", svg)
+        svg = re.sub(r'\s(role|aria-label)="[^"]*"', "", svg)
+        svg = svg.replace("<svg ", '<svg aria-hidden="true" focusable="false" ', 1)
+        out[m["brand"]] = {"svg": svg, "w": m["width"], "h": m["height"], "name": m["name"]}
     return out
 
-NEXT_CATEGORY = "New: next font build"
+# The next font build's 25 new icons, in the system's regular groups (Karl, 2026-12-09: "assume they are already
+# available to be built with in production"). The group follows their nearest production relatives.
+NEW_ICON_CATEGORY = {
+    "plus-circle": "User Interface", "plus-circle2": "User Interface", "minus-circle": "User Interface",
+    "minus-circle2": "User Interface", "list": "User Interface", "grid": "User Interface", "crown": "Account Management",
+    "giving-hand": "Engagement", "yield-filled": "User Interface", "yield-outline": "User Interface",
+    "headphones": "Multimedia", "sort": "User Interface", "sort2": "User Interface", "sort-alpha-asc": "User Interface",
+    "sort-alpha-desc": "User Interface", "filter3": "User Interface", "filter4": "User Interface",
+    "arrow-up8": "User Interface", "arrow-right8": "User Interface", "arrow-down8": "User Interface",
+    "arrow-left8": "User Interface", "circle-up2": "User Interface", "circle-right2": "User Interface",
+    "circle-down2": "User Interface", "circle-left2": "User Interface",
+}
 
 def icons_payload():
     d = load("tokens/icons/icons.json")
@@ -609,15 +636,20 @@ def icons_payload():
     for i in d["icons"]:
         if i.get("layers"):  # multi-color glyphs (google-color): stacked pieces with their own colors
             meta[i["name"]]["layers"] = [[l["codepoint"].replace("U+", "").lower(), l["color"].lower()] for l in i["layers"]]
-    # The next font build's new icons are part of the system (Karl, 2026-12-07), in their own category until the
-    # font ships (CI-14848): listed with the others (Icon.names, Icon.categories, the Icon card), drawn from their SVG.
+        pc = i.get("pendingChange") or {}
+        if pc.get("type") == "artwork" and (REPO / "tokens/icons" / pc.get("artwork", "")).is_file():
+            meta[i["name"]]["artwork"] = pc.get("artworkSource", meta[i["name"]]["artwork"])
+            meta[i["name"]]["redrawn"] = True
     nxt = [i for i in d.get("nextFontBuild", {}).get("add", []) if (REPO / "tokens/icons" / i.get("artwork", "")).is_file()]
-    if nxt:
-        cats[NEXT_CATEGORY] = sorted((i["name"] for i in nxt), key=str.lower)
-        for i in nxt:
-            meta[i["name"]] = {"status": "next-build", "artwork": i.get("artworkSource"), "icomoon": i.get("icomoonName"),
-                               "codepoint": i.get("codepoint"),
-                               "description": i.get("description") or "Next font build (CI-14848): not on the live sites yet"}
+    for i in nxt:
+        cat = NEW_ICON_CATEGORY.get(i["name"])
+        if not cat:
+            raise SystemExit(f"build.py NEW_ICON_CATEGORY: no group for the new icon {i['name']}")
+        cats.setdefault(cat, []).append(i["name"])
+        icons.setdefault(i["name"], i["codepoint"].replace("U+", "").lower())
+        meta[i["name"]] = {"status": "match", "artwork": i.get("artworkSource"), "icomoon": i.get("icomoonName"),
+                           "codepoint": i.get("codepoint"), "new": True,
+                           "description": i.get("description") or i["name"]}
     return icons, cats, meta, d
 
 
@@ -819,7 +851,8 @@ def main():
                         assets.append({"group": g, "name": Path(f).name, "src": f"logos/{f}"})
     for f in sorted((REPO / "tokens/icons/svg-missing").glob("*.svg")):
         assets.append({"group": "Icons Next Build", "name": f.name, "src": f"tokens/icons/svg-missing/{f.name}"})
-    for b in load("tokens/icons/payment-badges/payment-badges.json")["badges"]:
+    pbj = load("tokens/icons/payment-badges/payment-badges.json")
+    for b in pbj["badges"] + pbj.get("wallets", {}).get("marks", []):
         assets.append({"group": "Payment Badges", "name": Path(b["file"]).name, "src": f"tokens/icons/payment-badges/{b['file']}"})
     for g in ("Placeholder Logos", "Icons Next Build", "Payment Badges"):
         rd = SRC / "assets" / g / "README.md"

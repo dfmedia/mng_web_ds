@@ -10,7 +10,8 @@ The credit card brand badges: American Express, Mastercard, Visa and Discover. I
 |---|---|
 | `source/` | The brands' own files, exactly as downloaded (checked by SHA-256 in `payment-badges.json`; a C2PA content-credentials block added when the files were copied onto Karl's Mac is left in place and not counted). Never edit them. |
 | `payment-badges.json` | Where each file came from, the brand colors and rules, the card style, and every badge's size and Figma node. Hand-written; the source for the build. |
-| `badges/` | One SVG per Figma variant: `amex.svg`, `mastercard.svg`, `visa.svg`, `discover.svg` (Default, 40px tall) and the same with `-small` (24px). Generated. |
+| `badges/` | One SVG per Figma variant: `amex.svg`, `mastercard.svg`, `visa.svg`, `discover.svg` (Default, 40px tall) and the same with `-small` (24px); the wallet marks `applepay.svg`, `applepay-mark.svg`, `googlepay.svg`, `googlepay-logo.svg`, `paypal.svg`, `paypal-logo.svg`. Generated. |
+| `source/figma/` | The wallet marks as Figma exports them (Icons set, 2026-12-09). Never edit them. |
 | `preview.html` | Every badge and its sources. Generated. |
 
 To rebuild `badges/` and `preview.html`: `python3 scripts/payment-badges/build.py` from the repo root.
@@ -57,3 +58,7 @@ Brand marks keep the brands' own colors. Measured anyway: Visa Blue #1434CB on w
 ## Discover fits the existing sizes (decided)
 
 Discover's new acceptance mark is wider than the old one (25:16). Karl, 2026-12-04: fit it into the existing sizes, no size change. So it fills the width of its 58 × 40 and 35 × 24 badges and is centered top to bottom: 58 × 37.1 (1.4px above and below) and 35 × 22.4 (0.8px). Never stretched to fill the height.
+
+## Wallet marks (added 2026-12-09)
+
+Karl: publish the soon-to-be production pay marks. Apple Pay (`4693:152`), Apple Pay mark (`4693:118`), Google Pay (`4693:149`), Google Pay logo (`5830:4946`, googlepayIconOnly), PayPal (`4693:146`) and PayPal logo (`5830:4949`, PayPalIcon) come from the Figma Icons set as Figma exports them (`source/figma/`). The build keeps the artwork's paths, drops Figma's clip, outside border and soft shadow, and gives the card versions the card badges' white card with a 1px #D6DCE5 inside border, cropped to the 62 × 40 card. The mark versions are cropped to the mark. Unlike the card badges, they haven't been checked against the brands' own downloads yet: Apple's mark is #141414 in Figma (Apple's file is black) and PayPal's blues are the older #253B80 / #179BD7.

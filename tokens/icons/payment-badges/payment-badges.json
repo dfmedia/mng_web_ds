@@ -1,94 +1,360 @@
 {
-  "description": "Credit card payment badges (Visa, Mastercard, American Express, Discover): official brand artwork placed at the sizes of the Figma Icons set's payment variants. Source for scripts/payment-badges/build.py. Sizes are the Figma sizes as of 2026-12-04 (Karl: keep the exact sizes). Payment marks are not in the icon font.",
-  "updated": "2026-12-04",
-  "figma": {
-    "file": "jFHYqhZbJjvWQmDI4myCsd",
-    "componentSet": "4693:5",
-    "componentSetName": "Icons",
-    "variantLayout": "Each variant is a horizontal auto-layout frame with 2px padding that centers its badge (66.48 x 44, 42 x 28; MastcardSMALL hugs, 40.32 x 28). The badge keeps the width and height the variant already had, so no variant changes size.",
-    "page": "Icons | 2026.08.28",
-    "documentationRow": "3737:2728"
+ "description": "Credit card payment badges (Visa, Mastercard, American Express, Discover): official brand artwork placed at the sizes of the Figma Icons set's payment variants. Source for scripts/payment-badges/build.py. Sizes are the Figma sizes as of 2026-12-04 (Karl: keep the exact sizes). Payment marks are not in the icon font.",
+ "updated": "2026-12-09",
+ "figma": {
+  "file": "jFHYqhZbJjvWQmDI4myCsd",
+  "componentSet": "4693:5",
+  "componentSetName": "Icons",
+  "variantLayout": "Each variant is a horizontal auto-layout frame with 2px padding that centers its badge (66.48 x 44, 42 x 28; MastcardSMALL hugs, 40.32 x 28). The badge keeps the width and height the variant already had, so no variant changes size.",
+  "page": "Icons | 2026.08.28",
+  "documentationRow": "3737:2728"
+ },
+ "card": {
+  "description": "Visa and Mastercard have no badge shape of their own, so their mark sits on a white card with a 1px inside border, as the Figma badges always have. American Express and Discover are their own badge shapes (the Blue Box and the acceptance mark) and get no card.",
+  "fill": "#FFFFFF",
+  "border": "#D6DCE5",
+  "borderWidth": 1,
+  "radius": {
+   "default": 5,
+   "small": 3
+  }
+ },
+ "brands": {
+  "visa": {
+   "name": "Visa",
+   "source": "source/visa-brand-mark-blue.svg",
+   "sourceName": "Visa Brand Mark Blue (SVG, 295 x 144, the mark with its 0.5X clear space)",
+   "from": "Visa Brand Center, Assets > Logos > Brand Mark: https://brand.visa.com/d/jRrXyxW9FN93/logos (linked from https://corporate.visa.com/en/about-visa/brand.html)",
+   "retrieved": "2026-12-04",
+   "sha256": "7a9ea138ef435d23eb6f12ef2685afef441ff0f618dd836ac80fce1a9fb131ee",
+   "colors": {
+    "Visa Blue": "#1434CB"
+   },
+   "placement": "card",
+   "fit": "whole file (mark plus Visa's own clear space), contained in the card inside the border",
+   "rules": "Online merchants show the Visa Brand Mark in Visa Blue on a light background; use the Visa-provided artwork, never stretched, recolored or modified; clear space 0.5X (X = mark height) on every side (Visa brand standards, Sept 2025)."
   },
-  "card": {
-    "description": "Visa and Mastercard have no badge shape of their own, so their mark sits on a white card with a 1px inside border, as the Figma badges always have. American Express and Discover are their own badge shapes (the Blue Box and the acceptance mark) and get no card.",
+  "mastercard": {
+   "name": "Mastercard",
+   "source": "source/mastercard-symbol.svg",
+   "sourceName": "Mastercard Symbol for use on all backgrounds (SVG, from mc_symbol_SVG.zip: Artwork/ma_symbol.svg; the symbol with its clear space)",
+   "from": "Mastercard Brand Center, Download artwork: https://www.mastercard.com/brandcenter/us/en/download-artwork.html (file https://www.mastercard.com/content/dam/brandcenter/assets/downloads/mc_symbol_SVG.zip)",
+   "retrieved": "2026-12-04",
+   "sha256": "05df092590d7d56dd1531f25c8830ba2507d3d3aa2d19ad1649a59ce5a1a16f8",
+   "colors": {
+    "red": "#EB001B",
+    "yellow": "#F79E1B",
+    "orange (overlap)": "#FF5F00"
+   },
+   "placement": "card",
+   "fit": "whole file (symbol plus Mastercard's own clear space), contained in the card inside the border",
+   "rules": "The Mastercard Symbol is used in full color only and must not be altered; it signals acceptance on websites and apps (Mastercard Branding Requirements). Downloading the artwork means agreeing to the Mastercard Artwork Download Agreement."
+  },
+  "amex": {
+   "name": "American Express",
+   "source": "source/amex-checkout-logo.svg",
+   "sourceName": "Checkout Logos pack, Amex/Amex_logo_color.svg (the Blue Box, \"AM EX\" small-space version, in a 70 x 70 artboard)",
+   "from": "American Express Free Signs & Supplies, Checkout Logos (CHECKOUTDL): https://www.americanexpress.com/en-us/business/merchant/supplies/details/?pid=CHECKOUTDL (file .../supplies-uplift/product/digital/CHECKOUTDL.zip)",
+   "retrieved": "2026-12-04",
+   "sha256": "17e5cd55162d02184c338bef6b6ccb871f35fad420db067e5573a6fe90a1b4d5",
+   "colors": {
+    "blue (as in the checkout pack)": "#0071CE"
+   },
+   "placement": "mark",
+   "crop": [
+    5.7,
+    16.3,
+    58.6,
+    37.5
+   ],
+   "backing": {
     "fill": "#FFFFFF",
-    "border": "#D6DCE5",
-    "borderWidth": 1,
-    "radius": { "default": 5, "small": 3 }
+    "radius": 2.5,
+    "why": "The letters are cut out of the box in Amex's file (they show the white page behind them). A white shape the size of the box, with the box's own 2.5 corner, sits behind it so the letters read white on any background."
+   },
+   "fit": "the Blue Box itself (the artboard's empty margin cropped), contained in the badge",
+   "rules": "Merchants show the American Express logo at checkout with the files from the Checkout Logos pack; don't redraw or recolor them."
   },
-  "brands": {
-    "visa": {
-      "name": "Visa",
-      "source": "source/visa-brand-mark-blue.svg",
-      "sourceName": "Visa Brand Mark Blue (SVG, 295 x 144, the mark with its 0.5X clear space)",
-      "from": "Visa Brand Center, Assets > Logos > Brand Mark: https://brand.visa.com/d/jRrXyxW9FN93/logos (linked from https://corporate.visa.com/en/about-visa/brand.html)",
-      "retrieved": "2026-12-04",
-      "sha256": "7a9ea138ef435d23eb6f12ef2685afef441ff0f618dd836ac80fce1a9fb131ee",
-      "colors": { "Visa Blue": "#1434CB" },
-      "placement": "card",
-      "fit": "whole file (mark plus Visa's own clear space), contained in the card inside the border",
-      "rules": "Online merchants show the Visa Brand Mark in Visa Blue on a light background; use the Visa-provided artwork, never stretched, recolored or modified; clear space 0.5X (X = mark height) on every side (Visa brand standards, Sept 2025)."
+  "discover": {
+   "name": "Discover",
+   "source": "source/discover-network-acceptance-mark.svg",
+   "sourceName": "Discover Acceptance Mark / Primary (digital use): RGB .eps 09-12-21_04:20_DGN_AcceptanceMark_FC_Hrz_RGB.eps (Illustrator, \"dn-mark-full-color_RGB.eps\", created 2025-11-21), converted to SVG path for path (no change to the shapes); colors from the same mark's RGB .png (#EC6B29, #000000, #FFFFFF), because the EPS stores CMYK",
+   "from": "Discover Signage, Acceptance Marks & Logos, Digital Use: https://www.discoversignage.com/free-signage-logos (linked from https://www.discoverglobalnetwork.com/resources/businesses/signage/)",
+   "retrieved": "2026-12-04",
+   "sha256": "d344fe58019e8bb4d1290cbadf9f3a8db2787e94dfe4a51fbbeb6d5d7bf9433c",
+   "colors": {
+    "orange": "#EC6B29",
+    "black": "#000000",
+    "white": "#FFFFFF"
+   },
+   "placement": "mark",
+   "crop": [
+    26.73,
+    26.749,
+    228.905,
+    146.498
+   ],
+   "fit": "the acceptance mark itself (the artboard's empty margin cropped), contained in the badge",
+   "rules": "Show the Discover Network acceptance mark from Discover's own files; it replaces the older DISCOVER-only mark."
+  }
+ },
+ "badges": [
+  {
+   "brand": "amex",
+   "size": "default",
+   "file": "badges/amex.svg",
+   "width": 62.50666809082031,
+   "height": 40,
+   "figma": [
+    {
+     "node": "4693:138",
+     "name": "Name=AmEx",
+     "component": [
+      66.48135375976562,
+      44
+     ]
     },
-    "mastercard": {
-      "name": "Mastercard",
-      "source": "source/mastercard-symbol.svg",
-      "sourceName": "Mastercard Symbol for use on all backgrounds (SVG, from mc_symbol_SVG.zip: Artwork/ma_symbol.svg; the symbol with its clear space)",
-      "from": "Mastercard Brand Center, Download artwork: https://www.mastercard.com/brandcenter/us/en/download-artwork.html (file https://www.mastercard.com/content/dam/brandcenter/assets/downloads/mc_symbol_SVG.zip)",
-      "retrieved": "2026-12-04",
-      "sha256": "05df092590d7d56dd1531f25c8830ba2507d3d3aa2d19ad1649a59ce5a1a16f8",
-      "colors": { "red": "#EB001B", "yellow": "#F79E1B", "orange (overlap)": "#FF5F00" },
-      "placement": "card",
-      "fit": "whole file (symbol plus Mastercard's own clear space), contained in the card inside the border",
-      "rules": "The Mastercard Symbol is used in full color only and must not be altered; it signals acceptance on websites and apps (Mastercard Branding Requirements). Downloading the artwork means agreeing to the Mastercard Artwork Download Agreement."
-    },
-    "amex": {
-      "name": "American Express",
-      "source": "source/amex-checkout-logo.svg",
-      "sourceName": "Checkout Logos pack, Amex/Amex_logo_color.svg (the Blue Box, \"AM EX\" small-space version, in a 70 x 70 artboard)",
-      "from": "American Express Free Signs & Supplies, Checkout Logos (CHECKOUTDL): https://www.americanexpress.com/en-us/business/merchant/supplies/details/?pid=CHECKOUTDL (file .../supplies-uplift/product/digital/CHECKOUTDL.zip)",
-      "retrieved": "2026-12-04",
-      "sha256": "17e5cd55162d02184c338bef6b6ccb871f35fad420db067e5573a6fe90a1b4d5",
-      "colors": { "blue (as in the checkout pack)": "#0071CE" },
-      "placement": "mark",
-      "crop": [5.7, 16.3, 58.6, 37.5],
-      "backing": { "fill": "#FFFFFF", "radius": 2.5, "why": "The letters are cut out of the box in Amex's file (they show the white page behind them). A white shape the size of the box, with the box's own 2.5 corner, sits behind it so the letters read white on any background." },
-      "fit": "the Blue Box itself (the artboard's empty margin cropped), contained in the badge",
-      "rules": "Merchants show the American Express logo at checkout with the files from the Checkout Logos pack; don't redraw or recolor them."
-    },
-    "discover": {
-      "name": "Discover",
-      "source": "source/discover-network-acceptance-mark.svg",
-      "sourceName": "Discover Acceptance Mark / Primary (digital use): RGB .eps 09-12-21_04:20_DGN_AcceptanceMark_FC_Hrz_RGB.eps (Illustrator, \"dn-mark-full-color_RGB.eps\", created 2025-11-21), converted to SVG path for path (no change to the shapes); colors from the same mark's RGB .png (#EC6B29, #000000, #FFFFFF), because the EPS stores CMYK",
-      "from": "Discover Signage, Acceptance Marks & Logos, Digital Use: https://www.discoversignage.com/free-signage-logos (linked from https://www.discoverglobalnetwork.com/resources/businesses/signage/)",
-      "retrieved": "2026-12-04",
-      "sha256": "d344fe58019e8bb4d1290cbadf9f3a8db2787e94dfe4a51fbbeb6d5d7bf9433c",
-      "colors": { "orange": "#EC6B29", "black": "#000000", "white": "#FFFFFF" },
-      "placement": "mark",
-      "crop": [26.73, 26.749, 228.905, 146.498],
-      "fit": "the acceptance mark itself (the artboard's empty margin cropped), contained in the badge",
-      "rules": "Show the Discover Network acceptance mark from Discover's own files; it replaces the older DISCOVER-only mark."
+    {
+     "node": "6838:5039",
+     "name": "icon-amex (Payment Badges row)",
+     "frame": [
+      63,
+      40
+     ]
     }
+   ]
   },
-  "badges": [
-    { "brand": "amex", "size": "default", "file": "badges/amex.svg", "width": 62.50666809082031, "height": 40,
-      "figma": [ { "node": "4693:138", "name": "Name=AmEx", "component": [66.48135375976562, 44] },
-                 { "node": "6838:5039", "name": "icon-amex (Payment Badges row)", "frame": [63, 40] } ] },
-    { "brand": "amex", "size": "small", "file": "badges/amex-small.svg", "width": 37.50400161743164, "height": 24,
-      "figma": [ { "node": "3289:2671", "name": "Name=AmExSMALL", "component": [42, 28] } ] },
-    { "brand": "mastercard", "size": "default", "file": "badges/mastercard.svg", "width": 63, "height": 40,
-      "figma": [ { "node": "4693:135", "name": "Name=MasterCard", "component": [66.48135375976562, 44] },
-                 { "node": "3737:2594", "name": "icon-mastercard (Payment Badges row)", "frame": [63, 40] } ] },
-    { "brand": "mastercard", "size": "small", "file": "badges/mastercard-small.svg", "width": 36.320858001708984, "height": 24,
-      "figma": [ { "node": "3011:1810", "name": "Name=MastcardSMALL", "component": [40.320858001708984, 28] } ] },
-    { "brand": "visa", "size": "default", "file": "badges/visa.svg", "width": 62.888877868652344, "height": 40,
-      "figma": [ { "node": "4693:131", "name": "Name=Visa", "component": [66.48135375976562, 44] },
-                 { "node": "6847:23104", "name": "icon-visa (Payment Badges row)", "frame": [63, 40] } ] },
-    { "brand": "visa", "size": "small", "file": "badges/visa-small.svg", "width": 37.73332595825195, "height": 24,
-      "figma": [ { "node": "3289:2650", "name": "Name=VisaSMALL", "component": [42, 28] } ] },
-    { "brand": "discover", "size": "default", "file": "badges/discover.svg", "width": 58, "height": 40,
-      "figma": [ { "node": "4693:141", "name": "Name=Discover", "component": [66.48135375976562, 44] },
-                 { "node": "6850:4084", "name": "icon-discover (Payment Badges row)", "frame": [58, 40] } ] },
-    { "brand": "discover", "size": "small", "file": "badges/discover-small.svg", "width": 35, "height": 24,
-      "figma": [ { "node": "3289:2677", "name": "Name=DiscoverSMALL", "component": [42, 28] } ] }
+  {
+   "brand": "amex",
+   "size": "small",
+   "file": "badges/amex-small.svg",
+   "width": 37.50400161743164,
+   "height": 24,
+   "figma": [
+    {
+     "node": "3289:2671",
+     "name": "Name=AmExSMALL",
+     "component": [
+      42,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "mastercard",
+   "size": "default",
+   "file": "badges/mastercard.svg",
+   "width": 63,
+   "height": 40,
+   "figma": [
+    {
+     "node": "4693:135",
+     "name": "Name=MasterCard",
+     "component": [
+      66.48135375976562,
+      44
+     ]
+    },
+    {
+     "node": "3737:2594",
+     "name": "icon-mastercard (Payment Badges row)",
+     "frame": [
+      63,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "mastercard",
+   "size": "small",
+   "file": "badges/mastercard-small.svg",
+   "width": 36.320858001708984,
+   "height": 24,
+   "figma": [
+    {
+     "node": "3011:1810",
+     "name": "Name=MastcardSMALL",
+     "component": [
+      40.320858001708984,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "visa",
+   "size": "default",
+   "file": "badges/visa.svg",
+   "width": 62.888877868652344,
+   "height": 40,
+   "figma": [
+    {
+     "node": "4693:131",
+     "name": "Name=Visa",
+     "component": [
+      66.48135375976562,
+      44
+     ]
+    },
+    {
+     "node": "6847:23104",
+     "name": "icon-visa (Payment Badges row)",
+     "frame": [
+      63,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "visa",
+   "size": "small",
+   "file": "badges/visa-small.svg",
+   "width": 37.73332595825195,
+   "height": 24,
+   "figma": [
+    {
+     "node": "3289:2650",
+     "name": "Name=VisaSMALL",
+     "component": [
+      42,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "discover",
+   "size": "default",
+   "file": "badges/discover.svg",
+   "width": 58,
+   "height": 40,
+   "figma": [
+    {
+     "node": "4693:141",
+     "name": "Name=Discover",
+     "component": [
+      66.48135375976562,
+      44
+     ]
+    },
+    {
+     "node": "6850:4084",
+     "name": "icon-discover (Payment Badges row)",
+     "frame": [
+      58,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "discover",
+   "size": "small",
+   "file": "badges/discover-small.svg",
+   "width": 35,
+   "height": 24,
+   "figma": [
+    {
+     "node": "3289:2677",
+     "name": "Name=DiscoverSMALL",
+     "component": [
+      42,
+      28
+     ]
+    }
+   ]
+  }
+ ],
+ "wallets": {
+  "description": "Wallet marks (Apple Pay, Google Pay, PayPal), added 2026-12-09 (Karl: publish the soon-to-be production pay marks). Drawn from the main library's Icons set as Figma exports it (source/figma/, never edited); not yet checked against Apple's, Google's or PayPal's own downloads the way the card badges were. Card versions get the card badges' white card with a 1px #D6DCE5 inside border (5px corners) in place of Figma's outside border and soft shadow; the rest are the artwork alone.",
+  "marks": [
+   {
+    "brand": "applepay",
+    "name": "Apple Pay",
+    "source": "source/figma/ApplePay.svg",
+    "figma": {
+     "node": "4693:152",
+     "name": "Name=ApplePay"
+    },
+    "placement": "card",
+    "viewBox": "2.24066 2 62 40",
+    "width": 62,
+    "height": 40,
+    "file": "badges/applepay.svg"
+   },
+   {
+    "brand": "applepay-mark",
+    "name": "Apple Pay",
+    "source": "source/figma/ApplePayMARK.svg",
+    "figma": {
+     "node": "4693:118",
+     "name": "Name=ApplePayMARK"
+    },
+    "placement": "mark",
+    "viewBox": "2 2 62.4814 40",
+    "width": 62.4814,
+    "height": 40,
+    "file": "badges/applepay-mark.svg"
+   },
+   {
+    "brand": "googlepay",
+    "name": "Google Pay",
+    "source": "source/figma/GooglePay.svg",
+    "figma": {
+     "node": "4693:149",
+     "name": "Name=GooglePay"
+    },
+    "placement": "card",
+    "viewBox": "2.24066 2 62 40",
+    "width": 62,
+    "height": 40,
+    "file": "badges/googlepay.svg"
+   },
+   {
+    "brand": "googlepay-logo",
+    "name": "Google Pay",
+    "source": "source/figma/googlepayIconOnly.svg",
+    "figma": {
+     "node": "5830:4946",
+     "name": "Name=googlepayIconOnly"
+    },
+    "placement": "mark",
+    "viewBox": "0 0 56 26",
+    "width": 56,
+    "height": 26,
+    "file": "badges/googlepay-logo.svg"
+   },
+   {
+    "brand": "paypal",
+    "name": "PayPal",
+    "source": "source/figma/PayPal.svg",
+    "figma": {
+     "node": "4693:146",
+     "name": "Name=PayPal"
+    },
+    "placement": "card",
+    "viewBox": "2.24066 2 62 40",
+    "width": 62,
+    "height": 40,
+    "file": "badges/paypal.svg"
+   },
+   {
+    "brand": "paypal-logo",
+    "name": "PayPal",
+    "source": "source/figma/PayPalIcon.svg",
+    "figma": {
+     "node": "5830:4949",
+     "name": "Name=PayPalIcon"
+    },
+    "placement": "mark",
+    "viewBox": "0 0 71 18.9459",
+    "width": 71,
+    "height": 18.9459,
+    "file": "badges/paypal-logo.svg"
+   }
   ]
+ }
 }

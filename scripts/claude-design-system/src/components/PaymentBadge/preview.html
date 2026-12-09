@@ -1,4 +1,4 @@
-<!-- @dsCard group="Core" height=660 subtitle="Figma: Icons set, payment variants · 8 (4 brands × Default, Small) · official artwork 2026-12-04" -->
+<!-- @dsCard group="Core" height=860 subtitle="Figma: Icons set, payment variants · 8 card badges (4 brands × Default, Small; official artwork 2026-12-04) and 6 wallet marks (2026-12-09)" -->
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><title>PaymentBadge</title>
@@ -8,10 +8,10 @@
 <script>
   var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
   var PB = NS.PaymentBadge;
-  function items(size) {
-    return PB.brands.map(function (b) {
+  function items(size, list) {
+    return (list || PB.cards).filter(function (b) { return PB.sizes[size][b]; }).map(function (b) {
       var s = PB.sizes[size][b];
-      return { label: 'Name=' + (size === 'Small' ? { AmEx: 'AmExSMALL', MasterCard: 'MastcardSMALL', Visa: 'VisaSMALL', Discover: 'DiscoverSMALL' }[b] : b) + ' · ' + (Math.round(s[0] * 100) / 100) + ' × ' + s[1],
+      return { label: 'Name=' + (size === 'Small' ? { AmEx: 'AmExSMALL', MasterCard: 'MastcardSMALL', Visa: 'VisaSMALL', Discover: 'DiscoverSMALL' }[b] : ({ ApplePayMark: 'ApplePayMARK', GooglePayLogo: 'googlepayIconOnly', PayPalLogo: 'PayPalIcon' }[b] || b)) + ' · ' + (Math.round(s[0] * 100) / 100) + ' × ' + s[1],
         node: h(PB, { brand: b, size: size }) };
     });
   }
@@ -20,9 +20,11 @@
       h(I.Specimen, { items: items('Default') })),
     h(I.SpecimenSection, { title: 'Small (24px badge)' },
       h(I.Specimen, { items: items('Small') })),
+    h(I.SpecimenSection, { title: 'Wallet marks', note: 'Apple Pay, Google Pay and PayPal from the Figma Icons set (2026-12-09). The card versions use the card badges\' white card and border; the Logo versions are the logo alone. Acceptance marks, not pay buttons.' },
+      h(I.Specimen, { items: items('Default', PB.wallets) })),
     h(I.SpecimenSection, { title: 'Accepted cards row', note: 'Badges side by side, 8px apart (spacing/100), as the Payment Options row in Figma. Apple Pay, when shown, goes last (Apple\'s rule).' },
-      h(I.Specimen, { items: [{ label: 'Checkout: cards we accept', white: true, node: h('div', { className: 'mngds-payment-row', role: 'list', 'aria-label': 'Cards we accept' },
-        PB.brands.map(function (b) { return h('span', { key: b, role: 'listitem' }, h(PB, { brand: b })); })) }] }))));
+      h(I.Specimen, { items: [{ label: 'Checkout: cards and wallets we accept', white: true, node: h('div', { className: 'mngds-payment-row', role: 'list', 'aria-label': 'Cards we accept' },
+        PB.cards.concat(['ApplePayMark']).map(function (b) { return h('span', { key: b, role: 'listitem' }, h(PB, { brand: b })); })) }] }))));
 </script>
 </body>
 </html>

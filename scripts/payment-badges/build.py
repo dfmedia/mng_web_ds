@@ -119,6 +119,22 @@ def fnv1a(s):
     return f"{h:08x}"
 
 
+def wallet_svg(m):
+    """A wallet mark from its Figma export (source/figma/): the artwork's paths only (Figma's clip, shadow filter and
+    outside border dropped), cropped to the card or mark; card marks get the card badges' inside border."""
+    src = (DIR / m["source"]).read_text()
+    body = re.sub(r"<defs>.*?</defs>", "", src, flags=re.S)
+    paths = re.findall(r"<path\b[^>]*/>", body)
+    x, y, w, h = (float(v) for v in m["viewBox"].split())
+    card = ""
+    if m["placement"] == "card":
+        card = (f'<rect x="{fmt(x + 0.5)}" y="{fmt(y + 0.5)}" width="{fmt(w - 1)}" height="{fmt(h - 1)}" rx="4.5" '
+                f'fill="#FFFFFF" stroke="#D6DCE5" stroke-width="1"/>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{fmt(m["width"])}" height="{fmt(m["height"])}" '
+            f'viewBox="{m["viewBox"]}" role="img" aria-label="{m["name"]}"><title>{m["name"]}</title>{card}'
+            + "".join(paths) + "</svg>\n")
+
+
 def main():
     spec = json.loads((DIR / "payment-badges.json").read_text())
     for key, brand in spec["brands"].items():
@@ -134,6 +150,11 @@ def main():
         names = ", ".join(f["name"] for f in b["figma"])
         cells.append(f'<figure><div class="stage">{svg.strip()}</div><figcaption><b>{b["file"]}</b><br>'
                      f'{fmt(b["width"])} &times; {fmt(b["height"])}<br>Figma: {names}</figcaption></figure>')
+    for m in spec.get("wallets", {}).get("marks", []):
+        svg = wallet_svg(m)
+        (DIR / m["file"]).write_text(svg)
+        cells.append(f'<figure><div class="stage">{svg.strip()}</div><figcaption><b>{m["file"]}</b><br>'
+                     f'{fmt(m["width"])} &times; {fmt(m["height"])}<br>Figma: {m["figma"]["name"]} (wallet mark, from Figma)</figcaption></figure>')
     srcs = "".join(f'<li><b>{v["name"]}</b>: {v["sourceName"]}. From {v["from"]}, {v["retrieved"]}. '
                    f'Colors: {", ".join(f"{k} {c}" for k, c in v["colors"].items())}.</li>'
                    for v in spec["brands"].values())
@@ -155,7 +176,7 @@ own files in <code>source/</code>. Shown at 1.5&times; on the documentation stag
 <h2>Sources</h2><ul>{srcs}</ul>
 </body></html>
 """)
-    print(f"wrote {len(spec['badges'])} badges and preview.html")
+    print(f"wrote {len(spec['badges'])} badges, {len(spec.get('wallets', {}).get('marks', []))} wallet marks and preview.html")
     if "--art" in sys.argv:
         for key, brand in spec["brands"].items():
             vb, _, svg = art_svg(brand)

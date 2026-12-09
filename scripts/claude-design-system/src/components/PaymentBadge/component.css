@@ -1,4 +1,5 @@
 /* ---- PaymentBadge: the badge plus the Figma variant's 2px padding (the spec gives 2px; no spacing token is that small). */
 .mngds-payment-badge { display: inline-flex; align-items: center; justify-content: center; padding: 2px; line-height: 0; vertical-align: middle; flex: none; }
 .mngds-payment-badge svg { display: block; }
+.mngds-payment-badge--logo { padding: 0; } /* Figma googlepayIconOnly, PayPalIcon: the logo alone, no padding */
 .mngds-payment-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--mng-spacing-100); }

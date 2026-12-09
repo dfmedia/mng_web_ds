@@ -1,10 +1,15 @@
-/* PaymentBadge: the credit card brand badges (Figma: Icons set, payment variants), drawn from
-   tokens/icons/payment-badges/badges/ (the brands' official artwork). Not in the icon font. */
+/* PaymentBadge: the credit card brand badges and the wallet marks (Figma: Icons set, payment variants), drawn from
+   tokens/icons/payment-badges/badges/ (card badges: the brands' official artwork; wallet marks: the Figma artwork).
+   Not in the icon font. */
 var PAYMENT_BADGES = /*PAYMENT_BADGES*/{};
-var PAYMENT_BRANDS = { 'AmEx': 'amex', 'MasterCard': 'mastercard', 'Visa': 'visa', 'Discover': 'discover' };
+var PAYMENT_BRANDS = { 'AmEx': 'amex', 'MasterCard': 'mastercard', 'Visa': 'visa', 'Discover': 'discover',
+  /* Wallet marks (Karl, 2026-12-09): Default size only. */
+  'ApplePay': 'applepay', 'ApplePayMark': 'applepay-mark', 'GooglePay': 'googlepay', 'GooglePayLogo': 'googlepay-logo',
+  'PayPal': 'paypal', 'PayPalLogo': 'paypal-logo' };
 function PaymentBadge(props) {
   var brand = props.brand || 'Visa';
   var small = props.size === 'Small';
+  var logo = /Logo$/.test(brand);
   var key = PAYMENT_BRANDS[brand];
   var b = key && PAYMENT_BADGES[key + (small ? '-small' : '')];
   if (!b) {
@@ -13,7 +18,7 @@ function PaymentBadge(props) {
   }
   var label = props.label === undefined ? b.name : props.label;
   return h('span', Object.assign(rest(props, ['brand', 'size', 'label', 'className']), {
-    className: cx('mngds-payment-badge', small && 'mngds-payment-badge--small', props.className),
+    className: cx('mngds-payment-badge', small && 'mngds-payment-badge--small', logo && 'mngds-payment-badge--logo', props.className),
     role: label ? 'img' : undefined,
     'aria-label': label || undefined,
     'aria-hidden': label ? undefined : 'true',
@@ -22,6 +27,8 @@ function PaymentBadge(props) {
   }));
 }
 PaymentBadge.brands = Object.keys(PAYMENT_BRANDS);
+PaymentBadge.cards = ['AmEx', 'MasterCard', 'Visa', 'Discover'];
+PaymentBadge.wallets = ['ApplePay', 'ApplePayMark', 'GooglePay', 'GooglePayLogo', 'PayPal', 'PayPalLogo'];
 PaymentBadge.sizes = { Default: {}, Small: {} };
 Object.keys(PAYMENT_BRANDS).forEach(function (n) {
   var k = PAYMENT_BRANDS[n];

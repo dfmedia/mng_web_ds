@@ -1,6 +1,6 @@
 # PaymentBadge
 
-The credit card brand badges: American Express, Mastercard, Visa and Discover, each drawn with the brand's own official artwork (Figma: main library, Icons | 2026.08.28, the Icons set's payment variants, `4693:5`). Payment marks aren't in the icon font, so they have their own component. Source: `tokens/icons/payment-badges/` (badges built from the brands' files by `scripts/payment-badges/build.py`).
+The credit card brand badges (American Express, Mastercard, Visa and Discover, each drawn with the brand's own official artwork) and the wallet marks (Apple Pay, Google Pay, PayPal; Karl, 2026-12-09) (Figma: main library, Icons | 2026.08.28, the Icons set's payment variants, `4693:5`). Payment marks aren't in the icon font, so they have their own component. Source: `tokens/icons/payment-badges/` (badges built from the brands' files by `scripts/payment-badges/build.py`).
 
 ## Use
 
@@ -16,11 +16,24 @@ h(FormField, { label: 'Card Number', showCardBadge: true, cardBadge: h(PaymentBa
 
 | Prop | Values | Default |
 |---|---|---|
-| `brand` | `'AmEx'`, `'MasterCard'`, `'Visa'`, `'Discover'` (the Figma variant names) | `'Visa'` |
-| `size` | `'Default'` (Figma Name=AmEx, MasterCard, Visa, Discover) or `'Small'` (Name=AmExSMALL, MastcardSMALL, VisaSMALL, DiscoverSMALL) | `'Default'` |
+| `brand` | Cards: `'AmEx'`, `'MasterCard'`, `'Visa'`, `'Discover'`. Wallets: `'ApplePay'`, `'ApplePayMark'`, `'GooglePay'`, `'GooglePayLogo'`, `'PayPal'`, `'PayPalLogo'` (the Figma variant names; `GooglePayLogo` is googlepayIconOnly, `PayPalLogo` is PayPalIcon) | `'Visa'` |
+| `size` | `'Default'` (Figma Name=AmEx, MasterCard, Visa, Discover) or `'Small'` (Name=AmExSMALL, MastcardSMALL, VisaSMALL, DiscoverSMALL; cards only) | `'Default'` |
 | `label` | accessible name; `null` or `''` for decorative | the brand name |
 
-`PaymentBadge.brands` lists the brands; `PaymentBadge.sizes` gives each badge's width and height.
+`PaymentBadge.brands` lists every brand, `PaymentBadge.cards` and `PaymentBadge.wallets` the two groups; `PaymentBadge.sizes` gives each badge's width and height.
+
+## Wallet marks (2026-12-09)
+
+| Brand | Size | Figma variant | Drawn as |
+|---|---|---|---|
+| `ApplePay` | 62 × 40 | Name=ApplePay (`4693:152`) | the Apple Pay logo on the white card |
+| `ApplePayMark` | 62.48 × 40 | Name=ApplePayMARK (`4693:118`) | Apple's Apple Pay mark (its own badge shape) |
+| `GooglePay` | 62 × 40 | Name=GooglePay (`4693:149`) | the Google Pay logo on the white card |
+| `GooglePayLogo` | 56 × 26 | Name=googlepayIconOnly (`5830:4946`) | the logo alone, no padding |
+| `PayPal` | 62 × 40 | Name=PayPal (`4693:146`) | the PayPal logo on the white card |
+| `PayPalLogo` | 71 × 18.95 | Name=PayPalIcon (`5830:4949`) | the logo alone, no padding |
+
+Karl, 2026-12-09: publish them as if they were already in production. The artwork is the Figma Icons set's, as Figma exports it (`tokens/icons/payment-badges/source/figma/`); the card versions get the card badges' white card and 1px #D6DCE5 inside border (Figma's soft shadow is dropped). Default size only.
 
 ## Sizes (the Figma sizes, unchanged)
 
@@ -43,6 +56,9 @@ The Figma variants add 2px of padding around the badge (66.48 × 44, 42 × 28, 4
 - Contrast: Visa Blue on white 8.8:1; American Express's white letters on #0071CE 4.9:1; Discover's black on white 21:1. Brand marks keep the brands' colors (they aren't recolored to MNG grays), like the vendor sign-in buttons.
 
 ## Known issues
+
+- **Wallet marks aren't checked against the brands' own files yet** (2026-12-09), the way the card badges were on 2026-12-04: they're the Figma artwork. Apple's mark in Figma is #141414 (Gray-Min), where Apple's file is black; PayPal uses its older two blues (#253B80, #179BD7). Check them against Apple's, Google's and PayPal's downloads before they ship.
+- The wallet marks are acceptance marks ("we take Apple Pay"), not pay buttons: the checkouts draw Apple's, Google's and PayPal's own buttons with the vendors' code.
 
 - Discover's new acceptance mark is wider than the old one (25:16). It's fitted into the existing sizes, as decided (Karl, 2026-12-04): full width, centered top to bottom, 58 × 37.1 in the 58 × 40 badge and 35 × 22.4 in the 35 × 24 one. Never stretched.
 - The Figma variants' own backgrounds differ (white with 5px corners on Visa, AmEx and the small ones; none on MasterCard; white square on Discover). This component leaves the 2px padding transparent.

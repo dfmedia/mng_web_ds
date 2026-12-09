@@ -6,7 +6,8 @@ var h = React.createElement;
 var ICONS = /*ICONS*/{};
 var ICON_CATEGORIES = /*ICON_CATEGORIES*/{};
 var ICON_META = /*ICON_META*/{};
-/* Icons in the next font build (icons.json nextFontBuild.add), drawn from their SVG until the font has them. */
+/* The next font build's artwork (25 new icons, redrawn notification / notification2), drawn from SVG until the new
+   font replaces icomoon.woff2; treated as production (Karl, 2026-12-09). */
 var NEXT_ICONS = /*NEXT_ICONS*/{};
 
 function cx() {
@@ -42,7 +43,7 @@ function rest(props, used) {
 function Icon(props) {
   var name = props.name;
   var cp = ICONS[name];
-  var next = !cp && NEXT_ICONS[name];
+  var next = NEXT_ICONS[name];
   if (!cp && !next && typeof console !== 'undefined') console.warn('[mng_web_design_system] Unknown icon "' + name + '". Names: tokens/icons/icons.json.');
   var size = props.size == null ? 16 : props.size;
   var label = props.label;
@@ -60,7 +61,7 @@ function Icon(props) {
       return h('span', { key: i, className: 'mngds-icon__layer', style: { color: l[1] } }, String.fromCodePoint(parseInt(l[0], 16)));
     }) : cp ? String.fromCodePoint(parseInt(cp, 16)) : '');
 }
-/* Every icon in the system: the production font's, then the next font build's (Karl, 2026-12-07). */
+/* Every icon in the system, the next font build's included (Karl, 2026-12-09: treat as production). */
 Icon.names = Object.keys(ICONS).concat(Object.keys(NEXT_ICONS).filter(function (n) { return !ICONS[n]; }));
 Icon.categories = ICON_CATEGORIES;
 Icon.meta = ICON_META;
