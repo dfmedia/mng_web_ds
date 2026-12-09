@@ -90,3 +90,19 @@ The Impact Map (compiled 2026-09-02, three rounds of scanning with 100% coverage
 - **It independently flagged the same hand-rebuilt-copy drift problem** found in §1 (Modal, Disclosure, Empty State Card and Status Badge built as freehand copies rather than real instances). Those pilot copies have since been retired (was design-vs-production entry 15, resolved and removed 2026-10-20).
 - **It confirms where `InLineMessage` sits in the wider component landscape.** The Impact Map counted Reader Dashboard v2.0's own "Components" page at 21 component sets / 467 variants, and separately confirmed `InLineMessage` doesn't live there — Reader Dashboard v2.0 only *instances* it (e.g. its "Alert Container" and "2ndSection Content" patterns). That matches what I found directly in Figma: the real master is in the main file, and Reader Dashboard v2.0 is a consumer, not the source. The Impact Map's "In-Line Content Containers" line item (6× `Title-SubLevel`) is a different, smaller component on that same page — not `InLineMessage` itself.
 - **It's a reminder this isn't the only overgrown component.** By final (Round 3, complete-coverage) count, the Impact Map's biggest exposure isn't a single "heaviest" file so much as two different measures pointing at two different files: **Email Options for Non-Registered Users** has the largest raw footprint (2,709 matched instances across 6 of 7 pages, concentrated in the newsletter-sublist and markets/regions atoms), while **Account Selector Feat.** is the most *architecturally* dependent — "effectively built entirely out of Reader Dashboard v2.0 atoms." Underlying both, the **Nav family** (NavMenu, NavItem, IndicatorLeft/IndicatorRight, NavItemLabel) is the component family with the single widest blast radius of anything measured, touching nearly every consumer file including WordPress Elements and the main file. If a variant-axis cleanup like this one is worth doing for `InLineMessage`, the Nav family is the next place I'd look — happy to run the same kind of audit on it if useful.
+
+---
+
+## 7. Decisions and findings, 2026-12-09 (Karl)
+
+- **Placement:** `Header` (top-of-page bar), `Menu` (account menu), `Page` (inside a page or dashboard panel), `Modal` (inside a modal or the login panel: ModalError, Login, Registration and the Embedded Login Error banner). Replaces Location and PanelType for messages.
+- **Approach:** a new set built beside the old one on the In-Line Content Containers page; the old set is marked deprecated and kept until each file's instances are swapped, file by file (`inlinemessage-instance-migration-checklist.md`).
+- **Still open:**
+  - **Form panels:** 7 Location values are forms, lists and settings, not messages: DashProfileDisplayName, DashSMSEdit, DashSMSSetUpMVP, DashSMSSetUpv2, DashSubsCCupdate, DashSubscriptionCCinfo, DashSubsAcctShareALL (Panel). Proposal: they leave InLineMessage and become their own InLine Panel component. Karl asked to see them first (image sent 2026-12-09).
+  - **Device:** being explored. Findings from a property-by-property comparison of every message's Device variants (width and layer names ignored):
+    - Tablet (TabletH, TabletV) matches Desktop, and FOLD matches Mobile, in every message but two.
+    - Desktop → Mobile almost always only tightens spacing: padding 24 → 16, gap 16 → 8 (the same split as Form Field's Desktop / Mobile).
+    - Real layout changes: the Header bar (and DashSubsAcctShareALL's bar) is a row on Desktop and Tablet, stacked on Mobile.
+    - Content changes: DashSavedFull shows App Store, Google Play and a QR code on Desktop, Google Play only on Tablet and Mobile (booleans, not a layout).
+    - Widths come from the placement (546 dashboard panel, 878 header bar, 364 / 292 modal), so messages can fill their container.
+    - Many "structure" differences are only inconsistent layer names (Description / Description Text / Subheader Text) and icon wrappers.
