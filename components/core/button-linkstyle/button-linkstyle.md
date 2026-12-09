@@ -158,6 +158,8 @@ No production selector recorded yet. Production gaps go in `design-vs-production
 
 ## Known issues
 
+- **Stacked fills its space** (fixed 2026-12-09, Karl): the Stacked variants had a maximum width equal to their drawn width (91px, 115px with an icon), so an instance set to fill a wider column (the Single Use Landing Pages newsletter opt-in/out cards, 276 / 546px) stayed 91px and wrapped one word per line. The maximum width is gone: Stacked is drawn at 91 / 115 and fills its container when set to Fill, wrapping only when the label is longer than the space.
+
 1. **Margin not specified** (open spec gap, per the Figma Specifications column).
 
 ## Files
