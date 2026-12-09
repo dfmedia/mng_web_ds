@@ -9,18 +9,18 @@ component_key: 8b7a2d6de8a2c001996929ec778aa495da9cea58
 variants: 1
 tokens: header-sticky.tokens.json
 skeleton: header-sticky.html
-exported: 2026-12-08
+exported: 2026-12-09
 ---
 
 # Header STICKY
 
-> The Embedded Login panel header: the site logo and the close button, fixed at the top of the panel while the body scrolls.
+> The Embedded Login panel header: the site logo and the close button, fixed at the top of the panel while the body scrolls. Its component lives on the Modal Panels page (moved from Embedded Login, Karl, 2026-12-09); the Embedded Login page shows it assembled.
 
 ## Figma
 
-- File: **MNG Web Design System** (`jFHYqhZbJjvWQmDI4myCsd`), page **Embedded Login | 2026.11.20**
+- File: **MNG Web Design System** (`jFHYqhZbJjvWQmDI4myCsd`), page **Modal Panels | 2026.11.10**
 - Component set: [`Header STICKY` · 7654:642](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-642) · key `8b7a2d6de8a2c001996929ec778aa495da9cea58`
-- Documentation frame: [Header spec](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-821) · overview: [previews/header-sticky--documentation.png](previews/header-sticky--documentation.png)
+- Documentation frame: [Header STICKY Container](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7852-24618) · overview: [previews/header-sticky--documentation.png](previews/header-sticky--documentation.png)
 
 ## Properties
 
@@ -30,7 +30,7 @@ No variant properties (single component).
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `Header STICKY` | 324×64 | [7654:642](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-642) | 28 | ![](previews/header-sticky--default.png) |
+| `Header STICKY` | 324×64 | [7654:642](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-642) | 29 | ![](previews/header-sticky--default.png) |
 
 ## Anatomy
 
@@ -101,10 +101,10 @@ The panel is 324px wide in every placement (screens narrower than 340px: screen 
 
 ## Where it is used
 
-Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **28**.
+Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **29**.
 
 Inside components: Login Panel ×12.
-Placed on pages: Embedded Login | 2026.11.20 ×15.
+Placed on pages: Embedded Login | 2026.11.20 ×16.
 
 **Built from:** Button In-Line Close ×1
 
@@ -123,4 +123,4 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 - `header-sticky.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-08 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-09 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

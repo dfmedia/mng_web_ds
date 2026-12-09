@@ -54,7 +54,7 @@ Default variant `Desktop` (hidden layers marked):
       - **Line 3** `LINE`: 222×0, fill×fixed
       - **Or continue with:** `TEXT`: 98×16, hug×hug, "Or continue with:", Noto Sans Regular 12px
       - **Line 1** `LINE`: 222×0, fill×fixed
-    - **Social buttons** `INSTANCE`: 558×40, horizontal, gap 0, padding 0/0/0/0, fill×hug, instance of Social buttons (Layout=Icons only)
+    - **Social buttons** `INSTANCE`: 558×40, horizontal, gap 0, padding 0/0/0/0, fill×hug, instance of Social Login Buttons (Layout=Icons only)
     - **Button Row** `FRAME`: 558×40, horizontal, gap 0, padding 0/0/0/0, fill×hug
       - **Subscribe (Button Primary)** `INSTANCE`: 124×40, vertical, gap 8, padding 0/8/0/8, hug×hug, instance of Button Primary (Icon=None, State=Default, Breakpoint=Desktop)
 
@@ -204,7 +204,7 @@ From `regiwall.tokens.json`. References point at system tokens (`tokens/core/`, 
 - **Card:** white, 1px #D0D0D0 border, 4px corners, drop shadow blur 8px, offset 0 / 2px, #000000 at 15%. Padding and gaps by breakpoint: Narrow Mobile 20px / 20px, Mobile 28 × 24px / 22px, Tablet Vertical 32 × 28px / 24px, Tablet Horizontal and Desktop 40 × 32px / 24px. Card width: the column (308, 320, 720px), 600px on Tablet Horizontal, 640px on Desktop.
 - **Text:** "Thanks for reading!" Noto Serif Bold 20 / 24 / 26 / 26 / 28px; "Unlock this story by subscribing to our newsletter." Noto Serif Regular 15 / 16 / 16 / 17 / 17px; both #1F1E1C. The article placeholder above it is Noto Serif Regular in #3A3A3A.
 - **Email field:** Form Field, Size = Mobile (State = Blank), label "email address".
-- **"Or continue with:"** a divider row (lines in `color/gray/500`): Noto Sans Regular 14px (`font/size/14`) on Narrow Mobile and Mobile (no 12px text on mobile, 2026-12-07), 12px on Tablet and Desktop; then Social buttons, Layout = Icons only.
+- **"Or continue with:"** a divider row (lines in `color/gray/500`): Noto Sans Regular 14px (`font/size/14`) on Narrow Mobile and Mobile (no 12px text on mobile, 2026-12-07), 12px on Tablet and Desktop; then Social Login Buttons, Layout = Icons only.
 - **Subscribe:** Button Primary (Icon None, Default; Mobile on phones, Desktop on tablets and desktop): fills the card on Narrow Mobile, hugs and is centered on the other breakpoints.
 - **Share buttons** aren't part of the Regiwall: they belong to the Article Page (WordPress Elements SocialButtons), placed outside it (Karl, 2026-12-07).
 - **Keyboard:** not a modal; the page itself scrolls so the field and the Subscribe button sit above the keyboard with 16px to spare (`scroll-margin-bottom` on the field, or `scrollIntoView` on the button row).
@@ -223,7 +223,7 @@ Scope: instances in the Figma file **MNG Web Design System** only (other files t
 
 Placed on pages: Embedded Login | 2026.11.20 ×1.
 
-**Built from:** Form Field ×5, Social buttons ×5, Button Primary ×5
+**Built from:** Form Field ×5, Social Login Buttons ×5, Button Primary ×5
 
 ## Production
 

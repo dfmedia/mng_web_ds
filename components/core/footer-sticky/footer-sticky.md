@@ -9,18 +9,18 @@ component_key: ca89ce049e5d7891089b4ab72d619b6bac5488ab
 variants: 1
 tokens: footer-sticky.tokens.json
 skeleton: footer-sticky.html
-exported: 2026-12-08
+exported: 2026-12-09
 ---
 
 # Footer STICKY
 
-> The Embedded Login panel footer: the main button, the "Need an account?" question and link, and the Terms row, fixed at the bottom of the panel while the body scrolls.
+> The Embedded Login panel footer: the main button, the "Need an account?" question and link, and the Terms row, fixed at the bottom of the panel while the body scrolls. Its component lives on the Modal Panels page (moved from Embedded Login, Karl, 2026-12-09); the Embedded Login page shows it assembled.
 
 ## Figma
 
-- File: **MNG Web Design System** (`jFHYqhZbJjvWQmDI4myCsd`), page **Embedded Login | 2026.11.20**
+- File: **MNG Web Design System** (`jFHYqhZbJjvWQmDI4myCsd`), page **Modal Panels | 2026.11.10**
 - Component set: [`Footer STICKY` · 7654:664](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-664) · key `ca89ce049e5d7891089b4ab72d619b6bac5488ab`
-- Documentation frame: [Footer spec](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-854) · overview: [previews/footer-sticky--documentation.png](previews/footer-sticky--documentation.png)
+- Documentation frame: [Footer STICKY Container](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7852-25591) · overview: [previews/footer-sticky--documentation.png](previews/footer-sticky--documentation.png)
 
 ## Properties
 
@@ -30,7 +30,7 @@ No variant properties (single component).
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `Footer STICKY` | 324×157 | [7654:664](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-664) | 23 | ![](previews/footer-sticky--default.png) |
+| `Footer STICKY` | 324×157 | [7654:664](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-664) | 24 | ![](previews/footer-sticky--default.png) |
 
 ## Anatomy
 
@@ -108,10 +108,10 @@ The panel is 324px wide in every placement (screens narrower than 340px: screen 
 
 ## Where it is used
 
-Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **23**.
+Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **24**.
 
 Inside components: Login Panel ×12.
-Placed on pages: Embedded Login | 2026.11.20 ×10.
+Placed on pages: Embedded Login | 2026.11.20 ×11.
 
 **Built from:** Hyperlink ×2, Button Tertiary ×1, Button Linkstyle ×1
 
@@ -130,4 +130,4 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 - `footer-sticky.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-08 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-09 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

@@ -46,7 +46,7 @@ function FormField(props) {
   if (toggle) action = h('button', { key: 'a', type: 'button', className: 'mngds-form-field__toggle', disabled: disabled,
       'aria-label': props.toggleLabel || 'Show password', 'aria-pressed': revealed ? 'true' : 'false', 'aria-controls': id,
       onClick: function () { setRevealed(!revealed); } },
-    h(Icon, { name: revealed ? 'eye' : 'eye-blocked', size: 16 }));
+    h(Icon, { name: revealed ? 'eye-blocked' : 'eye', size: 16 }));
   else if (props.showRightIcon) action = props.rightIconNode ? h(React.Fragment, { key: 'a' }, props.rightIconNode) : h(Icon, { key: 'a', name: props.rightIcon || 'email', size: 16 });
   var right = status || action ? [status, action].filter(Boolean) : null;
 

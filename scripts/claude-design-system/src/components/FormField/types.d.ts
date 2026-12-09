@@ -27,7 +27,7 @@ export interface FormFieldProps extends React.HTMLAttributes<HTMLDivElement> {
   rightIcon?: string;
   /** A trailing action element instead of an icon name (e.g. a show-password button). */
   rightIconNode?: React.ReactNode;
-  /** Show / hide password (Figma: Show right icon on, Right icon eye-blocked; option B, Karl 2026-12-08): a real button
+  /** Show / hide password (Figma: Show right icon on, Right icon eye while hidden, eye-blocked while shown; option B, Karl 2026-12-08 / 12-09): a real button
    *  (aria-label "Show password", aria-pressed) that switches the input between password and text. Turns the status icon off
    *  unless `showStatusIcon` is set. Default false. */
   passwordToggle?: boolean;

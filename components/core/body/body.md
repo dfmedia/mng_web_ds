@@ -9,18 +9,18 @@ component_key: c30d9a35e396b372598791867ffe74d6201c4e4e
 variants: 10
 tokens: body.tokens.json
 skeleton: body.html
-exported: 2026-12-08
+exported: 2026-12-09
 ---
 
 # Body
 
-> The Embedded Login panel body, the only part of the panel that scrolls. Content = Log In, Register, Social One Tap, a password reset step (Reset 1 Email · Link, Reset 1 Email · Code, Reset 2 Link sent, Reset 3 New password, Reset 4 Password updated, Reset Alt Enter code) or Loading (the panel loading screen). Properties: Show error banner, Show scroll indicator, Message (Loading).
+> The Embedded Login panel body, the only part of the panel that scrolls. Content = Log In, Register, Social One Tap, a password reset step (Reset 1 Email · Link, Reset 1 Email · Code, Reset 2 Link sent, Reset 3 New password, Reset 4 Password updated, Reset Alt Enter code) or Loading (the panel loading screen). Properties: Show error banner, Show scroll indicator, Message (Loading). Its component lives on the Modal Panels page (moved from Embedded Login, Karl, 2026-12-09); the Embedded Login page shows it assembled.
 
 ## Figma
 
-- File: **MNG Web Design System** (`jFHYqhZbJjvWQmDI4myCsd`), page **Embedded Login | 2026.11.20**
+- File: **MNG Web Design System** (`jFHYqhZbJjvWQmDI4myCsd`), page **Modal Panels | 2026.11.10**
 - Component set: [`Body` · 7654:675](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-675) · key `c30d9a35e396b372598791867ffe74d6201c4e4e`
-- Documentation frame: [Body spec](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-833) · overview: [previews/body--documentation.png](previews/body--documentation.png)
+- Documentation frame: [Body Container](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7852-25425) · overview: [previews/body--documentation.png](previews/body--documentation.png)
 
 ## Properties
 
@@ -38,16 +38,16 @@ exported: 2026-12-08
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `Log In` | 324×500 | [7654:676](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-676) | 11 | ![](previews/body--log-in.png) |
-| `Register` | 324×586 | [7654:693](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-693) | 7 | ![](previews/body--register.png) |
-| `Social One Tap` | 324×171 | [7654:708](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-708) | 5 | ![](previews/body--social-one-tap.png) |
-| `Reset 1 Email · Link` | 324×240 | [7654:717](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-717) | 0 | ![](previews/body--reset-1-email-link.png) |
-| `Reset 1 Email · Code` | 324×240 | [7654:761](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-761) | 0 | ![](previews/body--reset-1-email-code.png) |
-| `Reset 2 Link sent` | 324×331 | [7654:725](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-725) | 0 | ![](previews/body--reset-2-link-sent.png) |
-| `Reset 3 New password` | 324×344 | [7654:737](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-737) | 0 | ![](previews/body--reset-3-new-password.png) |
-| `Reset 4 Password updated` | 324×179 | [7654:753](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-753) | 0 | ![](previews/body--reset-4-password-updated.png) |
-| `Reset Alt Enter code` | 324×514 | [7654:769](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-769) | 0 | ![](previews/body--reset-alt-enter-code.png) |
-| `Loading` | 324×324 | [7686:25912](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7686-25912) | 6 | ![](previews/body--loading.png) |
+| `Log In` | 324×500 | [7654:676](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-676) | 12 | ![](previews/body--log-in.png) |
+| `Register` | 324×586 | [7654:693](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-693) | 8 | ![](previews/body--register.png) |
+| `Social One Tap` | 324×171 | [7654:708](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-708) | 6 | ![](previews/body--social-one-tap.png) |
+| `Reset 1 Email · Link` | 324×240 | [7654:717](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-717) | 1 | ![](previews/body--reset-1-email-link.png) |
+| `Reset 1 Email · Code` | 324×240 | [7654:761](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-761) | 1 | ![](previews/body--reset-1-email-code.png) |
+| `Reset 2 Link sent` | 324×331 | [7654:725](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-725) | 1 | ![](previews/body--reset-2-link-sent.png) |
+| `Reset 3 New password` | 324×344 | [7654:737](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-737) | 1 | ![](previews/body--reset-3-new-password.png) |
+| `Reset 4 Password updated` | 324×179 | [7654:753](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-753) | 1 | ![](previews/body--reset-4-password-updated.png) |
+| `Reset Alt Enter code` | 324×514 | [7654:769](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-769) | 1 | ![](previews/body--reset-alt-enter-code.png) |
+| `Loading` | 324×324 | [7686:25912](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7686-25912) | 7 | ![](previews/body--loading.png) |
 
 ## Anatomy
 
@@ -58,7 +58,7 @@ Default variant `Log In` (hidden layers marked):
     - **Line 3** `LINE`: 52.5×0, fill×fixed
     - **To continue, please log in.** `TEXT`: 171×19, hug×hug, "To continue, please log in.", Noto Sans Regular 14px
     - **Line 1** `LINE`: 52.5×0, fill×fixed
-  - **Social buttons** `INSTANCE`: 292×136, vertical, gap 8, padding 0/0/0/0, fill×hug, instance of Social buttons (Layout=Full width)
+  - **Social Login Buttons** `INSTANCE`: 292×136, vertical, gap 8, padding 0/0/0/0, fill×hug, instance of Social Login Buttons (Layout=Full width)
   - **OR divider** `FRAME`: 292×35, horizontal, gap 8, padding 8/0/8/0, fill×hug
     - **Line 3** `LINE`: 128×0, fill×fixed
     - **OR** `TEXT`: 20×19, hug×hug, "OR", Noto Sans Regular 14px
@@ -229,8 +229,8 @@ From `body.tokens.json`. References point at system tokens (`tokens/core/`, `tok
 | `body.base.sent-to.sent-to-text.font-size` | 14px |
 | `body.base.sent-to.sent-to-text.font-weight` | 400 |
 | `body.base.sent-to.sent-to-text.line-height` | 1.4 |
-| `body.base.social-buttons.height` | 136px |
-| `body.base.social-buttons.width` | 292px |
+| `body.base.social-login-buttons.height` | 136px |
+| `body.base.social-login-buttons.width` | 292px |
 | `body.content-register.fields.password-assembly.height` | 205px |
 | `body.content-register.fields.password-assembly.icon-color` | `{color.gray.min}` |
 | `body.content-register.fields.password-assembly.width` | 292px |
@@ -316,7 +316,7 @@ The panel is 324px wide in every placement (screens narrower than 340px: screen 
 - **Padding:** 16px all round (`spacing/200`), 16px between parts; the column inside is 292px.
 - **Text:** Noto Sans Regular 16px, `color/gray/min`. Headings ("To continue, please log in.", "Register With", the Social One Tap heading, "Reset your password", "Check your email", "Create a new password", "Password updated"), the OR divider and the "Can't find it? …" help line are Noto Sans Regular 14px (`font/size/14`; no 12px text on mobile, 2026-12-07), auto line height (help line 140%).
 - **Dividers:** the heading and OR rows are a line, the text, a line (8px apart, 8px above and below): 1px `color/gray/500` lines filling the width. "Register With" is uppercase (text case).
-- **Social buttons** (Log In, Register): the Social buttons component, Layout Full width (stacked) or Icons only.
+- **Social Login Buttons** (Log In, Register): the Social Login Buttons component, Layout Full width (stacked) or Icons only.
 - **Error banner** ("Show error banner"): one slot. Log In and Register: below the OR divider, above the fields. Social One Tap: between the heading and the sign-in buttons, 16px above and below (Message = Social sign-in failed · One Tap · <provider>); the One Tap panel grows from 232 to 336px.
 - **Scroll indicator** ("Show scroll indicator"): shows whenever the body has more content than fits; a 4px `color/gray/300` track 4px in from the right, stretched to the body height (4px inset top and bottom); Position Top, Middle or Bottom.
 - **Fields** are DS Form Field instances (Filled, Focus, Error set on them). Register and Reset 3 New password use Form Field Assembly / Password (3 Password Requirement rows between Create Password and Confirm Password).
@@ -335,12 +335,12 @@ The panel is 324px wide in every placement (screens narrower than 340px: screen 
 
 ## Where it is used
 
-Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **29**.
+Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **39**.
 
 Inside components: Login Panel ×12.
-Placed on pages: Embedded Login | 2026.11.20 ×15, Loading Animation | 2026.11.25 ×1.
+Placed on pages: Embedded Login | 2026.11.20 ×25, Loading Animation | 2026.11.25 ×1.
 
-**Built from:** Form Field ×5, Button Linkstyle ×5, Social buttons ×2, Form Field Assembly / Password ×2, Button Social-Login ×2, Form Field Assembly / Verification Code ×1, Button Tertiary ×1, Icons ×1
+**Built from:** Form Field ×5, Button Linkstyle ×5, Social Login Buttons ×2, Form Field Assembly / Password ×2, Button Social-Login ×2, Form Field Assembly / Verification Code ×1, Button Tertiary ×1, Icons ×1
 Icon variants: `newspaper` ×1.
 
 ## Production
@@ -358,4 +358,4 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 - `body.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-08 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-09 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

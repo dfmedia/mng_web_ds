@@ -9,17 +9,18 @@ component_key: 032639673f0fd869b5477960e242acfebd6f5919
 variants: 3
 tokens: scroll-indicator.tokens.json
 skeleton: scroll-indicator.html
-exported: 2026-12-08
+exported: 2026-12-09
 ---
 
 # Scroll indicator
 
-> The Body's scroll indicator: a 4px track that stretches to the Body height (4px inset top, bottom and right) with a 96px thumb. Position = Top, Middle or Bottom (where the thumb sits).
+> The Body's scroll indicator: a 4px track that stretches to the Body height (4px inset top, bottom and right) with a 96px thumb. Position = Top, Middle or Bottom (where the thumb sits). Its component lives on the Modal Panels page (moved from Embedded Login, Karl, 2026-12-09); the Embedded Login page shows it assembled.
 
 ## Figma
 
-- File: **MNG Web Design System** (`jFHYqhZbJjvWQmDI4myCsd`), page **Embedded Login | 2026.11.20**
+- File: **MNG Web Design System** (`jFHYqhZbJjvWQmDI4myCsd`), page **Modal Panels | 2026.11.10**
 - Component set: [`Scroll indicator` · 7654:809](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-809) · key `032639673f0fd869b5477960e242acfebd6f5919`
+- Documentation frame: [Scroll indicator Container](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7852-25730) · overview: [previews/scroll-indicator--documentation.png](previews/scroll-indicator--documentation.png)
 
 ## Properties
 
@@ -31,9 +32,9 @@ exported: 2026-12-08
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `Top` | 4×240 | [7654:810](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-810) | 27 | ![](previews/scroll-indicator--top.png) |
-| `Middle` | 4×240 | [7654:812](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-812) | 6 | ![](previews/scroll-indicator--middle.png) |
-| `Bottom` | 4×240 | [7654:814](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-814) | 0 | ![](previews/scroll-indicator--bottom.png) |
+| `Top` | 4×240 | [7654:810](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-810) | 37 | ![](previews/scroll-indicator--top.png) |
+| `Middle` | 4×240 | [7654:812](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-812) | 7 | ![](previews/scroll-indicator--middle.png) |
+| `Bottom` | 4×240 | [7654:814](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-814) | 1 | ![](previews/scroll-indicator--bottom.png) |
 
 ## Anatomy
 
@@ -72,10 +73,11 @@ The panel is 324px wide in every placement (screens narrower than 340px: screen 
 
 ## Where it is used
 
-Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **33**.
+Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **45**.
 
 Inside components: Body ×10.
-23 instances are nested inside other instances.
+Placed on pages: Embedded Login | 2026.11.20 ×3.
+32 instances are nested inside other instances.
 
 **Built from:** no nested components.
 
@@ -91,6 +93,6 @@ None open.
 
 - `scroll-indicator.tokens.json`: component tokens (DTCG 2025.10).
 - `scroll-indicator.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
-- `previews/`: PNG of every variant @2x.
+- `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-08 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-09 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

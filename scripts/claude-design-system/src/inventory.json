@@ -308,7 +308,7 @@
     },
     {
      "name": "Header STICKY",
-     "where": "Embedded Login, 7654:642",
+     "where": "Modal Panels, 7654:642 (moved from Embedded Login 2026-12-09)",
      "status": "In system",
      "note": "Site logo and close button; fixed at the top of the panel.",
      "updated": "2026-12-08",
@@ -316,7 +316,7 @@
     },
     {
      "name": "Body",
-     "where": "Embedded Login, 7654:675 (10 variants)",
+     "where": "Modal Panels, 7654:675 (10 variants; moved from Embedded Login 2026-12-09)",
      "status": "In system",
      "note": "The panel's scrolling content. Content = Log In, Register, Social One Tap, Reset 1 Email · Link, Reset 1 Email · Code, Reset 2 Link sent, Reset 3 New password, Reset 4 Password updated, Reset Alt Enter code, Loading. Properties: Show error banner, Show scroll indicator, Message.",
      "updated": "2026-12-08",
@@ -324,15 +324,15 @@
     },
     {
      "name": "Footer STICKY",
-     "where": "Embedded Login, 7654:664",
+     "where": "Modal Panels, 7654:664 (moved from Embedded Login 2026-12-09)",
      "status": "In system",
      "note": "Main button + \"or\" question and link, and the Terms row, set by properties; compact mode keeps only the main button.",
      "updated": "2026-12-08",
      "component": "FooterSticky"
     },
     {
-     "name": "Social buttons",
-     "where": "Embedded Login, 7654:783 (2 variants)",
+     "name": "Social Login Buttons",
+     "where": "Buttons, 7654:783 (2 variants; moved from Embedded Login 2026-12-09)",
      "status": "In system",
      "note": "Apple, Facebook and Google sign-in buttons; Layout = Full width (panel) or Icons only (Regiwall). Called SocialLoginButtons here (SocialButtons is the article share bar).",
      "updated": "2026-12-08",
@@ -340,7 +340,7 @@
     },
     {
      "name": "Error banner",
-     "where": "Embedded Login, 7654:792 (16 variants)",
+     "where": "In-Line Content Containers, 7654:792 (16 variants; moved from Embedded Login 2026-12-09)",
      "status": "In system",
      "note": "The panel's single error slot (wraps InLineMessage): sign-in, sign-up, password reset and connection messages. Social sign-in failed comes per provider (Apple, Facebook, Google) for Log In and Register, and as a One Tap version for the Social One Tap panel (\"Please try again or log in with a different method.\", the link opens the Log In panel; 2026-12-07).",
      "updated": "2026-12-08",
@@ -348,7 +348,7 @@
     },
     {
      "name": "Scroll indicator",
-     "where": "Embedded Login, 7654:809 (3 variants)",
+     "where": "Modal Panels, 7654:809 (3 variants; moved from Embedded Login 2026-12-09)",
      "status": "In system",
      "note": "4px track on the panel body when it overflows; Position Top / Middle / Bottom.",
      "updated": "2026-12-08",

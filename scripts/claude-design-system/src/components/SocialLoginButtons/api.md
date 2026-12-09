@@ -14,4 +14,4 @@ h(SocialLoginButtons, { disabled: waiting })                                    
 | `onSelect` | `(provider, event) => …` | |
 | `disabled` / `state` | disable all, or force a Button Social-Login state | |
 
-Figma calls it "Social buttons"; the identifier is `SocialLoginButtons` because `SocialButtons` is the article share bar.
+Figma calls it "Social Login Buttons" (Buttons page; "Social buttons" until 2026-12-09); the identifier is `SocialLoginButtons` because `SocialButtons` is the article share bar.

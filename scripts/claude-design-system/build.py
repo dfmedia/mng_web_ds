@@ -56,7 +56,7 @@ COMPONENTS = [
     ("header-sticky", "HeaderSticky", "Header STICKY", "Core"),
     ("body", "Body", "Body", "Core"),
     ("footer-sticky", "FooterSticky", "Footer STICKY", "Core"),
-    ("social-login-buttons", "SocialLoginButtons", "Social buttons", "Core"),
+    ("social-login-buttons", "SocialLoginButtons", "Social Login Buttons", "Core"),
     ("error-banner", "ErrorBanner", "Error banner", "Core"),
     ("scroll-indicator", "ScrollIndicator", "Scroll indicator", "Core"),
     ("regiwall", "Regiwall", "Regiwall", "Core"),

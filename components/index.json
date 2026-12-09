@@ -221,9 +221,9 @@
         "set": "Body"
       },
       "variants": 10,
-      "instances": 29,
+      "instances": 39,
       "knownIssues": 2,
-      "exported": "2026-12-08"
+      "exported": "2026-12-09"
     },
     {
       "slug": "error-banner",
@@ -237,9 +237,9 @@
         "set": "Error banner"
       },
       "variants": 16,
-      "instances": 28,
+      "instances": 49,
       "knownIssues": 1,
-      "exported": "2026-12-08"
+      "exported": "2026-12-09"
     },
     {
       "slug": "footer-sticky",
@@ -253,9 +253,9 @@
         "set": "Footer STICKY"
       },
       "variants": 1,
-      "instances": 23,
+      "instances": 24,
       "knownIssues": 2,
-      "exported": "2026-12-08"
+      "exported": "2026-12-09"
     },
     {
       "slug": "header-sticky",
@@ -269,9 +269,9 @@
         "set": "Header STICKY"
       },
       "variants": 1,
-      "instances": 28,
+      "instances": 29,
       "knownIssues": 2,
-      "exported": "2026-12-08"
+      "exported": "2026-12-09"
     },
     {
       "slug": "login-panel",
@@ -301,25 +301,25 @@
         "set": "Scroll indicator"
       },
       "variants": 3,
-      "instances": 33,
+      "instances": 45,
       "knownIssues": 0,
-      "exported": "2026-12-08"
+      "exported": "2026-12-09"
     },
     {
       "slug": "social-login-buttons",
-      "name": "Social buttons",
+      "name": "Social Login Buttons",
       "group": "embedded-login",
       "layer": "core",
       "path": "components/core/social-login-buttons/",
       "figma": {
         "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
         "node": "7654:783",
-        "set": "Social buttons"
+        "set": "Social Login Buttons"
       },
       "variants": 2,
-      "instances": 26,
+      "instances": 30,
       "knownIssues": 1,
-      "exported": "2026-12-08"
+      "exported": "2026-12-09"
     },
     {
       "slug": "spinner",
@@ -461,9 +461,9 @@
         "set": "Form Field"
       },
       "variants": 14,
-      "instances": 192,
+      "instances": 201,
       "knownIssues": 2,
-      "exported": "2026-12-08"
+      "exported": "2026-12-09"
     },
     {
       "slug": "name-pair",
@@ -493,9 +493,9 @@
         "set": "Form Field Assembly / Password"
       },
       "variants": 2,
-      "instances": 10,
+      "instances": 12,
       "knownIssues": 1,
-      "exported": "2026-12-08"
+      "exported": "2026-12-09"
     },
     {
       "slug": "password-requirement",

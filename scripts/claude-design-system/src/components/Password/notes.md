@@ -43,7 +43,7 @@ Feature: Password requirements
 
   Rule: Show / hide password
     # A button in the field, 40 x 40: aria-label "Show password", aria-pressed true / false
-    # The eye shows the current state: eye-blocked while hidden, eye while shown
+    # The eye shows what pressing it will do, like the open / close chevrons (Karl, 2026-12-09)
 
     Scenario Outline: The reader presses the eye
       Given the password is <before>
@@ -54,7 +54,7 @@ Feature: Password requirements
 
       Examples:
         | before | after  | icon        |
-        | hidden | shown  | eye         |
-        | shown  | hidden | eye-blocked |
+        | hidden | shown  | eye-blocked |
+        | shown  | hidden | eye         |
 ```
 - **Masked value:** the dots that show while the password is hidden have 10% letter spacing on the 16px value (CSS `letter-spacing: 0.1em`, 1.6px), so they don't run together; the same in Reader Dashboard (Karl, 2026-11-24: no token needed, documented in the spec).

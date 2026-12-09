@@ -7,11 +7,11 @@
         "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
         "node": "7654:664",
         "componentSet": "Footer STICKY",
-        "page": "Embedded Login | 2026.11.20"
+        "page": "Modal Panels | 2026.11.10"
       },
       "production": "Embedded Login design (main library page \"Embedded Login\", and the Embedded Login file `TNNwY1VzAbexGLLFglO4EM`, where every screen uses these components). Not checked against production.",
       "layer": "core",
-      "exported": "2026-12-08"
+      "exported": "2026-12-09"
     }
   },
   "footer-sticky": {

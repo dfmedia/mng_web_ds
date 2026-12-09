@@ -9,7 +9,7 @@ component_key: 65f91c028cc42238d00387a53f812f839bf58969
 variants: 14
 tokens: form-field.tokens.json
 skeleton: form-field.html
-exported: 2026-12-08
+exported: 2026-12-09
 ---
 
 # Form Field
@@ -53,7 +53,7 @@ exported: 2026-12-08
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
 | `Blank / Desktop` | 480×103 | [6962:6663](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6962-6663) | 51 | ![](previews/form-field--blank-desktop.png) |
-| `Blank / Mobile` | 328×81 | [6962:6683](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6962-6683) | 123 | ![](previews/form-field--blank-mobile.png) |
+| `Blank / Mobile` | 328×81 | [6962:6683](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6962-6683) | 132 | ![](previews/form-field--blank-mobile.png) |
 | `Filled / Desktop` | 480×103 | [6962:6703](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6962-6703) | 2 | ![](previews/form-field--filled-desktop.png) |
 | `Filled / Mobile` | 328×81 | [6962:6783](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6962-6783) | 2 | ![](previews/form-field--filled-mobile.png) |
 | `Focus / Desktop` | 480×103 | [6962:6723](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6962-6723) | 1 | ![](previews/form-field--focus-desktop.png) |
@@ -221,7 +221,7 @@ From `form-field.tokens.json`. References point at system tokens (`tokens/core/`
 - **Text:** label Noto Sans Regular 16 (Mobile 14), `color/gray/min`. Typed value Noto Sans Regular 18 (Mobile 16), `color/gray/min`. Placeholder the same size in `color/gray/200` (6.5:1 on white). Error message Noto Sans Regular 18 (Mobile 16), `color/feedback/high-error` (5.3:1).
 - **Value and placeholder:** two text layers. Show value (on by default) shows the typed text (Value); Show placeholder (off) shows the gray hint (Placeholder). Blank always shows the placeholder (a blank field has no typed value); Focus can show either; the other states default to the typed value and can switch to the placeholder for an empty field.
 - **Left icon frame** (Show icon, Icon): 56x56 (Mobile 40x40), `color/gray/600`, a 16px icon centered, padding 20px (`spacing/250`, Mobile 12px `spacing/150`), outer corners `radius/field`. On when a field stands alone; off when several fields appear together. Show label icon adds a 16px icon before the label (8px gap).
-- **Right icon frame** (Show right icon, Right icon) and **card badge** (Show card badge, Card badge: the credit card brand badges). In Error and Error Focus the right frame shows `warning` in `color/feedback/high-error`, and in Success `checkmark3` in `color/feedback/low-success`, while **Show status icon** is on (default); the Right icon shows too while Show right icon is on (both: 12px apart, the frame hugs them). **Password fields** (Karl, 2026-12-08, option B): Show right icon on with `eye-blocked` (the show / hide button) and Show status icon off, so the eye stays in Success and Error; the outline and the message carry the state.
+- **Right icon frame** (Show right icon, Right icon) and **card badge** (Show card badge, Card badge: the credit card brand badges). In Error and Error Focus the right frame shows `warning` in `color/feedback/high-error`, and in Success `checkmark3` in `color/feedback/low-success`, while **Show status icon** is on (default); the Right icon shows too while Show right icon is on (both: 12px apart, the frame hugs them). **Password fields** (Karl, 2026-12-08, option B): Show right icon on with the show / hide eye (`eye` while hidden, `eye-blocked` while shown) and Show status icon off, so the eye stays in Success and Error; the outline and the message carry the state.
 - **Error row:** always reserved (25px Desktop, 22px Mobile) so the field never changes height; the message is visible only in Error and Error Focus.
 - **States:** Focus: 2px inside `color/gray/black` border. Error: 1px `color/feedback/high-error` border, warning icon, message. Error Focus: the user is back in a field that's in error and hasn't typed yet; same as Error with a 2px border; as soon as they type it goes to Focus. Success: 1px `color/feedback/low-success` border (5.0:1) and the checkmark (unless Show status icon is off); same layout as Filled. **Success message** (Show success message, Success message; new 2026-12-08): in the reserved message row, a 16px `checkmark3` and the text 8px apart, both `color/feedback/low-success` (5.0:1 on white), same type as the error message (Noto Sans Regular 18, Mobile 16), e.g. "Passwords match". Disabled: `color/gray/500` border, `color/gray/600` fill, label and value `color/gray/300`; not focusable.
 - **When to show Success and Error** (Karl, 2026-11-04): Success only after the value has been checked in the browser, on blur (a valid email format, a new password that meets the rules, a re-entered password that matches); never on a sign-in password or any value only the server can confirm. Field-level Error: an empty required field, a bad format, passwords that don't match; it clears as soon as the user types. Form-level errors (wrong email or password, account already exists, server or network failure, social login failure) are not shown on fields: one InLineMessage (Priority=High, PanelType=Alert) banner above the form fields, below any social login buttons. After a failed submit: keep the email, clear the password, mark the affected fields Error, remove any success checks.
@@ -236,11 +236,11 @@ From `form-field.tokens.json`. References point at system tokens (`tokens/core/`
 
 ## Where it is used
 
-Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **192**.
+Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **201**.
 
 Inside components: InLineMessage ×33, Form Field Assembly  ×32, Login Panel ×18, ModalsCenter ×6, Regiwall ×5, Body ×5.
-Placed on pages: In-Line Content Containers | 2026.01.02 ×27, Modal Panels | 2026.11.10 ×15, Embedded Login | 2026.11.20 ×12, Form Fields | 2026.11.04 ×11, Buttons | 2026.09.30 ×2.
-26 instances are nested inside other instances.
+Placed on pages: In-Line Content Containers | 2026.01.02 ×27, Modal Panels | 2026.11.10 ×17, Embedded Login | 2026.11.20 ×13, Form Fields | 2026.11.04 ×11, Buttons | 2026.09.30 ×2.
+32 instances are nested inside other instances.
 
 **Built from:** Icons ×20
 Icon variants: `email` ×14, `warning` ×4, `checkmark3` ×2.
@@ -260,4 +260,4 @@ Not checked against production for this export (Karl, 2026-11-04).
 - `form-field.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-08 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-09 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
