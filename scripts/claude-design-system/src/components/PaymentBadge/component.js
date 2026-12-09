@@ -5,7 +5,7 @@ var PAYMENT_BADGES = /*PAYMENT_BADGES*/{};
 var PAYMENT_BRANDS = { 'AmEx': 'amex', 'MasterCard': 'mastercard', 'Visa': 'visa', 'Discover': 'discover',
   /* Wallet marks (Karl, 2026-12-09): Default size only. */
   'ApplePay': 'applepay', 'ApplePayMark': 'applepay-mark', 'GooglePay': 'googlepay', 'GooglePayLogo': 'googlepay-logo',
-  'PayPal': 'paypal', 'PayPalLogo': 'paypal-logo' };
+  'PayPal': 'paypal', 'PayPalLogo': 'paypal-logo', 'Venmo': 'venmo', 'AmazonPay': 'amazonpay', 'Square': 'square', 'Stripe': 'stripe' };
 function PaymentBadge(props) {
   var brand = props.brand || 'Visa';
   var small = props.size === 'Small';
@@ -28,7 +28,7 @@ function PaymentBadge(props) {
 }
 PaymentBadge.brands = Object.keys(PAYMENT_BRANDS);
 PaymentBadge.cards = ['AmEx', 'MasterCard', 'Visa', 'Discover'];
-PaymentBadge.wallets = ['ApplePay', 'ApplePayMark', 'GooglePay', 'GooglePayLogo', 'PayPal', 'PayPalLogo'];
+PaymentBadge.wallets = ['ApplePay', 'ApplePayMark', 'GooglePay', 'GooglePayLogo', 'PayPal', 'PayPalLogo', 'Venmo', 'AmazonPay', 'Square', 'Stripe'];
 PaymentBadge.sizes = { Default: {}, Small: {} };
 Object.keys(PAYMENT_BRANDS).forEach(function (n) {
   var k = PAYMENT_BRANDS[n];

@@ -78,10 +78,10 @@
      "component": "Icon"
     },
     {
-     "name": "Payment badges (American Express, Mastercard, Visa, Discover) and wallet marks (Apple Pay, Google Pay, PayPal)",
+     "name": "Payment badges (American Express, Mastercard, Visa, Discover) and payment marks (Apple Pay, Google Pay, PayPal, Venmo, Amazon Pay, Square, Stripe)",
      "where": "Main file, Icons | 2026.08.28, Icons set 4693:5 (8 payment variants)",
      "status": "In system",
-     "note": "Card badges built 2026-12-04 with each brand's official vector artwork (Visa Brand Center, Mastercard Brand Center, American Express Checkout Logos, Discover Acceptance Marks), at the sizes the Figma variants already had; Default and Small. Wallet marks added 2026-12-09 (Karl): Apple Pay, Apple Pay mark, Google Pay, Google Pay logo, PayPal, PayPal logo, from the Figma artwork (not yet checked against the brands' files).",
+     "note": "Card badges built 2026-12-04 with each brand's official vector artwork (Visa Brand Center, Mastercard Brand Center, American Express Checkout Logos, Discover Acceptance Marks), at the sizes the Figma variants already had; Default and Small. Payment marks added 2026-12-09 (Karl), from the Icons page's Payment Options artwork: Apple Pay (pure black), Google Pay and its logo, PayPal and its logo (PayPal's current wordmark), Venmo, Amazon Pay, Square, Stripe.",
      "updated": "2026-12-09",
      "component": "PaymentBadge"
     },

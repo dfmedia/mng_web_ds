@@ -39,6 +39,7 @@
 - **Article page**
   - [23. Article breadcrumbs — label font family and text color](#23-article-breadcrumbs--label-font-family-and-text-color)
   - [35. Article "type of work" popup — should be the Toggletip](#35-article-type-of-work-popup--should-be-the-toggletip)
+  - [41. Hyperlink — Denver Post article links use the secondary color, not primary](#41-hyperlink--denver-post-article-links-use-the-secondary-color-not-primary)
   - [39. Share bar (SocialButtons) — button spacing, old brand colors, button order and the More button](#39-share-bar-socialbuttons--button-spacing-old-brand-colors-button-order-and-the-more-button)
 - **Obituaries**
   - [24. Obituaries masthead — shadow and bottom border don't match the main masthead](#24-obituaries-masthead--shadow-and-bottom-border-dont-match-the-main-masthead)
@@ -2695,6 +2696,29 @@ Production has no hover, pressed or disabled styles, and shows selected as a 5px
 **Status:** Open.
 
 ---
+
+## 41. Hyperlink — Denver Post article links use the secondary color, not primary
+
+**Found:** 2026-12-09, checking links in article body copy on the 6 review sites (Karl: "links should use primary; check the 6 review sites").
+
+**Design (Figma):** Non-Button Hyperlink (`components/core/non-button-hyperlink/`): `color/theme/primary`, underlined with a 1px bottom border in the same color. On gray containers (`color/gray/600`, e.g. the Message box and the Embedded Login error banner) links are `color/theme/primary-dark`, because `primary` is under 4.5:1 there on Orlando Sentinel (4.13:1) and Daily Herald (4.497:1) (Karl, 2026-12-09).
+
+**Production** (`.body-copy p a`, computed, 2026-12-09):
+
+| Site | Link color | Theme primary | Underline | Matches |
+|---|---|---|---|---|
+| ocregister | #007580 | #007580 | 1px bottom border, same color | ✅ |
+| denverpost | **#003459** (`color/theme/secondary`, navy) | #8E1024 | 1px bottom border, same color | ❌ |
+| chicagotribune | #3F51B5 | #3F51B5 | 1px bottom border | ✅ |
+| orlandosentinel | #1776C4 | #1776C4 | 1px bottom border | ✅ |
+| canoncitydailyrecord | #3F51B5 | #3F51B5 | 1px bottom border | ✅ |
+| mcall | #014B78 | #014B78 | 1px bottom border | ✅ |
+
+Not body links: the newsletter sign-up's Terms of Use and Privacy Policy links under articles are Bootstrap's #337AB7 with a text underline on canoncitydailyrecord and mcall (a separate form, not checked further).
+
+**Fix (production):** Denver Post body links to `color/theme/primary` (#8E1024, 8.1:1 on white), or Karl decides that Denver Post keeps its navy links (then the design gets a documented exception, like Greeley Tribune's colors).
+
+**Status:** Open (Karl to decide the Denver Post case).
 
 ## Notes
 

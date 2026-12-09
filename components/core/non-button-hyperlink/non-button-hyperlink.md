@@ -93,6 +93,7 @@ No Breakpoint property: one size at every width.
 
 - Keyboard focus: the `InFocus` variant shows the focus ring (see Behavior). Never remove the focus indicator.
 - Text color on its background must meet WCAG AA contrast (4.5:1 for text under 18px) in every theme; theme colors change per site.
+- **On gray containers use `color/theme/primary-dark`** (Karl, 2026-12-09): on `color/gray/600` (Message box, error banners, InLine Panel) `color/theme/primary` is 4.13:1 on Orlando Sentinel and 4.497:1 on Daily Herald; `primary-dark` is 4.77:1 or more in every theme. On white, keep `primary` (all 6 review sites use it, 2026-12-09; Denver Post's navy is drift, `design-vs-production.md` 41).
 - Icons inside a labelled control are decorative (`aria-hidden`); an icon-only control needs an accessible name (`aria-label`).
 
 ## Where it is used

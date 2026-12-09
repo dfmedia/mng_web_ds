@@ -1,4 +1,4 @@
-<!-- @dsCard group="Core" height=860 subtitle="Figma: Icons set, payment variants · 8 card badges (4 brands × Default, Small; official artwork 2026-12-04) and 6 wallet marks (2026-12-09)" -->
+<!-- @dsCard group="Core" height=860 subtitle="Figma: Icons set, payment variants · 8 card badges (4 brands × Default, Small; official artwork 2026-12-04) and 10 wallet and payment-service marks (2026-12-09)" -->
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><title>PaymentBadge</title>
@@ -20,7 +20,7 @@
       h(I.Specimen, { items: items('Default') })),
     h(I.SpecimenSection, { title: 'Small (24px badge)' },
       h(I.Specimen, { items: items('Small') })),
-    h(I.SpecimenSection, { title: 'Wallet marks', note: 'Apple Pay, Google Pay and PayPal from the Figma Icons set (2026-12-09). The card versions use the card badges\' white card and border; the Logo versions are the logo alone. Acceptance marks, not pay buttons.' },
+    h(I.SpecimenSection, { title: 'Wallet marks', note: 'From the Icons page\'s Payment Options (2026-12-09): Apple Pay (pure black), Google Pay, PayPal (current wordmark), Venmo, Amazon Pay, Square, Stripe. Card versions use the card badges\' white card and border; the Logo versions are the logo alone. Acceptance marks, not pay buttons.' },
       h(I.Specimen, { items: items('Default', PB.wallets) })),
     h(I.SpecimenSection, { title: 'Accepted cards row', note: 'Badges side by side, 8px apart (spacing/100), as the Payment Options row in Figma. Apple Pay, when shown, goes last (Apple\'s rule).' },
       h(I.Specimen, { items: [{ label: 'Checkout: cards and wallets we accept', white: true, node: h('div', { className: 'mngds-payment-row', role: 'list', 'aria-label': 'Cards we accept' },

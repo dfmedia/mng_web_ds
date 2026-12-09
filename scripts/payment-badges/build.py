@@ -120,19 +120,29 @@ def fnv1a(s):
 
 
 def wallet_svg(m):
-    """A wallet mark from its Figma export (source/figma/): the artwork's paths only (Figma's clip, shadow filter and
-    outside border dropped), cropped to the card or mark; card marks get the card badges' inside border."""
+    """A wallet mark from its Figma export (source/figma/), cropped to the card or mark (viewBox). Card marks keep the
+    artwork's paths only and get the card badges' white card with a 1px #D6DCE5 inside border (Figma's own card,
+    clip and soft shadow dropped). Mark placements (Apple Pay, Google Pay, the bare logos) keep the whole drawing,
+    masks and strokes included; only Figma's clip and shadow filter are dropped."""
     src = (DIR / m["source"]).read_text()
-    body = re.sub(r"<defs>.*?</defs>", "", src, flags=re.S)
-    paths = re.findall(r"<path\b[^>]*/>", body)
     x, y, w, h = (float(v) for v in m["viewBox"].split())
-    card = ""
     if m["placement"] == "card":
-        card = (f'<rect x="{fmt(x + 0.5)}" y="{fmt(y + 0.5)}" width="{fmt(w - 1)}" height="{fmt(h - 1)}" rx="4.5" '
-                f'fill="#FFFFFF" stroke="#D6DCE5" stroke-width="1"/>')
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{fmt(m["width"])}" height="{fmt(m["height"])}" '
-            f'viewBox="{m["viewBox"]}" role="img" aria-label="{m["name"]}"><title>{m["name"]}</title>{card}'
-            + "".join(paths) + "</svg>\n")
+        body = re.sub(r"<defs>.*?</defs>", "", src, flags=re.S)
+        inner = (f'<rect x="{fmt(x + 0.5)}" y="{fmt(y + 0.5)}" width="{fmt(w - 1)}" height="{fmt(h - 1)}" rx="4.5" '
+                 f'fill="#FFFFFF" stroke="#D6DCE5" stroke-width="1"/>' + "".join(re.findall(r"<path\b[^>]*/>", body)))
+    else:
+        inner = re.sub(r"^.*?<svg\b[^>]*>|</svg>\s*$", "", src, flags=re.S)
+        inner = re.sub(r"<filter\b.*?</filter>|<clipPath\b.*?</clipPath>", "", inner, flags=re.S)
+        inner = re.sub(r'\s(filter|clip-path)="url\(#[^)]*\)"', "", inner)
+        inner = re.sub(r"<rect width=\"[\d.]+\" height=\"[\d.]+\" fill=\"white\"/>", "", inner)  # Figma's frame background
+        inner = re.sub(r"\s*\n\s*", "", inner)
+        # Inline Figma's <use> references (stroke outlines kept in <defs>) so every renderer draws them the same.
+        defs = dict(re.findall(r'<path id="([^"]+)" d="([^"]+)"/>', inner))
+        inner = re.sub(r'<use xlink:href="#([^"]+)"([^>]*)/>', lambda u: f'<path d="{defs[u.group(1)]}"{u.group(2)}/>', inner)
+        inner = re.sub(r"<defs>(<path id=\"[^\"]+\" d=\"[^\"]+\"/>)*</defs>", "", inner)
+    xl = ' xmlns:xlink="http://www.w3.org/1999/xlink"' if "xlink:" in inner else ""
+    return (f'<svg xmlns="http://www.w3.org/2000/svg"{xl} width="{fmt(m["width"])}" height="{fmt(m["height"])}" '
+            f'viewBox="{m["viewBox"]}" fill="none" role="img" aria-label="{m["name"]}"><title>{m["name"]}</title>{inner}</svg>\n')
 
 
 def main():

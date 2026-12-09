@@ -79,6 +79,7 @@ The full palette is on the [Color Pallets page in Figma](https://www.figma.com/d
 - **Secondary text** is Gray-100; **small details** such as times and captions are Gray-200, the lightest gray that's still easy to read in small sizes. Gray-300 and lighter are never used for small text.
 - **Borders and dividers:** Gray-500 for cards, Gray-300 for the edges of tooltips and pop-up panels, Gray-400 for the lines in the masthead.
 - **The brand color** (`mng-color-theme-primary`) is used for the main button, links, section labels, the active tab and card hovers. It's readable on white in every theme. Text on the brand color is white (`mng-color-gray-max`).
+- **Links on gray panels** (`mng-color-gray-600`, such as messages and error banners) use the darker brand color, `mng-color-theme-primary-dark`, so they stay readable in every theme. Links are underlined with a 1px line in the link's color.
 - **Secondary and tertiary brand colors** are for fills only, never for text on white.
 - On the Colors page, a warning such as "hard to read on mng-color-gray-max" means that color is too light to read as text on that background. Use those colors for borders, fills and focus outlines, not text.
 - **Everything that ships must be easy to read:** normal text needs a contrast of at least 4.5:1; large text (24px and up, or 18.66px bold), icons, borders and focus outlines need 3:1.

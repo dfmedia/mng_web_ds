@@ -269,7 +269,7 @@
   }
  ],
  "wallets": {
-  "description": "Wallet marks (Apple Pay, Google Pay, PayPal), added 2026-12-09 (Karl: publish the soon-to-be production pay marks). Drawn from the main library's Icons set as Figma exports it (source/figma/, never edited); not yet checked against Apple's, Google's or PayPal's own downloads the way the card badges were. Card versions get the card badges' white card with a 1px #D6DCE5 inside border (5px corners) in place of Figma's outside border and soft shadow; the rest are the artwork alone.",
+  "description": "Wallet and payment-service marks (Karl, 2026-12-09): the Icons page's Payment Options artwork (Figma Icons set variants and Payment Badges row), as Figma exports it (source/figma/, never edited). Apple Pay is Apple's mark in pure black #000000; PayPal is PayPal's own current wordmark (https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg, 2026-12-09, placed in Figma); Google Pay is Google's pill-shaped mark. Card versions get the card badges' white card with a 1px #D6DCE5 inside border; marks with their own shape (Apple Pay, Google Pay) and the bare logos keep theirs.",
   "marks": [
    {
     "brand": "applepay",
@@ -279,9 +279,9 @@
      "node": "4693:152",
      "name": "Name=ApplePay"
     },
-    "placement": "card",
-    "viewBox": "2.24066 2 62 40",
-    "width": 62,
+    "placement": "mark",
+    "viewBox": "2 2 62.4814 40",
+    "width": 62.4814,
     "height": 40,
     "file": "badges/applepay.svg"
    },
@@ -307,10 +307,10 @@
      "node": "4693:149",
      "name": "Name=GooglePay"
     },
-    "placement": "card",
-    "viewBox": "2.24066 2 62 40",
-    "width": 62,
-    "height": 40,
+    "placement": "mark",
+    "viewBox": "2 2 78 41",
+    "width": 78,
+    "height": 41,
     "file": "badges/googlepay.svg"
    },
    {
@@ -336,8 +336,8 @@
      "name": "Name=PayPal"
     },
     "placement": "card",
-    "viewBox": "2.24066 2 62 40",
-    "width": 62,
+    "viewBox": "2.00067 2 62.48 40",
+    "width": 62.48,
     "height": 40,
     "file": "badges/paypal.svg"
    },
@@ -350,10 +350,66 @@
      "name": "Name=PayPalIcon"
     },
     "placement": "mark",
-    "viewBox": "0 0 71 18.9459",
+    "viewBox": "0 0 71 23.8256",
     "width": 71,
-    "height": 18.9459,
+    "height": 23.8256,
     "file": "badges/paypal-logo.svg"
+   },
+   {
+    "brand": "venmo",
+    "name": "Venmo",
+    "source": "source/figma/Venmo.svg",
+    "figma": {
+     "node": "3737:2644",
+     "name": "icon-venmo (Payment Badges row)"
+    },
+    "placement": "card",
+    "viewBox": "40 20 63 40",
+    "width": 63,
+    "height": 40,
+    "file": "badges/venmo.svg"
+   },
+   {
+    "brand": "amazonpay",
+    "name": "Amazon Pay",
+    "source": "source/figma/AmazonPay.svg",
+    "figma": {
+     "node": "3737:2682",
+     "name": "icon-amazon-pay (Payment Badges row)"
+    },
+    "placement": "card",
+    "viewBox": "40 20 63 40",
+    "width": 63,
+    "height": 40,
+    "file": "badges/amazonpay.svg"
+   },
+   {
+    "brand": "square",
+    "name": "Square",
+    "source": "source/figma/Square.svg",
+    "figma": {
+     "node": "3737:2696",
+     "name": "icon-square (Payment Badges row)"
+    },
+    "placement": "card",
+    "viewBox": "40 20 63 40",
+    "width": 63,
+    "height": 40,
+    "file": "badges/square.svg"
+   },
+   {
+    "brand": "stripe",
+    "name": "Stripe",
+    "source": "source/figma/Stripe.svg",
+    "figma": {
+     "node": "3737:2708",
+     "name": "icon-stripe (Payment Badges row)"
+    },
+    "placement": "card",
+    "viewBox": "40 20 63 40",
+    "width": 63,
+    "height": 40,
+    "file": "badges/stripe.svg"
    }
   ]
  }

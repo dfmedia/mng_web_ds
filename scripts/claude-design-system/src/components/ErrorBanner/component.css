@@ -18,3 +18,5 @@
   font-size: var(--mng-font-size-14); line-height: normal; color: var(--mng-color-gray-min);
 }
 .mngds-error-banner__link { white-space: nowrap; }
+/* Links on gray/600 use primary-dark (Karl, 2026-12-09): primary is under 4.5:1 there on Orlando Sentinel and Daily Herald. */
+.mngds-error-banner { --mng-non-button-hyperlink-base-label-color: var(--mng-color-theme-primary-dark); --mng-non-button-hyperlink-base-root-border-color: var(--mng-color-theme-primary-dark); --mng-non-button-hyperlink-state-infocus-underline-border-color: var(--mng-color-theme-primary-dark); }
