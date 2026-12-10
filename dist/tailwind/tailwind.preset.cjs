@@ -24,7 +24,8 @@ module.exports = {
           "panel": "#f1f1f1"
         },
         "surface": {
-          "nav-panel": "#fbfbfb"
+          "nav-panel": "#fbfbfb",
+          "overlay": "rgba(0, 0, 0, 0.5)"
         },
         "tributes": {
           "primary-lighter": "#f15f87",

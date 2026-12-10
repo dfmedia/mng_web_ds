@@ -4,7 +4,7 @@
  "read": "2026-12-10",
  "counts": {
   "collections": {
-   "Colors": 33,
+   "Colors": 34,
    "Type Primitives": 33,
    "Typeography Tokens": 110,
    "Typography Theme": 7,
@@ -17,7 +17,7 @@
  },
  "hashes": {
   "collections": {
-   "Colors": "14cfea45c67f10",
+   "Colors": "1d502661131e47",
    "Type Primitives": "077f2b7148a7ab",
    "Typeography Tokens": "0b5b4326362dd5",
    "Typography Theme": "003945fc31d96f",
@@ -271,36 +271,6 @@
     ]
    },
    {
-    "name": "color/theme/primary-lighter",
-    "type": "COLOR",
-    "values": {
-     "MeasuredVibrant": "#717fd1",
-     "ModernEarthy": "#fe521e",
-     "BoldCoastal": "#1799a5",
-     "DenverPost": "#c81632",
-     "Endless Tributes": "#f15f87",
-     "Chicago Tribune": "#1583db",
-     "South Florida Sun Sentinel": "#4a92af",
-     "Orlando Sentinel": "#5c95dd",
-     "Daily Herald": "#3b97dc",
-     "The Mercury News + East Bay Times": "#a0d0ed",
-     "St. Paul Pioneer Press": "#0187e0",
-     "Petaluma Argus-Courier": "#a8681a",
-     "The Press Democrat": "#d10f14",
-     "The Sonoma Index-Tribune": "#149de6",
-     "Morning Call": "#5399c4",
-     "21C Michigan Sites (Combined)": "#3e7cb2",
-     "NEPA-PMP": "#717fd1",
-     "Boston Herald": "#3c81c7",
-     "Hartford Courant": "#5796bd",
-     "GrowthSpotter": "#529950"
-    },
-    "description": "Theme primary ramp — lighter step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/tributes/primary-lighter (#F15F87) — the prior UI Style Guide value (#A39C8A) was a row-misalignment error that actually matched the Tan swatch, not this ramp step.",
-    "scopes": [
-     "ALL_SCOPES"
-    ]
-   },
-   {
     "name": "color/gray/max",
     "type": "COLOR",
     "values": {
@@ -326,6 +296,36 @@
      "GrowthSpotter": "#ffffff"
     },
     "description": "",
+    "scopes": [
+     "ALL_SCOPES"
+    ]
+   },
+   {
+    "name": "color/theme/primary-lighter",
+    "type": "COLOR",
+    "values": {
+     "MeasuredVibrant": "#717fd1",
+     "ModernEarthy": "#fe521e",
+     "BoldCoastal": "#1799a5",
+     "DenverPost": "#c81632",
+     "Endless Tributes": "#f15f87",
+     "Chicago Tribune": "#1583db",
+     "South Florida Sun Sentinel": "#4a92af",
+     "Orlando Sentinel": "#5c95dd",
+     "Daily Herald": "#3b97dc",
+     "The Mercury News + East Bay Times": "#a0d0ed",
+     "St. Paul Pioneer Press": "#0187e0",
+     "Petaluma Argus-Courier": "#a8681a",
+     "The Press Democrat": "#d10f14",
+     "The Sonoma Index-Tribune": "#149de6",
+     "Morning Call": "#5399c4",
+     "21C Michigan Sites (Combined)": "#3e7cb2",
+     "NEPA-PMP": "#717fd1",
+     "Boston Herald": "#3c81c7",
+     "Hartford Courant": "#5796bd",
+     "GrowthSpotter": "#529950"
+    },
+    "description": "Theme primary ramp — lighter step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/tributes/primary-lighter (#F15F87) — the prior UI Style Guide value (#A39C8A) was a row-misalignment error that actually matched the Tan swatch, not this ramp step.",
     "scopes": [
      "ALL_SCOPES"
     ]
@@ -1016,6 +1016,36 @@
      "GrowthSpotter": "#e8e6e2"
     },
     "description": "",
+    "scopes": [
+     "ALL_SCOPES"
+    ]
+   },
+   {
+    "name": "color/surface/overlay",
+    "type": "COLOR",
+    "values": {
+     "MeasuredVibrant": "#000000@0.5",
+     "ModernEarthy": "#000000@0.5",
+     "BoldCoastal": "#000000@0.5",
+     "DenverPost": "#000000@0.5",
+     "Endless Tributes": "#000000@0.5",
+     "Chicago Tribune": "#000000@0.5",
+     "South Florida Sun Sentinel": "#000000@0.5",
+     "Orlando Sentinel": "#000000@0.5",
+     "Daily Herald": "#000000@0.5",
+     "The Mercury News + East Bay Times": "#000000@0.5",
+     "St. Paul Pioneer Press": "#000000@0.5",
+     "Petaluma Argus-Courier": "#000000@0.5",
+     "The Press Democrat": "#000000@0.5",
+     "The Sonoma Index-Tribune": "#000000@0.5",
+     "Morning Call": "#000000@0.5",
+     "21C Michigan Sites (Combined)": "#000000@0.5",
+     "NEPA-PMP": "#000000@0.5",
+     "Boston Herald": "#000000@0.5",
+     "Hartford Courant": "#000000@0.5",
+     "GrowthSpotter": "#000000@0.5"
+    },
+    "description": "Page overlay behind modals and drawers: black at 50% (ModalsCenter's overlay). Same in every theme. Karl, 2026-12-10.",
     "scopes": [
      "ALL_SCOPES"
     ]

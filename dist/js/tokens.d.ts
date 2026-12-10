@@ -22,6 +22,7 @@ export declare const core: {
     };
     surface: {
       "nav-panel": string;
+      overlay: string;
     };
     tributes: {
       "primary-lighter": string;

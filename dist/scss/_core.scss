@@ -13,6 +13,7 @@ $mng-color-feedback-medium: #856a00;
 $mng-color-feedback-high-error: #cc2b27;
 $mng-color-neutral-panel: #f1f1f1;
 $mng-color-surface-nav-panel: #fbfbfb;
+$mng-color-surface-overlay: rgba(0, 0, 0, 0.5);
 $mng-color-tributes-primary-lighter: #f15f87;
 $mng-color-tributes-primary-light: #c00c3d;
 $mng-color-tributes-primary: #8d092d;
@@ -104,6 +105,7 @@ $mng-core: (
   "color-feedback-high-error": $mng-color-feedback-high-error,
   "color-neutral-panel": $mng-color-neutral-panel,
   "color-surface-nav-panel": $mng-color-surface-nav-panel,
+  "color-surface-overlay": $mng-color-surface-overlay,
   "color-tributes-primary-lighter": $mng-color-tributes-primary-lighter,
   "color-tributes-primary-light": $mng-color-tributes-primary-light,
   "color-tributes-primary": $mng-color-tributes-primary,

@@ -22,7 +22,8 @@ export const core = {
       "panel": "#f1f1f1"
     },
     "surface": {
-      "nav-panel": "#fbfbfb"
+      "nav-panel": "#fbfbfb",
+      "overlay": "rgba(0, 0, 0, 0.5)"
     },
     "tributes": {
       "primary-lighter": "#f15f87",
@@ -1976,6 +1977,7 @@ export const cssVars = {
   "color.feedback.high-error": "var(--mng-color-feedback-high-error)",
   "color.neutral.panel": "var(--mng-color-neutral-panel)",
   "color.surface.nav-panel": "var(--mng-color-surface-nav-panel)",
+  "color.surface.overlay": "var(--mng-color-surface-overlay)",
   "color.tributes.primary-lighter": "var(--mng-color-tributes-primary-lighter)",
   "color.tributes.primary-light": "var(--mng-color-tributes-primary-light)",
   "color.tributes.primary": "var(--mng-color-tributes-primary)",

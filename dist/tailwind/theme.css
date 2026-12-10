@@ -16,6 +16,7 @@
   --color-feedback-high-error: #cc2b27;
   --color-neutral-panel: #f1f1f1;
   --color-surface-nav-panel: #fbfbfb;
+  --color-surface-overlay: rgba(0, 0, 0, 0.5);
   --color-tributes-primary-lighter: #f15f87;
   --color-tributes-primary-light: #c00c3d;
   --color-tributes-primary: #8d092d;

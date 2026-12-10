@@ -76,6 +76,11 @@
           "color": "#fbfbfb"
         },
         {
+          "slug": "surface-overlay",
+          "name": "Surface Overlay",
+          "color": "rgba(0, 0, 0, 0.5)"
+        },
+        {
           "slug": "tributes-primary-lighter",
           "name": "Tributes Primary Lighter",
           "color": "#f15f87"

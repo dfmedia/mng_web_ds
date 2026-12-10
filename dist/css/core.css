@@ -28,6 +28,8 @@
   --mng-color-neutral-panel-rgb: 241 241 241;
   --mng-color-surface-nav-panel: #fbfbfb;
   --mng-color-surface-nav-panel-rgb: 251 251 251;
+  --mng-color-surface-overlay: rgba(0, 0, 0, 0.5);
+  --mng-color-surface-overlay-rgb: 0 0 0;
   --mng-color-tributes-primary-lighter: #f15f87;
   --mng-color-tributes-primary-lighter-rgb: 241 95 135;
   --mng-color-tributes-primary-light: #c00c3d;
