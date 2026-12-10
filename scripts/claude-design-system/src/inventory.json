@@ -297,8 +297,8 @@
      "name": "ModalsOffset",
      "where": "Modal Panels, 6497:6263",
      "status": "Removed",
-     "note": "Not part of the design system (Karl, 2026-10-29).",
-     "updated": "2026-10-29"
+     "note": "Not part of the design system (Karl, 2026-10-29). Deleted from Figma 2026-12-10; Social One Tap uses the Login Panel's Position=NearLogin.",
+     "updated": "2026-12-10"
     },
         {
      "name": "Login Panel",

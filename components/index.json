@@ -690,22 +690,6 @@
       "exported": "2026-12-03"
     },
     {
-      "slug": "modals-offset",
-      "name": "ModalsOffset",
-      "group": "overlays",
-      "layer": "core",
-      "path": "components/core/modals-offset/",
-      "figma": {
-        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
-        "node": "6497:6263",
-        "set": "ModalsOffset"
-      },
-      "variants": 9,
-      "instances": 0,
-      "knownIssues": 2,
-      "exported": "2026-12-03"
-    },
-    {
       "slug": "popover",
       "name": "Popover",
       "group": "overlays",
