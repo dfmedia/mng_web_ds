@@ -4,6 +4,7 @@
 - **Where it goes** (Karl, 2026-11-24): the design prefers the 48px Spinner in the content area wherever possible, so the buttons keep their labels; inside a button it is 20px with a waiting label (Button Primary / Tertiary State=Loading). Production shows it inside buttons today.
 - **Ring** (Karl, 2026-11-24): always 1/8 of the size, so it scales with the spinner: 2.5px at 20px, 6px at 48px (was 4px at 48px).
 - **Speed** (Karl, 2026-11-24): one turn every 0.8s, linear; with reduced motion, one turn every 2s.
+- 2026-12-10: one turn is `motion/duration/800` with `motion/easing/linear`, `motion/duration/2000` with reduced motion (same values).
 
 ### Behavior (Gherkin)
 

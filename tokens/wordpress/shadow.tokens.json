@@ -1,0 +1,48 @@
+{
+  "$description": "MNG Web Design System WordPress shadows. Generated from the WordPress Elements shadow/* effect styles (read by extract.js in that file, saved by save-snapshot.py --wordpress); never edit by hand. Production values on purpose, so offsets and blur are literals.",
+  "shadow": {
+    "$type": "shadow",
+    "masthead": {
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.25,
+          "hex": "#000000"
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 3,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 3,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        },
+        "inset": false
+      },
+      "$description": "The Masthead's condensed (scrolled) bar and the masthead search bar, as production's condensed header (.site-header.headroom--not-top, ocregister.com, checked 2026-12-07). Production values on purpose (Karl, 2026-10-23).",
+      "$extensions": {
+        "com.mng": {
+          "figma": {
+            "file": "WordPress Elements",
+            "effectStyle": "shadow/masthead"
+          },
+          "rgba": "rgba(0, 0, 0, 0.25)",
+          "hex8": "#00000040"
+        }
+      }
+    }
+  }
+}

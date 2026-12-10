@@ -71,6 +71,18 @@ $mng-radius-field: 3px;
 $mng-shadow-sm: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
 $mng-shadow-md: 0px 4px 8px 0px rgba(0, 0, 0, 0.2);
 $mng-shadow-lg: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+$mng-opacity-33: 0.33;
+$mng-opacity-50: 0.5;
+$mng-motion-duration-150: 150ms;
+$mng-motion-duration-250: 250ms;
+$mng-motion-duration-560: 560ms;
+$mng-motion-duration-800: 800ms;
+$mng-motion-duration-2000: 2000ms;
+$mng-motion-duration-3000: 3000ms;
+$mng-motion-easing-ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+$mng-motion-easing-ease-in-out: cubic-bezier(0.42, 0, 0.58, 1);
+$mng-motion-easing-linear: cubic-bezier(0, 0, 1, 1);
+$mng-motion-easing-panel: cubic-bezier(0.2, 0.7, 0.2, 1);
 $mng-breakpoint-fold: 340px;
 $mng-breakpoint-mobile: 360px;
 $mng-breakpoint-tablet: 768px;
@@ -150,6 +162,18 @@ $mng-core: (
   "shadow-sm": $mng-shadow-sm,
   "shadow-md": $mng-shadow-md,
   "shadow-lg": $mng-shadow-lg,
+  "opacity-33": $mng-opacity-33,
+  "opacity-50": $mng-opacity-50,
+  "motion-duration-150": $mng-motion-duration-150,
+  "motion-duration-250": $mng-motion-duration-250,
+  "motion-duration-560": $mng-motion-duration-560,
+  "motion-duration-800": $mng-motion-duration-800,
+  "motion-duration-2000": $mng-motion-duration-2000,
+  "motion-duration-3000": $mng-motion-duration-3000,
+  "motion-easing-ease": $mng-motion-easing-ease,
+  "motion-easing-ease-in-out": $mng-motion-easing-ease-in-out,
+  "motion-easing-linear": $mng-motion-easing-linear,
+  "motion-easing-panel": $mng-motion-easing-panel,
   "breakpoint-fold": $mng-breakpoint-fold,
   "breakpoint-mobile": $mng-breakpoint-mobile,
   "breakpoint-tablet": $mng-breakpoint-tablet,

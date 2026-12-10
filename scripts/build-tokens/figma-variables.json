@@ -1,26 +1,32 @@
 {
- "$description": "Snapshot of the MNG Web Design System Figma variables and shadow/* effect styles (file jFHYqhZbJjvWQmDI4myCsd), from one full read with scripts/build-tokens/extract.js through the Desktop Bridge plugin, saved by scripts/build-tokens/save-snapshot.py; never edit by hand. \"read\" is the date of that read; \"counts\" and \"hashes\" are what the read reported, and the saved data matches them. Input for make-tokens.py. Dashboard Typography is not included yet (Reader Dashboard tokens are added to core when ready).",
+ "$description": "Snapshot of the MNG Web Design System Figma variables and shadow/* effect styles (file jFHYqhZbJjvWQmDI4myCsd), from one full read with scripts/build-tokens/extract.js through the Desktop Bridge plugin, saved by scripts/build-tokens/save-snapshot.py; never edit by hand. \"read\" is the date of that read; \"counts\" and \"hashes\" are what the read reported, and the saved data matches them. wordpressEffectStyles: the WordPress Elements shadow/* effect styles (shadow/masthead), read the same way in that file. Input for make-tokens.py. Dashboard Typography is not included yet (Reader Dashboard tokens are added to core when ready).",
  "file": "jFHYqhZbJjvWQmDI4myCsd",
- "read": "2026-12-04",
+ "read": "2026-12-10",
  "counts": {
   "collections": {
    "Colors": 33,
    "Type Primitives": 33,
    "Typeography Tokens": 110,
    "Typography Theme": 7,
-   "Spacing & Radius": 14
+   "Spacing & Radius": 14,
+   "Opacity": 2,
+   "Motion": 10
   },
-  "effectStyles": 3
+  "effectStyles": 3,
+  "wordpressEffectStyles": 1
  },
  "hashes": {
   "collections": {
-   "Colors": "0f620e8d19d02a",
+   "Colors": "14cfea45c67f10",
    "Type Primitives": "077f2b7148a7ab",
    "Typeography Tokens": "0b5b4326362dd5",
    "Typography Theme": "003945fc31d96f",
-   "Spacing & Radius": "1ee232b556ebf5"
+   "Spacing & Radius": "1ee232b556ebf5",
+   "Opacity": "149c6c2ed9e54e",
+   "Motion": "1a3bdf60bf46b6"
   },
-  "effectStyles": "0f6040d9ec89ac"
+  "effectStyles": "0f6040d9ec89ac",
+  "wordpressEffectStyles": "00719df3b843e7"
  },
  "collections": {
   "Colors": [
@@ -265,36 +271,6 @@
     ]
    },
    {
-    "name": "color/gray/max",
-    "type": "COLOR",
-    "values": {
-     "MeasuredVibrant": "#ffffff",
-     "ModernEarthy": "#ffffff",
-     "BoldCoastal": "#ffffff",
-     "DenverPost": "#ffffff",
-     "Endless Tributes": "#ffffff",
-     "Chicago Tribune": "#ffffff",
-     "South Florida Sun Sentinel": "#ffffff",
-     "Orlando Sentinel": "#ffffff",
-     "Daily Herald": "#ffffff",
-     "The Mercury News + East Bay Times": "#ffffff",
-     "St. Paul Pioneer Press": "#ffffff",
-     "Petaluma Argus-Courier": "#ffffff",
-     "The Press Democrat": "#ffffff",
-     "The Sonoma Index-Tribune": "#ffffff",
-     "Morning Call": "#ffffff",
-     "21C Michigan Sites (Combined)": "#ffffff",
-     "NEPA-PMP": "#ffffff",
-     "Boston Herald": "#ffffff",
-     "Hartford Courant": "#ffffff",
-     "GrowthSpotter": "#ffffff"
-    },
-    "description": "",
-    "scopes": [
-     "ALL_SCOPES"
-    ]
-   },
-   {
     "name": "color/theme/primary-lighter",
     "type": "COLOR",
     "values": {
@@ -320,6 +296,36 @@
      "GrowthSpotter": "#529950"
     },
     "description": "Theme primary ramp — lighter step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/tributes/primary-lighter (#F15F87) — the prior UI Style Guide value (#A39C8A) was a row-misalignment error that actually matched the Tan swatch, not this ramp step.",
+    "scopes": [
+     "ALL_SCOPES"
+    ]
+   },
+   {
+    "name": "color/gray/max",
+    "type": "COLOR",
+    "values": {
+     "MeasuredVibrant": "#ffffff",
+     "ModernEarthy": "#ffffff",
+     "BoldCoastal": "#ffffff",
+     "DenverPost": "#ffffff",
+     "Endless Tributes": "#ffffff",
+     "Chicago Tribune": "#ffffff",
+     "South Florida Sun Sentinel": "#ffffff",
+     "Orlando Sentinel": "#ffffff",
+     "Daily Herald": "#ffffff",
+     "The Mercury News + East Bay Times": "#ffffff",
+     "St. Paul Pioneer Press": "#ffffff",
+     "Petaluma Argus-Courier": "#ffffff",
+     "The Press Democrat": "#ffffff",
+     "The Sonoma Index-Tribune": "#ffffff",
+     "Morning Call": "#ffffff",
+     "21C Michigan Sites (Combined)": "#ffffff",
+     "NEPA-PMP": "#ffffff",
+     "Boston Herald": "#ffffff",
+     "Hartford Courant": "#ffffff",
+     "GrowthSpotter": "#ffffff"
+    },
+    "description": "",
     "scopes": [
      "ALL_SCOPES"
     ]
@@ -2840,6 +2846,122 @@
      "GAP"
     ]
    }
+  ],
+  "Opacity": [
+   {
+    "name": "opacity/33",
+    "type": "FLOAT",
+    "values": {
+     "Value": 33
+    },
+    "description": "33%: the newspaper pulse's low point (Loading Animation page, Newspaper pulse: \"fades to about a third\"). Added 2026-12-10 (Karl, For You).",
+    "scopes": [
+     "OPACITY"
+    ]
+   },
+   {
+    "name": "opacity/50",
+    "type": "FLOAT",
+    "values": {
+     "Value": 50
+    },
+    "description": "50%: black overlays behind modals and the push navigation drawer (production body::before and the modal overlay, black 50%). Use with color/gray/black. Added 2026-12-10 (Karl, For You).",
+    "scopes": [
+     "OPACITY"
+    ]
+   }
+  ],
+  "Motion": [
+   {
+    "name": "motion/duration/150",
+    "type": "FLOAT",
+    "values": {
+     "Value": 150
+    },
+    "description": "150ms. Card hover: the Blocks cards' border and shadow (ease). Added 2026-12-10 (Karl, For You).",
+    "scopes": []
+   },
+   {
+    "name": "motion/duration/250",
+    "type": "FLOAT",
+    "values": {
+     "Value": 250
+    },
+    "description": "250ms. Push navigation drawer and the account menu panel slide; Tab Nav scroll (ease-in-out). Added 2026-12-10 (Karl, For You).",
+    "scopes": []
+   },
+   {
+    "name": "motion/duration/560",
+    "type": "FLOAT",
+    "values": {
+     "Value": 560
+    },
+    "description": "560ms. BestReviews nav dropdown panel pull-down (motion/easing/panel). Added 2026-12-10 (Karl, For You).",
+    "scopes": []
+   },
+   {
+    "name": "motion/duration/800",
+    "type": "FLOAT",
+    "values": {
+     "Value": 800
+    },
+    "description": "800ms. One Spinner turn (linear). Added 2026-12-10 (Karl, For You).",
+    "scopes": []
+   },
+   {
+    "name": "motion/duration/2000",
+    "type": "FLOAT",
+    "values": {
+     "Value": 2000
+    },
+    "description": "2000ms. Loading dots: one cycle of the three dots after a loading message; also one Spinner turn with reduced motion. Added 2026-12-10 (Karl, For You).",
+    "scopes": []
+   },
+   {
+    "name": "motion/duration/3000",
+    "type": "FLOAT",
+    "values": {
+     "Value": 3000
+    },
+    "description": "3000ms. Newspaper pulse: one cycle (ease-in-out). Added 2026-12-10 (Karl, For You).",
+    "scopes": []
+   },
+   {
+    "name": "motion/easing/ease",
+    "type": "STRING",
+    "values": {
+     "Value": "0.25, 0.1, 0.25, 1"
+    },
+    "description": "Cubic Bézier control points x1, y1, x2, y2. CSS ease. Card hover (Blocks cards). Added 2026-12-10 (Karl, For You).",
+    "scopes": []
+   },
+   {
+    "name": "motion/easing/ease-in-out",
+    "type": "STRING",
+    "values": {
+     "Value": "0.42, 0, 0.58, 1"
+    },
+    "description": "Cubic Bézier control points x1, y1, x2, y2. CSS ease-in-out. Push navigation, account menu slide, newspaper pulse. Added 2026-12-10 (Karl, For You).",
+    "scopes": []
+   },
+   {
+    "name": "motion/easing/linear",
+    "type": "STRING",
+    "values": {
+     "Value": "0, 0, 1, 1"
+    },
+    "description": "Cubic Bézier control points x1, y1, x2, y2. CSS linear. Spinner turn. Added 2026-12-10 (Karl, For You).",
+    "scopes": []
+   },
+   {
+    "name": "motion/easing/panel",
+    "type": "STRING",
+    "values": {
+     "Value": "0.2, 0.7, 0.2, 1"
+    },
+    "description": "Cubic Bézier control points x1, y1, x2, y2. cubic-bezier(.2, .7, .2, 1): the BestReviews nav dropdown panel pull-down (fast start, soft stop). Added 2026-12-10 (Karl, For You).",
+    "scopes": []
+   }
   ]
  },
  "effectStyles": {
@@ -2881,6 +3003,18 @@
     "offsetY": "spacing/100"
    },
    "description": "Anything floating over the page: modals (including panels fixed to the bottom of the screen), dropdowns, menus, tooltips. 0 8px 16px 0, black 20%. Offset y spacing/100, blur spacing/200. Added 2026-10-23 (Karl, option A)."
+  }
+ },
+ "wordpressEffectStyles": {
+  "shadow/masthead": {
+   "type": "DROP_SHADOW",
+   "offsetX": 0,
+   "offsetY": 3,
+   "blur": 3,
+   "spread": 0,
+   "color": "#000000@0.25",
+   "bound": {},
+   "description": "Masthead shadow when scrolled, as in production on every theme (.site-header.headroom--not-top { box-shadow: 0 3px 3px rgba(0,0,0,.25) }). Kept at production values on purpose (Karl, 2026-10-23); everything else uses the MNG Web Design System shadow/sm, md and lg. Also the masthead search bar (#search-bar), same value."
   }
  }
 }

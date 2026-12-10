@@ -111,5 +111,6 @@
   "breakpoint.wordpress-grid.l": "1040px",
   "breakpoint.wordpress-grid.l.rem": "65rem",
   "breakpoint.wordpress-grid.xl": "1280px",
-  "breakpoint.wordpress-grid.xl.rem": "80rem"
+  "breakpoint.wordpress-grid.xl.rem": "80rem",
+  "shadow.masthead": "0px 3px 3px 0px rgba(0, 0, 0, 0.25)"
 }

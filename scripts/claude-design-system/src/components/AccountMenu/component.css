@@ -47,7 +47,7 @@
 .mngds-account-menu--full-width .mngds-account-menu__panel--dropdown { position: fixed; top: 0; left: 0; right: 0; width: auto; }
 /* 40% black scrim behind (production rgba(0,0,0,.4)); 50% behind the logged-out panel. It takes the click that closes the menu. */
 .mngds-account-menu__scrim { position: fixed; inset: 0; z-index: 0; background: color-mix(in srgb, var(--mng-color-gray-black) 40%, transparent); }
-.mngds-account-menu__scrim--panel { background: color-mix(in srgb, var(--mng-color-gray-black) 50%, transparent); }
+.mngds-account-menu__scrim--panel { background: color-mix(in srgb, var(--mng-color-gray-black) calc(var(--mng-opacity-50) * 100%), transparent); }
 
 .mngds-account-menu__header {
   display: flex; flex-direction: column; min-width: 0;
@@ -115,7 +115,7 @@
   position: fixed; z-index: 1; top: var(--mng-account-menu-view-closed-root-height); right: 0; bottom: 0; width: var(--mng-account-menu-view-open-root-width);
   display: flex; flex-direction: column; overflow-y: auto; background: var(--mng-account-menu-base-menu-main-background);
   border-top: var(--mng-account-menu-base-menu-main-body-border-top-width) solid var(--mng-account-menu-base-menu-main-body-border-color);
-  animation: mngds-account-menu-slide 250ms ease-in-out;
+  animation: mngds-account-menu-slide var(--mng-motion-duration-250) var(--mng-motion-easing-ease-in-out);
 }
 @keyframes mngds-account-menu-slide { from { transform: translateX(100%); } to { transform: none; } }
 @media (prefers-reduced-motion: reduce) { .mngds-account-menu__panel--slide { animation: none; } }

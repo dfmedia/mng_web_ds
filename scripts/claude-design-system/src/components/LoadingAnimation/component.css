@@ -1,5 +1,5 @@
-/* LoadingAnimation: centered column, animation above the message. Values from the Loading Animation page specs.
-   Durations and the pulse's low point are literals until the motion and opacity tokens land (review pull request). */
+/* LoadingAnimation: centered column, animation above the message. Values from the Loading Animation page specs;
+   durations, easing and the pulse's low point from the motion and opacity tokens (2026-12-10). */
 .mngds-loading-animation {
   box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center;
   gap: var(--mng-spacing-300); /* Newspaper pulse: 24px between the newspaper and the message */
@@ -7,9 +7,9 @@
 }
 .mngds-loading-animation--spinner { gap: var(--mng-spacing-200); } /* Spinner: message 16px below */
 .mngds-loading-animation__graphic { display: flex; align-items: center; justify-content: center; width: 96px; height: 96px; flex: none; }
-.mngds-loading-animation__newspaper { color: var(--mng-color-gray-300); animation: mngds-loading-animation-pulse 3s ease-in-out infinite; }
+.mngds-loading-animation__newspaper { color: var(--mng-color-gray-300); animation: mngds-loading-animation-pulse var(--mng-motion-duration-3000) var(--mng-motion-easing-ease-in-out) infinite; }
 /* Fades to about a third and shrinks slightly, then returns (Figma: Newspaper Pulse Container spec). */
-@keyframes mngds-loading-animation-pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.33; transform: scale(0.92); } }
+@keyframes mngds-loading-animation-pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: var(--mng-opacity-33); transform: scale(0.92); } }
 .mngds-loading-animation__message {
   margin: 0; max-width: 100%;
   font-family: var(--mng-font-family-noto-sans), sans-serif; font-weight: var(--mng-font-weight-regular);
@@ -20,7 +20,7 @@
 /* The dots follow the last word (no break before them): three bold periods, each fading in about 0.33s after the
    last, a 2s cycle. */
 .mngds-loading-animation__dots { font-weight: var(--mng-font-weight-bold); white-space: nowrap; letter-spacing: 1px; }
-.mngds-loading-animation__dots span { animation: mngds-loading-animation-dot 2s infinite; }
+.mngds-loading-animation__dots span { animation: mngds-loading-animation-dot var(--mng-motion-duration-2000) var(--mng-motion-easing-ease) infinite; }
 .mngds-loading-animation__dots span:nth-child(2) { animation-delay: 0.33s; }
 .mngds-loading-animation__dots span:nth-child(3) { animation-delay: 0.66s; }
 @keyframes mngds-loading-animation-dot { 0% { opacity: 0; } 20%, 70% { opacity: 1; } 100% { opacity: 0; } }
