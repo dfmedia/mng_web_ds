@@ -300,13 +300,7 @@
      "note": "Not part of the design system (Karl, 2026-10-29).",
      "updated": "2026-10-29"
     },
-    {
-     "name": "Modals/Desktop",
-     "where": "Was Modal Panels, 4694:1966 (deleted from the main library)",
-     "status": "To review",
-     "note": "Older one-off modal (Desktop only, close circle on the card's corner), the predecessor of ModalsCenter. Checked 2026-12-10: no longer in the main library; 2 instances survive in Reader Dashboard v2.0 (Newsletters page), plus 1 of an older Modals set (Device=TabletH). To swap to ModalsCenter (Karl's go-ahead)."
-    },
-    {
+        {
      "name": "Login Panel",
      "where": "Embedded Login | 2026.11.20, 7654:903 (12 variants)",
      "status": "In system",
