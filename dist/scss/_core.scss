@@ -13,7 +13,7 @@ $mng-color-feedback-medium: #856a00;
 $mng-color-feedback-high-error: #cc2b27;
 $mng-color-neutral-panel: #f1f1f1;
 $mng-color-surface-nav-panel: #fbfbfb;
-$mng-color-surface-overlay: rgba(0, 0, 0, 0.5);
+$mng-color-surface-overlay: rgba(0, 0, 0, 0.33);
 $mng-color-tributes-primary-lighter: #f15f87;
 $mng-color-tributes-primary-light: #c00c3d;
 $mng-color-tributes-primary: #8d092d;
@@ -72,6 +72,7 @@ $mng-radius-field: 3px;
 $mng-shadow-sm: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
 $mng-shadow-md: 0px 4px 8px 0px rgba(0, 0, 0, 0.2);
 $mng-shadow-lg: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+$mng-shadow-sticky: 0px 0px 8px 0px rgba(0, 0, 0, 0.25);
 $mng-opacity-33: 0.33;
 $mng-opacity-50: 0.5;
 $mng-motion-duration-150: 150ms;
@@ -164,6 +165,7 @@ $mng-core: (
   "shadow-sm": $mng-shadow-sm,
   "shadow-md": $mng-shadow-md,
   "shadow-lg": $mng-shadow-lg,
+  "shadow-sticky": $mng-shadow-sticky,
   "opacity-33": $mng-opacity-33,
   "opacity-50": $mng-opacity-50,
   "motion-duration-150": $mng-motion-duration-150,

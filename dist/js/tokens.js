@@ -23,7 +23,7 @@ export const core = {
     },
     "surface": {
       "nav-panel": "#fbfbfb",
-      "overlay": "rgba(0, 0, 0, 0.5)"
+      "overlay": "rgba(0, 0, 0, 0.33)"
     },
     "tributes": {
       "primary-lighter": "#f15f87",
@@ -110,7 +110,8 @@ export const core = {
   "shadow": {
     "sm": "0px 4px 4px 0px rgba(0, 0, 0, 0.25)",
     "md": "0px 4px 8px 0px rgba(0, 0, 0, 0.2)",
-    "lg": "0px 8px 16px 0px rgba(0, 0, 0, 0.2)"
+    "lg": "0px 8px 16px 0px rgba(0, 0, 0, 0.2)",
+    "sticky": "0px 0px 8px 0px rgba(0, 0, 0, 0.25)"
   },
   "opacity": {
     "33": "0.33",
@@ -2036,6 +2037,7 @@ export const cssVars = {
   "shadow.sm": "var(--mng-shadow-sm)",
   "shadow.md": "var(--mng-shadow-md)",
   "shadow.lg": "var(--mng-shadow-lg)",
+  "shadow.sticky": "var(--mng-shadow-sticky)",
   "opacity.33": "var(--mng-opacity-33)",
   "opacity.50": "var(--mng-opacity-50)",
   "motion.duration.150": "var(--mng-motion-duration-150)",

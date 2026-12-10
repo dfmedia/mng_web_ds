@@ -110,6 +110,7 @@ export declare const core: {
     sm: string;
     md: string;
     lg: string;
+    sticky: string;
   };
   opacity: {
     "33": string;

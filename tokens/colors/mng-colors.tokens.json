@@ -23,7 +23,7 @@
   },
   "surface": {
    "nav-panel": {"$value": "#fbfbfb"},
-   "overlay": {"$value": "#000000", "$description": "Page overlay behind modals and drawers: black at 50% (ModalsCenter's overlay); the alpha comes from Figma. Karl, 2026-12-10."}
+   "overlay": {"$value": "#000000", "$description": "Page overlay behind every modal, login panel and drawer: black at 33%; the alpha comes from Figma. Karl, 2026-12-10 (was 50%, ModalsCenter's old overlay)."}
   },
   "tributes": {
    "primary-lighter": {"$value": "#f15f87"},
