@@ -25,7 +25,7 @@
    "Opacity": "149c6c2ed9e54e",
    "Motion": "1a3bdf60bf46b6"
   },
-  "effectStyles": "0141b0765c7e1a",
+  "effectStyles": "0fe95fab3186ba",
   "wordpressEffectStyles": "00719df3b843e7"
  },
  "collections": {
@@ -3032,7 +3032,7 @@
     "offsetY": "spacing/100",
     "radius": "spacing/200"
    },
-   "description": "Anything floating over the page: modals (including panels fixed to the bottom of the screen), dropdowns, menus, tooltips. 0 8px 16px 0, black 20%. Offset y spacing/100, blur spacing/200. Added 2026-10-23 (Karl, option A)."
+   "description": "Anything floating over the page: modals (ModalsCenter, the Login Panel, panels fixed to the bottom of the screen), the AccountMenu, Toggletips and Popovers, dropdowns and menus. Not mastheads or push nav. 0 8px 16px 0, black 20%. Offset y spacing/100, blur spacing/200. Added 2026-10-23 (Karl, option A); Login Panel and AccountMenu moved to it 2026-12-10 (Karl)."
   },
   "shadow/sticky": {
    "type": "DROP_SHADOW",
