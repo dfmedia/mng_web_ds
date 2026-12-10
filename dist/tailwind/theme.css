@@ -16,6 +16,7 @@
   --color-feedback-high-error: #cc2b27;
   --color-neutral-panel: #f1f1f1;
   --color-surface-nav-panel: #fbfbfb;
+  --color-surface-overlay: rgba(0, 0, 0, 0.33);
   --color-tributes-primary-lighter: #f15f87;
   --color-tributes-primary-light: #c00c3d;
   --color-tributes-primary: #8d092d;
@@ -70,6 +71,7 @@
   --shadow-mng-sm: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
   --shadow-mng-md: 0px 4px 8px 0px rgba(0, 0, 0, 0.2);
   --shadow-mng-lg: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  --shadow-mng-sticky: 0px 0px 8px 0px rgba(0, 0, 0, 0.25);
   --ease-mng-ease: cubic-bezier(0.25, 0.1, 0.25, 1);
   --ease-mng-ease-in-out: cubic-bezier(0.42, 0, 0.58, 1);
   --ease-mng-linear: cubic-bezier(0, 0, 1, 1);

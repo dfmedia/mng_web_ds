@@ -318,6 +318,30 @@
             }
           }
         }
+      },
+      "overlay": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.33,
+          "hex": "#000000"
+        },
+        "$description": "Page overlay behind every modal, login panel and drawer: black at 33% (Karl, 2026-12-10; was 50%, ModalsCenter's old value). Same in every theme.",
+        "$extensions": {
+          "com.mng": {
+            "rgba": "rgba(0, 0, 0, 0.33)",
+            "hex8": "#00000054",
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Colors",
+              "variable": "color/surface/overlay"
+            }
+          }
+        }
       }
     },
     "tributes": {
