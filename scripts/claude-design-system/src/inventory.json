@@ -294,9 +294,9 @@
     },
     {
      "name": "Modals/Desktop",
-     "where": "Modal Panels, 4694:1966",
+     "where": "Was Modal Panels, 4694:1966 (deleted from the main library)",
      "status": "To review",
-     "note": "Older modal on the same page."
+     "note": "Older one-off modal (Desktop only, close circle on the card's corner), the predecessor of ModalsCenter. Checked 2026-12-10: no longer in the main library; 2 instances survive in Reader Dashboard v2.0 (Newsletters page), plus 1 of an older Modals set (Device=TabletH). To swap to ModalsCenter (Karl's go-ahead)."
     },
     {
      "name": "Login Panel",
@@ -372,7 +372,7 @@
     },
     {
      "name": "Scroll indicator",
-     "where": "Modal Panels, 7654:809 (3 variants; moved from Embedded Login 2026-12-09)",
+     "where": "Scroll Indicator | 2026.12.10, 7654:809 (3 variants; its own page since 2026-12-10, Modal Panels before that)",
      "status": "In system",
      "note": "4px track on the panel body when it overflows; Position Top / Middle / Bottom.",
      "updated": "2026-12-08",

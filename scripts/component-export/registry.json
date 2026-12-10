@@ -2424,7 +2424,7 @@
       "file": "jFHYqhZbJjvWQmDI4myCsd",
       "node": "7654:809",
       "documentationFrame": "7852:25730",
-      "description": "The Body's scroll indicator: a 4px track that stretches to the Body height (4px inset top, bottom and right) with a 96px thumb. Position = Top, Middle or Bottom (where the thumb sits). Its component lives on the Modal Panels page (moved from Embedded Login, Karl, 2026-12-09); the Embedded Login page shows it assembled.",
+      "description": "The Body's scroll indicator: a 4px track that stretches to the Body height (4px inset top, bottom and right) with a 96px thumb. Position = Top, Middle or Bottom (where the thumb sits). Its component lives on its own page, Scroll Indicator | 2026.12.10 (Karl, 2026-12-10: it isn't specific to modals; on Modal Panels from 2026-12-09, Embedded Login before that); the Embedded Login page shows it assembled.",
       "rules": [
         "**Track and thumb:** 4px wide, `color/gray/300` (#838280; 3.84:1 on white, passes the 3:1 non-text check), `radius/sm`; the same as ModalsCenter (2026-11-04). It replaced black at 35% (about 2.4:1).",
         "**When:** shown whenever the body has more content than fits; never when the content fits.",

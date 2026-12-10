@@ -110,6 +110,26 @@ Every element Blocks Footer is built from, as found in all 5 Figma variants on 2
 - **Where:** frame "Group - Stay Informed" in each variant; code: the signup form inside `BlocksFooter`.
 - [ ] Build it as its own assembly, so it can be reused outside the footer.
 
+### 2. Gift article modal redesign
+
+**What it is:** the "Gift this article" panel a subscriber opens from the share bar's Gift button: how many gift articles are left this month, the article being shared, Copy Link, and sending the link by email. Added 2026-12-10 (Karl).
+
+**When:** after the Reader Dashboard components are finished (Karl, 2026-12-10). Not before.
+
+**Where it lives today**
+- Figma: MNG Web Design System (main library, file key `jFHYqhZbJjvWQmDI4myCsd`) ▸ Modal Panels ▸ **Frame 12995** (`5710:6841`): three rows of layouts (Copy the link, link copied, logged out / non-subscriber), each as an older "Share Dialog" drawing beside ModalsCenter instances at 559 and 340px; two rows are marked NOT COMPLETED, plus an older typography and spacing spec (Droid Serif titles, 36px gray close circle).
+- Production: the digisubs plugin's share panel, `#article-share-modal-container` (16px padding, 16px between items) inside the digisubs modal (`.digisubs-modal-skin`: white, 1px black 15% border, 8px corners, `0 8px 16px 0` black 20% shadow), same CSS on all 6 review sites (checked 2026-12-10). Viewing it needs a logged-in subscriber (Karl logs in).
+- History: status open item 21 in `mng_web_ds/MNG-Web-Design-System-Status.md`.
+
+**Decided**
+- It uses one of the design system's modal variants (Karl, 2026-12-10). Where it sits on screen (centered or elsewhere) isn't decided.
+
+**Left to do**
+- [ ] Pick the modal variant and its placement.
+- [ ] Redesign the content (counter, article, Copy Link, email form, logged-out and non-subscriber states) on current components: Noto Sans only, Title Case button labels, links in `color/theme/primary`.
+- [ ] Check it live, logged in, on the 6 review sites; log differences in the drift doc.
+- [ ] Spec with Gherkin, export, and build it in the Claude design system.
+
 ## Done
 
 _Nothing yet._
