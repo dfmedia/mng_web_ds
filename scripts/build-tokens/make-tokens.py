@@ -13,6 +13,9 @@ Outputs (overwritten)
   tokens/core/typography.tokens.json          font.family, font.size, font.weight, shared.buttons
   tokens/core/spacing.tokens.json             spacing, radius
   tokens/core/shadow.tokens.json              shadow (from the shadow/* effect styles; offsets and blur reference spacing)
+  tokens/core/opacity.tokens.json             opacity (Figma "Opacity" collection; 2026-12-10)
+  tokens/core/motion.tokens.json              motion.duration, motion.easing (Figma "Motion" collection; 2026-12-10)
+  tokens/wordpress/shadow.tokens.json         shadow.masthead (WordPress Elements effect style; production values)
   tokens/core/breakpoint.tokens.json          MNG Device breakpoints
   tokens/themes/<key>.tokens.json             color.theme.* per theme, sub-theme and product
   tokens/themes/sites/<domain>.tokens.json    site overrides (only sites that have them)
@@ -317,7 +320,7 @@ SHADOW_USE = {'sm': 'Sticky bars.', 'md': 'Cards.', 'lg': 'Anything floating: mo
 spacing_px = {'spacing.' + k: x['$value']['value'] for k, x in sp['spacing'].items() if k != '$type'}
 sh = {'$description': 'MNG Web Design System shadows (elevation). Generated from the Figma shadow/* effect styles '
                       '(Shadows page); never edit by hand. Black only; offsets and blur reference spacing tokens. '
-                      'Mastheads use shadow/masthead, a WordPress Elements style that is not exported yet.',
+                      'Mastheads use shadow/masthead, a WordPress Elements style: tokens/wordpress/shadow.tokens.json.',
       'shadow': {'$type': 'shadow'}}
 for name, e in sorted(fig_snapshot.get('effectStyles', {}).items()):
     key = name.split('/', 1)[1]
@@ -351,6 +354,73 @@ sh['shadow'] = {'$type': 'shadow', **dict(sorted(((k, x) for k, x in sh['shadow'
 if len(sh['shadow']) == 1:
     sys.exit('no shadow/* effect styles in figma-variables.json (rerun extract.js)')
 write('tokens/core/shadow.tokens.json', sh)
+
+# ---------- WordPress shadow: shadow/masthead (WordPress Elements effect style, 2026-12-10) ----------
+# Kept at production values on purpose (Karl, 2026-10-23: .site-header.headroom--not-top, 0 3px 3px black 25%),
+# so its 3px offset and blur are literals, not spacing references (the one exception to the shadow rule above).
+WP_SHADOWS = {'masthead': 'The Masthead\'s condensed (scrolled) bar and the masthead search bar, as production\'s condensed header '
+                          '(.site-header.headroom--not-top, ocregister.com, checked 2026-12-07). Production values on purpose (Karl, 2026-10-23).'}
+wsh = {'$description': 'MNG Web Design System WordPress shadows. Generated from the WordPress Elements shadow/* effect styles '
+                       '(read by extract.js in that file, saved by save-snapshot.py --wordpress); never edit by hand. '
+                       'Production values on purpose, so offsets and blur are literals.',
+       'shadow': {'$type': 'shadow'}}
+for name, e in sorted((fig_snapshot.get('wordpressEffectStyles') or {}).items()):
+    key = name.split('/', 1)[1]
+    if e['type'] != 'DROP_SHADOW':
+        sys.exit('shadow %s: only drop shadows are supported (got %s)' % (name, e['type']))
+    hexv, alpha = parse_figma_color(e['color'])
+    if hexv.lower() != '#000000':
+        sys.exit('shadow %s: shadows are black only (got %s)' % (name, hexv))
+    cval, cext = color_value(hexv, alpha)
+    val = {'color': cval}
+    for field in ('offsetX', 'offsetY', 'blur', 'spread'):
+        val[field] = {'value': num(e[field]), 'unit': 'px'}
+    val['inset'] = False
+    wsh['shadow'][key] = {'$value': val, '$description': WP_SHADOWS.get(key) or e.get('description', ''),
+                          '$extensions': {'com.mng': {'figma': {'file': 'WordPress Elements', 'effectStyle': name},
+                                                      'rgba': cext['rgba'], 'hex8': cext['hex8']}}}
+if len(wsh['shadow']) == 1:
+    sys.exit('no WordPress Elements shadow/* effect styles in figma-variables.json (rerun extract.js there, save with --wordpress)')
+write('tokens/wordpress/shadow.tokens.json', wsh)
+
+# ---------- opacity (Figma "Opacity" collection, 2026-12-10) ----------
+# Figma stores opacity as a percentage (33); DTCG number 0-1 (0.33). Named by value, like font/size/16.
+op = {'$description': 'MNG Web Design System opacity. Generated from the Figma "Opacity" collection; never edit by hand. '
+                      'Numbers from 0 to 1; use them with a color (overlays: color/gray/black at opacity.50).',
+      'opacity': {'$type': 'number'}}
+for v in sorted(fig.get('Opacity', []), key=lambda v: float(v['values']['Value'])):
+    g, k = v['name'].split('/')
+    if g != 'opacity' or v['type'] != 'FLOAT':
+        sys.exit('Opacity collection: unexpected variable %s (%s)' % (v['name'], v['type']))
+    op['opacity'][k] = {'$value': num(float(v['values']['Value']) / 100), '$description': v['description'],
+                        '$extensions': {'com.mng': {'figma': {'file': FIGMA_FILE, 'collection': 'Opacity', 'variable': v['name']}}}}
+if len(op['opacity']) == 1:
+    sys.exit('no Opacity variables in figma-variables.json (rerun extract.js)')
+write('tokens/core/opacity.tokens.json', op)
+
+# ---------- motion (Figma "Motion" collection, 2026-12-10) ----------
+# Durations: Figma FLOAT in ms -> DTCG duration. Easings: Figma STRING "x1, y1, x2, y2" -> DTCG cubicBezier.
+mo = {'$description': 'MNG Web Design System motion: durations and easing curves. Generated from the Figma "Motion" '
+                      'collection; never edit by hand. Durations are named by value (ms). With prefers-reduced-motion, '
+                      'each component says what stops or slows.',
+      'motion': {'duration': {'$type': 'duration'}, 'easing': {'$type': 'cubicBezier'}}}
+for v in fig.get('Motion', []):
+    parts = v['name'].split('/')
+    if len(parts) != 3 or parts[0] != 'motion' or parts[1] not in ('duration', 'easing'):
+        sys.exit('Motion collection: unexpected variable %s' % v['name'])
+    ext = {'com.mng': {'figma': {'file': FIGMA_FILE, 'collection': 'Motion', 'variable': v['name']}}}
+    if parts[1] == 'duration':
+        mo['motion']['duration'][parts[2]] = {'$value': {'value': num(v['values']['Value']), 'unit': 'ms'},
+                                              '$description': v['description'], '$extensions': ext}
+    else:
+        pts = [num(x) for x in str(v['values']['Value']).split(',')]
+        if len(pts) != 4 or not (0 <= pts[0] <= 1 and 0 <= pts[2] <= 1):
+            sys.exit('Motion %s: expected "x1, y1, x2, y2" with x1 and x2 from 0 to 1' % v['name'])
+        mo['motion']['easing'][parts[2]] = {'$value': pts, '$description': v['description'], '$extensions': ext}
+mo['motion']['duration'] = {'$type': 'duration', **dict(sorted(((k, x) for k, x in mo['motion']['duration'].items() if k != '$type'), key=lambda kv: float(kv[0])))}
+if len(mo['motion']['duration']) == 1 or len(mo['motion']['easing']) == 1:
+    sys.exit('no Motion variables in figma-variables.json (rerun extract.js)')
+write('tokens/core/motion.tokens.json', mo)
 
 # ---------- breakpoints ----------
 bp = json.load(open(os.path.join(HERE, 'breakpoints.json'), encoding='utf-8'))
@@ -577,5 +647,5 @@ write('tokens/sites/index.json', {'description': 'Every publication in the clust
                                   'One resolved color token file each. Generated by scripts/build-tokens/make-tokens.py.',
                                   'count': len(index), 'sites': index})
 
-print('core: color, typography, spacing, shadow, breakpoint | themes: %d | site override files: %d | sites: %d | per-site token files: %d | editorial styles: %d'
+print('core: color, typography, spacing, shadow, opacity, motion, breakpoint | themes: %d | site override files: %d | sites: %d | per-site token files: %d | editorial styles: %d'
       % (len(theme_index), sum(1 for s in sites.values() if s.get('overrides')), len(sites), len(index), len(styles)))

@@ -111,6 +111,26 @@ export const core = {
     "md": "0px 4px 8px 0px rgba(0, 0, 0, 0.2)",
     "lg": "0px 8px 16px 0px rgba(0, 0, 0, 0.2)"
   },
+  "opacity": {
+    "33": "0.33",
+    "50": "0.5"
+  },
+  "motion": {
+    "duration": {
+      "150": "150ms",
+      "250": "250ms",
+      "560": "560ms",
+      "800": "800ms",
+      "2000": "2000ms",
+      "3000": "3000ms"
+    },
+    "easing": {
+      "ease": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+      "ease-in-out": "cubic-bezier(0.42, 0, 0.58, 1)",
+      "linear": "cubic-bezier(0, 0, 1, 1)",
+      "panel": "cubic-bezier(0.2, 0.7, 0.2, 1)"
+    }
+  },
   "breakpoint": {
     "fold": "340px",
     "mobile": "360px",
@@ -292,6 +312,9 @@ export const wordpress = {
       "l": "1040px",
       "xl": "1280px"
     }
+  },
+  "shadow": {
+    "masthead": "0px 3px 3px 0px rgba(0, 0, 0, 0.25)"
   }
 };
 
@@ -2011,6 +2034,18 @@ export const cssVars = {
   "shadow.sm": "var(--mng-shadow-sm)",
   "shadow.md": "var(--mng-shadow-md)",
   "shadow.lg": "var(--mng-shadow-lg)",
+  "opacity.33": "var(--mng-opacity-33)",
+  "opacity.50": "var(--mng-opacity-50)",
+  "motion.duration.150": "var(--mng-motion-duration-150)",
+  "motion.duration.250": "var(--mng-motion-duration-250)",
+  "motion.duration.560": "var(--mng-motion-duration-560)",
+  "motion.duration.800": "var(--mng-motion-duration-800)",
+  "motion.duration.2000": "var(--mng-motion-duration-2000)",
+  "motion.duration.3000": "var(--mng-motion-duration-3000)",
+  "motion.easing.ease": "var(--mng-motion-easing-ease)",
+  "motion.easing.ease-in-out": "var(--mng-motion-easing-ease-in-out)",
+  "motion.easing.linear": "var(--mng-motion-easing-linear)",
+  "motion.easing.panel": "var(--mng-motion-easing-panel)",
   "breakpoint.fold": "var(--mng-breakpoint-fold)",
   "breakpoint.mobile": "var(--mng-breakpoint-mobile)",
   "breakpoint.tablet": "var(--mng-breakpoint-tablet)",
@@ -2038,6 +2073,7 @@ export const cssVars = {
   "breakpoint.wordpress-grid.m": "var(--mng-breakpoint-wordpress-grid-m)",
   "breakpoint.wordpress-grid.l": "var(--mng-breakpoint-wordpress-grid-l)",
   "breakpoint.wordpress-grid.xl": "var(--mng-breakpoint-wordpress-grid-xl)",
+  "shadow.masthead": "var(--mng-shadow-masthead)",
   "color.theme.nav-text": "var(--mng-color-theme-nav-text)",
   "color.theme.near-black": "var(--mng-color-theme-near-black)",
   "color.theme.primary": "var(--mng-color-theme-primary)",

@@ -110,6 +110,26 @@ export declare const core: {
     md: string;
     lg: string;
   };
+  opacity: {
+    "33": string;
+    "50": string;
+  };
+  motion: {
+    duration: {
+      "150": string;
+      "250": string;
+      "560": string;
+      "800": string;
+      "2000": string;
+      "3000": string;
+    };
+    easing: {
+      ease: string;
+      "ease-in-out": string;
+      linear: string;
+      panel: string;
+    };
+  };
   breakpoint: {
     fold: string;
     mobile: string;
@@ -291,6 +311,9 @@ export declare const wordpress: {
       l: string;
       xl: string;
     };
+  };
+  shadow: {
+    masthead: string;
   };
 };
 

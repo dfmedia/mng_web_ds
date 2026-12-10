@@ -71,8 +71,9 @@ def tokens_of(files):
 
 CORE_FILES = [os.path.join(ROOT, 'tokens/core', f) for f in
               ('color.tokens.json', 'typography.tokens.json', 'spacing.tokens.json', 'shadow.tokens.json',
-               'breakpoint.tokens.json')]
-WP_FILES = [os.path.join(ROOT, 'tokens/wordpress', f) for f in ('typography-editorial.tokens.json', 'breakpoint.tokens.json')]
+               'opacity.tokens.json', 'motion.tokens.json', 'breakpoint.tokens.json')]
+WP_FILES = [os.path.join(ROOT, 'tokens/wordpress', f) for f in ('typography-editorial.tokens.json', 'breakpoint.tokens.json',
+                                                                'shadow.tokens.json')]
 resolver = load(os.path.join(ROOT, 'tokens/themes/mng.resolver.json'))
 RES_DIR = os.path.join(ROOT, 'tokens/themes')
 contexts = resolver['modifiers']['brand']['contexts']
@@ -191,6 +192,10 @@ def fmt_literal(t_type, v):
         return fmt_family(v)
     if t_type == 'fontWeight':
         return str(v)
+    if t_type == 'cubicBezier':  # DTCG [x1, y1, x2, y2] -> CSS easing (2026-12-10)
+        return 'cubic-bezier(%s)' % ', '.join(num(x) for x in v)
+    if t_type == 'number':
+        return num(v)
     if isinstance(v, dict) and 'unit' in v:
         return fmt_dim(v)
     return str(v)
@@ -519,9 +524,13 @@ for n in core_names:
         tw.append('  --shadow-%s-%s: %s;' % (PREFIX, tw_key(n, 'shadow.'), val))
     elif n.startswith('breakpoint.'):
         tw.append('  --breakpoint-%s: %s;' % (tw_key(n, 'breakpoint.'), rem(resolve(core, t['value']))))
+    elif n.startswith('motion.easing.'):  # prefixed: ease-mng-panel
+        tw.append('  --ease-%s-%s: %s;' % (PREFIX, tw_key(n, 'motion.easing.'), val))
 for n in wp_names:
     if n.startswith('breakpoint.wordpress-grid.'):
         tw.append('  --breakpoint-wp-%s: %s;' % (tw_key(n, 'breakpoint.wordpress-grid.'), rem(resolve(wp_only, wp_only[n]['value']))))
+    elif n.startswith('shadow.'):
+        tw.append('  --shadow-%s-%s: %s;' % (PREFIX, tw_key(n, 'shadow.'), resolved_literal(wp_only, 'shadow', wp_only[n]['value'])))
 tw.append('}\n')
 tw.append('/* Values that change per theme or site: utilities such as bg-theme-primary, font-theme-heading. */')
 tw.append('@theme inline {')
@@ -541,6 +550,7 @@ write('tailwind/theme.css', '\n'.join(tw))
 # ---------- Tailwind v3 ----------
 def v3_theme():
     colors, fam, size, weight, spacing, radius, screens, shadow = {}, {}, {}, {}, {}, {}, {}, {}
+    opacity, duration, easing = {}, {}, {}
     for n in core_names:
         t = core[n]
         rv = resolve(core, t['value'])
@@ -562,14 +572,23 @@ def v3_theme():
             shadow['%s-%s' % (PREFIX, p[1])] = val
         elif p[0] == 'breakpoint':
             screens[p[1]] = val
+        elif p[0] == 'opacity':
+            opacity['%s-%s' % (PREFIX, p[1])] = val
+        elif p[:2] == ['motion', 'duration']:
+            duration['%s-%s' % (PREFIX, p[2])] = val
+        elif p[:2] == ['motion', 'easing']:
+            easing['%s-%s' % (PREFIX, p[2])] = val
     for n in wp_names:
         if n.startswith('breakpoint.wordpress-grid.'):
             screens['wp-' + n.split('.')[-1]] = fmt_dim(wp_only[n]['value'])
+        elif n.startswith('shadow.'):
+            shadow['%s-%s' % (PREFIX, n.split('.')[-1])] = resolved_literal(wp_only, 'shadow', wp_only[n]['value'])
     colors['theme'] = {tw_key(n, 'color.theme.'): 'var(%s)' % css_name(n) for n in theme_color_names}
     for n in sorted({n for k in theme_keys for n in theme_own(k) if n.startswith('font.theme.') and n.endswith('family')}):
         fam['theme-' + tw_key(n, 'font.theme.').replace('-family', '')] = ['var(%s)' % css_name(n)]
     return {'theme': {'extend': {'colors': colors, 'fontFamily': fam, 'fontSize': size, 'fontWeight': weight,
                                  'spacing': spacing, 'borderRadius': radius, 'boxShadow': shadow,
+                                 'opacity': opacity, 'transitionDuration': duration, 'transitionTimingFunction': easing,
                                  'screens': screens}}}
 preset = js_obj(v3_theme())
 note = '// MNG Web Design System preset for Tailwind v3: presets: [mngPreset]. %s\n' \

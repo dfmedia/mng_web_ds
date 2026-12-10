@@ -48,7 +48,7 @@
 .mngds-blocks-card.is-focus .mngds-blocks-card__headline { color: var(--mng-blocks-card-state-focus-card-body-headline-container-headline-color); }
 
 /* Hover animation (For You prototype .card / .row, Karl 2026-11-04): border-color and box-shadow (ring + shadow/md)
-   ease over 150ms in and out; the headline color changes at once. No motion token exists yet. Off with reduced motion. */
-.mngds-blocks-card { transition: border-color 150ms ease, box-shadow 150ms ease; }
-.mngds-blocks-card::after { transition: border-color 150ms ease; } /* the card's border is the ::after overlay */
+   ease over 150ms in and out; the headline color changes at once. Motion tokens since 2026-12-10. Off with reduced motion. */
+.mngds-blocks-card { transition: border-color var(--mng-motion-duration-150) var(--mng-motion-easing-ease), box-shadow var(--mng-motion-duration-150) var(--mng-motion-easing-ease); }
+.mngds-blocks-card::after { transition: border-color var(--mng-motion-duration-150) var(--mng-motion-easing-ease); } /* the card's border is the ::after overlay */
 @media (prefers-reduced-motion: reduce) { .mngds-blocks-card, .mngds-blocks-card::after { transition: none; } }

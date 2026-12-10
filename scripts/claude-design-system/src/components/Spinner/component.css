@@ -14,6 +14,6 @@
   mask: radial-gradient(farthest-side, transparent 75%, #000 75%);
 }
 .mngds-spinner__track { background: currentColor; opacity: var(--mng-spinner-base-track-opacity); }
-.mngds-spinner__arc { background: conic-gradient(currentColor 0 90deg, transparent 90deg 360deg); animation: mngds-spinner-turn 0.8s linear infinite; }
+.mngds-spinner__arc { background: conic-gradient(currentColor 0 90deg, transparent 90deg 360deg); animation: mngds-spinner-turn var(--mng-motion-duration-800) var(--mng-motion-easing-linear) infinite; }
 @keyframes mngds-spinner-turn { to { transform: rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) { .mngds-spinner__arc { animation-duration: 2s; } }
+@media (prefers-reduced-motion: reduce) { .mngds-spinner__arc { animation-duration: var(--mng-motion-duration-2000); } }

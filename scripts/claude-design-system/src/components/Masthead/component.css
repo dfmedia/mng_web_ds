@@ -55,7 +55,7 @@
 .mngds-masthead--sm-mobile .mngds-masthead__ad, .mngds-masthead--xs-fold .mngds-masthead__ad { padding: var(--mng-spacing-100); }
 
 /* Scrolled / AdFree-Scrolled: the 64px bar, its 1px color/gray/400 rule and shadow/masthead (0 3px 3px, black 25%) */
-.mngds-masthead--scrolled { box-shadow: 0 3px 3px 0 rgba(0, 0, 0, 0.25); border-bottom: 1px solid var(--mng-color-gray-400); }
+.mngds-masthead--scrolled { box-shadow: var(--mng-shadow-masthead); border-bottom: 1px solid var(--mng-color-gray-400); }
 /* The sticky wrapper takes no height, so the condensed content (64px, or more on Obituaries) overlays the page. */
 .mngds-masthead__sticky {
   position: sticky; top: 0; z-index: var(--mngds-layer-masthead); height: 0; overflow: visible; visibility: hidden; opacity: 0; pointer-events: none;

@@ -290,6 +290,7 @@ def build_tokens(notes):
     bps = load("tokens/core/breakpoint.tokens.json")
     wp_bps = load("tokens/wordpress/breakpoint.tokens.json")
     shadows = load("tokens/core/shadow.tokens.json")
+    wp_shadows = load("tokens/wordpress/shadow.tokens.json")  # shadow.masthead (2026-12-10)
     editorial = load("tokens/wordpress/typography-editorial.tokens.json")
     themes = {tid: load(f"tokens/themes/{tid}.tokens.json") for tid, _ in THEMES}
     type_theme = {tid: load(f"tokens/wordpress/type-theme/{tid}.tokens.json") for tid, _ in THEMES}
@@ -383,7 +384,7 @@ def build_tokens(notes):
         (rad if p[0] == "radius" else sp).append(e)
     spmap = {".".join(p): px(t["$value"]) for p, t in walk(spacing)}
     sh = []
-    for p, t in walk(shadows):
+    for p, t in list(walk(shadows)) + list(walk(wp_shadows)):
         v = t["$value"]
         def L(x):
             if isinstance(x, str):
@@ -414,7 +415,7 @@ def build_tokens(notes):
         "type": type_block,
         "spacing": {"tokens": sp},
         "radius": {"tokens": rad},
-        "shadow": {"note": "Black only. Offsets and blur are spacing tokens. shadow/masthead (WordPress Elements) isn't exported yet.", "tokens": sh},
+        "shadow": {"note": "Black only. Offsets and blur are spacing tokens, except shadow/masthead (WordPress Elements), kept at production's 0 3px 3px on purpose.", "tokens": sh},
         "breakpoint": {"note": "Two official sets for now: MNG Device (core) and WordPress grid (legacy). The goal is the Device set only.", "tokens": bp},
         "fontSize": {"note": "Type primitives (Type Primitives collection). Editorial styles and components reference these.", "tokens": fs},
         "fontWeight": {"note": "Font weight primitives. Figma style names: Regular, Medium, SemiBold, Bold.", "tokens": fw},
@@ -495,6 +496,18 @@ def theme_css(role_map, type_theme):
             else:
                 out.append(f"  {var(p)}: {css_value(t['$value'])};")
         out.append("}")
+    # opacity and motion (2026-12-10): plain variables (the Design System page has no opacity or motion family)
+    out.append("/* ---- Opacity and motion (tokens/core/opacity.tokens.json, motion.tokens.json; dist/css/core.css names). */\n:root {")
+    for f in ("tokens/core/opacity.tokens.json", "tokens/core/motion.tokens.json"):
+        doc = load(f)
+        for p, t in walk(doc):
+            v = t["$value"]
+            if isinstance(v, list):
+                v = "cubic-bezier(" + ", ".join(str(x) for x in v) + ")"
+            elif isinstance(v, dict):
+                v = f"{v['value']}{v['unit']}"
+            out.append(f"  {var(p)}: {v};")
+    out.append("}")
     # theme looks (2026-12-10): src/theme-looks.json says which look each theme's components use
     looks = json.loads((SRC / "theme-looks.json").read_text())
     st = looks["sectionTitleEyebrow"]
