@@ -44,7 +44,12 @@
 }
 .mngds-message-box--italic .mngds-message-box__message { font-style: italic; }
 .mngds-message-box__details { color: var(--mng-color-gray-min); }
-.mngds-message-box__button { flex: none; display: flex; justify-content: center; }
+.mngds-message-box__button { flex: none; display: flex; flex-direction: column; align-items: center; gap: var(--mng-spacing-100); }
+/* Show link: Button Linkstyle on gray/600 takes color/theme/primary-dark, as links in the message do. */
+.mngds-message-box__link {
+  --mng-button-linkstyle-state-default-label-color: var(--mng-color-theme-primary-dark);
+  --mng-button-linkstyle-base-root-border-color: var(--mng-color-theme-primary-dark);
+}
 .mngds-message-box__close { position: absolute; top: 0; right: 0; }
 /* Links in the message take the message's size (14px in Modal Mobile). */
 .mngds-message-box__message { --mng-non-button-hyperlink-base-label-font-size: var(--mb-msg-size); --mng-non-button-hyperlink-state-infocus-underline-label-font-size: var(--mb-msg-size); }

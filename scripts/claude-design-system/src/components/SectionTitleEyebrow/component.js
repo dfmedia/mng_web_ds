@@ -1,8 +1,11 @@
 /* Section Title / Eyebrow (WordPress Elements, Homepage, 3333:42278).
    An h2 title row (theme eyebrow type, uppercase, 3.5% tracking + optional 16px arrow-right chevron), the 2px
-   theme-primary underline (Style=Underline only), and an optional subhead row with a 12px info button. */
+   theme-primary underline (Style=Underline only), and an optional subhead row with a 12px info button.
+   The look comes from the active theme (2026-12-10, Karl): src/theme-looks.json sets Underline or Bold per theme
+   (today Underline on all three, as Figma's per-theme examples). `style` stays as an optional override. */
 function SectionTitleEyebrow(props) {
-  var style = props.style || 'Underline';
+  /* No `style`: the theme decides (bundle.css --mngds-section-title-look-*). 'Underline' or 'Bold' overrides it. */
+  var style = props.style === 'Underline' || props.style === 'Bold' ? props.style : 'Theme';
   var chevron = props.chevron == null ? true : !!props.chevron;
   var showSubhead = !!props.showSubhead;
   var showInfo = props.showInfo == null ? true : !!props.showInfo;
@@ -19,7 +22,7 @@ function SectionTitleEyebrow(props) {
     }),
     h(Level, { className: 'mngds-section-title-eyebrow__title-row' },
       props.href ? h('a', { className: 'mngds-section-title-eyebrow__link', href: props.href }, content) : content),
-    style === 'Underline' ? h('span', { className: 'mngds-section-title-eyebrow__underline', 'aria-hidden': 'true' }) : null,
+    style !== 'Bold' ? h('span', { className: 'mngds-section-title-eyebrow__underline', 'aria-hidden': 'true' }) : null,
     showSubhead ? h('p', { className: 'mngds-section-title-eyebrow__subhead-row' },
       h('span', { className: 'mngds-section-title-eyebrow__subhead' }, props.subhead != null ? props.subhead : 'Based on what you read.'),
       showInfo ? h('button', {

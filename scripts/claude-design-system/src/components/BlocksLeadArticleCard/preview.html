@@ -1,4 +1,4 @@
-<!-- @dsCard group="WordPress Elements" height=5415 subtitle="Figma: Blocks Lead Article Card · 12 variants (State × Device × Gallery)" -->
+<!-- @dsCard group="WordPress Elements" height=6300 subtitle="Figma: Blocks Lead Article Card · 12 variants (State × Device × Gallery)" -->
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><title>BlocksLeadArticleCard</title>
@@ -24,7 +24,10 @@
   var focus = h(I.SpecimenSection, { title: 'Focus (not a Figma variant)', note: 'Keyboard focus on the headline link: 2px color/gray/black outline, 1px out (the Blocks Card style).' },
     h(I.Specimen, { items: [{ label: 'Focus / Mobile / Image', width: 340 + 32,
       node: h(NS.BlocksLeadArticleCard, { device: 'Mobile', state: 'Focus', href: '#' }) }] }));
-  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null, section('Desktop'), section('Tablet'), section('Mobile'), focus));
+  var badge = h(I.SpecimenSection, { title: 'Show Subscriber Badge (badge)', note: 'Article Status Badge above the kicker, 4px (spacing/050, the Headline Group gap). Off by default.' },
+    h(I.Specimen, { items: [{ label: 'Default / Desktop / Image, badge', width: stage.Desktop, node: h(NS.BlocksLeadArticleCard, { device: 'Desktop', badge: 'Subscriber' }) },
+      { label: 'Default / Mobile / Image, badge', width: stage.Mobile, node: h(NS.BlocksLeadArticleCard, { device: 'Mobile', badge: 'Subscriber' }) }] }));
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null, section('Desktop'), section('Tablet'), section('Mobile'), focus, badge));
 </script>
 </body>
 </html>

@@ -10,8 +10,13 @@ export interface MastheadProps extends React.HTMLAttributes<HTMLElement> {
   device?: MastheadDevice;
   /** Figma State, forced (documentation). Leave unset: adFree and scrolling decide. Dashboard has Default and Scrolled only. */
   state?: 'Default' | 'AdFree' | 'Scrolled' | 'AdFree-Scrolled';
-  /** Subscriber (ad-free): the avatar replaces Subscribe / Log In and no ads show. Default false. */
+  /** Ad-free: no Sponsorship 1 and no Top Leaderboard. Default false. Passed alone (no `loggedIn`), it also logs the reader in,
+   *  as before 2026-12-10. */
   adFree?: boolean;
+  /** Logged in (2026-12-10): the avatar and account menu replace Subscribe / Log In. Separate from `adFree`, so a standard
+   *  subscriber is `loggedIn: true, adFree: false` (avatar plus Sponsorship 1 at 1040px and up and the Top Leaderboard).
+   *  Default: the value of `adFree`. Dashboard is always logged in. */
+  loggedIn?: boolean;
   /** Show the Sponsorship 1 and Top Leaderboard placeholders when not adFree. Default true. */
   ads?: boolean;
   /** Replace an ad placeholder: called with the Ad Blocks name ("Top Leaderboard 970x250"). */

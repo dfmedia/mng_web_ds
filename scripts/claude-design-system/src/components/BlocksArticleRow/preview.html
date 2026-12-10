@@ -1,4 +1,4 @@
-<!-- @dsCard group="WordPress Elements" height=2045 subtitle="Figma: Blocks Article Row · 9 variants (State × Device) + Show Gallery Icon" -->
+<!-- @dsCard group="WordPress Elements" height=2500 subtitle="Figma: Blocks Article Row · 9 variants (State × Device) + Show Gallery Icon" -->
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><title>BlocksArticleRow</title>
@@ -18,6 +18,7 @@
       return { label: st + ' / ' + dev, width: widths[dev] + 32, node: h(NS.BlocksArticleRow, { device: dev, state: st }) };
     });
     if (dev === 'Mobile') items.push({ label: 'Default / Mobile, Show Gallery Icon = false', width: widths[dev] + 32, node: h(NS.BlocksArticleRow, { device: dev, showGalleryIcon: false }) });
+    items.push({ label: 'Default / ' + dev + ', Show Subscriber Badge (badge)', width: widths[dev] + 32, node: h(NS.BlocksArticleRow, { device: dev, badge: 'Subscriber' }) });
     return h(I.SpecimenSection, { key: dev, title: 'Device=' + dev, note: notes[dev] }, h(I.Specimen, { items: items }));
   }
   ReactDOM.createRoot(document.getElementById('root')).render(h('div', null, section('Mobile'), section('Tablet'), section('Desktop')));

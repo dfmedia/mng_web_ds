@@ -9,7 +9,7 @@ component_key: ee1e934379e375720ebe6d4cb298046435b8d9a1
 variants: 12
 tokens: blocks-lead-article-card.tokens.json
 skeleton: blocks-lead-article-card.html
-exported: 2026-11-25
+exported: 2026-12-10
 ---
 
 # Blocks Lead Article Card
@@ -29,6 +29,10 @@ exported: 2026-11-25
 | State | Default | Default, Hover |
 | Device | Mobile | Desktop, Mobile, Tablet |
 | Gallery | Image | Image, Slideshow |
+
+| Other property | Type | Default |
+|---|---|---|
+| Show Subscriber Badge | boolean | False |
 
 ## Variants
 
@@ -54,6 +58,7 @@ Default variant `Default / Desktop / Image` (hidden layers marked):
 - **State=Default, Device=Desktop, Gallery=Image** `COMPONENT`: 700×289, horizontal, gap 20, padding 0/0/16/0, hug×hug
   - **1st Col** `FRAME`: 296×273, vertical, gap 4, padding 0/0/0/0, fixed×hug
     - **Headline Group** `FRAME`: 296×182, vertical, gap 4, padding 0/0/0/0, fill×hug
+      - **Article Status Badge** `INSTANCE`: 122×23, horizontal, gap 8, padding 0/4/0/4, hug×hug, instance of Article Status Badge (Type=Subscriber), **hidden**
       - **Article Section Kicker** `INSTANCE`: 135×13, horizontal, gap 0, padding 0/0/0/0, hug×hug, instance of Article Section Kicker ()
       - **Headline Container** `FRAME`: 296×165, horizontal, gap 8, padding 0/0/0/0, fill×hug
         - **Norte fire that destroyed homes in South Orange County is at 80% containment** `TEXT`: 296×165, fill×hug, "Norte fire that destroyed homes in South", Noto Serif Bold 29px
@@ -170,6 +175,7 @@ From `blocks-lead-article-card.tokens.json`. References point at system tokens (
 - **Hover:** the headline is the link and turns `color/theme/primary` (prototype `a:hover`, production `h3 a:hover`). Large text, so 3:1 is enough; theme primary on white is 4.75:1 or more on every site.
 - **Focus:** not drawn; the prototype has no custom style for the lead, so use the Blocks Card's `outline: 2px solid` `color/gray/black`, `outline-offset: 1px` on the headline link.
 - **Headline font follows the theme** (2026-10-30, Karl): bound to `font/theme/heading-family` (Noto Serif in Bold Coastal and Measured Vibrant, Noto Sans in Modern Earthy), like every other headline; it was bound to Noto Serif itself. The excerpt follows `font/theme/body-family`.
+- **Subscriber Only badge (2026-12-10, Karl):** Show Subscriber Badge (off by default) shows an Article Status Badge above the kicker, 4px (`spacing/050`, the Headline Group gap) apart. It's an exposed nested instance: Type = Subscriber (default) or Sponsored.
 
 ## Accessibility
 
@@ -199,4 +205,4 @@ New: the For You tab (prototype `.fy-lead`), based on production's Zone 1 lead (
 - `blocks-lead-article-card.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-10 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

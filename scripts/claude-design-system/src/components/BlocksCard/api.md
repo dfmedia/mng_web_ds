@@ -17,6 +17,8 @@ h('div', { style: { display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap:
 | `time`, `dateTime` | relative time text; ISO time | `'56 mins ago'` |
 | `image`, `imageAlt` | URL (16:9, cover); alt text | placeholder |
 | `href`, `target` | renders the card as one `<a>` | |
+| `badge` | `'Subscriber'` (or `true`), `'Sponsored'`: Article Status Badge above the kicker, 8px (`spacing/100`) apart (Figma Show Subscriber Badge) | off |
+| `badgeLabel` | badge text | the badge's own |
 | `headingLevel` | 1–6 | `3` |
 | `galleryLabel` | badge's accessible name; `null` = decorative | `'Photo gallery'` |
 

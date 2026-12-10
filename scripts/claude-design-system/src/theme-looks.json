@@ -1,0 +1,9 @@
+{
+  "$about": "Theme-level component looks (2026-12-10, Karl: 'the look comes from the active theme, not from a setting on each instance'). Each theme names the look its components use; build.py turns this into per-theme CSS variables in bundle.css, on the same [data-theme] the page sets. Edit here when a theme's look changes in Figma.",
+  "sectionTitleEyebrow": {
+    "$about": "Section Title / Eyebrow, Style = Underline (color/gray/100 title, 2px color/theme/primary underline) or Bold (color/theme/primary title, no underline). Source: WordPress Elements, Section Title / Eyebrow Container, 'Examples: eyebrow per theme (Typography Theme modes)' (3634:49477): every theme uses Underline (Karl, 2026-12-10). Production differs (no underline on Bold Coastal and Measured Vibrant; design-vs-production 14).",
+    "bold-coastal": "Underline",
+    "measured-vibrant": "Underline",
+    "modern-earthy": "Underline"
+  }
+}

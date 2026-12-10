@@ -6,6 +6,8 @@
   box-shadow: inset 0 0 0 var(--mng-ad-blocks-base-root-border-width) var(--mng-ad-blocks-base-root-border-color);
 }
 .mngds-ad-blocks--filled { background: none; box-shadow: none; }
+/* Placeholder art (role="img", named "Ad placeholder: …"): fills the box, so the close button can sit beside it, not inside. */
+.mngds-ad-blocks__placeholder { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
 .mngds-ad-blocks__x { position: absolute; inset: 0; width: 100%; height: 100%; }
 .mngds-ad-blocks__x line { stroke: var(--mng-ad-blocks-base-union-vector-1-border-color); stroke-width: var(--mng-ad-blocks-base-union-vector-1-border-width); }
 .mngds-ad-blocks__label {

@@ -136,6 +136,10 @@ COMPONENTS = [
 # ModalsOffset is left out on purpose (Karl, 2026-10-29: not part of the design system).
 # Not an exported component set: the icon font as a component (icons.json names).
 EXTRA = [("Icon", "Icon", "Core"), ("PaymentBadge", "PaymentBadge", "Core")]
+# Built in code from Figma documentation, not an exported component set (README written by hand in src/components/<id>/):
+# (identifier, display name, section, (file key, node) for the Figma link). LoadingAnimation (2026-12-10, Karl): the
+# Loading Animation page's two animations, Spinner (7673:28421) and the Newspaper pulse (Body Content=Loading), as one component.
+HANDWRITTEN = [("LoadingAnimation", "Loading Animation (Spinner, Newspaper pulse)", "Core", ("jFHYqhZbJjvWQmDI4myCsd", "7682:25714"))]
 
 # Figma files (CLAUDE.md, "Figma files"). Links open the component set or page in Figma.
 FIGMA_FILES = {
@@ -491,6 +495,21 @@ def theme_css(role_map, type_theme):
             else:
                 out.append(f"  {var(p)}: {css_value(t['$value'])};")
         out.append("}")
+    # theme looks (2026-12-10): src/theme-looks.json says which look each theme's components use
+    looks = json.loads((SRC / "theme-looks.json").read_text())
+    st = looks["sectionTitleEyebrow"]
+    out.append("/* ---- Theme looks (src/theme-looks.json): Section Title / Eyebrow, Underline or Bold per theme. */")
+    for tid, name in THEMES:
+        look = st[tid]
+        if look not in ("Underline", "Bold"):
+            sys.exit(f"theme-looks.json: sectionTitleEyebrow.{tid} must be Underline or Bold, not {look!r}")
+        sel = f':root, [data-theme="{tid}"]' if tid == first else f'[data-theme="{tid}"]'
+        k = look.lower()
+        out.append(f"{sel} {{ /* {name}: {look} */")
+        out.append(f"  --mngds-section-title-look-color: var(--mng-section-title-eyebrow-style-{k}-title-row-latest-headlines-color);")
+        out.append("  --mngds-section-title-look-line-height: " + ("var(--mng-section-title-eyebrow-style-underline-title-row-latest-headlines-line-height);" if k == "underline" else "normal;"))
+        out.append("  --mngds-section-title-look-underline: " + ("block;" if k == "underline" else "none;"))
+        out.append("}")
     # editorial composites, as dist/css/wordpress.css names them
     out.append("/* ---- Editorial type styles as variables (dist/css/wordpress.css names). */\n:root, [data-theme] {")
     for p, t in walk(load("tokens/wordpress/typography-editorial.tokens.json")):
@@ -758,7 +777,8 @@ def main():
     wanted = set(a.only) if a.only else None
     comps = [c for c in COMPONENTS if (SRC / "components" / c[1] / "component.js").exists()
              and (wanted is None or c[1] in wanted)]
-    order = [("Icon", "Core"), ("PaymentBadge", "Core")] + [(c[1], c[3]) for c in comps]
+    hand = [x for x in HANDWRITTEN if wanted is None or x[0] in wanted]
+    order = [("Icon", "Core"), ("PaymentBadge", "Core")] + [(c[1], c[3]) for c in comps] + [(x[0], x[2]) for x in hand]
     js = [(SRC / "runtime.js").read_text()
           .replace("/*ICONS*/{}", json.dumps(icons, separators=(",", ":")))
           .replace("/*ICON_CATEGORIES*/{}", json.dumps(cats, separators=(",", ":")))
@@ -780,7 +800,12 @@ def main():
             css.append(f"/* ---- {ident} ({figma}) */\n" + (d / "component.css").read_text())
         if (d / "types.d.ts").exists():
             dts.append((d / "types.d.ts").read_text())
-    exports = ", ".join(["Icon", "PaymentBadge"] + [c[1] for c in comps])
+    for ident, name, sec, _ in hand:
+        d = SRC / "components" / ident
+        js.append(f"/* ---- {ident} ({name}) */\n" + (d / "component.js").read_text())
+        css.append(f"/* ---- {ident} ({name}) */\n" + (d / "component.css").read_text())
+        dts.append((d / "types.d.ts").read_text())
+    exports = ", ".join(["Icon", "PaymentBadge"] + [c[1] for c in comps] + [x[0] for x in hand])
     header = "/* @ds-bundle: " + json.dumps({"format": 4, "namespace": NAMESPACE,
                                              "components": [{"name": n} for n, _ in order]}, separators=(",", ":")) + " */\n"
     bundle = header + "(function () {\n'use strict';\n" + "\n".join(js) + \
@@ -820,6 +845,12 @@ def main():
     shutil.copy(SRC / "components/PaymentBadge/README.md", pbd / "README.md")
     prev = (SRC / "components/PaymentBadge/preview.html").read_text()
     (pbd / "preview.html").write_text(with_card_head(prev, card_head("Core", "Payment badges (Icons set)", "PaymentBadge", figma_url(*ICONS_SET))))
+    for ident, name, sec, fig in hand:
+        hd = proj / "components" / ident
+        hd.mkdir()
+        shutil.copy(SRC / "components" / ident / "README.md", hd / "README.md")
+        prev = (SRC / "components" / ident / "preview.html").read_text()
+        (hd / "preview.html").write_text(with_card_head(prev, card_head(sec, name, ident, figma_url(*fig))))
     cov = proj / "components/Cover"
     if (SRC / "cover.html").exists():
         cov.mkdir()
@@ -832,13 +863,16 @@ def main():
         if section == "Core":
             rows.append(f"| Icons (icon font) | `Icon` | [Icons page]({figma_url(*ICONS_PAGE)}) |")
             rows.append(f"| Payment badges (Icons set: AmEx, MasterCard, Visa, Discover) | `PaymentBadge` | [Open in Figma]({figma_url(*ICONS_SET)}) |")
+        for i, f, sec, fig in HANDWRITTEN:
+            if sec == section:
+                rows.append(f"| {f} | `{i}` | [Open in Figma]({figma_url(*fig)}) |")
         for slug, i, f, sec in comps:
             if sec == section:
                 layer = "core" if sec == "Core" else "wordpress"
                 rows.append(f"| {f} | `{i}` | [Open in Figma]({spec_figma_url(slug, layer)}) |")
         return "\n".join(rows)
     readme = readme.replace("{{CORE_TABLE}}", comp_table("Core")).replace("{{WORDPRESS_TABLE}}", comp_table("WordPress Elements"))
-    readme = readme.replace("{{INVENTORY}}", inventory_md(comps))
+    readme = readme.replace("{{INVENTORY}}", inventory_md(comps + [(None, x[0], x[1], x[2]) for x in hand]))
     readme = readme.replace("{{NAMESPACE}}", NAMESPACE).replace("{{REF}}", tokens["meta"]["ref"]).replace("{{UPDATED}}", updated_date())
     (proj / "README.md").write_text(readme)
 
@@ -865,7 +899,7 @@ def main():
     (out / "assets.json").write_text(json.dumps(assets, indent=1))
     print(f"wrote {proj}: {len(tokens['color']['tokens'])} colors x {len(THEMES)} themes, "
           f"{len(tokens['type']['groups'][0]['styles'])} type styles, {ntok} component tokens, "
-          f"{len(comps)} components + Icon + PaymentBadge, {len(assets)} assets to upload")
+          f"{len(comps)} components + Icon + PaymentBadge + {len(hand)} hand-written, {len(assets)} assets to upload")
 
 if __name__ == "__main__":
     main()

@@ -37,3 +37,10 @@
   font-weight: var(--mng-inline-message-dashsubsnonsub-base-content-description-font-weight); line-height: normal;
   color: var(--mng-inline-message-dashsubsnonsub-base-content-description-color);
 }
+/* Actions (2026-12-10): Button Primary, then the optional Button Linkstyle 8px (spacing/100) under it, both centered.
+   On gray/600 the link label is color/theme/primary-dark, as the Message box's Show link. */
+.mngds-inline-message-dashsubsnonsub__actions { display: flex; flex-direction: column; align-items: center; gap: var(--mng-spacing-100); }
+.mngds-inline-message-dashsubsnonsub__link {
+  --mng-button-linkstyle-state-default-label-color: var(--mng-color-theme-primary-dark);
+  --mng-button-linkstyle-base-root-border-color: var(--mng-color-theme-primary-dark);
+}

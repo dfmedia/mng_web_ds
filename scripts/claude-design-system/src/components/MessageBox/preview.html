@@ -1,4 +1,4 @@
-<!-- @dsCard group="Core" height=2200 subtitle="Figma: Message box · 42 variants (Priority × Placement × Size × Message style)" -->
+<!-- @dsCard group="Core" height=2500 subtitle="Figma: Message box · 42 variants (Priority × Placement × Size × Message style)" -->
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><title>MessageBox</title>
@@ -22,7 +22,9 @@
         { label: 'Neutral · Page · message icon', node: h('div', { className: 'w546' }, h(NS.MessageBox, { placement: 'Page', messageIcon: 'bookmark3', showIcon: false, title: 'Save your first article', message: 'Select the bookmark on any article to read it later.' })) },
         { label: 'High · Modal · Mobile · links', node: h('div', { className: 'w264' }, h(NS.MessageBox, { priority: 'High', placement: 'Modal', size: 'Mobile', title: 'We cannot find that email or password', message: ['Please try again, ', h(NS.Hyperlink, { key: 1, label: 'reset your password', href: '#' }), '.'] })) },
         { label: 'Confirmation · Menu', node: h('div', { className: 'w268' }, h(NS.MessageBox, { priority: 'Confirmation', placement: 'Menu', title: 'Changes saved', message: 'Your account is up to date.', showClose: true })) }
-      ] }))));
+      ] })),
+    h(I.SpecimenSection, { title: 'Show link (second action)', note: 'Button Linkstyle 8px under the Button Primary, both centered, at both sizes. Label primary-dark on gray/600 (4.77:1 or more).' },
+      h(I.Specimen, { columns: 2, items: [['Desktop', 'w546'], ['Mobile', 'w328']].map(function (x) { return { label: 'Low · Page · ' + x[0] + ' · Show link', node: h('div', { className: x[1] }, h(NS.MessageBox, { priority: 'Low', placement: 'Page', size: x[0], title: 'Your personalized feed is waiting', message: 'Subscribe to get stories picked for you, based on what you read.', button: { label: 'Subscribe Now' }, link: { label: 'Log In' } })) }; }) }))));
 </script>
 </body>
 </html>

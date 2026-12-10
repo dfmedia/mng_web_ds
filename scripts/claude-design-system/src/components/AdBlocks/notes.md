@@ -3,6 +3,7 @@
 - **Close button:** Figma draws a 20px circle 4px in from the top right. Here the circle sits in a 24px button (the WCAG 2.5.8 minimum target), so it looks the same and is easier to hit. Mobile Adhesion 300x50 has no close button in Figma.
 - **Stacking (2026-11-18):** with `fixed`, the bar sits on the ad layer (`--mngds-layer-ad`, 90), under the Masthead's condensed bar (100), open menus (200) and modals (1000); see Stacking order in the Overview. That is production's order since 2026-11-17, when Aditude lowered the ad to `z-index: 100000` because Seedtag's maximum z-index covered the mobile login modal (2147483647); the theme wrapper is 9999 and its close button 99999 (all 6 review sites, 2026-11-18). An ad never covers a modal. Source: the Mobile tab of the Ad Team's [MNG/Tribune – WordPress Ad Map](https://docs.google.com/spreadsheets/d/12p8rvDIj4a58vzR1vxjferjJ58rCS-ekcpW7deLEOZw/edit?gid=103080138#gid=103080138).
 - `fixed` is the production behavior of `mobile_adhesion` (sticky, dismissible); production shows an empty sticky bar at 1024px and up (design-vs-production 28.5), so don't use it there.
+- 2026-12-10 (For You axe check, Dec 1): `role="img"` and the "Ad placeholder: …" name moved from the box to an inner placeholder element that fills it, so the Mobile Adhesion close button is no longer inside an image (axe `nested-interactive`, serious). The box itself has no role now. No visual change.
 
 ### Behavior (Gherkin)
 

@@ -9,7 +9,7 @@ component_key: f3543c3d3a1ab06000ea1bced9cef16e9c49ea63
 variants: 9
 tokens: blocks-article-row.tokens.json
 skeleton: blocks-article-row.html
-exported: 2026-11-25
+exported: 2026-12-10
 ---
 
 # Blocks Article Row
@@ -32,6 +32,7 @@ exported: 2026-11-25
 | Other property | Type | Default |
 |---|---|---|
 | Show Gallery Icon | boolean | True |
+| Show Subscriber Badge | boolean | False |
 
 ## Variants
 
@@ -57,6 +58,7 @@ Default variant `Default / Desktop` (hidden layers marked):
     - **Gallery Icon Badge** `INSTANCE`: 33×33, horizontal, gap 0, padding 0/0/0/0, fixed×fixed, absolute, instance of Gallery Icon Badge (Size=Large, State=Default)
   - **Card Body** `FRAME`: 626×130, vertical, gap 12, padding 16/16/16/16, fill×hug
     - **Headline Container** `FRAME`: 594×59, vertical, gap 8, padding 0/0/0/0, fill×hug
+      - **Article Status Badge** `INSTANCE`: 122×23, horizontal, gap 8, padding 0/4/0/4, hug×hug, instance of Article Status Badge (Type=Subscriber), **hidden**
       - **Article Section Kicker** `INSTANCE`: 91×13, horizontal, gap 0, padding 0/0/0/0, hug×hug, instance of Article Section Kicker ()
       - **Headline** `TEXT`: 594×38, fill×hug, "Plans to address cracks, compromised cli", Noto Serif Bold 16px
     - **Card Footer** `FRAME`: 594×27, horizontal, gap 12, padding 8/0/0/0, fill×hug
@@ -148,6 +150,7 @@ From `blocks-article-row.tokens.json`. References point at system tokens (`token
 - **Hover animation** (Karl, 2026-11-04): border color and box shadow (ring + `shadow/md`) ease over 150ms in and out (`transition: border-color 150ms ease, box-shadow 150ms ease`, from the For You prototype); the headline color changes at once; none with `prefers-reduced-motion: reduce`. No motion token exists yet. Developer notes: `components/for-you-interaction-and-accessibility.md`.
 - **Focus** (prototype `.row:focus-visible`): `outline: 2px solid` `color/gray/black`, `outline-offset: 1px`.
 - **Gallery Icon Badge:** Size=Large on the 220px image, Size=Small on the 90px image.
+- **Subscriber Only badge (2026-12-10, Karl):** Show Subscriber Badge (off by default) shows an Article Status Badge above the kicker, 8px (`spacing/100`) apart, in the Headline Container. It's an exposed nested instance: Type = Subscriber (default) or Sponsored.
 
 ## Accessibility
 
@@ -176,4 +179,4 @@ New: the For You tab (prototype `.row`).
 - `blocks-article-row.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-10 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

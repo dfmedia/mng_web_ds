@@ -637,9 +637,9 @@
         "set": "Message box"
       },
       "variants": 42,
-      "instances": 78,
+      "instances": 80,
       "knownIssues": 3,
-      "exported": "2026-12-09"
+      "exported": "2026-12-10"
     },
     {
       "slug": "regiwall",
@@ -879,7 +879,7 @@
       "variants": 9,
       "instances": 0,
       "knownIssues": 1,
-      "exported": "2026-11-25"
+      "exported": "2026-12-10"
     },
     {
       "slug": "blocks-card",
@@ -895,7 +895,7 @@
       "variants": 3,
       "instances": 0,
       "knownIssues": 2,
-      "exported": "2026-11-25"
+      "exported": "2026-12-10"
     },
     {
       "slug": "blocks-footer",
@@ -927,7 +927,7 @@
       "variants": 12,
       "instances": 0,
       "knownIssues": 2,
-      "exported": "2026-11-25"
+      "exported": "2026-12-10"
     },
     {
       "slug": "button-save",

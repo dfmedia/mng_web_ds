@@ -11,7 +11,7 @@
       },
       "production": "Reader Dashboard messages (subscription, gift articles, saved articles) and the account menu use today's InLineMessage; the embedded login isn't live yet.",
       "layer": "core",
-      "exported": "2026-12-09"
+      "exported": "2026-12-10"
     }
   },
   "message-box": {
@@ -40,19 +40,21 @@
           }
         },
         "content": {
-          "button": {
-            "height": {
-              "$type": "dimension",
-              "$value": {
-                "value": 40,
-                "unit": "px"
-              }
-            },
-            "width": {
-              "$type": "dimension",
-              "$value": {
-                "value": 149,
-                "unit": "px"
+          "actions": {
+            "button": {
+              "height": {
+                "$type": "dimension",
+                "$value": {
+                  "value": 40,
+                  "unit": "px"
+                }
+              },
+              "width": {
+                "$type": "dimension",
+                "$value": {
+                  "value": 149,
+                  "unit": "px"
+                }
               }
             }
           },

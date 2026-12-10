@@ -9,7 +9,7 @@ component_key: 28ca990dddd26e3456af15cfcbf98209015e3e0b
 variants: 42
 tokens: message-box.tokens.json
 skeleton: message-box.html
-exported: 2026-12-09
+exported: 2026-12-10
 ---
 
 # Message box
@@ -42,6 +42,7 @@ exported: 2026-12-09
 | Show details | boolean | False |
 | Details | instance_swap | 7870:18023 |
 | Show message icon | boolean | False |
+| Show link | boolean | False |
 
 ## Variants
 
@@ -74,7 +75,7 @@ exported: 2026-12-09
 | `Regular / Modal / Low / Desktop` | 364×138 | [7870:16826](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16826) | 0 | ![](previews/message-box--regular-modal-low-desktop.png) |
 | `Regular / Modal / Low / Mobile` | 264×151 | [7870:16983](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16983) | 0 | ![](previews/message-box--regular-modal-low-mobile.png) |
 | `Regular / Modal / High / Desktop` | 364×138 | [7870:16853](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16853) | 1 | ![](previews/message-box--regular-modal-high-desktop.png) |
-| `Regular / Modal / High / Mobile` | 264×151 | [7870:17021](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-17021) | 67 | ![](previews/message-box--regular-modal-high-mobile.png) |
+| `Regular / Modal / High / Mobile` | 264×151 | [7870:17021](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-17021) | 69 | ![](previews/message-box--regular-modal-high-mobile.png) |
 | `Italic / Header / Neutral / Desktop` | 878×124 | [7870:21047](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-21047) | 0 | ![](previews/message-box--italic-header-neutral-desktop.png) |
 | `Italic / Header / Neutral / Mobile` | 360×186 | [7870:21079](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-21079) | 0 | ![](previews/message-box--italic-header-neutral-mobile.png) |
 | `Italic / Header / Low / Desktop` | 878×124 | [7870:21063](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-21063) | 0 | ![](previews/message-box--italic-header-low-desktop.png) |
@@ -107,7 +108,9 @@ Default variant `Regular / Header / Neutral / Desktop` (hidden layers marked):
           - **Message icon** `INSTANCE`: 32×32, horizontal, gap 8, padding 0/3/0/3, fixed×fixed, instance of Icons (Name=bookmark3), **hidden**
           - **Message** `TEXT`: 649×22, fill×fill, "One or two sentences that say what happe", Noto Sans Regular 16px
         - **Details** `INSTANCE`: 633×72, vertical, gap 0, padding 0/0/0/0, fixed×fixed, instance of Message box details (placeholder) (), **hidden**
-      - **Button** `INSTANCE`: 149×40, vertical, gap 8, padding 0/8/0/8, hug×hug, instance of Button Primary (Icon=None, State=Default, Breakpoint=Desktop)
+      - **Actions** `FRAME`: 149×40, vertical, gap 8, padding 0/0/0/0, hug×hug
+        - **Button** `INSTANCE`: 149×40, vertical, gap 8, padding 0/8/0/8, hug×hug, instance of Button Primary (Icon=None, State=Default, Breakpoint=Desktop)
+        - **Link** `INSTANCE`: 64×38, horizontal, gap 8, padding 8/8/8/8, hug×hug, instance of Button Linkstyle (Icon=None, Style=1 Row, State=Default), **hidden**
     - **Close** `INSTANCE`: 40×40, horizontal, gap 8, padding 0/0/0/0, hug×hug, absolute, instance of Button In-Line Close (State=Default), **hidden**
 
 ## Component tokens
@@ -118,8 +121,8 @@ From `message-box.tokens.json`. References point at system tokens (`tokens/core/
 |---|---|
 | `message-box.base.panel.background` | `{color.gray.600}` |
 | `message-box.base.panel.border-radius` | `{radius.utility}` |
-| `message-box.base.panel.content.button.height` | 40px |
-| `message-box.base.panel.content.button.width` | 149px |
+| `message-box.base.panel.content.actions.button.height` | 40px |
+| `message-box.base.panel.content.actions.button.width` | 149px |
 | `message-box.base.panel.content.text.message-row.message.color` | `{color.gray.min}` |
 | `message-box.base.panel.content.text.message-row.message.font-family` | Noto Sans |
 | `message-box.base.panel.content.text.message-row.message.font-weight` | 400 |
@@ -212,6 +215,7 @@ Size = Desktop / Mobile changes padding and gaps only (Header Desktop also puts 
 - **Message:** Noto Sans Regular 16 (Modal Mobile 14), `color/gray/min`. Message style = Italic only when the reader can't act and just has to wait ("No shares remain … replenish on [next month] 1st."); Regular when they can act. Links in the message: `color/theme/primary-dark`, underlined (links on gray containers).
 - **Optional parts:** Show message icon (32px icon beside the message, 8px apart), Show details (Details slot under the message for extra content such as customer-service hours, app-store badges or a QR code), Show button (Button Primary, hugging its label), Show close (Button In-Line Close 40 × 40 pinned top-right; the title row keeps room for it only when it's on).
 - **Announced:** a message that appears after something the reader did is announced once (High `role="alert"`, others `role="status"`); focus stays where it was. Messages already on the page when it loads aren't announced.
+- **Second action (2026-12-10, Karl):** Show link (off by default) adds a Button Linkstyle (Icon=None, 1 Row; e.g. "Log In") 8px (`spacing/100`) under the Button Primary; both are centered in an Actions stack at both sizes, as in ModalsCenter's CTA. Its label is `color/theme/primary-dark` (links on gray/600). It shows only with Show button.
 
 ## Accessibility
 
@@ -221,11 +225,11 @@ Size = Desktop / Mobile changes padding and gaps only (Header Desktop also puts 
 
 ## Where it is used
 
-Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **78**.
+Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **80**.
 
 Inside components: Error banner ×16, Body ×5.
 Placed on pages: Embedded Login | 2026.11.20 ×16, In-Line Content Containers | 2026.01.02 ×1.
-28 instances are nested inside other instances.
+30 instances are nested inside other instances.
 
 **Built from:** Icons ×42, Button Primary ×42
 Icon variants: `info2` ×14, `notification2` ×14, `checkmark3` ×7, `yield-filled` ×7.
@@ -246,4 +250,4 @@ Reader Dashboard messages (subscription, gift articles, saved articles) and the 
 - `message-box.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-09 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-10 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

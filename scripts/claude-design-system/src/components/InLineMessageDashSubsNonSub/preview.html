@@ -1,4 +1,4 @@
-<!-- @dsCard group="Core" height=925 subtitle="Figma: InLineMessage DashSubsNonSub · 3 variants (Device)" -->
+<!-- @dsCard group="Core" height=1300 subtitle="Figma: InLineMessage DashSubsNonSub · 3 variants (Device)" -->
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><title>InLineMessageDashSubsNonSub</title>
@@ -13,11 +13,11 @@
       h(I.Specimen, { items: ['Desktop', 'Mobile', 'FOLD'].map(function (d) {
         return { label: 'Device=' + d, white: true, node: h(NS.InLineMessageDashSubsNonSub, { device: d }) };
       }) })),
-    h(I.SpecimenSection, { title: 'For You tab, non-subscriber (Desktop)' },
-      h(I.Specimen, { items: [{ label: 'Device=Desktop', white: true, node: h(NS.InLineMessageDashSubsNonSub, {
-        title: 'Your personalized feed is waiting',
+    h(I.SpecimenSection, { title: 'For You tab, non-subscriber, with the Log In second action', note: 'linkLabel: a Button Linkstyle 8px under the button, both centered (as the Message box Show link); label primary-dark on gray/600.' },
+      h(I.Specimen, { items: ['Desktop', 'Mobile', 'FOLD'].map(function (d) { return { label: 'Device=' + d + ' · linkLabel', white: true, node: h(NS.InLineMessageDashSubsNonSub, {
+        device: d, title: 'Your personalized feed is waiting',
         description: 'Subscribe to unlock a feed tailored to what you actually read — local news, sports, tech, and more.',
-        buttonLabel: 'Subscribe Now' }) }] }))));
+        buttonLabel: 'Subscribe Now', linkLabel: 'Log In' }) }; }) }))));
 </script>
 </body>
 </html>

@@ -21,6 +21,9 @@ export interface MessageBoxProps extends Omit<React.HTMLAttributes<HTMLDivElemen
   details?: React.ReactNode;
   /** Show button: a Button Primary, centered (in a row on Header Desktop). */
   button?: { label: string; href?: string; onClick?: (e: React.MouseEvent) => void; loading?: boolean; disabled?: boolean };
+  /** Show link (2026-12-10): a second, lighter action, a Button Linkstyle 8px under the button, both centered (e.g. "Log In" under "Subscribe Now").
+   *  Label color/theme/primary-dark on gray/600. Shown only with `button`; hidden when there's no label. */
+  link?: { label: string; href?: string; onClick?: (e: React.MouseEvent) => void; target?: string; disabled?: boolean };
   /** Show close: Button In-Line Close at the top-right. */
   onClose?: (e: React.MouseEvent) => void;
   showClose?: boolean;

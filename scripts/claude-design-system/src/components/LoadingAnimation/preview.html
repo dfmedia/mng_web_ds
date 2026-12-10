@@ -1,0 +1,24 @@
+<!-- @dsCard group="Core" height=560 subtitle="Figma: Loading Animation page · Type = Newspaper pulse, Spinner (Spinner Container, Newspaper Pulse Container)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>LoadingAnimation</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-500);} .pv-panel{box-sizing:border-box;width:324px;padding:48px 16px;background:var(--mng-color-gray-max);}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  function panel(p) { return h('div', { className: 'pv-panel' }, h(NS.LoadingAnimation, p)); }
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(I.SpecimenSection, { title: 'Type', note: 'Newspaper pulse (default): newspaper glyph 96px, color/gray/300 (decorative, 3.8:1), fading to about a third and shrinking slightly once every 3s; message Noto Sans Regular 18 / 140%, color/gray/min (18.4:1 on white), 24px below. Spinner: 48px, On light; message Noto Sans Regular 16, 16px below. Dots after the message fade in turn (2s). Reduced motion: the newspaper stops, the dots keep fading; the Spinner turns every 2s. Samples sit in a 324px white panel with 48px top and bottom.' },
+      h(I.Specimen, { columns: 2, items: [
+        { label: 'Type=Newspaper pulse', width: 356, node: panel({}) },
+        { label: 'Type=Spinner', width: 356, node: panel({ type: 'Spinner' }) }
+      ] })),
+    h(I.SpecimenSection, { title: 'Message', note: 'Any message; the dots stay on the last word’s line. showDots: false drops them.' },
+      h(I.Specimen, { columns: 2, items: [
+        { label: 'Newspaper pulse, long message', width: 356, node: panel({ message: 'Getting your subscription status' }) },
+        { label: 'Spinner, showDots: false', width: 356, node: panel({ type: 'Spinner', message: 'Checking your subscription', showDots: false }) }
+      ] }))));
+</script>
+</body>
+</html>

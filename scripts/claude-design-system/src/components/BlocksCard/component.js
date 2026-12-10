@@ -3,11 +3,13 @@
    then the body: Article Section Kicker + headline (Editorial/Titles/CardTertiaryCompact, max 5 lines), and a footer
    with Article Author over Article Timestamp. Body is space-between so footers line up in a row of cards. */
 function BlocksCard(props) {
+  /* Figma Show Subscriber Badge (2026-12-10, Karl, option A): the Article Status Badge above the kicker. Off by default. */
+  var badgeType = props.badge === true ? 'Subscriber' : (props.badge === 'Subscriber' || props.badge === 'Sponsored' ? props.badge : null);
   var showBadge = props.showGalleryIcon !== false;
   var Tag = props.href ? 'a' : 'div';
   var HL = 'h' + (props.headingLevel || 3);
   var root = Object.assign(rest(props, ['state', 'showGalleryIcon', 'section', 'headline', 'author', 'time', 'dateTime',
-    'image', 'imageAlt', 'href', 'target', 'headingLevel', 'galleryLabel', 'className']), {
+    'image', 'imageAlt', 'badge', 'badgeLabel', 'href', 'target', 'headingLevel', 'galleryLabel', 'className']), {
     className: cx('mngds-blocks-card', stateClass(props.state), props.className)
   });
   if (Tag === 'a') { root.href = props.href; if (props.target) { root.target = props.target; root.rel = 'noopener'; } }
@@ -18,6 +20,7 @@ function BlocksCard(props) {
       showBadge ? h(GalleryIconBadge, { size: 'Large', label: props.galleryLabel, className: 'mngds-blocks-card__badge' }) : null),
     h('div', { className: 'mngds-blocks-card__body' },
       h('div', { className: 'mngds-blocks-card__headline-container' },
+        badgeType ? h(ArticleStatusBadge, { type: badgeType, label: props.badgeLabel, className: 'mngds-blocks-card__status-badge' }) : null,
         h(ArticleSectionKicker, { section: props.section != null ? props.section : 'Crime and Public Safety' }),
         h(HL, { className: 'mngds-blocks-card__headline' },
           props.headline != null ? props.headline : 'Norte fire that destroyed homes in South Orange County is at 80% containment')),

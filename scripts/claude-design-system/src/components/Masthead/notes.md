@@ -23,6 +23,7 @@
 - **Fixed 2026-10-30:** the 800–1039px and 640–799px rules never applied (the CSS used `--lg-tableth` / `--md-tabletv`; the class names are `--lg-tablet-h` / `--md-tablet-v`). The 800–1039px bar now spreads its three columns and the 640–799px hamburger is 88px, as in Figma.
 - **Raw values on the other pages:** the 3px search-field radius (no radius token; `radius/sm` is 4px), the 10% "Powered by" tracking (no letter-spacing token), the 14px title-row gap and the 2px gap in the small "Powered by" lockup, all from Figma.
 - 2026-12-07 (For You prototype): `accountLabel`, `panelLabel` and `accountItems` reach the AccountMenu (the account props object never had `accountLabel`, so a page couldn't name the button, and React warned about an unknown `accountLabel` attribute on the header). Found, not fixed: the object also leaves out `searchLabel`, `subscribeLabel` and `logInLabel`, which the account area reads, and none of the menu's row links or handlers (`readerDashboardHref` … `logOutHref`, `onLogOut`), so in the Masthead every fixed row goes to `#` and Log Out does nothing.
+- 2026-12-10 (For You, Karl's Dec 7 list): `loggedIn` is its own setting. Before, `adFree` set both the avatar / account menu and no ads; now `loggedIn` sets the account area and `adFree` only the ads (Sponsorship 1 at 1040px and up and the Top Leaderboard). A standard subscriber is `loggedIn: true, adFree: false`. `loggedIn` defaults to `adFree`, so pages that pass only `adFree` don't change. Figma's Masthead has no logged-in-with-ads variant (State = Default, AdFree, Scrolled, AdFree-Scrolled); this combination is drawn in code from the same parts (AccountMenu, AdBlocks).
 
 ### Behavior (Gherkin)
 
@@ -164,4 +165,20 @@ Feature: Masthead
     When the reader tabs to a control near the top
     Then the page scrolls so the control is not hidden under the bar
     # scroll-padding-top: 65px.
+
+  Rule: Logged in and ad-free are separate (code, 2026-12-10)
+    # loggedIn: the avatar and account menu; adFree: no Sponsorship 1 and no Top Leaderboard
+    # Passing only adFree sets both, as before
+
+    Scenario Outline: A <reader> opens a page
+      Given a <reader>
+      When the page loads
+      Then the masthead shows <account>
+      And it shows <ads>
+
+      Examples:
+        | reader              | account              | ads                                                |
+        | logged-out reader   | Subscribe and Log In | Sponsorship 1 (1040px and up) and Top Leaderboard  |
+        | standard subscriber | the avatar           | Sponsorship 1 (1040px and up) and Top Leaderboard  |
+        | ad-free subscriber  | the avatar           | no ads                                             |
 ```

@@ -18,7 +18,7 @@ function PhotosBlock(props) {
   return h('section', root,
     h('div', { className: 'mngds-photos-block__content' },
       h('div', { className: 'mngds-photos-block__header' },
-        h(SectionTitleEyebrow, { style: 'Underline', chevron: true, title: props.title != null ? props.title : 'Photos', href: props.href,
+        h(SectionTitleEyebrow, { chevron: true, title: props.title != null ? props.title : 'Photos', href: props.href,
           className: 'mngds-photos-block__title' })),
       h('div', { className: 'mngds-photos-block__body' },
         h(OneColArticleCard, Object.assign({ showSubscriberBadge: false, showMeta: false, headingLevel: props.headingLevel }, lead,

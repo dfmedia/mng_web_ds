@@ -135,8 +135,8 @@ function MastheadSectionToggle(p) {
 /* AccountMenu (closed until the reader opens it; its own component since 2026-11-16), with the SearchBar slot. */
 function MastheadAccount(p) {
   var xl = p.device === 'XL-Desktop';
-  return h(AccountMenu, { className: 'mngds-masthead__account-menu', status: p.adFree ? 'loggedIn' : 'loggedOut',
-    device: p.adFree ? '(all widths)' : (xl ? '(1040px and up)' : '(up to 1039px)'), user: p.user, accountLabel: p.accountLabel, panelLabel: p.panelLabel, items: p.items,
+  return h(AccountMenu, { className: 'mngds-masthead__account-menu', status: p.loggedIn ? 'loggedIn' : 'loggedOut',
+    device: p.loggedIn ? '(all widths)' : (xl ? '(1040px and up)' : '(up to 1039px)'), user: p.user, accountLabel: p.accountLabel, panelLabel: p.panelLabel, items: p.items,
     onOpenChange: p.onAccountClick, showSearch: p.showSearch, onSearchClick: p.onSearchClick, searchLabel: p.searchLabel,
     subscribeHref: p.subscribeHref, onSubscribe: p.onSubscribe, logInHref: p.logInHref, onLogIn: p.onLogIn,
     subscribeLabel: p.subscribeLabel, logInLabel: p.logInLabel });
@@ -159,7 +159,7 @@ function MastheadBar(p) {
     h('div', { className: 'mngds-masthead__bar-end' }, h(MastheadAccount, p.account)));
 }
 
-var MASTHEAD_PROPS = ['page', 'device', 'state', 'adFree', 'ads', 'sticky', 'scrollRoot', 'scrollThreshold', 'navItems', 'navLabel', 'trending', 'trendingLabel',
+var MASTHEAD_PROPS = ['page', 'device', 'state', 'adFree', 'loggedIn', 'ads', 'sticky', 'scrollRoot', 'scrollThreshold', 'navItems', 'navLabel', 'trending', 'trendingLabel',
   'date', 'temperature', 'eEditionLabel', 'eEditionHref', 'sectionsLabel', 'onMenuClick', 'menuOpen', 'menuId', 'onSearchClick', 'onSubscribe', 'onLogIn',
   'subscribeHref', 'logInHref', 'onAccountClick', 'accountLabel', 'panelLabel', 'accountItems', 'user', 'logo', 'siteName', 'homeHref', 'renderAd', 'className', 'sectionName', 'articleTitle',
   'onShare', 'onSave', 'saved', 'shareTheme', 'shareNetworks', 'pageTitle', 'showSearch', 'obitsSearchPlaceholder', 'onObitsSearch', 'onObitsFilter', 'submitObituaryHref', 'onSubmitObituary',
@@ -178,6 +178,9 @@ function Masthead(props) {
   /* Reader Dashboard: always a logged-in reader, no ads (Figma has Default and Scrolled only). */
   var adFree = dashboard || (forced ? forced.indexOf('AdFree') === 0 : !!props.adFree);
   var showAds = !adFree && props.ads !== false;
+  /* Logged in (avatar and account menu) is separate from ad-free since 2026-12-10 (For You: a standard subscriber is
+     loggedIn with ads). When only adFree is passed, loggedIn follows it, so existing pages don't change. */
+  var loggedIn = dashboard || (props.loggedIn != null ? !!props.loggedIn : adFree);
   var xl = device === 'XL-Desktop';
   var lgUp = xl || device === 'LG-TabletH';
   var siteName = props.siteName || 'Fakeville Daily News';
@@ -212,7 +215,7 @@ function Masthead(props) {
   var common = {
     device: device, siteName: siteName, logo: props.logo, homeHref: props.homeHref,
     toggle: { device: device, label: props.sectionsLabel || 'All Sections', onClick: props.onMenuClick, menuOpen: props.menuOpen, menuId: props.menuId },
-    account: { device: device, adFree: adFree, user: props.user, showSearch: showSearch, onSearchClick: props.onSearchClick, onSubscribe: props.onSubscribe, onLogIn: props.onLogIn,
+    account: { device: device, loggedIn: loggedIn, user: props.user, showSearch: showSearch, onSearchClick: props.onSearchClick, onSubscribe: props.onSubscribe, onLogIn: props.onLogIn,
       subscribeHref: props.subscribeHref, logInHref: props.logInHref, onAccountClick: props.onAccountClick,
       accountLabel: props.accountLabel, panelLabel: props.panelLabel, items: props.accountItems }
   };

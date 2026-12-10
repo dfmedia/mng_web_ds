@@ -1,4 +1,4 @@
-<!-- @dsCard group="WordPress Elements" height=6600 subtitle="Figma: Masthead · all 110 variants (Page × State × Device); pick the page at the top" -->
+<!-- @dsCard group="WordPress Elements" height=7600 subtitle="Figma: Masthead · all 110 variants (Page × State × Device); pick the page at the top" -->
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><title>Masthead</title>
@@ -62,6 +62,10 @@
         h(I.Specimen, { items: [
           { label: 'skipLinkFocused, Page=' + page + ', XL-Desktop', width: 1072, node: h('div', { style: { width: 1040 } }, h(M, { page: page, state: 'Default', device: 'XL-Desktop', skipLinkFocused: true, user: { name: 'Gina Moreno' } })) },
           { label: 'skipLinkFocused, Page=' + page + ', XS-Fold', width: 372, node: h('div', { style: { width: 340 } }, h(M, { page: page, state: 'Default', device: 'XS-Fold', skipLinkFocused: true, user: { name: 'Gina Moreno' } })) }] })),
+      page === 'Dashboard' ? null : h(I.SpecimenSection, { title: 'loggedIn without adFree (standard subscriber), Page=' + page, note: 'Not a Figma variant (2026-12-10): loggedIn sets the avatar and account menu, adFree only the ads. A standard subscriber gets the avatar with Sponsorship 1 (1040px and up) and the Top Leaderboard. Passing only adFree still sets both.' },
+        h(I.Specimen, { items: [
+          { label: 'loggedIn, Page=' + page + ', XL-Desktop', width: 1072, node: h('div', { style: { width: 1040 } }, h(M, { page: page, loggedIn: true, sticky: false, device: 'XL-Desktop', user: { name: 'Gina Moreno' } })) },
+          { label: 'loggedIn, Page=' + page + ', SM-Mobile', width: 392, node: h('div', { style: { width: 360 } }, h(M, { page: page, loggedIn: true, sticky: false, device: 'SM-Mobile', user: { name: 'Gina Moreno' } })) }] })),
       states.map(function (s) { return sec(page, s); }));
   }
   ReactDOM.createRoot(document.getElementById('root')).render(h(App));

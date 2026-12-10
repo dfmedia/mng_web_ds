@@ -1,5 +1,6 @@
 export interface SectionTitleEyebrowProps extends Omit<React.HTMLAttributes<HTMLDivElement>, 'style' | 'title'> {
-  /** Figma Style. Underline: color/gray/100 title, 22px line height, 2px theme-primary underline. Bold: theme-primary title, no underline. Default 'Underline'.
+  /** Figma Style. Underline: color/gray/100 title, 22px line height, 2px theme-primary underline. Bold: theme-primary title, no underline.
+   *  Default: the active theme's look (2026-12-10; Underline in all three themes today). Pass it only to override the theme.
    *  (This is the Figma variant, not the CSS style attribute: use `rootStyle` for inline styles.) */
   style?: 'Underline' | 'Bold';
   /** Figma Chevron: 16px arrow-right icon after the title, color/theme/primary. Default true. */

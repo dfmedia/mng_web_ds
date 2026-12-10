@@ -186,11 +186,19 @@
      "component": "Spinner"
     },
     {
+     "name": "Loading Animation (Spinner, Newspaper pulse)",
+     "where": "Loading Animation | 2026.11.25: Spinner Container 7682:25714 and Newspaper Pulse Container 7715:26486",
+     "status": "Partial",
+     "note": "One component, Type = Newspaper pulse / Spinner, with the message and animated dots (For You, 2026-12-10). Built from the two documented animations; Figma has no Loading Animation component set (the newspaper pulse is drawn inside Body Content=Loading).",
+     "updated": "2026-12-10",
+     "component": "LoadingAnimation"
+    },
+    {
      "name": "Hyperlink",
      "where": "Buttons, 6282:5568",
      "status": "In system",
      "note": "Called \"Non-Button Hyperlink\" in older files.",
-     "updated": "2026-10-29",
+     "updated": "2026-12-10",
      "component": "Hyperlink"
     },
     {
@@ -343,7 +351,7 @@
      "where": "In-Line Content Containers, 7870:17287 (42 variants)",
      "status": "In system",
      "note": "New 2026-12-09 (Karl): messages in a gray panel, replacing the old InLineMessage for messages. Priority (Neutral, Confirmation, Low, High) × Placement (Header, Menu, Page, Modal) × Size × Message style (Italic for wait states). Links on gray use primary-dark. The Embedded Login error banners are Message boxes (High, Modal, Mobile).",
-     "updated": "2026-12-09",
+     "updated": "2026-12-10",
      "component": "MessageBox"
     },
     {
@@ -405,7 +413,7 @@
      "where": "In-Line Content Containers | 2026.01.02, 2776:2 (114 variants)",
      "status": "Partial",
      "note": "Only the subscription message panel is built here. The old InLineMessage set is replaced by the Message box, InLine Panel and Status Notice (2026-12-09); it moves to Reader Dashboard v2.0 and its instances move over (status open item 6), then this panel is rebuilt on MessageBox.",
-     "updated": "2026-12-09",
+     "updated": "2026-12-10",
      "component": "InLineMessageDashSubsNonSub"
     },
     {
@@ -628,28 +636,28 @@
      "name": "Section Title / Eyebrow",
      "where": "Homepage, 3333:42278",
      "status": "In system",
-     "updated": "2026-10-29",
+     "updated": "2026-12-10",
      "component": "SectionTitleEyebrow"
     },
     {
      "name": "Blocks Card",
      "where": "Homepage, 3663:31072",
      "status": "In system",
-     "updated": "2026-11-04",
+     "updated": "2026-12-10",
      "component": "BlocksCard"
     },
     {
      "name": "Blocks Article Row",
      "where": "Homepage, 3663:31214",
      "status": "In system",
-     "updated": "2026-11-04",
+     "updated": "2026-12-10",
      "component": "BlocksArticleRow"
     },
     {
      "name": "Blocks Lead Article Card",
      "where": "Homepage, 3663:31557",
      "status": "In system",
-     "updated": "2026-11-03",
+     "updated": "2026-12-10",
      "component": "BlocksLeadArticleCard"
     },
     {
@@ -787,7 +795,7 @@
      "where": "Homepage, 3476:62396 (3 variants)",
      "status": "In system",
      "note": "Three versions by screen width: up to 639px, 640–799px, 800px and wider. Ends with the Newsletter Signup.",
-     "updated": "2026-11-24",
+     "updated": "2026-12-10",
      "component": "LatestHeadlines"
     },
     {
@@ -849,7 +857,7 @@
      "where": "Homepage, 3352:22067 (2 variants)",
      "status": "In system",
      "note": "The narrow section rail: a lead story and a list of headlines. Two versions: up to 799px and 800px and wider. Built to the live sites' exact sizes (Karl, 2026-11-02).",
-     "updated": "2026-11-02",
+     "updated": "2026-12-10",
      "component": "SectionRailCardNarrow"
     },
     {
@@ -857,7 +865,7 @@
      "where": "Homepage, 3709:43975 (4 variants)",
      "status": "In system",
      "note": "The wide section rail. Versions for each of the live sites' screen widths. Built to the live sites' exact sizes (Karl, 2026-11-02).",
-     "updated": "2026-11-02",
+     "updated": "2026-12-10",
      "component": "SectionRailCardWide"
     },
     {
@@ -873,7 +881,7 @@
      "where": "Homepage, 3352:20865 (5 variants)",
      "status": "In system",
      "note": "The homepage photo block: a lead photo story, 6 smaller photo stories and a Show More button. Versions for each of the live sites' screen widths (XS to XL), matching the live sites (2026-11-02).",
-     "updated": "2026-11-24",
+     "updated": "2026-12-10",
      "component": "PhotosBlock"
     },
     {
@@ -893,7 +901,7 @@
      "where": "Menus and Parts, 456:2572 (110 variants)",
      "status": "In system",
      "note": "The site header, on every page type (Home, Section Front, BestReviews, Article, Obituaries, Dashboard), at every screen width, at the top of the page and as the slim bar that stays at the top once the reader scrolls (from 55px of scrolling on desktop, as the live sites). Subscribers see no ads. Its parts are their own components: the section menu, account menu, weather, Top Nav and share buttons. \"Skip to content\" is the first thing keyboard users reach (since 2026-12-01). 2026-12-03: the Top Nav is its own component, its links in SemiBold. 2026-12-04: the Trending row lines up with the page content at every desktop width. 2026-12-07: a page can name the account button and add rows to the account menu. Not built here: the search field.",
-     "updated": "2026-12-07",
+     "updated": "2026-12-10",
      "component": "Masthead"
     },
     {
@@ -902,7 +910,7 @@
      "status": "In system",
      "note": "\"Skip to content\": the first thing keyboard users reach on every page, hidden until they reach it (2026-12-01). Shown inside the Masthead.",
      "component": "Masthead",
-     "updated": "2026-12-01"
+     "updated": "2026-12-10"
     },
     {
      "name": "Top Nav",
@@ -1032,7 +1040,7 @@
      "where": "Ads and Sponsored, 517:4304 (37 variants)",
      "status": "In system",
      "note": "All 37 ad units, including the Mobile Adhesion bar at the bottom of phone screens, with its close button. Ads always sit under pop-up panels.",
-     "updated": "2026-11-24",
+     "updated": "2026-12-10",
      "component": "AdBlocks"
     },
     {

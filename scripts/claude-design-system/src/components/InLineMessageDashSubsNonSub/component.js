@@ -4,7 +4,7 @@
 function InLineMessageDashSubsNonSub(props) {
   var device = props.device || 'Desktop';
   var T = props.headingLevel ? 'h' + props.headingLevel : 'p';
-  return h('div', Object.assign(rest(props, ['device', 'title', 'description', 'buttonLabel', 'onButtonClick', 'buttonHref', 'headingLevel', 'className']), {
+  return h('div', Object.assign(rest(props, ['device', 'title', 'description', 'buttonLabel', 'onButtonClick', 'buttonHref', 'linkLabel', 'linkHref', 'onLinkClick', 'headingLevel', 'className']), {
       className: cx('mngds-inline-message-dashsubsnonsub', 'mngds-inline-message-dashsubsnonsub--' + slug(device), props.className)
     }),
     h('div', { className: 'mngds-inline-message-dashsubsnonsub__content' },
@@ -14,6 +14,11 @@ function InLineMessageDashSubsNonSub(props) {
           h('span', null, props.title != null ? props.title : 'Subscribe to the news.'))),
       h('p', { className: 'mngds-inline-message-dashsubsnonsub__description' },
         props.description != null ? props.description : props.children != null ? props.children : 'Get access to the news and other exclusive features.'),
-      h(ButtonPrimary, { className: 'mngds-inline-message-dashsubsnonsub__button', label: props.buttonLabel || 'Subscribe Now',
-        onClick: props.onButtonClick, href: props.buttonHref })));
+      /* Actions: Subscribe Now and (2026-12-10) an optional Button Linkstyle second action 8px under it, both centered,
+         as in the Message box's Show link (InLineMessage itself is being retired, so Figma draws it there). */
+      h('div', { className: 'mngds-inline-message-dashsubsnonsub__actions' },
+        h(ButtonPrimary, { className: 'mngds-inline-message-dashsubsnonsub__button', label: props.buttonLabel || 'Subscribe Now',
+          onClick: props.onButtonClick, href: props.buttonHref }),
+        props.linkLabel ? h(ButtonLinkstyle, { className: 'mngds-inline-message-dashsubsnonsub__link', label: props.linkLabel,
+          onClick: props.onLinkClick, href: props.linkHref }) : null)));
 }

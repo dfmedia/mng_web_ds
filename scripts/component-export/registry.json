@@ -922,7 +922,8 @@
         "**Hover** (the whole card is one link; For You prototype `.card:hover`): border and a 1px outside ring in `color/theme/primary` (CSS `border-color` plus `box-shadow: 0 0 0 1px`), headline `color/theme/primary`. Contrast: theme primary on white passes AA on every site (lowest 4.75:1). Plus `shadow/md` under it (0 4px 8px, `color/gray/black` at 20%; Karl, 2026-11-04): in Figma the Hover variant carries the `shadow/md` effect style, and because a layer takes one effect style the ring is drawn in a detached Hover Sample (ring + `shadow/md`) in the Specifications; in code `box-shadow: 0 0 0 1px <primary>, var(--mng-shadow-md)`.",
         "**Hover animation** (Karl, 2026-11-04): border color and box shadow (ring + `shadow/md`) ease over 150ms in and out (`transition: border-color 150ms ease, box-shadow 150ms ease`, from the For You prototype); the headline color changes at once; none with `prefers-reduced-motion: reduce`. No motion token exists yet. Developer notes: `components/for-you-interaction-and-accessibility.md`.",
         "**Focus** (keyboard; prototype `.card:focus-visible`): `outline: 2px solid` `color/gray/black`, `outline-offset: 1px`.",
-        "**Gallery Icon Badge** (`Show Gallery Icon`): Size=Large, 5px in from the image's bottom-right corner."
+        "**Gallery Icon Badge** (`Show Gallery Icon`): Size=Large, 5px in from the image's bottom-right corner.",
+        "**Subscriber Only badge (2026-12-10, Karl):** Show Subscriber Badge (off by default) shows an Article Status Badge above the kicker, 8px (`spacing/100`) apart, in the Headline Container. It's an exposed nested instance: Type = Subscriber (default) or Sponsored."
       ],
       "breakpoints": null,
       "knownIssues": [
@@ -949,7 +950,8 @@
         "**Hover** (prototype `.row:hover`): border and a 1px outside ring in `color/theme/primary`, headline `color/theme/primary`. Plus `shadow/md` under it (0 4px 8px, `color/gray/black` at 20%; Karl, 2026-11-04): in Figma the Hover variant carries the `shadow/md` effect style, and because a layer takes one effect style the ring is drawn in a detached Hover Sample (ring + `shadow/md`) in the Specifications; in code `box-shadow: 0 0 0 1px <primary>, var(--mng-shadow-md)`.",
         "**Hover animation** (Karl, 2026-11-04): border color and box shadow (ring + `shadow/md`) ease over 150ms in and out (`transition: border-color 150ms ease, box-shadow 150ms ease`, from the For You prototype); the headline color changes at once; none with `prefers-reduced-motion: reduce`. No motion token exists yet. Developer notes: `components/for-you-interaction-and-accessibility.md`.",
         "**Focus** (prototype `.row:focus-visible`): `outline: 2px solid` `color/gray/black`, `outline-offset: 1px`.",
-        "**Gallery Icon Badge:** Size=Large on the 220px image, Size=Small on the 90px image."
+        "**Gallery Icon Badge:** Size=Large on the 220px image, Size=Small on the 90px image.",
+        "**Subscriber Only badge (2026-12-10, Karl):** Show Subscriber Badge (off by default) shows an Article Status Badge above the kicker, 8px (`spacing/100`) apart, in the Headline Container. It's an exposed nested instance: Type = Subscriber (default) or Sponsored."
       ],
       "breakpoints": "| Device | Viewport | Row |\n|---|---|---|\n| Mobile | below 640px | 90×54 image pinned top-left, 12px body padding; built at 340 |\n| Tablet | 640px and up (768 template) | 220px image, 16px body padding; built at 720 |\n| Desktop | 640px and up (1280 template) | Same as Tablet; built at 848 |",
       "knownIssues": [
@@ -973,7 +975,8 @@
         "**Gallery=Slideshow:** the image is replaced by the Zone 1 Slideshow (Desktop: text 43.75%, slideshow 50%, built 296 and 352; Tablet: 50% each, 20px apart).",
         "**Hover:** the headline is the link and turns `color/theme/primary` (prototype `a:hover`, production `h3 a:hover`). Large text, so 3:1 is enough; theme primary on white is 4.75:1 or more on every site.",
         "**Focus:** not drawn; the prototype has no custom style for the lead, so use the Blocks Card's `outline: 2px solid` `color/gray/black`, `outline-offset: 1px` on the headline link.",
-        "**Headline font follows the theme** (2026-10-30, Karl): bound to `font/theme/heading-family` (Noto Serif in Bold Coastal and Measured Vibrant, Noto Sans in Modern Earthy), like every other headline; it was bound to Noto Serif itself. The excerpt follows `font/theme/body-family`."
+        "**Headline font follows the theme** (2026-10-30, Karl): bound to `font/theme/heading-family` (Noto Serif in Bold Coastal and Measured Vibrant, Noto Sans in Modern Earthy), like every other headline; it was bound to Noto Serif itself. The excerpt follows `font/theme/body-family`.",
+        "**Subscriber Only badge (2026-12-10, Karl):** Show Subscriber Badge (off by default) shows an Article Status Badge above the kicker, 4px (`spacing/050`, the Headline Group gap) apart. It's an exposed nested instance: Type = Subscriber (default) or Sponsored."
       ],
       "breakpoints": "| Device | Viewport | Layout |\n|---|---|---|\n| Mobile | below 640px | One column; 25/29 headline; photo 3:2, full width |\n| Tablet | 640px and up (768 template) | Two columns, 50% / 50%, 20px apart |\n| Desktop | 1024px and up | Two columns, 43.75% / 56.25% (slideshow 50%), 20px apart |",
       "knownIssues": [
@@ -2484,7 +2487,8 @@
         "**Icons:** Neutral info2 (gray/min), Confirmation checkmark3 (low-success), Low notification2 (medium), High yield-filled (high-error).",
         "**Message:** Noto Sans Regular 16 (Modal Mobile 14), `color/gray/min`. Message style = Italic only when the reader can't act and just has to wait (\"No shares remain … replenish on [next month] 1st.\"); Regular when they can act. Links in the message: `color/theme/primary-dark`, underlined (links on gray containers).",
         "**Optional parts:** Show message icon (32px icon beside the message, 8px apart), Show details (Details slot under the message for extra content such as customer-service hours, app-store badges or a QR code), Show button (Button Primary, hugging its label), Show close (Button In-Line Close 40 × 40 pinned top-right; the title row keeps room for it only when it's on).",
-        "**Announced:** a message that appears after something the reader did is announced once (High `role=\"alert\"`, others `role=\"status\"`); focus stays where it was. Messages already on the page when it loads aren't announced."
+        "**Announced:** a message that appears after something the reader did is announced once (High `role=\"alert\"`, others `role=\"status\"`); focus stays where it was. Messages already on the page when it loads aren't announced.",
+        "**Second action (2026-12-10, Karl):** Show link (off by default) adds a Button Linkstyle (Icon=None, 1 Row; e.g. \"Log In\") 8px (`spacing/100`) under the Button Primary; both are centered in an Actions stack at both sizes, as in ModalsCenter's CTA. Its label is `color/theme/primary-dark` (links on gray/600). It shows only with Show button."
       ],
       "breakpoints": "Size = Desktop / Mobile changes padding and gaps only (Header Desktop also puts the button in a row). Tablet uses Desktop, Fold uses Mobile. Width fills the container.",
       "knownIssues": [

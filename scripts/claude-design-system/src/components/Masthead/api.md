@@ -4,6 +4,7 @@ The site header for every WordPress page type (`page`: Home, SectionFront, Artic
 const { Masthead } = window.mng_web_design_system;
 h(Masthead, { onMenuClick: openSections, onSearchClick: openSearch })               // anonymous: ads, Subscribe / Log In
 h(Masthead, { adFree: true, user: { name: 'Gina Moreno' }, onAccountClick: open })  // subscriber: no ads, avatar
+h(Masthead, { loggedIn: true, user: { name: 'Gina Moreno' } })                     // standard subscriber: avatar, with ads
 h(Masthead, { adFree: true, user, accountItems: [{ label: 'For You', href: '/for-you' }] })  // an extra first row in the account menu
 h(Masthead, { page: 'Article', sectionName: 'Sports', articleTitle: headline, onShare: share })  // article page
 h(Masthead, { page: 'Obituaries', onObitsSearch: findObit, submitObituaryHref: '/submit' })     // Endless Tributes obituaries (search hidden, its space kept)
@@ -29,7 +30,8 @@ h(Masthead, { state: 'Scrolled', device: 'XL-Desktop' })                        
 | `obitsSearchPlaceholder`, `onObitsSearch(query)`, `onObitsFilter` | Obituaries: the search form (`role="search"`, labelled input) and the filter button | `'Search Obituaries by Name'` |
 | `submitObituaryHref`, `onSubmitObituary` | Obituaries: Submit an Obituary | `'#'` |
 | `dashboardLabel`, `onDashboardMenuClick`, `dashboardMenuOpen` | Dashboard below 800px: the NavMenu button (`aria-expanded`) | `'Reader Dashboard'` |
-| `adFree` | subscriber (AdFree / AdFree-Scrolled). Dashboard is always logged in and ad-free | `false` |
+| `adFree` | no Sponsorship 1 or Top Leaderboard (AdFree / AdFree-Scrolled). Passed alone, it also logs the reader in (as before 2026-12-10). Dashboard is always logged in and ad-free | `false` |
+| `loggedIn` | the avatar and account menu instead of Subscribe / Log In, separate from `adFree`: a standard subscriber is `loggedIn: true, adFree: false` | the value of `adFree` |
 | `device` | `'XL-Desktop'`, `'LG-TabletH'`, `'MD-TabletV'`, `'SM-Mobile'`, `'XS-Fold'` | from the width |
 | `state` | `'Default'`, `'AdFree'`, `'Scrolled'`, `'AdFree-Scrolled'` (documentation: renders that variant only, no sticking) | unset |
 | `sticky` | the condensed bar appears on scroll; also sets `scroll-padding-top: 65px` on the scroll root, so focused controls and the skip link's target land below the pinned bar (WCAG 2.4.11) | `true` |
