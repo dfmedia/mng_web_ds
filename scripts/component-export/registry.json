@@ -852,7 +852,7 @@
       ],
       "breakpoints": "| Screen | Card |\n|---|---|\n| 496px and up | 448px (max-width), centered |\n| under 496px | screen width less 24px each side |",
       "knownIssues": [
-        "Account Selector Feat. modals are moving from ModalsCenter to Modal (2026-12-14); other files still use ModalsCenter (OLD). Production (Reader Dashboard) differences: design-vs-production entry 31."
+        "Account Selector Feat. modals moved from ModalsCenter to Modal 2026-12-14 (all 32); other files still use ModalsCenter (OLD). Production (Reader Dashboard) differences: design-vs-production entry 31."
       ],
       "production": "Reader Dashboard modal (`react-modal`, `.ReactModal__Content`); today it still matches the old ModalsCenter (16px padding, no sticky header or footer, bordered body): design-vs-production 31.",
       "accessibility": [
