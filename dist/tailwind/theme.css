@@ -70,6 +70,10 @@
   --shadow-mng-sm: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
   --shadow-mng-md: 0px 4px 8px 0px rgba(0, 0, 0, 0.2);
   --shadow-mng-lg: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  --ease-mng-ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-mng-ease-in-out: cubic-bezier(0.42, 0, 0.58, 1);
+  --ease-mng-linear: cubic-bezier(0, 0, 1, 1);
+  --ease-mng-panel: cubic-bezier(0.2, 0.7, 0.2, 1);
   --breakpoint-fold: 21.25rem;
   --breakpoint-mobile: 22.5rem;
   --breakpoint-tablet: 48rem;
@@ -80,6 +84,7 @@
   --breakpoint-wp-m: 50rem;
   --breakpoint-wp-l: 65rem;
   --breakpoint-wp-xl: 80rem;
+  --shadow-mng-masthead: 0px 3px 3px 0px rgba(0, 0, 0, 0.25);
 }
 
 /* Values that change per theme or site: utilities such as bg-theme-primary, font-theme-heading. */

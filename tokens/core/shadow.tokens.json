@@ -1,5 +1,5 @@
 {
-  "$description": "MNG Web Design System shadows (elevation). Generated from the Figma shadow/* effect styles (Shadows page); never edit by hand. Black only; offsets and blur reference spacing tokens. Mastheads use shadow/masthead, a WordPress Elements style that is not exported yet.",
+  "$description": "MNG Web Design System shadows (elevation). Generated from the Figma shadow/* effect styles (Shadows page); never edit by hand. Black only; offsets and blur reference spacing tokens. Mastheads use shadow/masthead, a WordPress Elements style: tokens/wordpress/shadow.tokens.json.",
   "shadow": {
     "$type": "shadow",
     "sm": {

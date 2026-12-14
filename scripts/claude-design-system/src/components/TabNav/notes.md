@@ -3,6 +3,7 @@
 - The `tab-nav.…nav.tab-list.tab.width` tokens, `.tab.height` (42px) and `.tab.icon-color` are the exported sizes and placeholder color of the nested instances; the tabs hug their labels instead (the exported widths are each variant's own tab hug widths; title case since 2026-11-30).
 - **Nav padding** (Karl, 2026-11-03): 8px (`spacing/100`) on both breakpoints and a 1280px max on Desktop, so the first tab's left edge lines up with the page content (the homepage's 8px gutter). Was a 1200px nav with 24px (`spacing/300`) sides at 640px and up and none below.
 - **Keyboard** (Karl, 2026-11-04): WAI-ARIA Tabs pattern with **manual activation**. Roving `tabindex` (selected tab 0, others -1, reset on every render so Tab always lands on the selected tab); Left / Right (wrapping), Home / End move focus; Enter / Space select (native `button`). Manual rather than automatic activation because selecting For You can open the Welcome modal. Figma has no keyboard states beyond Focus; this is documented in the spec and in `components/for-you-interaction-and-accessibility.md`.
+- 2026-12-10: the scripted slide stays a 250ms constant in JS (`TAB_NAV_SLIDE_MS`), the same value as `motion/duration/250`; the script's ease-in-out curve matches `motion/easing/ease-in-out`.
 
 ### Behavior (Gherkin)
 

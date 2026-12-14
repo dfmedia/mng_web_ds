@@ -28,7 +28,7 @@ The wrapper is `aria-busy="true"`; replace the whole component with the content 
 - **Reduced motion:** the newspaper stays still and the dots keep fading in turn (Karl, 2026-12-07, the panel loading screen's rule); the Spinner turns once every 2s (its own rule). The Newspaper Pulse Container's spec text on the Loading Animation page still says the dots stop; the Embedded Login page's spec was updated on 2026-12-08 and is followed here (logged for Karl).
 - **Accessibility:** wrapper `aria-busy="true"`; the message is `role="status"` (`aria-live="polite"`); the newspaper, the Spinner and the dots are `aria-hidden`.
 - **Differences from the For You prompt (2026-12-10):** the prompt asked for a 35% low point with no shrink, a 16px message 16px below for both types, and the dots holding still with reduced motion. Karl (2026-12-10): follow the design system, so the values above are Figma's.
-- **Motion and opacity:** the 3s and 2s durations and the 0.33 low point are literals until the motion and opacity tokens are merged (review pull request, 2026-12-10).
+- **Motion and opacity tokens** (2026-12-10): `motion/duration/3000` with `motion/easing/ease-in-out` (pulse), `motion/duration/2000` with `motion/easing/ease` (dots), `opacity/33` (the pulse's low point). The 0.92 scale and the dots' 0.33s steps have no token.
 - New 2026-12-10 (For You). Body's own loading screen (Embedded Login) isn't changed.
 
 ### Behavior (Gherkin)

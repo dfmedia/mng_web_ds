@@ -130,6 +130,18 @@
   --mng-shadow-sm: 0px var(--mng-spacing-050) var(--mng-spacing-050) 0px rgba(0, 0, 0, 0.25);
   --mng-shadow-md: 0px var(--mng-spacing-050) var(--mng-spacing-100) 0px rgba(0, 0, 0, 0.2);
   --mng-shadow-lg: 0px var(--mng-spacing-100) var(--mng-spacing-200) 0px rgba(0, 0, 0, 0.2);
+  --mng-opacity-33: 0.33;
+  --mng-opacity-50: 0.5;
+  --mng-motion-duration-150: 150ms;
+  --mng-motion-duration-250: 250ms;
+  --mng-motion-duration-560: 560ms;
+  --mng-motion-duration-800: 800ms;
+  --mng-motion-duration-2000: 2000ms;
+  --mng-motion-duration-3000: 3000ms;
+  --mng-motion-easing-ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --mng-motion-easing-ease-in-out: cubic-bezier(0.42, 0, 0.58, 1);
+  --mng-motion-easing-linear: cubic-bezier(0, 0, 1, 1);
+  --mng-motion-easing-panel: cubic-bezier(0.2, 0.7, 0.2, 1);
   --mng-breakpoint-fold: 340px;
   --mng-breakpoint-mobile: 360px;
   --mng-breakpoint-tablet: 768px;

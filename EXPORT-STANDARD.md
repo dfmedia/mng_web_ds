@@ -1,6 +1,6 @@
 # MNG Web Design System — Export Standard
 
-> **Updated 2026-10-27** for Seth's issue #7: §7 token paths written down as they are (unchanged; Karl), §10 checks built (`scripts/validate/`, GitHub workflow, pre-commit hook; Figma snapshot saved only by `save-snapshot.py`), new §12 Consumers (CRUX). **2026-10-26:** §3.5 Shadows (the `shadow/*` effect styles are exported as DTCG `shadow` tokens in `tokens/core/shadow.tokens.json`; `extract.js` now also reads effect styles); §5 and §8 updated to match.
+> **Updated 2026-12-10** for §3.6 Opacity and motion (new `opacity` and `motion` token files) and `shadow.masthead` exported to `tokens/wordpress/shadow.tokens.json` (§3.5; Karl, For You). **2026-10-27** for Seth's issue #7: §7 token paths written down as they are (unchanged; Karl), §10 checks built (`scripts/validate/`, GitHub workflow, pre-commit hook; Figma snapshot saved only by `save-snapshot.py`), new §12 Consumers (CRUX). **2026-10-26:** §3.5 Shadows (the `shadow/*` effect styles are exported as DTCG `shadow` tokens in `tokens/core/shadow.tokens.json`; `extract.js` now also reads effect styles); §5 and §8 updated to match.
 >
 > **Adopted 2026-10-14** (drafted 2026-10-13; updated 2026-10-14: legacy exports are deleted when replaced, no archive; Fold 340 added to the MNG Device breakpoints; PNG previews stay in GitHub, no Git LFS; where pixel values are kept; Reader Dashboard is part of core; two breakpoint sets; Vite/package note). Every token and component export follows this file; the first build is in `tokens/core/`, `tokens/themes/`, `tokens/wordpress/` and `dist/` (pull request #2). The README's filing rules and the status doc's standing rules point here; if this file and another doc disagree, this file wins for anything about export formats.
 
@@ -157,8 +157,20 @@ Shadows are Figma **effect styles** (not variables) on the main file's Shadows p
 - **References, not numbers.** Offsets and blur are bound to spacing variables in Figma, so the tokens reference the spacing tokens. The build stops if a bound variable's value doesn't match the style, or if a non-zero value isn't bound to a spacing variable (no off-token values).
 - **Black only.** The color is a literal black with the style's opacity (DTCG can't add alpha to a color reference). The build stops on any other color.
 - **One drop shadow per style.** Inner shadows and stacked shadows aren't supported yet; the build stops if it finds one.
-- **Not exported yet:** `shadow/masthead` (0 3px 3px 0 · 25%, Masthead and ObitMastHead when scrolled). It's a WordPress Elements effect style (design-vs-production entry 24); when it's exported it goes in `tokens/wordpress/`, read from that file.
+- **`shadow/masthead`** (0 3px 3px 0 · black 25%; the Masthead's condensed bar and the masthead search bar; 2026-12-10) is a WordPress Elements effect style, so it's in `tokens/wordpress/shadow.tokens.json` as `shadow.masthead`. Run `extract.js` in WordPress Elements too (it returns only that file's `shadow/*` styles) and pass the result to `save-snapshot.py --wordpress`; it's saved as `wordpressEffectStyles`. It keeps production's values on purpose (Karl, 2026-10-23), so its offsets and blur are literal px, not spacing references: the one exception to the rule above. Tailwind: `shadow-mng-masthead`.
 - **In `dist/`:** a complete `box-shadow` value. CSS keeps the spacing references (`--mng-shadow-lg: 0px var(--mng-spacing-100) var(--mng-spacing-200) 0px rgba(0, 0, 0, 0.2)`); Sass, JS and JSON have resolved px. Tailwind: `shadow-mng-sm` / `-md` / `-lg` (prefixed, so Tailwind's own `shadow-sm` etc. keep working). `theme.json`: `settings.shadow.presets` (`sm`, `md`, `lg`) with WordPress's default presets turned off.
+
+### 3.6 Opacity and motion (2026-12-10)
+
+Two collections in the main file: **Opacity** (FLOAT, percent, scope Opacity) and **Motion** (durations as FLOAT ms, easing curves as STRING `"x1, y1, x2, y2"`). `make-tokens.py` writes:
+
+| File | Tokens | DTCG `$type` | `dist/` CSS |
+|---|---|---|---|
+| `tokens/core/opacity.tokens.json` | `opacity.33`, `opacity.50` (named by value; Figma 33 -> 0.33) | `number` | `--mng-opacity-50: 0.5` |
+| `tokens/core/motion.tokens.json` | `motion.duration.150`, `.250`, `.560`, `.800`, `.2000`, `.3000` (ms) | `duration` (`{ "value": 150, "unit": "ms" }`) | `--mng-motion-duration-150: 150ms` |
+| | `motion.easing.ease`, `.ease-in-out`, `.linear`, `.panel` | `cubicBezier` (`[0.2, 0.7, 0.2, 1]`) | `--mng-motion-easing-panel: cubic-bezier(0.2, 0.7, 0.2, 1)` |
+
+Tailwind v3: `opacity`, `transitionDuration` and `transitionTimingFunction` (`mng-` prefixed); v4: `--ease-mng-*`. Overlays use `color/gray/black` with `opacity.50`. With `prefers-reduced-motion`, each component says what stops or slows; the tokens don't change.
 
 ## 4. Metadata every token carries
 
@@ -308,6 +320,7 @@ Token value changes, new official breakpoints and changes to this standard go on
 | File | What CRUX takes |
 |---|---|
 | `tokens/core/{color,typography,spacing,breakpoint}.tokens.json` | Gray and feedback colors, font sizes, weights and families, spacing, radius, breakpoints |
+| `tokens/core/{opacity,motion}.tokens.json`, `tokens/wordpress/shadow.tokens.json` (new 2026-12-10; not mapped by CRUX yet) | Opacity, durations and easing curves; `shadow.masthead` |
 | `tokens/themes/<theme>.tokens.json` | `color.theme.*` for Bold Coastal, Modern Earthy and Measured Vibrant |
 | `tokens/sites/<domain>.tokens.json` | Resolved site colors and `$extensions["com.mng"].theme` |
 | `tokens/wordpress/typography-editorial.tokens.json` | Editorial type styles |
