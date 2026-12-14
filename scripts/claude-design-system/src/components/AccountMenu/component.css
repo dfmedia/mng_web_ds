@@ -45,9 +45,10 @@
    no search space to keep, so the open panel's right edge is the closed menu's right edge, 8px (padding) past the chevron. */
 /* 340px and below: the full width of the screen (Karl, 2026-11-16). */
 .mngds-account-menu--full-width .mngds-account-menu__panel--dropdown { position: fixed; top: 0; left: 0; right: 0; width: auto; }
-/* 40% black scrim behind (production rgba(0,0,0,.4)); 50% behind the logged-out panel. It takes the click that closes the menu. */
+/* 40% black scrim behind (production rgba(0,0,0,.4)); color/surface/overlay (black 33%) behind the logged-out panel
+   (Karl, 2026-12-14: every overlay is 33%; production 50%). It takes the click that closes the menu. */
 .mngds-account-menu__scrim { position: fixed; inset: 0; z-index: 0; background: color-mix(in srgb, var(--mng-color-gray-black) 40%, transparent); }
-.mngds-account-menu__scrim--panel { background: color-mix(in srgb, var(--mng-color-gray-black) calc(var(--mng-opacity-50) * 100%), transparent); }
+.mngds-account-menu__scrim--panel { background: var(--mng-color-surface-overlay); }
 
 .mngds-account-menu__header {
   display: flex; flex-direction: column; min-width: 0;

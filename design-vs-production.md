@@ -1751,9 +1751,11 @@ Lines: the drawer's top border (under the header, the full 300px) and the divide
 
 **Design:** Button Primary for Subscribe and Log In, 24px (`spacing/300`) above and between, their edges 36px from the panel's sides (`spacing/200` + `spacing/150` + Button Primary's 8px margin; 228px wide); newsletter 32px (`spacing/400`) above and below, Sign Up the same 36px from the sides; lines `color/gray/min`. Esc closes the panel and focus returns to the user icon.
 
-**Action needed:** style the two links as Button Primary (as in 10.10), round the spacing to the values above, use the buttons on Cañon City (NEPA-PMP) too, and add Esc and focus return.
+**Scrim (2026-12-14, Karl):** production's 50% black scrim behind the panel is `color/surface/overlay` in the design, black 33%, like every other overlay (Karl, 2026-12-10).
 
-**Status:** Open. Added 2026-11-16.
+**Action needed:** style the two links as Button Primary (as in 10.10), round the spacing to the values above, use the buttons on Cañon City (NEPA-PMP) too, add Esc and focus return, and make the scrim black 33% (`rgba(0, 0, 0, 0.33)`).
+
+**Status:** Open. Added 2026-11-16; scrim added 2026-12-14.
 
 ### 11.10 Saved Articles is missing on 3 of the 6 review sites
 

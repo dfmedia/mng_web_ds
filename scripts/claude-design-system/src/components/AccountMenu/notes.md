@@ -14,7 +14,8 @@
   - Opening the menu focuses the first link in the panel. For a non-subscriber (Subscribe Now) or a payment alert (Update Payment) that's the header button, not the first row.
   - The fixed rows don't close the menu when chosen (they're links that leave the page); only `items` rows do. A fixed row with both an href and a handler (`logOutHref` and `onLogOut`) only follows the link: the handler is dropped.
   - The "reader active with an alert" preview and UserPic's example still use "Account menu, Gritty McGee, 1 alert" as the override.
-- 2026-12-10: the panel slide uses `motion/duration/250` and `motion/easing/ease-in-out`, and the 50% scrim behind the logged-out panel uses `opacity/50` with `color/gray/black` (same values; the 40% scrim has no token).
+- 2026-12-10: the panel slide uses `motion/duration/250` and `motion/easing/ease-in-out`, and the 50% scrim behind the logged-out panel used `opacity/50` with `color/gray/black` (same values; the 40% scrim has no token).
+- 2026-12-14 (Karl): the scrim behind the logged-out panel is `color/surface/overlay`, black 33%, like every other overlay (was 50%, production's value; drift 11). The 40% scrim behind the logged-in menu is unchanged.
 
 ### Behavior (Gherkin)
 
@@ -71,7 +72,7 @@ Feature: AccountMenu
       Given the reader is logged out on a screen up to 1039px wide
       When the reader selects the user icon
       Then a 300px panel slides in from the right in 250ms
-      And a 50% black scrim covers the page
+      And a 33% black scrim covers the page
       And focus stays inside the panel until Esc closes it
 
   Rule: Keyboard
