@@ -292,7 +292,7 @@
      "status": "In system",
      "updated": "2026-11-24",
      "component": "ModalsCenter",
-     "note": "Being replaced by Modal (2026-12-14)."
+     "note": "OLD, don't use: use Modal. Kept only because live designs use it (2026-12-14)."
     },
     {
      "name": "Modal",
@@ -300,7 +300,7 @@
      "status": "In system",
      "updated": "2026-12-14",
      "component": "Modal",
-     "note": "The refined modal (Karl approved the design 2026-12-14); replaces ModalsCenter once its instances move."
+     "note": "The pop-up modal (built 2026-12-14 from the refined modal); replaces ModalsCenter (OLD). Subtitle, Message box and Form Field options; keyboard and compact-mode rules."
     },
     {
      "name": "ModalsOffset",

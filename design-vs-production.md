@@ -2410,7 +2410,7 @@ Chicago Tribune's `main` container measures 1260px at a 1280px viewport; Denver 
 
 ## 31. Reader Dashboard — Modal
 
-**Figma source:** "ModalsCenter" library component, Reader Dashboard v2.0. **Live source:** East Bay Times preprod, account-verification flow.
+**Figma source:** the "Modal" library component (2026-12-14; "ModalsCenter" is OLD, don't use), Reader Dashboard v2.0. **Live source:** East Bay Times preprod, account-verification flow.
 
 ### 31.1 Card border mismatch
 
@@ -2443,6 +2443,12 @@ Clicking "Update" for password doesn't open a modal — it navigates to a separa
 Only the account-verification modal was captured live. Other triggers (e.g. canceling a subscription) were deliberately not explored to avoid triggering irreversible account actions, so their modal spec is unconfirmed.
 
 **Status:** Open — needs a human to click through and report back rather than automated exploration.
+
+### 31.6 Modal layout: sticky header and footer, no body box
+
+The design (Modal, Karl 2026-12-14) has a sticky header (16px top and bottom, 24px left, 16px plus a 40px close space on the right) and a sticky footer (16px top, 24px sides and bottom); only the body scrolls (16px top and bottom, 24px sides), with `shadow/sticky` (0 0 8px 0, black 25%) on the header once the body has scrolled and on the footer while more is below. The body has no border (a framed area uses the InLine Panel look), the icon sits in a box one title line tall, and errors use the Message box (High) first in the body. Production's `react-modal` card scrolls as a whole with 16px padding, has a bordered body area and the 28px title on desktop (`.digisubs-modal-headline`), and the close button is a 32px gray circle on the corner. Production should move to the Modal layout.
+
+**Status:** Open.
 
 ---
 

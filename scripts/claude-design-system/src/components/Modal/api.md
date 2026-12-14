@@ -1,4 +1,4 @@
-The refined modal (Karl approved the design 2026-12-14; it will replace `ModalsCenter`). Consumer supplies the `title`, the body (`text` or `children`), the footer labels and handlers, `onClose`, and the `device` for the screen. The card is a `role="dialog"` with `aria-modal="true"`, labelled by its title.
+The pop-up modal (built 2026-12-14 from the refined modal; `ModalsCenter` is OLD, don't use it). Consumer supplies the `title`, the body (`text` or `children`), the footer labels and handlers, `onClose`, and the `device` for the screen. The card is a `role="dialog"` with `aria-modal="true"`, labelled by its title.
 
 ```js
 const { Modal } = window.mng_web_design_system;
@@ -25,6 +25,9 @@ h(Modal, { device: 'Desktop', scroll: 'Scrolled', body: 'Panel', inline: true })
 | `offsetTop` | fixed mode: space above the overlay | `0` |
 | `width` | another card width (px or CSS length) | 448px maximum |
 | `title` | text | `'Upgrade Your Subscription'` |
+| `showSubtitle`, `subtitle` | subtitle under the title (Regular 16); describes the dialog | `false`, `'Sub-title text'` |
+| `showMessage`, `messageTitle`, `messageText`, `messageProps` | Message box (High, Modal, matching Size) first in the body, `role="alert"` | `false` |
+| `showFormField`, `formField` | FormField (matching Size) after the body text; `formField` takes FormField props | `false` |
 | `showIcon`, `iconName` | header icon, one text line tall | `true`, `'notification'` |
 | `text`, `children` | body paragraphs, or any body content | the Figma sample text |
 | `showLinkAbove`, `showButton`, `showLinkBelow` | footer items, in this order | `false`, `true`, `true` |

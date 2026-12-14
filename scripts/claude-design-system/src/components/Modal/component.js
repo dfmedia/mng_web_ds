@@ -1,6 +1,7 @@
 /* Modal (MNG Web Design System, Modal Panels page, 7913:16851). The refined modal (Karl approved the design
-   2026-12-14): a centered card with a sticky header (icon, title, close), a body that scrolls and a sticky
-   footer (optional link, Button Primary, link). 448px preferred width (a maximum), the screen less 24px each
+   2026-12-14; replaces ModalsCenter, which is OLD): a centered card with a sticky header (icon, title, optional
+   subtitle, close), a body that scrolls (text, optional Message box and Form Field) and a sticky footer
+   (optional link, Button Primary, link). 448px preferred width (a maximum), the screen less 24px each
    side on phones. Only the body scrolls; shadow/sticky shows on the header once the body has scrolled and on
    the footer while more is below. By default it is fixed over the viewport and rendered as a direct child of
    <body> (everything else is made inert); `inline` renders the card in flow for previews and canvases, and
@@ -21,7 +22,7 @@ function Modal(props) {
   var isOpen = props.open !== false;
   var fixed = !inline && isOpen;
   var autoId = React.useId().replace(/[^A-Za-z0-9_-]/g, '');
-  var titleId = 'mngds-modal-title-' + autoId;
+  var titleId = 'mngds-modal-title-' + autoId, subId = 'mngds-modal-sub-' + autoId;
   var rootRef = React.useRef(null), cardRef = React.useRef(null), titleRef = React.useRef(null), scrollRef = React.useRef(null);
   var onCloseRef = React.useRef(props.onClose); onCloseRef.current = props.onClose;
   var st = React.useState({ overflow: false, top: 0, size: 0, atTop: true, atEnd: true, focusable: false }), sc = st[0], setSc = st[1];
@@ -92,6 +93,13 @@ function Modal(props) {
         return typeof t === 'string' ? h('p', { key: i, className: 'mngds-modal__paragraph' }, t) : t;
       });
   if (bodyStyle === 'Panel') content = h('div', { className: 'mngds-modal__panel' }, content);
+  /* Show message (Message box, High, Modal, matching Size) first in the body; Show form field after the text. */
+  var showSub = !!props.showSubtitle && props.subtitle !== '';
+  var msg = props.showMessage ? h(MessageBox, Object.assign({ key: 'msg', priority: 'High', placement: 'Modal', size: device, showButton: false,
+      title: props.messageTitle || 'Message title', message: props.messageText || 'One or two sentences that say what happened and what the reader can do next.',
+      role: 'alert', className: 'mngds-modal__message' }, props.messageProps || {})) : null;
+  var field = props.showFormField ? h(FormField, Object.assign({ key: 'ff', size: device, className: 'mngds-modal__field' }, props.formField || {})) : null;
+  if (msg || field) content = [msg, h(React.Fragment, { key: 'c' }, content), field];
 
   var scrolling = forced ? forced !== 'Fits' : sc.overflow;
   var headerShadow = forced ? (forced === 'Scrolled' || forced === 'At end') : (sc.overflow && !sc.atTop);
@@ -104,11 +112,14 @@ function Modal(props) {
 
   var card = h('div', {
       ref: cardRef, className: cx('mngds-modal__card', 'mngds-modal__card--' + slug(device)), style: cardStyle,
-      role: props.role === 'alertdialog' ? 'alertdialog' : 'dialog', 'aria-modal': 'true', 'aria-labelledby': titleId
+      role: props.role === 'alertdialog' ? 'alertdialog' : 'dialog', 'aria-modal': 'true', 'aria-labelledby': titleId,
+      'aria-describedby': showSub ? subId : undefined
     },
     h('div', { className: cx('mngds-modal__header', headerShadow && 'mngds-modal__header--shadow') },
       showIcon ? h('div', { className: 'mngds-modal__icon-box' }, h(Icon, { name: props.iconName || 'notification', size: 16, className: 'mngds-modal__icon' })) : null,
-      h('h2', { id: titleId, ref: titleRef, tabIndex: -1, className: 'mngds-modal__title' }, props.title != null ? props.title : 'Upgrade Your Subscription')),
+      h('div', { className: 'mngds-modal__text' },
+        h('h2', { id: titleId, ref: titleRef, tabIndex: -1, className: 'mngds-modal__title' }, props.title != null ? props.title : 'Upgrade Your Subscription'),
+        showSub ? h('p', { id: subId, className: 'mngds-modal__subtitle' }, props.subtitle != null ? props.subtitle : 'Sub-title text') : null)),
     h('div', { className: 'mngds-modal__body' },
       h('div', {
           ref: scrollRef, className: 'mngds-modal__body-scroll', onScroll: measure,
@@ -121,7 +132,8 @@ function Modal(props) {
 
   var used = ['device', 'scroll', 'body', 'inline', 'open', 'offsetTop', 'title', 'showIcon', 'iconName', 'text', 'children', 'actions',
     'showLinkAbove', 'showButton', 'showLinkBelow', 'linkAboveLabel', 'buttonLabel', 'linkBelowLabel', 'onLinkAbove', 'onButton', 'onLinkBelow',
-    'linkAboveHref', 'buttonHref', 'linkBelowHref', 'onClose', 'closeLabel', 'role', 'width', 'overlay', 'className', 'style'];
+    'linkAboveHref', 'buttonHref', 'linkBelowHref', 'onClose', 'closeLabel', 'role', 'width', 'overlay', 'className', 'style',
+    'showSubtitle', 'subtitle', 'showMessage', 'messageTitle', 'messageText', 'messageProps', 'showFormField', 'formField'];
   /* A click on the overlay (outside the card) closes; pointers only, not announced. */
   function onOverlay(e) { if (props.onClose && !(cardRef.current && cardRef.current.contains(e.target))) props.onClose(e); }
   var pos = {};

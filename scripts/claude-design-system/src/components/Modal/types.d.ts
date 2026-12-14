@@ -20,6 +20,19 @@ export interface ModalProps extends React.HTMLAttributes<HTMLDivElement> {
   /** Figma Show icon / Icon. Default true, 'notification'. */
   showIcon?: boolean;
   iconName?: string;
+  /** Figma Show subtitle / Subtitle: Noto Sans Regular 16 under the title; describes the dialog (aria-describedby). Default false. */
+  showSubtitle?: boolean;
+  subtitle?: React.ReactNode;
+  /** Figma Show message: a Message box (Priority High, Placement Modal, matching Size) first in the body, role="alert". Default false. */
+  showMessage?: boolean;
+  messageTitle?: React.ReactNode;
+  messageText?: React.ReactNode;
+  /** Extra MessageBox props (e.g. priority, showLink). */
+  messageProps?: Record<string, unknown>;
+  /** Figma Show form field: a FormField (matching Size) after the body text. Default false. */
+  showFormField?: boolean;
+  /** FormField props (label, placeholder, type, state...). */
+  formField?: Record<string, unknown>;
   /** Body paragraphs (a string or an array of strings / nodes). */
   text?: React.ReactNode | React.ReactNode[];
   /** Body content in place of text (e.g. a FormField). */

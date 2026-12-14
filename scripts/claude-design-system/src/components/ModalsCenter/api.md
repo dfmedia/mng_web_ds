@@ -1,3 +1,5 @@
+**OLD, don’t use: use `Modal`.** Kept only because live designs use it.
+
 The centered pop-up modal used across the footprint (Reader Dashboard, alerts, forms). Consumer supplies the `title`, `subtitle`, `body`, the CTA labels and handlers, `onClose`, and the `device` for the current breakpoint. The card is a `role="dialog"` with `aria-modal="true"`, labelled by its title and described by its subtitle.
 
 ```js

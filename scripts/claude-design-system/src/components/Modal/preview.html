@@ -1,4 +1,4 @@
-<!-- @dsCard group="Core" height=2600 subtitle="Figma: Modal · 16 variants (Device × Scroll × Body)" -->
+<!-- @dsCard group="Core" height=3200 subtitle="Figma: Modal · 16 variants (Device × Scroll × Body)" -->
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><title>Modal</title>
@@ -40,6 +40,13 @@
       h(I.Specimen, { items: row('Mobile', 'Plain') })),
     h(I.SpecimenSection, { title: 'Mobile, Body=Panel' },
       h(I.Specimen, { items: row('Mobile', 'Panel') })),
+    h(I.SpecimenSection, { title: 'Properties: subtitle, message, form field, links only',
+      note: 'Show subtitle (Regular 16 under the title), Show message (Message box, High, first in the body) and Show form field (after the text) are off by default. The footer can be links only.' },
+      h(I.Specimen, { items: [
+        { label: 'showSubtitle', node: h(NS.Modal, { inline: true, scroll: 'Fits', title: 'Gift This Article', showSubtitle: true, subtitle: 'You have 10 gift articles remaining this month.' }) },
+        { label: 'showMessage + showFormField', node: h(NS.Modal, { inline: true, scroll: 'Fits', title: 'Verify Your Email', showSubtitle: true, subtitle: 'We sent a code to your email.', showMessage: true, showFormField: true, formField: { label: 'Email Address', placeholder: 'name@example.com' }, buttonLabel: 'Send Code', linkBelowLabel: 'Cancel' }) },
+        { label: 'links only (Mobile)', node: h(NS.Modal, { inline: true, scroll: 'Fits', device: 'Mobile', showIcon: false, title: 'Remove This User?', showButton: false, showLinkAbove: true, linkAboveLabel: 'No, Cancel Request', linkBelowLabel: 'Yes, Remove This User' }) }
+      ] })),
     h(I.SpecimenSection, { title: 'Other widths',
       note: 'Width is not a variant: 448px is the preferred maximum, and a design may set another width (Reader Dashboard uses 300 to 674px). Padding, close and shadow stay the same.' },
       h(I.Specimen, { items: [
