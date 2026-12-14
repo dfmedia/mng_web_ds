@@ -1,5 +1,5 @@
 export interface ModalsCenterProps extends React.HTMLAttributes<HTMLDivElement> {
-  /** Figma Device. Desktop/TabletH/TabletV: 444px card; Mobile/FOLD: screen width minus 24px each side; MobileScroll: Mobile with more content than fits (only the body scrolls). Default 'Desktop'. */
+  /** Figma Device. Desktop/TabletH/TabletV: 448px card; Mobile/FOLD: screen width minus 24px each side; MobileScroll: Mobile with more content than fits (only the body scrolls). Default 'Desktop'. */
   device?: 'Desktop' | 'TabletH' | 'TabletV' | 'Mobile' | 'FOLD' | 'MobileScroll';
   /** Render in flow at the Device's Figma screen size (previews, canvases) instead of fixed over the viewport. */
   inline?: boolean;

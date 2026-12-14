@@ -291,7 +291,16 @@
      "where": "Modal Panels | 2026.11.10, 3040:2262",
      "status": "In system",
      "updated": "2026-11-24",
-     "component": "ModalsCenter"
+     "component": "ModalsCenter",
+     "note": "Being replaced by Modal (2026-12-14)."
+    },
+    {
+     "name": "Modal",
+     "where": "Modal Panels | 2026.11.10, 7913:16851",
+     "status": "In system",
+     "updated": "2026-12-14",
+     "component": "Modal",
+     "note": "The refined modal (Karl approved the design 2026-12-14); replaces ModalsCenter once its instances move."
     },
     {
      "name": "ModalsOffset",
@@ -300,7 +309,7 @@
      "note": "Not part of the design system (Karl, 2026-10-29). Deleted from Figma 2026-12-10; Social One Tap uses the Login Panel's Position=NearLogin.",
      "updated": "2026-12-10"
     },
-        {
+    {
      "name": "Login Panel",
      "where": "Embedded Login | 2026.11.20, 7654:903 (12 variants)",
      "status": "In system",

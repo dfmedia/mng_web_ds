@@ -1,0 +1,54 @@
+<!-- @dsCard group="Core" height=2600 subtitle="Figma: Modal · 16 variants (Device × Scroll × Body)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Modal</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  var SCROLLS = ['Fits', 'More below', 'Scrolled', 'At end'];
+  function row(device, body) {
+    return SCROLLS.map(function (s) {
+      return { label: 'Device=' + device + ', Scroll=' + s + ', Body=' + body, node: h(NS.Modal, { device: device, scroll: s, body: body, inline: true }) };
+    });
+  }
+  function Demo() {
+    var st = React.useState(false), open = st[0], set = st[1];
+    function close() { set(false); }
+    var long = [
+      'Premium Digital gives you unlimited access on every device, the e-Edition, and members-only newsletters.',
+      'Your new rate starts on your next billing date. You can change or cancel your plan any time in the Reader Dashboard.',
+      'Taxes may apply. Offer valid for new upgrades only. Some features need the latest version of our app.',
+      'By upgrading you agree to the Terms of Service and Privacy Policy.',
+      'Cancel any time before your next billing date and you won’t be charged again.',
+      'Questions? Contact Member Services from the Reader Dashboard, or call the number on your bill.'
+    ];
+    return h('div', null,
+      h(NS.ButtonPrimary, { label: 'Open Modal', onClick: function () { set(true); } }),
+      open ? h(NS.Modal, { device: window.innerWidth < 496 ? 'Mobile' : 'Desktop', text: long, onClose: close, onButton: close, onLinkBelow: close }) : null);
+  }
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(I.SpecimenSection, { title: 'Desktop (448px), Body=Plain',
+      note: 'Scroll is what the reader sees while the body scrolls. Fits: no shadows, no scroll indicator. More below: the footer shadow (shadow/sticky) and the scroll indicator. Scrolled: both shadows. At end: the header shadow only. No lines between the header, body and footer.' },
+      h(I.Specimen, { items: row('Desktop', 'Plain') })),
+    h(I.SpecimenSection, { title: 'Desktop, Body=Panel',
+      note: 'The body content sits in the InLine Panel look (1px color/gray/500, radius/utility, 16px padding).' },
+      h(I.Specimen, { items: row('Desktop', 'Panel') })),
+    h(I.SpecimenSection, { title: 'Mobile (312px at a 360 screen), Body=Plain',
+      note: 'On phones the card is the screen less 24px each side; when the content is taller than the screen less 24px top and bottom, the card fills that height and only the body scrolls.' },
+      h(I.Specimen, { items: row('Mobile', 'Plain') })),
+    h(I.SpecimenSection, { title: 'Mobile, Body=Panel' },
+      h(I.Specimen, { items: row('Mobile', 'Panel') })),
+    h(I.SpecimenSection, { title: 'Other widths',
+      note: 'Width is not a variant: 448px is the preferred maximum, and a design may set another width (Reader Dashboard uses 300 to 674px). Padding, close and shadow stay the same.' },
+      h(I.Specimen, { items: [
+        { label: 'width: 300', node: h(NS.Modal, { inline: true, width: 300, title: 'Thank you for upgrading!', showLinkAbove: false, buttonLabel: 'Back To Reader Dashboard', showLinkBelow: false }) },
+        { label: 'width: 674', node: h(NS.Modal, { inline: true, width: 674, title: 'Sign Up For Texts', buttonLabel: 'Submit', linkBelowLabel: 'Cancel' }) }
+      ] })),
+    h(I.SpecimenSection, { title: 'As a modal (try it)',
+      note: 'Without inline the modal is fixed over the viewport on the 33% overlay (color/surface/overlay) and rendered at the end of the page; everything else is inert. Scroll the body to see the shadows follow. Focus moves to the title; Tab goes through the buttons and then the close button, and wraps; Esc, the close button or a click outside the card closes it.' },
+      h(Demo))));
+</script>
+</body>
+</html>

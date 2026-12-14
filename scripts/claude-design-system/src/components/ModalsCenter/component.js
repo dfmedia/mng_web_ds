@@ -1,5 +1,5 @@
 /* ModalsCenter (MNG Web Design System, Modal Panels page, 3040:2262). Centered pop-up modal.
-   Root = the screen with the 50% black overlay (each Figma variant is the whole screen); Content Frame =
+   Root = the screen with the 33% overlay (color/surface/overlay) (each Figma variant is the whole screen); Content Frame =
    the dialog card (role="dialog", aria-modal, labelled by the title). By default the root is fixed over the
    viewport and rendered as a direct child of <body> (everything else is made inert); `inline` renders it in
    flow at the Device's Figma size so previews and canvases show it.

@@ -36,14 +36,14 @@
   }
   ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
     h(I.SpecimenSection, { title: 'The card',
-      note: 'Shown at 100%. Desktop, TabletH and TabletV: a 444px card, padding 40 / 40 / 24 / 40. Mobile and Fold: the screen width minus 24px each side (312 at 360, 292 at 340), padding 24, Body Container padding 16. Button In-Line Close sits inside the card’s top-right corner (40×40, flush with the edges); on phones the header keeps 16px clear on its right so the title wraps before it.' },
+      note: 'Shown at 100%. Desktop, TabletH and TabletV: a 448px card (preferred width, a maximum), padding 40 / 40 / 24 / 40. Mobile and Fold: the screen width minus 24px each side (312 at 360, 292 at 340), padding 24, Body Container padding 16. Button In-Line Close sits inside the card’s top-right corner (40×40, flush with the edges); on phones the header keeps 16px clear on its right so the title wraps before it.' },
       h(I.Specimen, { items: [
-        { label: 'Device=Desktop, TabletH, TabletV (444px card)', node: card('Desktop') },
+        { label: 'Device=Desktop, TabletH, TabletV (448px card)', node: card('Desktop') },
         { label: 'Device=Mobile (360 screen)', node: card('Mobile') },
         { label: 'Device=FOLD (340 screen)', node: card('FOLD') }
       ] })),
     h(I.SpecimenSection, { title: 'On the screen',
-      note: 'Each Figma variant is the screen below the masthead with the 50% black overlay, so the card is shown in place. All drawn at 30%, so their sizes compare. MobileScroll is Mobile with more content than fits: the card fills the screen inside its 24px margin and only the body scrolls.' },
+      note: 'Each Figma variant is the screen below the masthead with the 33% overlay (color/surface/overlay), so the card is shown in place. All drawn at 30%, so their sizes compare. MobileScroll is Mobile with more content than fits: the card fills the screen inside its 24px margin and only the body scrolls.' },
       h(I.Specimen, { items: [
         { label: 'Device=Desktop (1280×960)', node: screen('Desktop', 0.3) },
         { label: 'Device=TabletH (1024×768)', node: screen('TabletH', 0.3) },

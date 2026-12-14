@@ -674,6 +674,22 @@
       "exported": "2026-12-09"
     },
     {
+      "slug": "modal",
+      "name": "Modal",
+      "group": "overlays",
+      "layer": "core",
+      "path": "components/core/modal/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7913:16851",
+        "set": "Modal"
+      },
+      "variants": 16,
+      "instances": 0,
+      "knownIssues": 1,
+      "exported": "2026-12-14"
+    },
+    {
       "slug": "modals-center",
       "name": "ModalsCenter",
       "group": "overlays",
@@ -685,9 +701,9 @@
         "set": "ModalsCenter"
       },
       "variants": 6,
-      "instances": 12,
-      "knownIssues": 2,
-      "exported": "2026-12-03"
+      "instances": 13,
+      "knownIssues": 1,
+      "exported": "2026-12-14"
     },
     {
       "slug": "popover",

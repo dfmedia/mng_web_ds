@@ -11,7 +11,7 @@
       },
       "production": "Reader Dashboard modal (`react-modal`, `.ReactModal__Content`).",
       "layer": "core",
-      "exported": "2026-12-03"
+      "exported": "2026-12-14"
     }
   },
   "modals-center": {
@@ -20,7 +20,7 @@
         "width": {
           "$type": "dimension",
           "$value": {
-            "value": 444,
+            "value": 448,
             "unit": "px"
           }
         },
@@ -39,11 +39,11 @@
             },
             "border-color": {
               "$type": "color",
-              "$value": "{color.gray.300}",
+              "$value": "{color.gray.400}",
               "$extensions": {
                 "com.mng": {
                   "figma": {
-                    "variable": "Colors/color/gray/300"
+                    "variable": "Colors/color/gray/400"
                   }
                 }
               }
@@ -382,21 +382,12 @@
       "root": {
         "background": {
           "$type": "color",
-          "$value": {
-            "colorSpace": "srgb",
-            "components": [
-              0.0,
-              0.0,
-              0.0
-            ],
-            "alpha": 0.5,
-            "hex": "#000000"
-          },
+          "$value": "{color.surface.overlay}",
           "$extensions": {
             "com.mng": {
-              "rgba": "rgba(0, 0, 0, 0.5)",
-              "hex8": "#00000080",
-              "unbound": true
+              "figma": {
+                "variable": "Colors/color/surface/overlay"
+              }
             }
           }
         }
@@ -1020,11 +1011,11 @@
             },
             "border-color": {
               "$type": "color",
-              "$value": "{color.gray.300}",
+              "$value": "{color.gray.400}",
               "$extensions": {
                 "com.mng": {
                   "figma": {
-                    "variable": "Colors/color/gray/300"
+                    "variable": "Colors/color/gray/400"
                   }
                 }
               }
@@ -1526,11 +1517,11 @@
             },
             "border-color": {
               "$type": "color",
-              "$value": "{color.gray.300}",
+              "$value": "{color.gray.400}",
               "$extensions": {
                 "com.mng": {
                   "figma": {
-                    "variable": "Colors/color/gray/300"
+                    "variable": "Colors/color/gray/400"
                   }
                 }
               }

@@ -186,7 +186,7 @@
   --mc-card-w: auto;
 }
 
-/* Screen: the 50% black overlay (base.root.background). Fixed over the viewport (below `offsetTop`), or
+/* Screen: the 33% overlay (base.root.background, color/surface/overlay). Fixed over the viewport (below `offsetTop`), or
    in flow at the Figma Device size with `inline` (previews, design canvases). The root padding is the
    card's margin to the screen edge (24px on phones, 40px on desktop and tablets). */
 .mngds-modals-center {
@@ -201,7 +201,7 @@
 .mngds-modals-center--inline { position: relative; z-index: auto; width: var(--mc-root-w); height: var(--mc-root-h); max-width: 100%; }
 /* Keyboard open: 8px (spacing/100) gaps top and bottom instead of the margin; left and right stay. */
 .mngds-modals-center--keyboard { padding-top: var(--mng-spacing-100); padding-bottom: var(--mng-spacing-100); }
-/* Desktop / Tablets: 444px card, centered. Mobile / Fold: the screen width minus the root padding.
+/* Desktop / Tablets: 448px card, centered. Mobile / Fold: the screen width minus the root padding.
    The card never grows past the screen: when its content is taller, it fills the height and the body scrolls. */
 .mngds-modals-center__card {
   box-sizing: border-box; width: var(--mc-card-w); max-width: 100%; max-height: 100%; min-height: 0;
