@@ -1,7 +1,7 @@
 {
  "$description": "Snapshot of the MNG Web Design System Figma variables and shadow/* effect styles (file jFHYqhZbJjvWQmDI4myCsd), from one full read with scripts/build-tokens/extract.js through the Desktop Bridge plugin, saved by scripts/build-tokens/save-snapshot.py; never edit by hand. \"read\" is the date of that read; \"counts\" and \"hashes\" are what the read reported, and the saved data matches them. wordpressEffectStyles: the WordPress Elements shadow/* effect styles (shadow/masthead), read the same way in that file. Input for make-tokens.py. Dashboard Typography is not included yet (Reader Dashboard tokens are added to core when ready).",
  "file": "jFHYqhZbJjvWQmDI4myCsd",
- "read": "2026-12-10",
+ "read": "2026-12-14",
  "counts": {
   "collections": {
    "Colors": 34,
@@ -26,7 +26,7 @@
    "Motion": "1a3bdf60bf46b6"
   },
   "effectStyles": "0fe95fab3186ba",
-  "wordpressEffectStyles": "00719df3b843e7"
+  "wordpressEffectStyles": "1f5306241068c5"
  },
  "collections": {
   "Colors": [
@@ -3056,7 +3056,7 @@
    "spread": 0,
    "color": "#000000@0.25",
    "bound": {},
-   "description": "Masthead shadow when scrolled, as in production on every theme (.site-header.headroom--not-top { box-shadow: 0 3px 3px rgba(0,0,0,.25) }). Kept at production values on purpose (Karl, 2026-10-23); everything else uses the MNG Web Design System shadow/sm, md and lg. Also the masthead search bar (#search-bar), same value."
+   "description": "The Masthead’s condensed (scrolled) bar and the masthead search bar: 0 3px 3px 0, black 25%, as production’s condensed header (.site-header.headroom--not-top), checked on all 6 review sites 2026-12-14. Production values on purpose (Karl, 2026-10-23). Temporary: to be replaced by a system shadow later (Karl, 2026-12-14). Not for panels (shadow/lg) or sticky panel headers and footers (shadow/sticky)."
   }
  }
 }

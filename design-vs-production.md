@@ -2414,19 +2414,19 @@ Chicago Tribune's `main` container measures 1260px at a 1280px viewport; Denver 
 
 ### 31.1 Card border mismatch
 
-Figma's ModalsCenter has a 1px `color/gray/300` border on the card; the live card was recorded relying on shadow only, with no border distinguished. Both may be true (a subtle border could be present but visually indistinguishable from the shadow) — not resolved either way.
+Figma's ModalsCenter has a 1px `color/gray/400` border on the card (was `color/gray/300` until 2026-12-14; Karl, 2026-12-10: every modal and login panel); the live card was recorded relying on shadow only, with no border distinguished. Both may be true (a subtle border could be present but visually indistinguishable from the shadow) — not resolved either way.
 
 **Status:** Open.
 
 ### 31.2 Backdrop opacity mismatch
 
-Live backdrop is 45% black; the Figma-modeled value is 50% black — close, and not even built into the component as a literal property either way.
+Live backdrop is 45% black. The design is `color/surface/overlay`, black 33%, bound in ModalsCenter since 2026-12-14 (Karl, 2026-12-10: 33% for every overlay; was 50%, unbound). Production should move to 33%.
 
 **Status:** Open — low priority.
 
 ### 31.3 Fixed 444px width, narrow-viewport behavior untested
 
-The modal card is a fixed 444px, not fluid/responsive. Behavior at narrow viewports has not been tested.
+The live modal card is a fixed 444px, not fluid/responsive. Behavior at narrow viewports has not been tested. Design (Karl, 2026-12-14): 448px preferred width, a maximum and not a variant (444 rounded to a multiple of 8); below 496px the card fills the screen less 24px each side. Production should change 444 to `max-width: 448px` with the 24px side margins.
 
 **Status:** Open.
 
