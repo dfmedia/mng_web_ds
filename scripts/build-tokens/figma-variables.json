@@ -9,7 +9,7 @@
    "Typeography Tokens": 110,
    "Typography Theme": 7,
    "Spacing & Radius": 14,
-   "Opacity": 2,
+   "Opacity": 1,
    "Motion": 10
   },
   "effectStyles": 4,
@@ -22,7 +22,7 @@
    "Typeography Tokens": "0b5b4326362dd5",
    "Typography Theme": "003945fc31d96f",
    "Spacing & Radius": "1ee232b556ebf5",
-   "Opacity": "149c6c2ed9e54e",
+   "Opacity": "04a0f4210fe681",
    "Motion": "1a3bdf60bf46b6"
   },
   "effectStyles": "0fe95fab3186ba",
@@ -2885,17 +2885,6 @@
      "Value": 33
     },
     "description": "33%: the newspaper pulse's low point (Loading Animation page, Newspaper pulse: \"fades to about a third\"). Added 2026-12-10 (Karl, For You).",
-    "scopes": [
-     "OPACITY"
-    ]
-   },
-   {
-    "name": "opacity/50",
-    "type": "FLOAT",
-    "values": {
-     "Value": 50
-    },
-    "description": "50%: black overlays behind modals and the push navigation drawer (production body::before and the modal overlay, black 50%). Use with color/gray/black. Added 2026-12-10 (Karl, For You).",
     "scopes": [
      "OPACITY"
     ]

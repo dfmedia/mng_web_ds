@@ -137,7 +137,6 @@
   "shadow.lg": "0px 8px 16px 0px rgba(0, 0, 0, 0.2)",
   "shadow.sticky": "0px 0px 8px 0px rgba(0, 0, 0, 0.25)",
   "opacity.33": "0.33",
-  "opacity.50": "0.5",
   "motion.duration.150": "150ms",
   "motion.duration.250": "250ms",
   "motion.duration.560": "560ms",

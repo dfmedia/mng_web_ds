@@ -166,11 +166,11 @@ Two collections in the main file: **Opacity** (FLOAT, percent, scope Opacity) an
 
 | File | Tokens | DTCG `$type` | `dist/` CSS |
 |---|---|---|---|
-| `tokens/core/opacity.tokens.json` | `opacity.33`, `opacity.50` (named by value; Figma 33 -> 0.33) | `number` | `--mng-opacity-50: 0.5` |
+| `tokens/core/opacity.tokens.json` | `opacity.33` (named by value; Figma 33 -> 0.33; `opacity.50` removed 2026-12-14, Karl: nothing used it) | `number` | `--mng-opacity-33: 0.33` |
 | `tokens/core/motion.tokens.json` | `motion.duration.150`, `.250`, `.560`, `.800`, `.2000`, `.3000` (ms) | `duration` (`{ "value": 150, "unit": "ms" }`) | `--mng-motion-duration-150: 150ms` |
 | | `motion.easing.ease`, `.ease-in-out`, `.linear`, `.panel` | `cubicBezier` (`[0.2, 0.7, 0.2, 1]`) | `--mng-motion-easing-panel: cubic-bezier(0.2, 0.7, 0.2, 1)` |
 
-Tailwind v3: `opacity`, `transitionDuration` and `transitionTimingFunction` (`mng-` prefixed); v4: `--ease-mng-*`. Overlays use `color/gray/black` with `opacity.50`. With `prefers-reduced-motion`, each component says what stops or slows; the tokens don't change.
+Tailwind v3: `opacity`, `transitionDuration` and `transitionTimingFunction` (`mng-` prefixed); v4: `--ease-mng-*`. Overlays use `color/surface/overlay` (black 33%). With `prefers-reduced-motion`, each component says what stops or slows; the tokens don't change.
 
 ## 4. Metadata every token carries
 
