@@ -24,7 +24,8 @@ module.exports = {
           "panel": "#f1f1f1"
         },
         "surface": {
-          "nav-panel": "#fbfbfb"
+          "nav-panel": "#fbfbfb",
+          "overlay": "rgba(0, 0, 0, 0.33)"
         },
         "tributes": {
           "primary-lighter": "#f15f87",
@@ -129,6 +130,7 @@ module.exports = {
         "mng-sm": "0px 4px 4px 0px rgba(0, 0, 0, 0.25)",
         "mng-md": "0px 4px 8px 0px rgba(0, 0, 0, 0.2)",
         "mng-lg": "0px 8px 16px 0px rgba(0, 0, 0, 0.2)",
+        "mng-sticky": "0px 0px 8px 0px rgba(0, 0, 0, 0.25)",
         "mng-masthead": "0px 3px 3px 0px rgba(0, 0, 0, 0.25)"
       },
       "opacity": {

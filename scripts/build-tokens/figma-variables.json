@@ -4,7 +4,7 @@
  "read": "2026-12-10",
  "counts": {
   "collections": {
-   "Colors": 33,
+   "Colors": 34,
    "Type Primitives": 33,
    "Typeography Tokens": 110,
    "Typography Theme": 7,
@@ -12,12 +12,12 @@
    "Opacity": 2,
    "Motion": 10
   },
-  "effectStyles": 3,
+  "effectStyles": 4,
   "wordpressEffectStyles": 1
  },
  "hashes": {
   "collections": {
-   "Colors": "14cfea45c67f10",
+   "Colors": "17556b19310b00",
    "Type Primitives": "077f2b7148a7ab",
    "Typeography Tokens": "0b5b4326362dd5",
    "Typography Theme": "003945fc31d96f",
@@ -25,7 +25,7 @@
    "Opacity": "149c6c2ed9e54e",
    "Motion": "1a3bdf60bf46b6"
   },
-  "effectStyles": "0f6040d9ec89ac",
+  "effectStyles": "0fe95fab3186ba",
   "wordpressEffectStyles": "00719df3b843e7"
  },
  "collections": {
@@ -271,36 +271,6 @@
     ]
    },
    {
-    "name": "color/theme/primary-lighter",
-    "type": "COLOR",
-    "values": {
-     "MeasuredVibrant": "#717fd1",
-     "ModernEarthy": "#fe521e",
-     "BoldCoastal": "#1799a5",
-     "DenverPost": "#c81632",
-     "Endless Tributes": "#f15f87",
-     "Chicago Tribune": "#1583db",
-     "South Florida Sun Sentinel": "#4a92af",
-     "Orlando Sentinel": "#5c95dd",
-     "Daily Herald": "#3b97dc",
-     "The Mercury News + East Bay Times": "#a0d0ed",
-     "St. Paul Pioneer Press": "#0187e0",
-     "Petaluma Argus-Courier": "#a8681a",
-     "The Press Democrat": "#d10f14",
-     "The Sonoma Index-Tribune": "#149de6",
-     "Morning Call": "#5399c4",
-     "21C Michigan Sites (Combined)": "#3e7cb2",
-     "NEPA-PMP": "#717fd1",
-     "Boston Herald": "#3c81c7",
-     "Hartford Courant": "#5796bd",
-     "GrowthSpotter": "#529950"
-    },
-    "description": "Theme primary ramp — lighter step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/tributes/primary-lighter (#F15F87) — the prior UI Style Guide value (#A39C8A) was a row-misalignment error that actually matched the Tan swatch, not this ramp step.",
-    "scopes": [
-     "ALL_SCOPES"
-    ]
-   },
-   {
     "name": "color/gray/max",
     "type": "COLOR",
     "values": {
@@ -326,6 +296,36 @@
      "GrowthSpotter": "#ffffff"
     },
     "description": "",
+    "scopes": [
+     "ALL_SCOPES"
+    ]
+   },
+   {
+    "name": "color/theme/primary-lighter",
+    "type": "COLOR",
+    "values": {
+     "MeasuredVibrant": "#717fd1",
+     "ModernEarthy": "#fe521e",
+     "BoldCoastal": "#1799a5",
+     "DenverPost": "#c81632",
+     "Endless Tributes": "#f15f87",
+     "Chicago Tribune": "#1583db",
+     "South Florida Sun Sentinel": "#4a92af",
+     "Orlando Sentinel": "#5c95dd",
+     "Daily Herald": "#3b97dc",
+     "The Mercury News + East Bay Times": "#a0d0ed",
+     "St. Paul Pioneer Press": "#0187e0",
+     "Petaluma Argus-Courier": "#a8681a",
+     "The Press Democrat": "#d10f14",
+     "The Sonoma Index-Tribune": "#149de6",
+     "Morning Call": "#5399c4",
+     "21C Michigan Sites (Combined)": "#3e7cb2",
+     "NEPA-PMP": "#717fd1",
+     "Boston Herald": "#3c81c7",
+     "Hartford Courant": "#5796bd",
+     "GrowthSpotter": "#529950"
+    },
+    "description": "Theme primary ramp — lighter step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/tributes/primary-lighter (#F15F87) — the prior UI Style Guide value (#A39C8A) was a row-misalignment error that actually matched the Tan swatch, not this ramp step.",
     "scopes": [
      "ALL_SCOPES"
     ]
@@ -1016,6 +1016,36 @@
      "GrowthSpotter": "#e8e6e2"
     },
     "description": "",
+    "scopes": [
+     "ALL_SCOPES"
+    ]
+   },
+   {
+    "name": "color/surface/overlay",
+    "type": "COLOR",
+    "values": {
+     "MeasuredVibrant": "#000000@0.33",
+     "ModernEarthy": "#000000@0.33",
+     "BoldCoastal": "#000000@0.33",
+     "DenverPost": "#000000@0.33",
+     "Endless Tributes": "#000000@0.33",
+     "Chicago Tribune": "#000000@0.33",
+     "South Florida Sun Sentinel": "#000000@0.33",
+     "Orlando Sentinel": "#000000@0.33",
+     "Daily Herald": "#000000@0.33",
+     "The Mercury News + East Bay Times": "#000000@0.33",
+     "St. Paul Pioneer Press": "#000000@0.33",
+     "Petaluma Argus-Courier": "#000000@0.33",
+     "The Press Democrat": "#000000@0.33",
+     "The Sonoma Index-Tribune": "#000000@0.33",
+     "Morning Call": "#000000@0.33",
+     "21C Michigan Sites (Combined)": "#000000@0.33",
+     "NEPA-PMP": "#000000@0.33",
+     "Boston Herald": "#000000@0.33",
+     "Hartford Courant": "#000000@0.33",
+     "GrowthSpotter": "#000000@0.33"
+    },
+    "description": "Page overlay behind every modal, login panel and drawer: black at 33% (Karl, 2026-12-10; was 50%, ModalsCenter's old value). Same in every theme.",
     "scopes": [
      "ALL_SCOPES"
     ]
@@ -2965,19 +2995,6 @@
   ]
  },
  "effectStyles": {
-  "shadow/sm": {
-   "type": "DROP_SHADOW",
-   "offsetX": 0,
-   "offsetY": 4,
-   "blur": 4,
-   "spread": 0,
-   "color": "#000000@0.25",
-   "bound": {
-    "radius": "spacing/050",
-    "offsetY": "spacing/050"
-   },
-   "description": "Sticky bars (not mastheads; see WordPress Elements shadow/masthead). 0 4px 4px 0, black 25%. Offset y spacing/050, blur spacing/050. Added 2026-10-23 (Karl, option A)."
-  },
   "shadow/md": {
    "type": "DROP_SHADOW",
    "offsetX": 0,
@@ -2986,10 +3003,23 @@
    "spread": 0,
    "color": "#000000@0.2",
    "bound": {
-    "radius": "spacing/100",
-    "offsetY": "spacing/050"
+    "offsetY": "spacing/050",
+    "radius": "spacing/100"
    },
    "description": "Cards that sit on the page (e.g. obituary cards). 0 4px 8px 0, black 20%. Offset y spacing/050, blur spacing/100. Added 2026-10-23 (Karl, option A)."
+  },
+  "shadow/sm": {
+   "type": "DROP_SHADOW",
+   "offsetX": 0,
+   "offsetY": 4,
+   "blur": 4,
+   "spread": 0,
+   "color": "#000000@0.25",
+   "bound": {
+    "offsetY": "spacing/050",
+    "radius": "spacing/050"
+   },
+   "description": "Sticky bars (not mastheads; see WordPress Elements shadow/masthead). 0 4px 4px 0, black 25%. Offset y spacing/050, blur spacing/050. Added 2026-10-23 (Karl, option A)."
   },
   "shadow/lg": {
    "type": "DROP_SHADOW",
@@ -2999,10 +3029,22 @@
    "spread": 0,
    "color": "#000000@0.2",
    "bound": {
-    "radius": "spacing/200",
-    "offsetY": "spacing/100"
+    "offsetY": "spacing/100",
+    "radius": "spacing/200"
    },
-   "description": "Anything floating over the page: modals (including panels fixed to the bottom of the screen), dropdowns, menus, tooltips. 0 8px 16px 0, black 20%. Offset y spacing/100, blur spacing/200. Added 2026-10-23 (Karl, option A)."
+   "description": "Anything floating over the page: modals (ModalsCenter, the Login Panel, panels fixed to the bottom of the screen), the AccountMenu, Toggletips and Popovers, dropdowns and menus. Not mastheads or push nav. 0 8px 16px 0, black 20%. Offset y spacing/100, blur spacing/200. Added 2026-10-23 (Karl, option A); Login Panel and AccountMenu moved to it 2026-12-10 (Karl)."
+  },
+  "shadow/sticky": {
+   "type": "DROP_SHADOW",
+   "offsetX": 0,
+   "offsetY": 0,
+   "blur": 8,
+   "spread": 0,
+   "color": "#000000@0.25",
+   "bound": {
+    "radius": "spacing/100"
+   },
+   "description": "Sticky header and footer of modals and the Login Panel (the Embedded Login's Header STICKY / Footer STICKY shadow): 0 0 8px 0, black 25%. Blur spacing/100. Header: shows once the body has scrolled. Footer: shows while content is cut off below. Added 2026-12-10 (Karl)."
   }
  },
  "wordpressEffectStyles": {

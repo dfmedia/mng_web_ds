@@ -109,6 +109,45 @@
           "hex8": "#00000033"
         }
       }
+    },
+    "sticky": {
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.25,
+          "hex": "#000000"
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 0,
+          "unit": "px"
+        },
+        "blur": "{spacing.100}",
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        },
+        "inset": false
+      },
+      "$description": "Sticky header and footer of modals and the Login Panel (the Embedded Login's Header STICKY / Footer STICKY shadow): 0 0 8px 0, black 25%. Blur spacing/100. Header: shows once the body has scrolled. Footer: shows while content is cut off below. Added 2026-12-10 (Karl).",
+      "$extensions": {
+        "com.mng": {
+          "figma": {
+            "file": "MNG Web Design System",
+            "effectStyle": "shadow/sticky"
+          },
+          "rgba": "rgba(0, 0, 0, 0.25)",
+          "hex8": "#00000040"
+        }
+      }
     }
   }
 }
