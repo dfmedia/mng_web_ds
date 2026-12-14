@@ -1,6 +1,6 @@
 # Single-Use Landing Pages, Refinement, and Component Creation: project rules
 
-> **Started 2026-12-14** (Karl). How this project works. The repo-wide rules in `CLAUDE.md` still apply; this file only adds what is specific to this project. Change a project rule here.
+> **Started 2026-12-14** (Karl). **Updated 2026-12-14** for Karl's scope decisions: new dated pages above a divider, the opt-out page owned by the Email Options file, no live-site checks for now, no pin on Account Selector Feat., and local components moving to the main library. How this project works. The repo-wide rules in `CLAUDE.md` still apply; this file only adds what is specific to this project. Change a project rule here.
 
 ## Goal
 
@@ -16,15 +16,24 @@ Review every in-scope page and component in the two Figma files below, bring the
 | Library | WordPress Elements | `b1iZxkFwtAYq9rElmnCAzd` | read-only |
 | Library | Reader Dashboard v2.0 | `PhXogWaQcnNSnQqxyRu4b2` | read-only until a component is approved for building or refinement |
 
+- **Account Selector Feat. is never a write target or a pin in this project** (Karl, 2026-12-14). Don't write to it unless the work is on the Account Selector feature itself.
 - **One write file at a time.** Before writing, Claude names the file, pins it (`figma_navigate`, `lock: true`) and checks the pin with `figma_list_open_files` before each batch. Reads from other files use `figma_execute` with `fileKey`, which doesn't move the pin.
-- Other projects pin their own files (Account Selector Feat. was pinned on 2026-12-14). Claude doesn't take a pin from another project's file without saying so.
-- Never move components between files (`CLAUDE.md`, Figma files). A Reader Dashboard component that belongs in the main library is moved by Karl with cut and paste and "Move to this file".
+- **Local components move to the main library** (Karl, 2026-12-14): no component stays defined in Single Use Landing Pages or Email Options for Non-Registered Users. This is Karl's go-ahead under `CLAUDE.md` (Figma files, "Any other move needs Karl's go-ahead"). Claude can't move components between files: Karl cuts and pastes each set into the main library and publishes with "Move to this file", so instances stay linked. Before a move, Claude settles duplicates (only one copy moves; the others are swapped to it) and swaps local copies of Reader Dashboard atoms back to the library instead of moving them. The move list is in the inventory, §6.
 
-## Scope
+## Scope (Karl, 2026-12-14)
 
-- Karl decides which pages are in scope. The decision is recorded in the inventory, page by page, with the date.
+- **Single Use Landing Pages: every page is in scope.** Activate Subscription (2026.08.12) is mined for useful pieces while v2 is refined into **Activate Subscription v3**.
+- **Email Options for Non-Registered Users: only Email Opt-Out Page | 2026.06.04 (E1) is in scope.** The file owns the opt-out page. Its refined copy is made there, and the "pause your emails" idea from Enhanced Unsubscribe Page | 2026.02.23 can be brought into it. Nothing else in that file is touched. Its other pages' old `InLineMessage` instances are handled by the `InLineMessage` migration, not this project.
+- The Single Use Landing Pages Overview links to the opt-out page instead of carrying its own copy of the flow.
 - Out-of-scope pages aren't edited, audited or reported on.
-- Older dated versions of a page (for example Activate Subscription 2026.08.12 next to v2 2026.08.18) are out of scope unless Karl says otherwise; the newest version is the one refined.
+- **No live-site checks for now** (Karl, 2026-12-14): these pages aren't in production yet. Specific components can still be checked when it helps.
+
+## Pages and dates (Karl, 2026-12-14)
+
+- Work is never done on the original pages. Each page gets a new copy named with its next version and the date: `<Page name> v2 | YYYY.MM.DD` (v3 for Activate Subscription).
+- New pages sit at the top of the page list, above a divider page (`----------`); the originals stay below it, unchanged.
+- **Whenever a page is updated, its date in the page name changes to that day's date.**
+- Page wrappers on the new pages are updated to the current ones.
 
 ## How components are handled
 
@@ -40,7 +49,10 @@ Also:
 - Deprecated components (`Form Field OLD`, `ModalsCenter (OLD, don't use)`, the old `InLineMessage`) are swapped for their replacements (`Form Field`, `Modal`, `Message box` / `InLine Panel` / `Status Notice`).
 - Local components in the work files (for example `EmailOptions`, `DigiSubActivation`, `NewsletterManagement`) are listed in the inventory. Each is either replaced by library components, or logged under "To create" if it should become a library component.
 - Components from any other library (not the main library, WordPress Elements or Reader Dashboard v2.0) are logged in the inventory under "From outside the libraries".
-- Swaps keep the page's content (text, states, which variant is shown). If a swap would change what the reader sees, log it in the drift list and ask Karl first.
+- Swaps keep the page's content (text, states, which variant is shown). Where the library component can't show the same thing, Claude either swaps and lists the difference for Karl's review, or, if a swap would lose content, leaves the old component and lists it for review (Karl, 2026-12-14: "If any of this stuff looks like it doesn't match, then let's review it each one specifically").
+- Reader Dashboard components are reviewed one at a time as the work reaches them.
+- Typos are fixed wherever they're found on in-scope pages.
+- **Templates:** there's no template yet. One goal of the project is to compare all the pages and arrive at one template, or as few as possible.
 
 ## Flows
 
@@ -66,4 +78,4 @@ Also:
 - Links use `color/theme/primary`, or `color/theme/primary-dark` on `gray/600` containers.
 - Icons beside text sit centered on the first line.
 - Screen size, kind of device and input are separate properties.
-- Live-site checks cover all 6 review sites. Claude never resizes the window and never enters credentials.
+- When a live check is needed, it covers all 6 review sites. Claude never resizes the window and never enters credentials.

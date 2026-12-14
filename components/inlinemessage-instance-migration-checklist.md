@@ -122,6 +122,8 @@ Listed so it's clear it was scanned, not skipped:
 ## 5. Excluded from this migration entirely
 
 ### 🚫 Email Options for Non-Registered Users
+
+> **Update 2026-12-14 (Karl):** no longer excluded. This file's old `InLineMessage` instances are updated in this migration. Its newest page, Email Opt-Out Page | 2026.06.04, is refined in the Single-Use Landing Pages project (`components/landing-pages-to-do.md`), which swaps that page's one instance on its working copy. A scan on 2026-12-14 found all 71 outermost instances still linked, none detached.
 `CvIMbKFlZ68vEGaBRzQ3g6` · **103 instances found, not tracked or verified as part of this effort**
 
 You confirmed this file is being handled separately and it's fine if its `InLineMessage` instances break/detach as a side effect of consolidating variants elsewhere. So it's dropped from the checklist and the grand total below, and I won't spot-check or verify it after the rebuild. For the record, what was found here (in case it's useful for whatever separate process handles this file):

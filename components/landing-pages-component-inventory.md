@@ -3,20 +3,35 @@
 > **Started 2026-12-14** (Karl). Pages and components in the two work files, where each component comes from, and what still needs a decision. Rules: `components/landing-pages-project-rules.md`.
 > Counts are **outermost instances** (nested instances inside another instance aren't counted), scanned 2026-12-14. For nested Reader Dashboard atoms, see `Reader-Dashboard-Library-Impact-Map.md`, Round 3.
 
+## 0. Working pages (made 2026-12-14)
+
+New copies at the top of Single Use Landing Pages, above the divider `----------`. The originals below it are unchanged.
+
+| Page | Page id | Made from |
+|---|---|---|
+| Overview v2 \| 2026.12.14 | (first page) | New: the brief, links to each working page, and a link to the opt-out page in the Email Options file (owned there; Karl, 2026-12-14) |
+| COMPONENTS v2 \| 2026.12.14 | `2852:32470` | COMPONENTS \| 2026.09.28 |
+| Newsletter Opt-In/Out v2 \| 2026.12.14 | `2852:33178` | Newsletter Opt-In/Out \| 2026.06.10 |
+| Update CreditCard v2 \| 2026.12.14 | `2852:33245` | Update CreditCard \| 2026.06.08 |
+| Maintenance Pages v2 \| 2026.12.14 | `2852:28724` | Maintainence Pages \| 2026.06.09 (name typo fixed) |
+| Activate Subscription v3 \| 2026.12.14 | `2852:38229` | Activate Subscription v2 \| 2026.08.18; pieces from Activate Subscription \| 2026.08.12 to be brought in |
+
+Copying a page also copies the local component sets on it. The working pages use the copies: `DigiSubActivation` `2852:38661` (Activate Subscription v3) and the six sets on COMPONENTS v2. The originals' sets stay with the old pages.
+
 ## 1. Pages
 
 ### Single Use Landing Pages (`5slzjnFAnyGRi0UXS8xbIW`)
 
 | # | Page | Page id | What's on it | Scope (Karl) |
 |---|---|---|---|---|
-| S1 | Overview | `0:1` | The brief (use the Email Opt-out page as the template for update CC, activate subscription, newsletter opt in/out, maintenance) and "Email OptOut Flow and Components", with the local `EmailOptions` set (`1:34244`) | ? |
-| S2 | COMPONENTS \| 2026.09.28 | `2727:30273` | 6 local sets: `NewsletterManagement`, `PaymentMethodUpdates`, `DigiSubActivation`, `PageMaintenance`, `PWReset`, `Authentication Modes`. Note on the page: "These designs use components from the Reader Dashboard" | ? |
-| S3 | Newsletter Opt-In/Out \| 2026.06.10 | `1:83985` | Newsletter opt-in/out pages (8 `Page Body Templates`), plus a screenshot dated 2026-12-10 | ? |
-| S4 | Update CreditCard \| 2026.06.08 | `1:83986` | Update Payment flow (19 `Page Body Templates`, 5 `ReaderDash Tempates`, 4 old `ModalsCenter`) | ? |
-| S5 | Maintainence Pages \| 2026.06.09 | `1:83988` | 6 maintenance page frames (18 `Page Body Templates`) | ? |
-| S6 | Activate Subscription v2 \| 2026.08.18 | `2142:20296` | "Old Flow", local `DigiSubActivation` set (`2153:38686`, "Print Subs CTA to Activate Digital Access"), and "Component Comparison — Desktop vs Compact by Flow Step" (3 flows: email link, paywall, logged-in reader without a subscription) | ? |
+| S1 | Overview | `0:1` | The brief (use the Email Opt-out page as the template for update CC, activate subscription, newsletter opt in/out, maintenance) and "Email OptOut Flow and Components", with the local `EmailOptions` set (`1:34244`) | in (Karl, 2026-12-14) |
+| S2 | COMPONENTS \| 2026.09.28 | `2727:30273` | 6 local sets: `NewsletterManagement`, `PaymentMethodUpdates`, `DigiSubActivation`, `PageMaintenance`, `PWReset`, `Authentication Modes`. Note on the page: "These designs use components from the Reader Dashboard" | in |
+| S3 | Newsletter Opt-In/Out \| 2026.06.10 | `1:83985` | Newsletter opt-in/out pages (8 `Page Body Templates`), plus a screenshot dated 2026-12-10 | in |
+| S4 | Update CreditCard \| 2026.06.08 | `1:83986` | Update Payment flow (19 `Page Body Templates`, 5 `ReaderDash Tempates`, 4 old `ModalsCenter`) | in |
+| S5 | Maintainence Pages \| 2026.06.09 | `1:83988` | 6 maintenance page frames (18 `Page Body Templates`) | in |
+| S6 | Activate Subscription v2 \| 2026.08.18 | `2142:20296` | "Old Flow", local `DigiSubActivation` set (`2153:38686`, "Print Subs CTA to Activate Digital Access"), and "Component Comparison — Desktop vs Compact by Flow Step" (3 flows: email link, paywall, logged-in reader without a subscription) | in: refined into v3 |
 | — | -------- OLD STUFF BELOW HERE -------- | `2259:114221` | Divider | out (divider) |
-| S7 | Activate Subscription \| 2026.08.12 | `1:83987` | Earlier version of S6 | ? (proposed out: replaced by v2) |
+| S7 | Activate Subscription \| 2026.08.12 | `1:83987` | Earlier version of S6 | in: a source for v3 (Karl, 2026-12-14) |
 
 ### Email Options for Non-Registered Users (`CvIMbKFlZ68vEGaBRzQ3g6`)
 
@@ -24,13 +39,13 @@ Scanned 2026-12-14. **The pages are successive versions of one page, the Email O
 
 | # | Page | Page id | What's on it | Scope (Karl) |
 |---|---|---|---|---|
-| E1 | Email Opt-Out Page \| 2026.06.04 | `829:28546` | **Newest** ("Updated: 2026.05.21"). Adds a "FUTURE FLOW" (unsubscribe link → toggle, with a suggestion to pause emails instead). Flows: unsubscribe from one list; manage more preferences (check boxes in a modal); unsubscribe from everything; manage a different email (enter email → code → preferences); unknown visitor; logged-in reader sees "Manage Your Preferences" | ? (proposed in) |
-| E2 | Updated Enhanced Unsubscribe Page \| 2026.04.28 | `403:25950` | Same flows as E1 without the future flow ("Updated: 2026.03.23"), plus "MVP for Email Opt-out Page" | ? (proposed out: replaced by E1) |
-| E3 | Updated Enhanced Unsubscribe Page \| 2026.03.23 | `315:22474` | Earlier version: toggles instead of check boxes, "Save Changes" step, Markets / Regions lists | ? (proposed out) |
-| E4 | Updated Enhanced Unsubscribe Page \| 2026.03.04 | `223:5465` | Earlier version: toggles, 55 old `InLineMessage` | ? (proposed out) |
-| E5 | Enhanced Unsubscribe Page \| 2026.02.23 | `0:1` | First "enhanced" version: in-line on its own landing page, "Take a Break for [timeframe]", "Update Preferences". Drawn at 5 sizes (1280, 1024 × 768, 768 × 1024, 360, Fold 340) | ? (proposed out) |
-| E6 | Generic Unsubscribe Page \| 2026.02.21 | `176:5027` | One small frame (14 instances) | ? (proposed out) |
-| E7 | Industry Research | `89:7631` | Screenshots and arrows from other sites; no components | ? (proposed out: reference only) |
+| E1 | Email Opt-Out Page \| 2026.06.04 | `829:28546` | **Newest** ("Updated: 2026.05.21"). Adds a "FUTURE FLOW" (unsubscribe link → toggle, with a suggestion to pause emails instead). Flows: unsubscribe from one list; manage more preferences (check boxes in a modal); unsubscribe from everything; manage a different email (enter email → code → preferences); unknown visitor; logged-in reader sees "Manage Your Preferences" | **in** (Karl, 2026-12-14) |
+| E2 | Updated Enhanced Unsubscribe Page \| 2026.04.28 | `403:25950` | Same flows as E1 without the future flow ("Updated: 2026.03.23"), plus "MVP for Email Opt-out Page" | out |
+| E3 | Updated Enhanced Unsubscribe Page \| 2026.03.23 | `315:22474` | Earlier version: toggles instead of check boxes, "Save Changes" step, Markets / Regions lists | out |
+| E4 | Updated Enhanced Unsubscribe Page \| 2026.03.04 | `223:5465` | Earlier version: toggles, 55 old `InLineMessage` | out |
+| E5 | Enhanced Unsubscribe Page \| 2026.02.23 | `0:1` | First "enhanced" version: in-line on its own landing page, "Take a Break for [timeframe]", "Update Preferences". Drawn at 5 sizes (1280, 1024 × 768, 768 × 1024, 360, Fold 340) | out; its pause idea can go into the E1 copy |
+| E6 | Generic Unsubscribe Page \| 2026.02.21 | `176:5027` | One small frame (14 instances) | out |
+| E7 | Industry Research | `89:7631` | Screenshots and arrows from other sites; no components | out |
 
 **Also note:** Single Use Landing Pages S1 ("Email OptOut Flow and Components", `1:83983`, 18,270px wide) is the same layout as E1's flow frame (`829:28547`, 18,270px wide), with its own copy of `EmailOptions`. One of them is a copy of the other (drift D-6).
 
@@ -96,11 +111,13 @@ Components not found in the main library, WordPress Elements or Reader Dashboard
 |---|---|---|---|
 | Button Pay | 16 | S2 ×10, S6 ×6 | `Button Pay Vendor` (main library, `7589:29129`) |
 | Visa, Mastercard, Amex, Discover | 2 each | S2 | the payment badges (62.48 × 40, `CLAUDE.md`, payment marks) |
-| MarketsList/Mobile/Newspapers | 1 | E3 | Reader Dashboard `Regions List`? (E3 is proposed out of scope) |
+| MarketsList/Mobile/Newspapers | 1 | E3 | Karl: it's a Reader Dashboard component (its key doesn't match the current library, so the instance may point to an older published version). E3 is out of scope. |
 
 ## 4. To create
 
-Nothing yet. Each entry: what it does, where it's used, nearest existing component, and why that component doesn't fit.
+Each entry: what it does, where it's used, nearest existing component, and why that component doesn't fit.
+
+- **Customer Service contact details** (for the Message box's Details slot). Phone number, hours and a short "Need some help?" line. Used in the "subscription not found" error, second attempt (old `InLineMessage` Location=PrintSubError2, Activate Subscription v3 `2852:38666` / `2852:38873`). Nearest: the Message box with Show details, whose Details slot is a placeholder ("swap for your own component: contact hours, payment…"). Until it exists, the two PrintSubError2 messages stay on the old component.
 
 ## 5. Components found (Email Options for Non-Registered Users)
 
@@ -144,3 +161,16 @@ Copied page to page: **each version of the page has its own copy** of the same s
 | EmailPreferenceItem | `829:29486` | `403:26959` | `337:51039` | ? likely a CheckBox / Toggle Switch row |
 | Item Tile (local copy) | uses another page's copy (14) | `403:26670` (14) | `331:43418` (10) | duplicate of the Reader Dashboard Item Tile → swap |
 | First Row Section, 1stSec Left / Right, LeftSubTitle, 2ndSection Content (local copies) | — | (3) | `331:43431`… | duplicates of Reader Dashboard atoms → swap |
+
+## 6. Moving local components to the main library (Karl, 2026-12-14)
+
+No component stays defined in the two work files. Karl moves each set with cut and paste into the main library and publishes with "Move to this file". Claude prepares each one first.
+
+| Local set (working copy) | Where | Before the move | Proposed main-library page |
+|---|---|---|---|
+| `DigiSubActivation` | Activate Subscription v3 `2852:38661` (and a copy on COMPONENTS v2) | pick one copy (D-1), swap the other's instances to it | ? new "Single-Use Pages" page |
+| `NewsletterManagement`, `PaymentMethodUpdates`, `PageMaintenance`, `PWReset`, `Authentication Modes` | COMPONENTS v2 | finish swaps inside them | ? same page |
+| `EmailOptions` and its parts (`Title-Bar Container`, `Title-SubLevel`, `info`, `EmailPreferenceItem`) | Email Options E1 copy, once made | keep one copy; S1's copy retires with the old Overview | ? same page |
+| Local copies of Reader Dashboard atoms (`Item Tile`, `First Row Section`, `1stSec Left` / `Right`, `LeftSubTitle`, `2ndSection Content`) | S1, E1–E3 | **don't move**: swap to the Reader Dashboard v2.0 components | — |
+
+These sets are mostly whole screens, one variant per screen. Many may not survive the template work as components. Moving them as they are is fine, but whether each should stay a component is part of the template review.

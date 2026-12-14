@@ -7,13 +7,15 @@ Each entry: **D-n. Title.** Where (file, page, node id) · What's different · P
 
 ## Open
 
-- **D-1. Two copies of `DigiSubActivation`.** Single Use Landing Pages: COMPONENTS (`2727:31275`) and Activate Subscription v2 (`2153:38686`). The same component set is defined twice. Fix: keep one (Phase 1). Status: open.
+- **D-1. Two copies of `DigiSubActivation`.** Single Use Landing Pages: COMPONENTS (`2727:31275`) and Activate Subscription v2 (`2153:38686`); on the working pages, COMPONENTS v2 and Activate Subscription v3 (`2852:38661`). The same set is defined twice. The COMPONENTS copy already used the current Form Field. Fix: keep one before the move to the main library (Phase 1). Status: open.
 - **D-2. Local copy of `Item Tile`.** Single Use Landing Pages, Overview (12 instances of a local `Item Tile`, while S2 and S6 use the Reader Dashboard v2.0 `Item Tile`). Fix: swap to the library component. Status: open.
-- **D-3. Deprecated components still in use.** `Form Field OLD` (40), `ModalsCenter (OLD, don't use)` (4), old `InLineMessage` (15). Fix: Phase 2 swaps. Status: open.
-- **D-4. Payment button and card marks from outside the libraries.** `Button Pay` (16) and Visa / Mastercard / Amex / Discover. Fix: `Button Pay Vendor` and the payment badges, after confirming. Status: open.
+- **D-3. Deprecated components still in use.** `Form Field OLD` (40), `ModalsCenter (OLD, don't use)` (4), old `InLineMessage` (15). Fix: Phase 2 swaps. Status: on the working pages, Form Field OLD done (36) and 4 of 6 messages done (2026-12-14); ModalsCenter and 2 messages wait for Karl's review.
+- **D-4. Payment button and card marks from outside the libraries.** `Button Pay` (16) and Visa / Mastercard / Amex / Discover. Status: `Button Pay` done on the working pages (2026-12-14): 12 → `Button Social-Login`, 4 → `Button Pay Vendor`. Card marks wait for Karl's size decision.
 
 - **D-5. Each version of the opt-out page has its own copy of the same local components.** Email Options file, E1, E2 and E3: separate `EmailOptions`, `Title-Bar Container`, `Title-SubLevel`, `info`, `EmailPreferenceItem` and `Item Tile` sets, plus local copies of Reader Dashboard atoms (`First Row Section`, `1stSec Left` / `Right`, `LeftSubTitle`, `2ndSection Content`). Fix: once the scope is set, keep only the in-scope page's sets, and swap the Reader Dashboard copies for the library components. Status: open.
 - **D-6. The opt-out flow exists in both files.** Single Use Landing Pages S1 (`1:83983`) and Email Options E1 (`829:28547`) have the same 18,270px flow layout, each with its own `EmailOptions` set (52 and 64 instances). Fix: one file owns the opt-out page, and the other points to it (Phase 1). Status: asked Karl.
 - **D-7. The opt-out preferences use two different controls.** E1 and E2 use check boxes in a modal. E3 and E4 use toggles with a "Save Changes" step. E5 uses toggles with "Update Preferences". Fix: pick one pattern for the refined flow (Phase 3). Status: open.
+
+- **D-8. Main library: `Button Social-Login`'s Apple, Facebook and Google variants ignore its Label property.** Setting Label to "Sign up with Apple" left "Continue with Apple" showing. The labels on the working pages were set on the text layer directly (2026-12-14). Fix (main library, Karl's review): connect the brand variants' label text to the Label property. Status: open.
 
 ## Fixed

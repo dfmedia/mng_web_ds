@@ -6,7 +6,7 @@ Each entry: **B-n. Title.** Where (file, page, node id) · What happens · Expec
 
 ## Open
 
-- **B-2. Page names misspelled.** "Maintainence Pages" (Single Use Landing Pages) and the main library's "ReaderDash Tempates" component. Expected: "Maintenance", "Templates". Severity: minor. Renaming is safe (`CLAUDE.md`); rename once Karl confirms. Status: open.
+- **B-2. Names misspelled.** The main library's "ReaderDash Tempates" component (should be "Templates"). Severity: minor. Renaming is safe (`CLAUDE.md`), but it's a main-library name CRUX may read, so it's named in the commit when done. Status: open. ("Maintainence Pages" is fixed on the working copy: Maintenance Pages v2, 2026-12-14.)
 - **B-3. Typos in the flow annotations.** Email Options file, E2–E4: "Use is then taken to Email Prefernces" (should be "User is then taken to Email Preferences"). Reader Dashboard v2.0 component name "SubListItmes (Gifted and Saved)". Severity: minor. Status: open; fix on in-scope pages only.
 
 ## Fixed
