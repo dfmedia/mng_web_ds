@@ -4,7 +4,7 @@
   background: var(--mng-footer-sticky-base-root-background);
   border-top: var(--mng-footer-sticky-base-root-border-top-width) var(--mng-footer-sticky-base-root-border-style) var(--mng-footer-sticky-base-root-border-color);
   border-radius: 0 0 var(--mng-radius-lg) var(--mng-radius-lg); overflow: hidden;
-  box-shadow: 0 0 8px rgba(0, 0, 0, 0.25); /* Figma: drop shadow blur 8, #000000 25% (no shadow token matches) */
+  box-shadow: var(--mng-shadow-sticky, 0 0 8px rgba(0, 0, 0, 0.25)); /* shadow/sticky, 0 0 8 black 25% (Karl, 2026-12-10) */
   z-index: 1;
 }
 /* Main button + link: 8px padding, 8px apart. The Button Tertiary / Primary (Mobile) keeps its own 8px side margin. */

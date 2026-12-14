@@ -9,12 +9,12 @@ component_key: 74fb7b9d194ede23138bd89bbc30c4e69a60b76b
 variants: 12
 tokens: login-panel.tokens.json
 skeleton: login-panel.html
-exported: 2026-12-08
+exported: 2026-12-14
 ---
 
 # Login Panel
 
-> The Embedded Login panel on screen (renamed from OverlayContainers, Karl, 2026-12-08): Header STICKY, Body and Footer STICKY over a 25% black overlay, for every Device (XS-Fold, SM-Mobile, MD-TabletVertical, LG-TabletHorizontal, XL-Desktop), Position (CenterScreen, NearLogin for Social One Tap, BottomDocked on phones) and Keyboard (Closed, Open). Body, Footer and Keyboard are exposed nested instances.
+> The Embedded Login panel on screen (renamed from OverlayContainers, Karl, 2026-12-08): Header STICKY, Body and Footer STICKY over the `color/surface/overlay` overlay (black 33%; none for Social One Tap), for every Device (XS-Fold, SM-Mobile, MD-TabletVertical, LG-TabletHorizontal, XL-Desktop), Position (CenterScreen, NearLogin for Social One Tap, BottomDocked on phones) and Keyboard (Closed, Open). Body, Footer and Keyboard are exposed nested instances.
 
 ## Figma
 
@@ -125,14 +125,21 @@ From `login-panel.tokens.json`. References point at system tokens (`tokens/core/
 | `login-panel.base.keyboard-guide-visible-area.visible-644px-panel-628px.font-size` | 12px |
 | `login-panel.base.keyboard-guide-visible-area.visible-644px-panel-628px.font-weight` | 600 |
 | `login-panel.base.modal-frame.background` | #ffffff |
+| `login-panel.base.modal-frame.border-color` | `{color.gray.400}` |
 | `login-panel.base.modal-frame.border-radius` | 8px |
+| `login-panel.base.modal-frame.border-style` | solid |
+| `login-panel.base.modal-frame.border-width` | 1px |
 | `login-panel.base.modal-frame.width` | 324px |
 | `login-panel.base.modal-frame.body.icon-color` | `{color.gray.min}` |
 | `login-panel.base.modal-frame.body.width` | 324px |
 | `login-panel.base.modal-frame.footer-sticky.width` | 324px |
 | `login-panel.base.modal-frame.header-sticky.icon-color` | `{color.gray.min}` |
 | `login-panel.base.modal-frame.header-sticky.width` | 324px |
-| `login-panel.base.root.background` | #000000 @ 0.25 |
+| `login-panel.base.root.background` | `{color.surface.overlay}` |
+| `login-panel.position-bottomdocked.modal-frame.border-left-width` | 1px |
+| `login-panel.position-bottomdocked.modal-frame.border-right-width` | 1px |
+| `login-panel.position-bottomdocked.modal-frame.border-top-width` | 1px |
+| `login-panel.position-bottomdocked.root.padding-right` | 8px |
 | `login-panel.device-xs-fold.keyboard-closed.position-bottomdocked.modal-frame.body.height` | 500px |
 | `login-panel.device-xs-fold.keyboard-open.position-bottomdocked.modal-frame.body.height` | 427px |
 | `login-panel.device-sm-mobile.keyboard-closed.position-bottomdocked.modal-frame.body.height` | 500px |
@@ -173,7 +180,6 @@ From `login-panel.tokens.json`. References point at system tokens (`tokens/core/
 | `login-panel.device-xl-desktop.root.height` | 960px |
 | `login-panel.device-xl-desktop.root.width` | 1280px |
 | `login-panel.keyboard-closed.root.padding-left` | 8px |
-| `login-panel.position-bottomdocked.root.padding-right` | 8px |
 | `login-panel.position-nearlogin.root.padding-right` | 40px |
 | `login-panel.position-centerscreen.root.padding-right` | 8px |
 | `login-panel.keyboard-closed.position-bottomdocked.root.padding-top` | 16px |
@@ -191,10 +197,10 @@ From `login-panel.tokens.json`. References point at system tokens (`tokens/core/
 
 *Screens narrower than 340px: the panel is the screen width minus 16px. Compact mode (header 48px, footer = main button only) whenever the visible area is under 560px, which is every phone with the keyboard open and iPad landscape.*
 
-- **Panel** (Modal Frame): 324px wide on every device and placement (screens narrower than 340px: screen width minus 16px), white, 8px corners (`radius/lg`; top corners only when bottom-docked), drop shadow blur 16px, offset 6 / 8px, #000000 at 25%, clips its content. Header STICKY and Footer STICKY keep their own shadows (blur 8px, 25%) inside it, drawn over the body (Karl, 2026-12-08). Height hugs the content; when it is taller than the visible area the panel fills it and only the body scrolls.
+- **Panel** (Modal Frame): 324px wide on every device and placement (screens narrower than 340px: screen width minus 16px), white, 8px corners (`radius/lg`; top corners only when bottom-docked), 1px `color/gray/400` outline inside (top and sides only when bottom-docked; Karl, 2026-12-10), `shadow/lg` (0 8 16, black 20%; Karl, 2026-12-10), clips its content. Header STICKY and Footer STICKY keep their own `shadow/sticky` (0 0 8, black 25%) inside it, drawn over the body (Karl, 2026-12-08). Height hugs the content; when it is taller than the visible area the panel fills it and only the body scrolls.
 - **Placement:** phones (XS, SM) bottom-docked; tablets and desktop centered. Social One Tap view on tablets and desktop: 80px from the top of the viewport, right-aligned with a 40px margin (so the account menu stays visible behind it).
 - **Margins:** at least 16px top and bottom, 8px left and right.
-- **Overlay:** covers the whole viewport, #000000 at 25%. Configurable (2026-11-17): footer items, overlay opacity, and tapping the overlay to close: Never, Always, or Only when the form is empty (default).
+- **Overlay:** covers the whole viewport, `color/surface/overlay` (black 33%; Karl, 2026-12-10). **Social One Tap has no overlay** (Karl, 2026-12-14): it isn't a modal dialog, so the page behind stays visible and usable. Configurable (2026-11-17): footer items, overlay opacity, and tapping the overlay to close: Never, Always, or Only when the form is empty (default).
 - **Keyboard** (approved 2026-11-04): the visible area is read from `window.visualViewport` (never hard-coded keyboard heights). Centered: stays centered in the visible area, or fills it with 8px gaps if taller. Near login: keeps its top anchor, at most the visible area minus 8px. Bottom-docked: rides the top of the keyboard, at most the visible area minus 8px. Compact mode under 560px: 48px header, footer = main button only, "Need an account?" and the Terms row at the end of the body.
 - **Focus scroll:** when a field gets focus the body scrolls (never the page) so the label is at least 24px below the header and its hint or error is fully above the footer; the same rule runs on Next / Tab.
 - **Build note** (bottom-docked): `bottom: 0` plus `translateY(-(innerHeight - visualViewport.height - visualViewport.offsetTop))`, `max-height` from `visualViewport.height`, re-run on every visualViewport resize and scroll; a 200–250ms ease-out transition; focus fields with `preventScroll`.
@@ -225,8 +231,7 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 ## Known issues
 
 1. Variants are whole screens with sample content; the Keyboard mock-ups are drawings of iOS / Android / iPad keyboards, not part of the product.
-2. The panel and overlay shadows and the 25% overlay are raw values, not tokens.
-3. **Values not bound to a token** (literal in the component tokens): `keyboard-open` keyboard-guide-visible-area.rectangle background = #e600e6; `base` keyboard-guide-visible-area.visible-368px-panel-352px-compact color = #ffffff; `base` keyboard-guide-visible-area.visible-368px-panel-352px-compact font-family = Noto Sans; `base` keyboard-guide-visible-area.visible-368px-panel-352px-compact font-size = 12px; `base` keyboard-guide-visible-area.visible-368px-panel-352px-compact font-weight = 600; `base` keyboard-guide-visible-area.visible-414px-panel-406px-compact color = #ffffff; `base` keyboard-guide-visible-area.visible-414px-panel-406px-compact font-family = Noto Sans; `base` keyboard-guide-visible-area.visible-414px-panel-406px-compact font-size = 12px; `base` keyboard-guide-visible-area.visible-414px-panel-406px-compact font-weight = 600; `base` keyboard-guide-visible-area.visible-539px-panel-531px-compact color = #ffffff; `base` keyboard-guide-visible-area.visible-539px-panel-531px-compact font-family = Noto Sans; `base` keyboard-guide-visible-area.visible-539px-panel-531px-compact font-size = 12px; and 29 more.
+2. **Values not bound to a token** (literal in the component tokens): `keyboard-open` keyboard-guide-visible-area.rectangle background = #e600e6; `base` keyboard-guide-visible-area.visible-368px-panel-352px-compact color = #ffffff; `base` keyboard-guide-visible-area.visible-368px-panel-352px-compact font-family = Noto Sans; `base` keyboard-guide-visible-area.visible-368px-panel-352px-compact font-size = 12px; `base` keyboard-guide-visible-area.visible-368px-panel-352px-compact font-weight = 600; `base` keyboard-guide-visible-area.visible-414px-panel-406px-compact color = #ffffff; `base` keyboard-guide-visible-area.visible-414px-panel-406px-compact font-family = Noto Sans; `base` keyboard-guide-visible-area.visible-414px-panel-406px-compact font-size = 12px; `base` keyboard-guide-visible-area.visible-414px-panel-406px-compact font-weight = 600; `base` keyboard-guide-visible-area.visible-539px-panel-531px-compact color = #ffffff; `base` keyboard-guide-visible-area.visible-539px-panel-531px-compact font-family = Noto Sans; `base` keyboard-guide-visible-area.visible-539px-panel-531px-compact font-size = 12px; and 28 more.
 
 ## Files
 
@@ -234,4 +239,4 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 - `login-panel.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-08 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-14 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

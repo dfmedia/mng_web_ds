@@ -9,7 +9,7 @@ component_key: ca89ce049e5d7891089b4ab72d619b6bac5488ab
 variants: 1
 tokens: footer-sticky.tokens.json
 skeleton: footer-sticky.html
-exported: 2026-12-09
+exported: 2026-12-14
 ---
 
 # Footer STICKY
@@ -130,4 +130,4 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 - `footer-sticky.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-09 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-14 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

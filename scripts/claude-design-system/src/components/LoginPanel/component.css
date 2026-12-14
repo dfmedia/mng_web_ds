@@ -1,4 +1,4 @@
-/* Root: the screen with the 25% black overlay (Figma: #000000 @ 25%). Margins: 16px top and bottom, 8px at the
+/* Root: the screen with the overlay (color/surface/overlay, black 33%; Karl, 2026-12-10; none for Social One Tap). Margins: 16px top and bottom, 8px at the
    sides (keyboard open: 8px top, the panel sits 8px above the keyboard area). */
 .mngds-login-panel {
   box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center;
@@ -6,8 +6,9 @@
 }
 .mngds-login-panel--fixed { position: fixed; left: 0; right: 0; top: 0; height: 100vh; z-index: 1000; }
 .mngds-login-panel--inline { position: relative; overflow: hidden; }
-/* Social One Tap isn't modal: no overlay over the page, so the account menu stays usable. */
-.mngds-login-panel--fixed.mngds-login-panel--one-tap { background: none; pointer-events: none; }
+/* Social One Tap isn't modal: no overlay over the page, so the page and account menu stay usable (Karl, 2026-12-14). */
+.mngds-login-panel--one-tap { background: none; }
+.mngds-login-panel--fixed.mngds-login-panel--one-tap { pointer-events: none; }
 .mngds-login-panel--fixed.mngds-login-panel--one-tap .mngds-login-panel__panel { pointer-events: auto; }
 .mngds-login-panel--bottom-docked { justify-content: flex-end; padding-bottom: 0; }
 /* NearLogin: 80px from the top, right-aligned with a 40px margin (tablets and desktop). */
@@ -19,10 +20,17 @@
    than the space; only the body scrolls. */
 .mngds-login-panel__panel {
   box-sizing: border-box; width: var(--mng-login-panel-base-modal-frame-width); max-width: calc(100vw - 16px); max-height: 100%; min-height: 0;
-  display: flex; flex-direction: column; overflow: hidden;
+  position: relative; display: flex; flex-direction: column; overflow: hidden;
   background: var(--mng-login-panel-base-modal-frame-background); border-radius: var(--mng-login-panel-base-modal-frame-border-radius);
-  box-shadow: 6px 8px 16px rgba(0, 0, 0, 0.25); /* Figma: drop shadow blur 16, offset 6 / 8, #000000 25% (no shadow token matches) */
+  box-shadow: var(--mng-shadow-lg); /* shadow/lg, 0 8 16 black 20% (Karl, 2026-12-10) */
 }
+/* 1px color/gray/400 outline inside, drawn over the header, body and footer like Figma's inside stroke (Karl, 2026-12-10);
+   bottom-docked: top and sides only. */
+.mngds-login-panel__panel::after {
+  content: ''; position: absolute; inset: 0; z-index: 2; pointer-events: none; border-radius: inherit;
+  border: 1px solid var(--mng-login-panel-base-modal-frame-border-color, var(--mng-color-gray-400));
+}
+.mngds-login-panel__panel--bottom-docked::after { border-bottom-width: 0; }
 .mngds-login-panel--inline .mngds-login-panel__panel { max-width: 100%; }
 .mngds-login-panel__panel--bottom-docked { border-radius: var(--mng-login-panel-base-modal-frame-border-radius) var(--mng-login-panel-base-modal-frame-border-radius) 0 0; }
 .mngds-login-panel__panel > .mngds-header-sticky, .mngds-login-panel__panel > .mngds-footer-sticky { flex: none; max-width: none; position: relative; z-index: 1; } /* both keep their own shadow inside the panel, over the body (Figma; Karl, 2026-12-08) */

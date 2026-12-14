@@ -6,7 +6,7 @@
   background: var(--mng-header-sticky-base-root-background);
   border-bottom: var(--mng-header-sticky-base-root-border-bottom-width) var(--mng-header-sticky-base-root-border-style) var(--mng-header-sticky-base-root-border-color);
   border-radius: var(--mng-radius-lg) var(--mng-radius-lg) 0 0;
-  box-shadow: 0 0 8px rgba(0, 0, 0, 0.25); /* Figma: drop shadow blur 8, #000000 25% (no shadow token matches) */
+  box-shadow: var(--mng-shadow-sticky, 0 0 8px rgba(0, 0, 0, 0.25)); /* shadow/sticky, 0 0 8 black 25% (Karl, 2026-12-10) */
   z-index: 1;
 }
 /* Compact mode: 48px tall, 8px top and bottom (keyboard open, visible area under 560px). */

@@ -1,4 +1,4 @@
-- From Figma (2026-12-08): `color/gray/max`, a 1px `color/gray/600` top border, 8px bottom corners, a drop shadow blur 8px, #000000 at 25% (raw: no shadow token matches).
+- From Figma (2026-12-08): `color/gray/max`, a 1px `color/gray/600` top border, 8px bottom corners, `shadow/sticky` (0 0 8, black 25%; bound 2026-12-10).
 - The Terms row is `color/gray/200` with the links and the dot in `color/gray/max` (6.5:1). White on dark gray is right (Karl, 2026-12-08). Inside the panel the footer keeps its shadow, drawn over the body.
 - Main button: Button Tertiary or Button Primary, Breakpoint Mobile (fills the 324px footer inside its 8px margin). Labels are Title Case ("Continue", "Create Account", "Send Link", "Send Code", "Verify Code", "Save Password").
 - While the main button waits (`loading`), the link and the Terms links are disabled; the rest of the panel (sign-in buttons, close button) is the panel's job (`LoginPanel` / `Body` `waiting`).

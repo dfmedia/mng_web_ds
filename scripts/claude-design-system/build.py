@@ -205,7 +205,11 @@ def px(v):
     return v
 
 def hexof(v):
-    return v["hex"] if isinstance(v, dict) else v
+    """Color token -> hex; translucent colors keep their alpha as 8-digit hex (#00000054 = black 33%), 2026-12-14."""
+    if not isinstance(v, dict):
+        return v
+    a = v.get("alpha", 1)
+    return v["hex"] if a == 1 else v["hex"] + "%02x" % round(a * 255)
 
 def css_value(v):
     """A DTCG $value -> CSS (references become var(--mng-...))."""

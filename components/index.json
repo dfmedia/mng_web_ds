@@ -255,7 +255,7 @@
       "variants": 1,
       "instances": 24,
       "knownIssues": 2,
-      "exported": "2026-12-09"
+      "exported": "2026-12-14"
     },
     {
       "slug": "header-sticky",
@@ -271,7 +271,7 @@
       "variants": 1,
       "instances": 29,
       "knownIssues": 2,
-      "exported": "2026-12-09"
+      "exported": "2026-12-14"
     },
     {
       "slug": "login-panel",
@@ -286,8 +286,8 @@
       },
       "variants": 12,
       "instances": 10,
-      "knownIssues": 3,
-      "exported": "2026-12-08"
+      "knownIssues": 2,
+      "exported": "2026-12-14"
     },
     {
       "slug": "scroll-indicator",
