@@ -12,4 +12,8 @@ Each entry: **D-n. Title.** Where (file, page, node id) · What's different · P
 - **D-3. Deprecated components still in use.** `Form Field OLD` (40), `ModalsCenter (OLD, don't use)` (4), old `InLineMessage` (15). Fix: Phase 2 swaps. Status: open.
 - **D-4. Payment button and card marks from outside the libraries.** `Button Pay` (16) and Visa / Mastercard / Amex / Discover. Fix: `Button Pay Vendor` and the payment badges, after confirming. Status: open.
 
+- **D-5. Each version of the opt-out page has its own copy of the same local components.** Email Options file, E1, E2 and E3: separate `EmailOptions`, `Title-Bar Container`, `Title-SubLevel`, `info`, `EmailPreferenceItem` and `Item Tile` sets, plus local copies of Reader Dashboard atoms (`First Row Section`, `1stSec Left` / `Right`, `LeftSubTitle`, `2ndSection Content`). Fix: once the scope is set, keep only the in-scope page's sets, and swap the Reader Dashboard copies for the library components. Status: open.
+- **D-6. The opt-out flow exists in both files.** Single Use Landing Pages S1 (`1:83983`) and Email Options E1 (`829:28547`) have the same 18,270px flow layout, each with its own `EmailOptions` set (52 and 64 instances). Fix: one file owns the opt-out page, and the other points to it (Phase 1). Status: asked Karl.
+- **D-7. The opt-out preferences use two different controls.** E1 and E2 use check boxes in a modal. E3 and E4 use toggles with a "Save Changes" step. E5 uses toggles with "Update Preferences". Fix: pick one pattern for the refined flow (Phase 3). Status: open.
+
 ## Fixed

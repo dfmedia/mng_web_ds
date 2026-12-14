@@ -6,7 +6,7 @@
 
 - [x] Project rules, inventory, to-do, drift list and bug list in the repo (2026-12-14).
 - [x] Page and component inventory of Single Use Landing Pages (2026-12-14).
-- [ ] Open Email Options for Non-Registered Users in Figma Desktop and run Desktop Bridge (Karl), then inventory it the same way.
+- [x] Open Email Options for Non-Registered Users in Figma and inventory it (2026-12-14): 7 pages, 6 of them versions of the opt-out page.
 - [ ] Karl marks each page in or out of scope (inventory §1).
 
 ## Phase 1: decide
@@ -22,7 +22,8 @@
 
 - [ ] `Form Field OLD` → `Form Field` (40 instances in Single Use Landing Pages).
 - [ ] `ModalsCenter (OLD)` → `Modal` (4).
-- [ ] Old `InLineMessage` → `Message box` / `InLine Panel` / `Status Notice` (15 in Single Use Landing Pages, ~103 in Email Options).
+- [ ] Old `InLineMessage` → `Message box` / `InLine Panel` / `Status Notice` (15 in Single Use Landing Pages; 71 in Email Options, only 1 of them on E1).
+- [ ] Email Options local copies (`EmailOptions`, `Title-Bar Container`, `info`, `EmailPreferenceItem`, Reader Dashboard atom copies) → library components, or "To create" (drift D-5).
 - [ ] `Button Pay` → `Button Pay Vendor`; card marks → payment badges (after confirming).
 - [ ] Local `Item Tile` copies → the Reader Dashboard `Item Tile`.
 - [ ] Detached groups and raw frames that match a library component → that component.

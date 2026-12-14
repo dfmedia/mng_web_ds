@@ -6,7 +6,9 @@ Each entry: **B-n. Title.** Where (file, page, node id) · What happens · Expec
 
 ## Open
 
-- **B-1. Email Options for Non-Registered Users may hold broken `InLineMessage` instances.** The file was left out of the `InLineMessage` migration on the understanding that its instances might break or detach (`components/inlinemessage-instance-migration-checklist.md` §5). Expected: every message instance is linked to a current component. Severity: visible. Status: open, to check when the file is open.
 - **B-2. Page names misspelled.** "Maintainence Pages" (Single Use Landing Pages) and the main library's "ReaderDash Tempates" component. Expected: "Maintenance", "Templates". Severity: minor. Renaming is safe (`CLAUDE.md`); rename once Karl confirms. Status: open.
+- **B-3. Typos in the flow annotations.** Email Options file, E2–E4: "Use is then taken to Email Prefernces" (should be "User is then taken to Email Preferences"). Reader Dashboard v2.0 component name "SubListItmes (Gifted and Saved)". Severity: minor. Status: open; fix on in-scope pages only.
 
 ## Fixed
+
+- **B-1. Email Options for Non-Registered Users might have held broken `InLineMessage` instances** (it was left out of the `InLineMessage` migration). Checked 2026-12-14: all 71 outermost instances are linked, no detached copies, and no instance in the file has a missing main component. Not a bug. The instances still move to the new components in Phase 2.

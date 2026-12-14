@@ -20,17 +20,19 @@
 
 ### Email Options for Non-Registered Users (`CvIMbKFlZ68vEGaBRzQ3g6`)
 
-Not open in Figma on 2026-12-14. These pages are from the earlier repo scan (Impact Map, Round 3) and get checked again once the file is open.
+Scanned 2026-12-14. **The pages are successive versions of one page, the Email Opt-out Page**, newest first. Each carries the same flow set ("Email Opt-out Page: User Flows for various scenarios"), at Desktop 1280 × 960 and Mobile 360 × 800.
 
-| # | Page | What's on it (earlier scan) | Scope (Karl) |
-|---|---|---|---|
-| E1 | Email Opt-Out Page \| 2026.06.04 | Opt-out page; nav + Notifications tiles; 20 old `InLineMessage` (mostly ModalError, Header) | ? |
-| E2 | Updated Enhanced Unsubscribe Page \| 2026.04.28 | Same footprint as E1; `OptOutUnsub` / `OptOutReSub` bars | ? |
-| E3 | Updated Enhanced Unsubscribe Page \| 2026.03.23 | Markets / Regions block (`MarketsListsItems` ×341), newsletter lists | ? |
-| E4 | Updated Enhanced Unsubscribe Page \| 2026.03.04 | Heaviest Reader Dashboard use anywhere (newsletter sublists, toggles); `StandAloneEmailPrefs` messages | ? |
-| E5 | Enhanced Unsubscribe Page \| 2026.02.23 | Newsletter sublist family | ? |
-| E6 | Generic Unsubscribe Page \| 2026.02.21 | Small; newsletter sublist family | ? |
-| E7 | Industry Research | No instances | ? |
+| # | Page | Page id | What's on it | Scope (Karl) |
+|---|---|---|---|---|
+| E1 | Email Opt-Out Page \| 2026.06.04 | `829:28546` | **Newest** ("Updated: 2026.05.21"). Adds a "FUTURE FLOW" (unsubscribe link → toggle, with a suggestion to pause emails instead). Flows: unsubscribe from one list; manage more preferences (check boxes in a modal); unsubscribe from everything; manage a different email (enter email → code → preferences); unknown visitor; logged-in reader sees "Manage Your Preferences" | ? (proposed in) |
+| E2 | Updated Enhanced Unsubscribe Page \| 2026.04.28 | `403:25950` | Same flows as E1 without the future flow ("Updated: 2026.03.23"), plus "MVP for Email Opt-out Page" | ? (proposed out: replaced by E1) |
+| E3 | Updated Enhanced Unsubscribe Page \| 2026.03.23 | `315:22474` | Earlier version: toggles instead of check boxes, "Save Changes" step, Markets / Regions lists | ? (proposed out) |
+| E4 | Updated Enhanced Unsubscribe Page \| 2026.03.04 | `223:5465` | Earlier version: toggles, 55 old `InLineMessage` | ? (proposed out) |
+| E5 | Enhanced Unsubscribe Page \| 2026.02.23 | `0:1` | First "enhanced" version: in-line on its own landing page, "Take a Break for [timeframe]", "Update Preferences". Drawn at 5 sizes (1280, 1024 × 768, 768 × 1024, 360, Fold 340) | ? (proposed out) |
+| E6 | Generic Unsubscribe Page \| 2026.02.21 | `176:5027` | One small frame (14 instances) | ? (proposed out) |
+| E7 | Industry Research | `89:7631` | Screenshots and arrows from other sites; no components | ? (proposed out: reference only) |
+
+**Also note:** Single Use Landing Pages S1 ("Email OptOut Flow and Components", `1:83983`, 18,270px wide) is the same layout as E1's flow frame (`829:28547`, 18,270px wide), with its own copy of `EmailOptions`. One of them is a copy of the other (drift D-6).
 
 ## 2. Components found (Single Use Landing Pages)
 
@@ -94,11 +96,51 @@ Components not found in the main library, WordPress Elements or Reader Dashboard
 |---|---|---|---|
 | Button Pay | 16 | S2 ×10, S6 ×6 | `Button Pay Vendor` (main library, `7589:29129`) |
 | Visa, Mastercard, Amex, Discover | 2 each | S2 | the payment badges (62.48 × 40, `CLAUDE.md`, payment marks) |
+| MarketsList/Mobile/Newspapers | 1 | E3 | Reader Dashboard `Regions List`? (E3 is proposed out of scope) |
 
 ## 4. To create
 
 Nothing yet. Each entry: what it does, where it's used, nearest existing component, and why that component doesn't fit.
 
-## 5. Email Options for Non-Registered Users
+## 5. Components found (Email Options for Non-Registered Users)
 
-To be scanned once the file is open in Figma with Desktop Bridge running.
+Scanned 2026-12-14, outermost instances. No missing main components anywhere in the file.
+
+| Component | Source | E1 | E2 | E3 | E4 | E5 | E6 | Note |
+|---|---|---|---|---|---|---|---|---|
+| Icons | main library | 204 | 204 | 218 | — | — | 1 | |
+| Button Primary | main library | 8 | 8 | 8 | 1 | 12 | — | |
+| Button Linkstyle | main library | 14 | 16 | 12 | 3 | 16 | — | |
+| Hyperlink | main library | 2 | — | — | — | — | — | |
+| Button In-Line Close (instances show as `Button PanelClose`) | main library | — | — | 2 | — | — | — | |
+| Toggle Switch | main library | 7 | 7 | 3 | 7 | 79 | — | |
+| CheckBox | main library | 3 | 3 | — | — | — | — | |
+| **Form Field OLD** | main library | 4 | 4 | 4 | — | — | 1 | **deprecated** → Form Field |
+| **ModalsCenter (OLD, don't use)** | main library | 18 | 2 | — | 8 | — | — | **deprecated** → Modal |
+| **InLineMessage** | main library | 1 | 11 | 4 | 55 | — | — | **being retired**; all linked, none detached |
+| ReaderDash Tempates | main library | 1 | 1 | 1 | 1 | — | — | page wrapper |
+| Masthead | WordPress Elements | 65 | 67 | 51 | 55 | 20 | 1 | |
+| Blocks Footer | WordPress Elements | 64 | 66 | 50 | 54 | 1 | 1 | |
+| Footer | WordPress Elements | 1 | 1 | 1 | 1 | 20 | — | |
+| SectionMenu | WordPress Elements | — | — | — | — | 3 | 3 | |
+| AccountMenu | WordPress Elements | — | — | — | — | 3 | 3 | |
+| NavMenu | Reader Dashboard v2.0 | 1 | 1 | 1 | 1 | — | — | |
+| Content Container | Reader Dashboard v2.0 | 1 | 1 | 1 | 1 | — | — | |
+| NewsletterSublist | Reader Dashboard v2.0 | — | — | 38 | 7 | 79 | 4 | |
+| SubListItmes (Gifted and Saved) | Reader Dashboard v2.0 | — | — | 39 | — | — | — | name typo |
+| Regions List | Reader Dashboard v2.0 | — | — | 2 | — | — | — | |
+| MarketsList/Mobile/Newspapers | **outside the libraries** | — | — | 1 | — | — | — | §3 |
+
+### Local to Email Options for Non-Registered Users
+
+Copied page to page: **each version of the page has its own copy** of the same sets (drift D-5).
+
+| Component | E1 | E2 | E3 | Likely outcome |
+|---|---|---|---|---|
+| EmailOptions (the page-state set) | `829:30745` (64) | `403:28203` (66) | `341:43241` (50) | ? keep one; the S1 copy in Single Use Landing Pages is a fourth |
+| Title-Bar Container | `829:29422` (24) | `403:26898` (24) | `337:50978` (24) | ? likely the Reader Dashboard title bar |
+| Title-SubLevel | `829:29387` (3) | `403:26863` (3) | `337:50943` (3) | ? |
+| info | `829:29456` (3) | `403:26929` (3) | `337:51009` (3) | ? likely Toggletip or InLine Panel |
+| EmailPreferenceItem | `829:29486` | `403:26959` | `337:51039` | ? likely a CheckBox / Toggle Switch row |
+| Item Tile (local copy) | uses another page's copy (14) | `403:26670` (14) | `331:43418` (10) | duplicate of the Reader Dashboard Item Tile → swap |
+| First Row Section, 1stSec Left / Right, LeftSubTitle, 2ndSection Content (local copies) | — | (3) | `331:43431`… | duplicates of Reader Dashboard atoms → swap |
