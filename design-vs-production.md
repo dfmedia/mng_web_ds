@@ -2496,7 +2496,7 @@ Only one instance of the disclosure pattern (Login Methods on Profile) was found
 
 **Found:** 2026-10-27, on article pages (`.breadcrumb-type-wrapper`: the "News" label `#tiOpenPopupBtn` opens `#tiPopupContent`). Same on ocregister and denverpost (Bold Coastal). Not on the Chicago Tribune and Morning Call articles checked (no type-of-work label there); Orlando Sentinel and Cañon City not checked. **Team:** CMS.
 
-**Design:** MNG Web Design System ▸ Tooltips ▸ **Tooltip**, Type=Toggletip (`7372:25744`), Placement=Bottom, built from this popup's pattern.
+**Design:** MNG Web Design System ▸ Tooltips ▸ **Toggletip**, Content=Text (`7890:43186`; was Tooltip Type=Toggletip, deleted 2026-12-14), Placement=Bottom, built from this popup's pattern.
 
 | Property | Production | Design |
 |---|---|---|
@@ -2645,7 +2645,7 @@ ocregister.com: Facebook, X, Reddit, Print, Gift. denverpost.com: Facebook, Redd
 
 Checked live with Karl, 2026-11-12. **End of the article:** More is 43x43 with a 2.5px border; clicking it opens a transparent panel laid over the start of the bar, holding LinkedIn and a second Gift, which pile up on top of Facebook, Bluesky and Reddit. **Article header:** More shrinks to 20x20; its panel (white, 1px `#AAA7A4` border, 3px corners, caret) is 30px tall, so the 40px LinkedIn button spills out of it.
 
-**Design:** More is a 40x40 white circle with a 2px `color/theme/primary` border in both bars (filled with the theme color while open). It opens a **Popover** (main library, Tooltips page; the Toggletip's look: white, 1px border, 4px corners, shadow/lg, caret) below the button, 8px from it, with the extra buttons in a row, 8px apart; no second Gift. **Rule (Karl, 2026-11-12):** a site shows up to 6 share buttons with no More; with more than 6, the first 6 show (Gift is always one of them) and More is the 7th, holding the rest. Twin Cities: Facebook, Bluesky, Reddit, X, Print, Gift, More (Email, LinkedIn). Chicago (6 buttons) keeps no More. Figma: SocialButtons' `More open` property shows the panel.
+**Design:** More is a 40x40 white circle with a 2px `color/theme/primary` border in both bars (filled with the theme color while open). It opens a **Toggletip, Content=Actions** (main library, Tooltips page; was the Popover until 2026-12-14; the Toggletip's look: white, 1px border, 4px corners, shadow/lg, caret) below the button, 8px from it, with the extra buttons in a row, 8px apart; no second Gift. **Rule (Karl, 2026-11-12):** a site shows up to 6 share buttons with no More; with more than 6, the first 6 show (Gift is always one of them) and More is the 7th, holding the rest. Twin Cities: Facebook, Bluesky, Reddit, X, Print, Gift, More (Email, LinkedIn). Chicago (6 buttons) keeps no More. Figma: SocialButtons' `More open` property shows the panel.
 
 **Status:** Open.
 

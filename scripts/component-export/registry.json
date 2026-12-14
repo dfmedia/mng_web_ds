@@ -754,29 +754,29 @@
       "production": "Production Blueconic list (`.landing-three-one .dfm-most-popular-flex-container`), homepage Zone 2. Measured on all 6 review sites at 900px, canoncitydailyrecord at 360px, ocregister and canoncitydailyrecord at 1280px (Karl resized the window), 2026-11-02."
     },
     {
-      "slug": "tooltip",
-      "name": "Tooltip",
+      "slug": "toggletip",
+      "name": "Toggletip",
       "group": "overlays",
       "layer": "core",
       "order": 1,
       "file": "jFHYqhZbJjvWQmDI4myCsd",
-      "node": "7372:25744",
-      "documentationFrame": "7372:25704",
-      "description": "Two types in one set. Type=Tooltip: a short hover/focus label for icon-only buttons (Label property). Type=Toggletip: an explanation opened by clicking or tapping an info button (Text property; Show Close). Placement = Top, Bottom.",
+      "node": "7890:43186",
+      "documentationFrame": "7890:43187",
+      "description": "A small box with a caret beside its trigger (Karl, 2026-12-14; replaces the Tooltip and the Popover, both deleted). Content=Text explains something (an info button, the first-time “New” callout): text and a close button; focus stays on the trigger. Content=Actions offers a few actions (the share bar's More button): an Actions slot of buttons or links; focus moves into the box. Placement = Top, Bottom, Left, Right; Caret = Center, Start, End.",
       "rules": [
-        "**Tooltip:** `color/gray/100` box, `radius/sm`; label Noto Sans Regular 12 (`font/size/12`), `color/gray/max` (11.6:1), line height auto; 4px (`spacing/050`) top and bottom, 8px (`spacing/100`) left and right; hugs its text up to 240px, then wraps. Never holds links or anything interactive; not shown on touch.",
-        "**Toggletip:** 275px wide, `color/gray/max`, 1px `color/gray/300` border, `radius/sm`; text Noto Sans Regular 13 (`font/size/13`), `color/gray/100`; 12px (`spacing/150`) around the text; Button In-Line Close (40×40) at the top right when Show Close is on (default).",
-        "**Caret:** 12×6, centered on the box, pointing at the trigger (Top: caret down; Bottom: caret up). The toggletip caret has a 1px `color/gray/300` edge. It overlaps the box by 1px so no seam shows. It scales with the component.",
-        "**Shadow:** `shadow/lg` on both types.",
-        "**Placement:** centered on the trigger, 8px (`spacing/100`) between the trigger and the caret tip; flip to the other Placement when there isn't room.",
-        "**Behavior:** Tooltip shows on hover or focus and hides on mouse-out, blur or Esc. Toggletip: the trigger is a button with `aria-expanded` and `aria-controls` (matching the popup's id); it opens on click or tap; Esc, the close button or a click outside closes it, and focus returns to the trigger.",
-        "**First use:** the For You feed header info button (Section Title / Eyebrow, Show Info) opens Type=Toggletip, Placement=Bottom."
+        "**Box:** `color/gray/max`, 1px `color/gray/300` inside border, `radius/sm` (4px), `shadow/lg`.",
+        "**Content=Text:** 275px wide by default (resize for wider; the For You callout is 520); text Noto Sans Regular 13 (`font/size/13`), `color/gray/100` (11.56:1 on white); 12px (`spacing/150`) around the text; Button In-Line Close (40×40) at the top right when Show Close is on (default). Never holds links or buttons.",
+        "**Content=Actions** (was the Popover): the Actions slot holds buttons or links in a row, 8px (`spacing/100`) apart; 8px (`spacing/100`) padding on every side; the box hugs its content; no close button. Never holds a long explanation.",
+        "**Caret:** 12×6 with a 1px `color/gray/300` edge, drawn over the box so the outline follows the point. Placement sets its side: Top (below the box), Bottom (above), Left (on the box's right), Right (on the box's left). Caret Center, or Start / End 16px (`spacing/200`) in from the corner on Top and Bottom, 12px (`spacing/150`) on Left and Right.",
+        "**Placement:** 8px (`spacing/100`) from the trigger to the caret tip (4px for the For You tab callout); flips to the other side when there isn't room; the box stays inside the page and the caret moves to Start or End to stay at the trigger.",
+        "**Text vs Actions:** Text: focus stays on the trigger, the text is announced, Esc / the close button / a click outside closes. Actions: focus moves to the first item, Tab and the arrow keys move between items, Esc / the trigger again / a click outside closes. Both: the trigger is a button with `aria-expanded` and `aria-controls`, and focus returns to it on close.",
+        "**First uses:** the For You feed header info button and the first-time “New” callout (Content=Text); the share bar's More panel (Content=Actions, SocialButtons, WordPress Elements)."
       ],
       "breakpoints": null,
       "knownIssues": [
-        "Production's article \"type of work\" popup is the same pattern with off-token values and a broken `aria-controls` (design-vs-production entry 35)."
+        "Production's article “type of work” popup is the Content=Text pattern with off-token values and a broken `aria-controls` (design-vs-production entry 35). Production's Twin Cities More panel is the closest Content=Actions pattern and is broken (design-vs-production 39.4)."
       ],
-      "production": "No tooltip on the homepage. Article \"type of work\" popup `#tiPopupContent` (ocregister, denverpost) is the toggletip pattern."
+      "production": "No toggletip on the homepage. Article “type of work” popup `#tiPopupContent` (ocregister, denverpost) is Content=Text; the share bar More panel is Content=Actions."
     },
     {
       "slug": "modals-center",
@@ -2119,28 +2119,6 @@
       "breakpoints": null,
       "knownIssues": [],
       "production": "Checked 2026-11-12 on the 6 review sites plus twincities.com (article bars) and the ocregister.com and denverpost.com obituary pages. Differences: design-vs-production entry 39 (39.1–39.7)."
-    },
-    {
-      "slug": "popover",
-      "name": "Popover",
-      "group": "overlays",
-      "layer": "core",
-      "order": 4,
-      "file": "jFHYqhZbJjvWQmDI4myCsd",
-      "node": "7574:28804",
-      "documentationFrame": "7574:28806",
-      "description": "A small floating panel that holds interactive content (buttons or links), opened by a trigger button. The Toggletip's look with a Content slot. Placement = Top, Bottom.",
-      "rules": [
-        "**Look:** the Toggletip's: `color/gray/max` box, 1px inside border (the Toggletip's border color), `radius/sm` (4px), `shadow/lg`, 12x6 caret centered on the box pointing at the trigger.",
-        "**Padding and gaps:** 8px (`spacing/100`) inside the box; items in the Content slot sit in a row, 8px apart; the box hugs them.",
-        "**Placement:** Bottom (below the trigger, caret on top) or Top (above it, caret below); centered on the trigger, 8px between the trigger and the caret tip.",
-        "**Not a tooltip:** a Popover takes keyboard focus; use Tooltip or Toggletip for text that describes a control (Karl, 2026-11-12).",
-        "**Behavior:** the trigger is a button with `aria-expanded` and `aria-controls`; when it opens, focus moves to the first item; Tab and the arrow keys move between items; Esc or a click outside closes it and returns focus to the trigger.",
-        "**First use:** the share bar's More panel (SocialButtons, WordPress Elements)."
-      ],
-      "breakpoints": null,
-      "knownIssues": [],
-      "production": "New in the design (2026-11-12). Production's Twin Cities More panel is the closest pattern and is broken (design-vs-production 39.4)."
     },
     {
       "slug": "breaking-news-banner",

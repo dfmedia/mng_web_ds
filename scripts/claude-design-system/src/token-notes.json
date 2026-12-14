@@ -3,7 +3,7 @@
   "color.gray.min": "Black text, icons and elements: headlines, body copy and labels on gray-max, gray-600, gray-500 and neutral-panel (18.4:1 on gray-max, 16.0:1 on gray-600).",
   "color.gray.100": "Secondary text: excerpts, tooltip text, section titles (11.6:1 on gray-max).",
   "color.gray.200": "Meta text: timestamps and captions (6.6:1 on gray-max, 5.7:1 on gray-600; the lightest gray that passes AA for small text on white).",
-  "color.gray.300": "Borders that must read as a boundary: the Tooltip box and caret edge, the ModalsCenter card. Not for small text (3.8:1 on gray-max).",
+  "color.gray.300": "Borders that must read as a boundary: the Toggletip box and caret edge, the ModalsCenter card. Not for small text (3.8:1 on gray-max).",
   "color.gray.400": "Masthead rules (Masthead and ObitMastHead, 1px). Not for text (2.4:1 on gray-max).",
   "color.gray.500": "1px card borders and dividers (Blocks, article cards, modal rules); the documentation sample stage. Not for text (1.6:1 on gray-max).",
   "color.gray.600": "Panel fill: InLineMessage panels. Text on it uses gray-min (16.0:1).",

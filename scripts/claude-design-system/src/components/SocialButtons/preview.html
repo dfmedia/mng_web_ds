@@ -20,7 +20,7 @@
       h(I.Specimen, { items: SITES.map(function (s) {
         return { label: s[0] + ' (' + s[2] + ')', white: true, node: h('div', { 'data-theme': s[1] }, h(Saveable, { theme: s[2], save: s[3], networks: s[4] })) };
       }) })),
-    h(I.SpecimenSection, { title: 'More: more than 6 share buttons', note: 'Up to 6 share buttons show; with more than 6, the first 6 show (Gift always one of them) and More is the 7th, opening a Popover below it with the rest (Karl, 2026-11-12). Twin Cities: Facebook, Bluesky, Reddit, X, Print, Gift, then More (Email, LinkedIn). Click More, or Tab to it and press Enter; arrows move, Esc closes.' },
+    h(I.SpecimenSection, { title: 'More: more than 6 share buttons', note: 'Up to 6 share buttons show; with more than 6, the first 6 show (Gift always one of them) and More is the 7th, opening a Toggletip (Content=Actions) below it with the rest (Karl, 2026-11-12). Twin Cities: Facebook, Bluesky, Reddit, X, Print, Gift, then More (Email, LinkedIn). Click More, or Tab to it and press Enter; arrows move, Esc closes.' },
       h(I.Specimen, { items: [
         { label: 'twincities.com, panel open (forced)', white: true, node: h('div', { 'data-theme': 'bold-coastal', className: 'demo-pad' }, h(NS.SocialButtons, { theme: 'TwinCities', save: false, moreOpen: true, networks: ['Facebook', 'Bluesky', 'Reddit', 'X', 'Print', 'Email', 'LinkedIn', 'Gift'] })) },
         { label: 'Try it', white: true, node: h('div', { 'data-theme': 'bold-coastal', className: 'demo-pad' }, h(NS.SocialButtons, { theme: 'TwinCities', save: false, networks: ['Facebook', 'Bluesky', 'Reddit', 'X', 'Print', 'Email', 'LinkedIn', 'Gift'] })) }

@@ -1,0 +1,59 @@
+<!-- @dsCard group="Core" height=1500 subtitle="Figma: Toggletip · 24 variants (Placement × Caret × Content)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Toggletip</title>
+<style>
+  body{margin:0;padding:16px;background:var(--mng-color-gray-max);}
+  .demo-row{display:flex;flex-wrap:wrap;gap:var(--mng-spacing-500);align-items:flex-start;padding:var(--mng-spacing-200) var(--mng-spacing-200) 0;}
+  .demo-text{display:inline-flex;align-items:center;gap:var(--mng-spacing-050);font-family:var(--mng-font-family-noto-sans);font-size:var(--mng-font-size-14);color:var(--mng-color-gray-min);}
+  .demo-trigger{display:inline-flex;align-items:center;justify-content:center;margin:0;padding:0;border:0;background:none;color:var(--mng-color-gray-min);cursor:pointer;}
+  .demo-trigger:focus-visible{outline:2px solid var(--mng-color-gray-black);outline-offset:1px;}
+  .demo-stage{min-height:170px;min-width:300px;}
+  .demo-table{border-collapse:collapse;font-family:var(--mng-font-family-noto-sans);font-size:var(--mng-font-size-14);color:var(--mng-color-gray-min);max-width:1050px;}
+  .demo-table th,.demo-table td{border-top:1px solid var(--mng-color-gray-500);padding:8px 12px;text-align:left;vertical-align:top;}
+  .demo-table th{background:var(--mng-color-gray-600);}
+  .demo-table tr.hl td{background:#FFF8DB;}
+</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  function row(content) {
+    var items = [];
+    ['Top', 'Bottom', 'Left', 'Right'].forEach(function (pl) { ['Center', 'Start', 'End'].forEach(function (c) {
+      items.push({ label: pl + ' / ' + c, node: h(NS.Toggletip, { content: content, placement: pl, caret: c }) });
+    }); });
+    return items;
+  }
+  function info(label) { return h('button', { type: 'button', className: 'demo-trigger', 'aria-label': label }, h(NS.Icon, { name: 'info', size: 16 })); }
+  var diff = [
+    ['Use', 'Explains something.', 'Offers a few actions (buttons or links).'],
+    ['Opened by', 'An info button, or a first-time callout’s tab.', 'A trigger button, e.g. the share bar’s More button.'],
+    ['Inside', 'Text and the close button.', 'The buttons or links, 8px apart. No close button.'],
+    ['Size and padding', '275px wide; 12px around the text.', 'Hugs its content; 8px padding.'],
+    ['Focus when it opens', 'Stays on the trigger; the text is announced.', 'Moves to the first item.', true],
+    ['Keyboard', 'Esc or the close button closes.', 'Tab or the arrow keys move between items; Esc, the trigger or a click outside closes.', true]
+  ];
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(I.SpecimenSection, { title: 'Text vs Actions: the differences',
+      note: 'Both look the same (white box, gray/300 edge, radius/sm, shadow/lg, 12×6 caret) and share Placement and Caret; the trigger has aria-expanded and aria-controls and gets focus back on close.' },
+      h('table', { className: 'demo-table' },
+        h('thead', null, h('tr', null, h('th', null, ''), h('th', null, 'Content=Text'), h('th', null, 'Content=Actions (was the Popover)'))),
+        h('tbody', null, diff.map(function (d, i) { return h('tr', { key: i, className: d[3] ? 'hl' : null }, h('td', null, h('b', null, d[0])), h('td', null, d[1]), h('td', null, d[2])); })))),
+    h(I.SpecimenSection, { title: 'Content=Text · Placement × Caret', note: 'Text (Noto Sans 13, gray/100) and Button In-Line Close (Show Close); 275px by default.' },
+      h(I.Specimen, { items: row('Text') })),
+    h(I.SpecimenSection, { title: 'Content=Actions · Placement × Caret', note: 'The Actions slot: buttons or links in a row, 8px apart; the box hugs them.' },
+      h(I.Specimen, { items: row('Actions') })),
+    h(I.SpecimenSection, { title: 'With a trigger',
+      note: 'Left: Content=Text, Bottom, caret Start on the For You feed header info button (click, Esc, the close button or a click outside toggles it; focus stays on the button). Right: Content=Actions, Bottom, on a More button (focus moves to the first item; arrow keys move between them).' },
+      h('div', { className: 'demo-row' },
+        h('div', { className: 'demo-stage' },
+          h('span', { className: 'demo-text' }, 'Based on what you read.',
+            h(NS.Toggletip, { placement: 'Bottom', caret: 'Start', defaultOpen: true, flip: false, trigger: info('About this feed') }))),
+        h('div', { className: 'demo-stage' },
+          h(NS.Toggletip, { content: 'Actions', placement: 'Bottom', flip: false,
+            trigger: h(NS.SocialMediaButton, { network: 'Share more', 'aria-label': 'More share options' }) },
+            h(NS.SocialMediaButton, { network: 'Print' }), h(NS.SocialMediaButton, { network: 'Email' }), h(NS.SocialMediaButton, { network: 'LinkedIn' })))))));
+</script>
+</body>
+</html>

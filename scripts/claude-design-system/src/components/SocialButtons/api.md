@@ -1,4 +1,4 @@
-The article share bar and the obituary "Share this obituary" buttons. Pass the buttons the site uses; the component keeps the order, applies the More rule and handles the More panel (Popover).
+The article share bar and the obituary "Share this obituary" buttons. Pass the buttons the site uses; the component keeps the order, applies the More rule and handles the More panel (Toggletip, Content=Actions).
 
 ```js
 const { SocialButtons } = window.mng_web_design_system;

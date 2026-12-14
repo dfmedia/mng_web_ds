@@ -248,14 +248,6 @@
      "note": "Checked x interaction x inFocus; 24px bookmark in color/theme/primary (2026-11-12)."
     },
     {
-     "name": "Popover",
-     "where": "Main file, Tooltips page (7574:28804)",
-     "status": "In system",
-     "updated": "2026-11-24",
-     "component": "Popover",
-     "note": "A small floating panel that opens from a button or link, above or below it. First used for the share bar's More button. Added 2026-11-12."
-    },
-    {
      "name": "Action Button (older set)",
      "where": "Buttons, 5417:3876",
      "status": "To review",
@@ -280,11 +272,12 @@
      "note": "Mock-ups of browser and OS UI."
     },
     {
-     "name": "Tooltip / Toggletip",
-     "where": "Tooltips | 2026.10.23, 7372:25744",
+     "name": "Toggletip",
+     "where": "Tooltips | 2026.10.23, 7890:43186",
      "status": "In system",
-     "updated": "2026-11-24",
-     "component": "Tooltip"
+     "updated": "2026-12-14",
+     "component": "Toggletip",
+     "note": "Content=Text (explanation) or Content=Actions (buttons or links; was the Popover). The Tooltip and the Popover were deleted 2026-12-14 (Karl)."
     },
     {
      "name": "ModalsCenter",

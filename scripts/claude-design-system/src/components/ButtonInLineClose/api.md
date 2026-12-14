@@ -1,4 +1,4 @@
-The close (X) button of modals, in-line panels, alerts and toggletips (ModalsCenter since 2026-11-10, ModalsOffset, InLineMessage, Tooltip Toggletip). Consumer supplies `onClick` and, when "Close" is not specific enough, a `label`. It renders a `<button>` (the 40px hit area); the icon is decorative and the `label` is its accessible name.
+The close (X) button of modals, in-line panels, alerts and toggletips (ModalsCenter since 2026-11-10, ModalsOffset, InLineMessage, Toggletip Content=Text). Consumer supplies `onClick` and, when "Close" is not specific enough, a `label`. It renders a `<button>` (the 40px hit area); the icon is decorative and the `label` is its accessible name.
 
 ```js
 const { ButtonInLineClose } = window.mng_web_design_system;

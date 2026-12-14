@@ -21,4 +21,4 @@ h(SectionTitleEyebrow, { title: 'While You Were Away', chevron: false, showSubhe
 | `onInfoClick`, `infoExpanded`, `infoControls`, `infoLabel` | info button (toggletip) | label `'About this feed'` |
 | `rootStyle` | inline style for the root | |
 
-No outer padding or margins: the block that uses the title sets the space around it. The info button opens the Tooltip (Type=Toggletip, Placement=Bottom), which the consumer renders.
+No outer padding or margins: the block that uses the title sets the space around it. The info button opens the Toggletip (Content=Text, Placement=Bottom), which the consumer renders.

@@ -2,7 +2,7 @@
    end of article) and the obituary "Share this obituary" buttons (cleaned up 2026-11-12, Karl). Save (with a 1px
    gray/500 divider), then the share buttons in one order: Facebook, Bluesky, Reddit, X, Print, Email, LinkedIn, Link,
    then Gift, then More. More rule (Karl, 2026-11-12): up to 6 share buttons show; with more than 6, the first 6 show
-   (Gift always one of them) and More is the 7th, opening a Popover below it with the rest.
+   (Gift always one of them) and More is the 7th, opening a Toggletip (Content=Actions) below it with the rest.
    theme: 'Bold Coastal', 'Endless Tributes' (obituaries; the tributes colors) and 'TwinCities' use the filled style;
    'Measured Vibrant' and 'Modern Earthy' their own. `moreOpen` forces the panel open or closed (documentation). */
 var SOCIAL_ORDER = ['Facebook', 'Bluesky', 'Reddit', 'X', 'Print', 'Email', 'LinkedIn', 'Link', 'Gift'];
@@ -58,6 +58,6 @@ function SocialButtons(props) {
     extra.length ? h('span', { ref: moreRef, className: 'mngds-social-buttons__more' },
       h(SocialMediaButton, { network: 'Share more', theme: style, interaction: open ? 'pressed' : 'Default',
         'aria-expanded': open ? 'true' : 'false', 'aria-controls': panelId, onClick: function () { setOpen(!open); } }),
-      open ? h(Popover, { id: panelId, placement: 'Bottom', anchored: true, 'aria-label': 'More share options', onKeyDown: onPanelKey },
+      open ? h(Toggletip, { content: 'Actions', id: panelId, placement: 'Bottom', anchored: true, 'aria-label': 'More share options', onKeyDown: onPanelKey },
         h('span', { ref: panelRef, className: 'mngds-social-buttons__panel-items' }, extra.map(button))) : null) : null);
 }
