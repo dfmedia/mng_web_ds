@@ -117,7 +117,7 @@ Components not found in the main library, WordPress Elements or Reader Dashboard
 
 Each entry: what it does, where it's used, nearest existing component, and why that component doesn't fit.
 
-- **Customer Service contact details** (for the Message box's Details slot). Phone number, hours and a short "Need some help?" line. Used in the "subscription not found" error, second attempt (old `InLineMessage` Location=PrintSubError2, Activate Subscription v3 `2852:38666` / `2852:38873`). Nearest: the Message box with Show details, whose Details slot is a placeholder ("swap for your own component: contact hours, payment…"). Until it exists, the two PrintSubError2 messages stay on the old component.
+- **Customer Service contact details** (for the Message box's Details slot; Karl, 2026-12-14: part of inline messaging). Also needed by `PaymentMethodUpdates`' error state, and the error modals say "please call us". Phone number, hours and a short "Need some help?" line. Used in the "subscription not found" error, second attempt (old `InLineMessage` Location=PrintSubError2, Activate Subscription v3 `2852:38666` / `2852:38873`). Nearest: the Message box with Show details, whose Details slot is a placeholder ("swap for your own component: contact hours, payment…"). Until it exists, the two PrintSubError2 messages stay on the old component.
 
 ## 5. Components found (Email Options for Non-Registered Users)
 
@@ -173,4 +173,4 @@ No component stays defined in the two work files. Karl moves each set with cut a
 | `EmailOptions` and its parts (`Title-Bar Container`, `Title-SubLevel`, `info`, `EmailPreferenceItem`) | Email Options E1 copy, once made | keep one copy; S1's copy retires with the old Overview | ? same page |
 | Local copies of Reader Dashboard atoms (`Item Tile`, `First Row Section`, `1stSec Left` / `Right`, `LeftSubTitle`, `2ndSection Content`) | S1, E1–E3 | **don't move**: swap to the Reader Dashboard v2.0 components | — |
 
-These sets are mostly whole screens, one variant per screen. Many may not survive the template work as components. Moving them as they are is fine, but whether each should stay a component is part of the template review.
+**Karl, 2026-12-14:** COMPONENTS v2 will become irrelevant once each working page is rebuilt from design system components, so most of these sets get replaced rather than moved. Claude names the destination for each component as the work reaches it. These sets are mostly whole screens, one variant per screen. Many may not survive the template work as components. Moving them as they are is fine, but whether each should stay a component is part of the template review.

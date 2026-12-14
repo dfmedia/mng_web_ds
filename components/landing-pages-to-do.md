@@ -8,7 +8,9 @@
 - [x] Inventory of both files (2026-12-14).
 - [x] Scope set by Karl (2026-12-14): all of Single Use Landing Pages; only E1 in Email Options.
 - [x] Working pages made at the top of Single Use Landing Pages, above a `----------` divider (2026-12-14): Overview v2, COMPONENTS v2, Newsletter Opt-In/Out v2, Update CreditCard v2, Maintenance Pages v2, Activate Subscription v3.
-- [ ] Email Options: copy E1 to a new page at the top of that file (`Email Opt-Out Page v2 | <date>`) above a divider. Compare it with S1's opt-out flow and bring over anything S1 has that E1 doesn't. Bring in the pause idea from E5. Then point Overview v2's link at the copy. (Waiting: the file was freezing for Karl on 2026-12-14; keep scripts there short.)
+- [x] Email Options working page (Karl, 2026-12-14): Karl made it. The original E1 page (`829:28546`) is now **Email Opt-Out Page v2 | 2026.12.14**; his duplicate keeps the old content as "Email Opt-Out Page | 2026.06.4" (`995:427242`; the date is missing a 0). Overview v2 links to the v2 page.
+- [ ] Email Opt-Out Page v2: compare with S1's opt-out flow and bring over anything S1 has that E1 doesn't; bring in the pause idea from E5; swap components. Add a `----------` divider below it. (Keep scripts in that file short; it froze for Karl on 2026-12-14.)
+- [x] Working pages re-linked (2026-12-14): copying a page doesn't re-link instances of sets defined on other pages, so 45 instances on Newsletter v2, Update CreditCard v2 and Maintenance v2 still pointed at the old COMPONENTS page. All now use the COMPONENTS v2 copies, so the old pages stay untouched.
 
 ## Phase 1: decide
 
@@ -21,12 +23,16 @@
 
 ## Phase 2: swap in design system components (working pages only)
 
-- [x] `Form Field OLD` → `Form Field` and the Form Field Assemblies (2026-12-14): all 36, inside `DigiSubActivation` (Activate Subscription v3), so all 32 of its instances update. Labels kept ("Create a Password", "Re-Enter Password", "House Number", "Print Account Number"); library placeholders used in the assemblies. **For Karl's review:** the name row now shows First Name + Last Name (the old field showed only Last Name); House Number sits before Zip Code (the assembly's order); the password rules sit under the first field.
-- [x] `Button Pay` → (2026-12-14) 12 were social sign-up buttons: now `Button Social-Login` (Apple, Facebook, Google; "Sign up with …", sentence case). The 4 "Pay with" buttons are now `Button Pay Vendor`. **For Karl's review:** Google Pay reads "Buy with G Pay" (the library has Buy and Subscribe, no "Pay"), and PayPal is the logo-only button ("Pay with" is gone).
+- [x] `Form Field OLD` → `Form Field` and the Form Field Assemblies (2026-12-14; First + Last Name confirmed as a requirement, Karl): all 36, inside `DigiSubActivation` (Activate Subscription v3), so all 32 of its instances update. Labels kept ("Create a Password", "Re-Enter Password", "House Number", "Print Account Number"); library placeholders used in the assemblies. **For Karl's review:** the name row now shows First Name + Last Name (the old field showed only Last Name); House Number sits before Zip Code (the assembly's order); the password rules sit under the first field.
+- [x] `Button Pay` → (2026-12-14) 12 were social sign-up buttons: now `Button Social-Login` (Apple, Facebook, Google; "Sign up with …", sentence case). The 4 "Pay with" buttons are now `Button Pay Vendor` (Google Pay Buy, PayPal Logo for now).
+- [x] **Pay buttons are a priority of this project** (Karl, 2026-12-14). Main library, `Button Pay Vendor` (proposal, Buttons page): **Type=Pay** added, 5 new variants (Google Pay Dark / Light "Pay with G Pay"; PayPal Blue / White / Black "Pay with PayPal"). Both vendors offer it: Google Pay's `buttonType` includes `pay`, PayPal's `style.label` includes `pay`. Now 12 variants; header, date and description updated. Contrast: 21:1, 10.5:1 (Google); 5.2:1, 21:1, 13.7:1 (PayPal). The PayPal "Pay with" text is Noto Sans Medium 14 until PayPal's own rendering is checked.
+- [ ] After Karl publishes the main library: switch the 4 pay buttons on COMPONENTS v2 to Type=Pay ("Pay with G Pay", "Pay with PayPal").
+- [ ] Rest of the pay-button work (Karl, 2026-12-14: "They may not be finished yet"): the proposal still says it waits on a product-owner decision and isn't exported. Next: confirm the variant set with Karl, check PayPal's "Pay with" text against PayPal's own button, then export it and add it to the Claude design system.
 - [x] Old `InLineMessage` "subscription not found" (PrintSubError1) → `Message box` (Low, Page) (2026-12-14): 4 swapped (COMPONENTS v2 ×2, Activate Subscription v3 ×2).
-- [ ] **For Karl's review:** the 2 "subscription not found, second try" messages (PrintSubError2, Activate Subscription v3 `2852:38666`, `2852:38873`) also show Customer Service phone and hours. The Message box's Details slot needs a component that doesn't exist yet (inventory §4). Left on the old component for now.
-- [ ] **For Karl's review:** `ModalsCenter (OLD)` → `Modal` (4, Update CreditCard v2). Each old ModalsCenter is a whole screen (1280 × 896 or 340 × 818) holding a success or error modal with a form field. Rebuild each as a `Modal` the way Account Selector Feat.'s were done.
-- [ ] **For Karl's review:** card marks (Visa, Mastercard, Amex, Discover, COMPONENTS v2 "Card type Icons") are drawn at 34 × 24. The library has them in `Icons` at 66 × 44 (badge) and 42 × 28 (SMALL). Which size?
+- [ ] The 2 "subscription not found, second try" messages (PrintSubError2, Activate Subscription v3 `2852:38666`, `2852:38873`): **become Message boxes** (Karl, 2026-12-14: "That will be part of inline messaging"). Needs the Customer Service contact details component for the Details slot (inventory §4), built in the main library first.
+- [ ] `PaymentMethodUpdates` (Update CreditCard v2, 19 uses): **becomes inline messaging** (Karl, 2026-12-14). It's a whole-screen set (Fold 340, Desktop 626) holding "Managing payment method for:", a log-in prompt, "We've encountered an error" and Customer Service details, related to Reader Dashboard `2ndSection Content`. Rebuild each state from the Message box / InLine Panel and the contact details component.
+- [x] `ModalsCenter (OLD)` → `Modal` (Karl, 2026-12-14): all 4 on Update CreditCard v2 rebuilt as "Modal (with overlay)" frames, the same size and place, with the 33% `color/surface/overlay` rectangle and a centered Modal (Desktop 448; Mobile at its own 312, because a narrower Mobile clips the close button, D-9). Carried over: title, icon, paragraph, "Close this window" as the link below; no button, as before. Two of them sit in a frame that's hidden in the original too ("Frame 12653").
+- [x] Card marks (Karl, 2026-12-14): the 8 on COMPONENTS v2 are now the `Icons` SMALL marks (42 × 28; Mastercard 40 × 28, D-10).
 - [ ] Local `Item Tile` copies → the Reader Dashboard `Item Tile` (one at a time, with the Reader Dashboard review).
 - [ ] Text, color and spacing checks: Noto fonts (the old brief used Inter; Overview v2 is Noto Sans), tokens bound, 4 / 8 grid, Title Case buttons, contrast reported.
 - [ ] Typos on in-scope pages.
@@ -40,7 +46,7 @@
 
 ## Phase 4: move components and build new ones
 
-- [ ] Move local components to the main library (Karl, 2026-12-14; inventory §6). Claude settles duplicates and finishes swaps first; Karl cuts, pastes and publishes with "Move to this file".
+- [ ] Move local components to the main library (Karl, 2026-12-14; inventory §6). Claude says where each one goes when the work reaches it; Karl does the move. COMPONENTS v2 is expected to go away once each working page is rebuilt from design system components (Karl, 2026-12-14), so most of its sets will be replaced, not moved.
 - [ ] Review "To create" with Karl.
 - [ ] Build approved components in the main library or Reader Dashboard v2.0, export them (`EXPORT-STANDARD.md`), and add them to the Claude design system.
 - [ ] Swap the new components into the pages.

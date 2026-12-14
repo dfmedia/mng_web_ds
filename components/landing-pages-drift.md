@@ -18,4 +18,8 @@ Each entry: **D-n. Title.** Where (file, page, node id) · What's different · P
 
 - **D-8. Main library: `Button Social-Login`'s Apple, Facebook and Google variants ignore its Label property.** Setting Label to "Sign up with Apple" left "Continue with Apple" showing. The labels on the working pages were set on the text layer directly (2026-12-14). Fix (main library, Karl's review): connect the brand variants' label text to the Label property. Status: open.
 
+- **D-9. Main library: the `Modal`'s close button doesn't follow the right edge.** In the Mobile variants, `Button In-Line Close` is absolute with a left constraint, so a Mobile modal narrower than 312 clips it, and an instance can't override the position. Found on Update CreditCard v2 (2026-12-14); those modals use 312 instead. Fix (main library, Karl's review): right constraint on the close button in every variant. Status: open.
+- **D-10. Main library `Icons`: the small Mastercard is 40 × 28; the other small marks are 42 × 28.** Its variant is also named `MastcardSMALL`. Fix: 42 × 28, like the others (payment-marks rule: one size per badge row); the name stays unless Karl wants it changed. Status: open.
+- **D-11. Update CreditCard: "Update Failed." uses two different icons.** Desktop uses `notification-filled`, Fold uses `notification2`. Carried over as they were onto the new Modals. Fix: one icon (a High message uses `yield-filled`). Status: open, with the inline-messaging review.
+
 ## Fixed
