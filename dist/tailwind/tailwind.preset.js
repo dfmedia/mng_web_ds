@@ -134,8 +134,7 @@ const preset = {
         "mng-masthead": "0px 3px 3px 0px rgba(0, 0, 0, 0.25)"
       },
       "opacity": {
-        "mng-33": "0.33",
-        "mng-50": "0.5"
+        "mng-33": "0.33"
       },
       "transitionDuration": {
         "mng-150": "150ms",

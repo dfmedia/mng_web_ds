@@ -134,7 +134,6 @@
   --mng-shadow-lg: 0px var(--mng-spacing-100) var(--mng-spacing-200) 0px rgba(0, 0, 0, 0.2);
   --mng-shadow-sticky: 0px 0px var(--mng-spacing-100) 0px rgba(0, 0, 0, 0.25);
   --mng-opacity-33: 0.33;
-  --mng-opacity-50: 0.5;
   --mng-motion-duration-150: 150ms;
   --mng-motion-duration-250: 250ms;
   --mng-motion-duration-560: 560ms;

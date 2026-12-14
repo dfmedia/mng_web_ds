@@ -114,7 +114,6 @@ export declare const core: {
   };
   opacity: {
     "33": string;
-    "50": string;
   };
   motion: {
     duration: {

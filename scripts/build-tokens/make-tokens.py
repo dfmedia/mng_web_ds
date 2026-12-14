@@ -389,7 +389,7 @@ write('tokens/wordpress/shadow.tokens.json', wsh)
 # ---------- opacity (Figma "Opacity" collection, 2026-12-10) ----------
 # Figma stores opacity as a percentage (33); DTCG number 0-1 (0.33). Named by value, like font/size/16.
 op = {'$description': 'MNG Web Design System opacity. Generated from the Figma "Opacity" collection; never edit by hand. '
-                      'Numbers from 0 to 1; use them with a color (overlays: color/gray/black at opacity.50).',
+                      'Numbers from 0 to 1. Overlays use color/surface/overlay (black 33%), not an opacity token.',
       'opacity': {'$type': 'number'}}
 for v in sorted(fig.get('Opacity', []), key=lambda v: float(v['values']['Value'])):
     g, k = v['name'].split('/')
