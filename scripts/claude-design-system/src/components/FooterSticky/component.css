@@ -2,9 +2,8 @@
   box-sizing: border-box; width: 100%; max-width: var(--mng-footer-sticky-base-root-width);
   display: flex; flex-direction: column; justify-content: flex-end;
   background: var(--mng-footer-sticky-base-root-background);
-  border-top: var(--mng-footer-sticky-base-root-border-top-width) var(--mng-footer-sticky-base-root-border-style) var(--mng-footer-sticky-base-root-border-color);
   border-radius: 0 0 var(--mng-radius-lg) var(--mng-radius-lg); overflow: hidden;
-  box-shadow: var(--mng-shadow-sticky, 0 0 8px rgba(0, 0, 0, 0.25)); /* shadow/sticky, 0 0 8 black 25% (Karl, 2026-12-10) */
+  transition: box-shadow 150ms ease;
   z-index: 1;
 }
 /* Main button + link: 8px padding, 8px apart. The Button Tertiary / Primary (Mobile) keeps its own 8px side margin. */
@@ -31,3 +30,7 @@
   font-family: var(--mng-font-family-noto-sans), sans-serif; font-size: var(--mng-footer-sticky-base-tos-layer-font-size);
   font-weight: var(--mng-footer-sticky-base-tos-layer-font-weight); line-height: normal; color: var(--mng-footer-sticky-base-tos-layer-color);
 }
+
+/* Shadow = On: while content is cut off below the body (Karl, 2026-12-14). No line above the footer. */
+.mngds-footer-sticky--shadow { box-shadow: var(--mng-shadow-sticky, 0 0 8px rgba(0, 0, 0, 0.25)); }
+@media (prefers-reduced-motion: reduce) { .mngds-footer-sticky { transition: none; } }

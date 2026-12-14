@@ -223,7 +223,7 @@
       "variants": 10,
       "instances": 39,
       "knownIssues": 2,
-      "exported": "2026-12-09"
+      "exported": "2026-12-14"
     },
     {
       "slug": "error-banner",
@@ -237,9 +237,9 @@
         "set": "Error banner"
       },
       "variants": 16,
-      "instances": 49,
+      "instances": 0,
       "knownIssues": 1,
-      "exported": "2026-12-09"
+      "exported": "2026-12-14"
     },
     {
       "slug": "footer-sticky",
@@ -249,12 +249,12 @@
       "path": "components/core/footer-sticky/",
       "figma": {
         "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
-        "node": "7654:664",
+        "node": "7922:46467",
         "set": "Footer STICKY"
       },
-      "variants": 1,
+      "variants": 2,
       "instances": 24,
-      "knownIssues": 2,
+      "knownIssues": 1,
       "exported": "2026-12-14"
     },
     {
@@ -265,12 +265,12 @@
       "path": "components/core/header-sticky/",
       "figma": {
         "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
-        "node": "7654:642",
+        "node": "7922:46455",
         "set": "Header STICKY"
       },
-      "variants": 1,
+      "variants": 2,
       "instances": 29,
-      "knownIssues": 2,
+      "knownIssues": 1,
       "exported": "2026-12-14"
     },
     {

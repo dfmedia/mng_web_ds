@@ -4,11 +4,13 @@
   display: flex; align-items: center; justify-content: center;
   padding: var(--mng-header-sticky-base-root-padding-top) var(--mng-header-sticky-base-root-padding-right) var(--mng-header-sticky-base-root-padding-bottom) var(--mng-header-sticky-base-root-padding-left);
   background: var(--mng-header-sticky-base-root-background);
-  border-bottom: var(--mng-header-sticky-base-root-border-bottom-width) var(--mng-header-sticky-base-root-border-style) var(--mng-header-sticky-base-root-border-color);
   border-radius: var(--mng-radius-lg) var(--mng-radius-lg) 0 0;
-  box-shadow: var(--mng-shadow-sticky, 0 0 8px rgba(0, 0, 0, 0.25)); /* shadow/sticky, 0 0 8 black 25% (Karl, 2026-12-10) */
   z-index: 1;
+  transition: box-shadow 150ms ease;
 }
+/* Shadow = On: once the body has scrolled, so content is cut off above (Karl, 2026-12-14). No line under the header. */
+.mngds-header-sticky--shadow { box-shadow: var(--mng-shadow-sticky, 0 0 8px rgba(0, 0, 0, 0.25)); }
+@media (prefers-reduced-motion: reduce) { .mngds-header-sticky { transition: none; } }
 /* Compact mode: 48px tall, 8px top and bottom (keyboard open, visible area under 560px). */
 .mngds-header-sticky--compact { height: var(--mng-spacing-600); padding-top: var(--mng-spacing-100); padding-bottom: var(--mng-spacing-100); }
 .mngds-header-sticky__logo { display: flex; align-items: center; justify-content: center; height: 32px; color: var(--mng-header-sticky-base-logo-container-logo-vector-background); }

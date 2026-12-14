@@ -11,34 +11,34 @@
       },
       "production": "Embedded Login design (main library page \"Embedded Login\", and the Embedded Login file `TNNwY1VzAbexGLLFglO4EM`, where every screen uses these components). Not checked against production.",
       "layer": "core",
-      "exported": "2026-12-09"
+      "exported": "2026-12-14"
     }
   },
   "error-banner": {
     "message-wrong-email-or-password": {
-      "inlinemessage-mng-web-ds": {
+      "message-box": {
         "height": {
           "$type": "dimension",
           "$value": {
-            "value": 133,
+            "value": 125,
             "unit": "px"
           }
         }
       }
     },
     "message-account-already-exists": {
-      "inlinemessage-mng-web-ds": {
+      "message-box": {
         "height": {
           "$type": "dimension",
           "$value": {
-            "value": 114,
+            "value": 106,
             "unit": "px"
           }
         }
       }
     },
     "message-too-many-attempts": {
-      "inlinemessage-mng-web-ds": {
+      "message-box": {
         "height": {
           "$type": "dimension",
           "$value": {
@@ -49,7 +49,7 @@
       }
     },
     "message-password-needs-resetting": {
-      "inlinemessage-mng-web-ds": {
+      "message-box": {
         "height": {
           "$type": "dimension",
           "$value": {
@@ -60,7 +60,7 @@
       }
     },
     "message-can-t-sign-you-in": {
-      "inlinemessage-mng-web-ds": {
+      "message-box": {
         "height": {
           "$type": "dimension",
           "$value": {
@@ -71,7 +71,7 @@
       }
     },
     "message-can-t-create-account": {
-      "inlinemessage-mng-web-ds": {
+      "message-box": {
         "height": {
           "$type": "dimension",
           "$value": {
@@ -82,7 +82,7 @@
       }
     },
     "message-can-t-connect": {
-      "inlinemessage-mng-web-ds": {
+      "message-box": {
         "height": {
           "$type": "dimension",
           "$value": {
@@ -93,7 +93,7 @@
       }
     },
     "message-social-sign-in-failed-google": {
-      "inlinemessage-mng-web-ds": {
+      "message-box": {
         "height": {
           "$type": "dimension",
           "$value": {
@@ -104,7 +104,7 @@
       }
     },
     "message-link-expired": {
-      "inlinemessage-mng-web-ds": {
+      "message-box": {
         "height": {
           "$type": "dimension",
           "$value": {
@@ -115,7 +115,7 @@
       }
     },
     "message-too-many-code-tries": {
-      "inlinemessage-mng-web-ds": {
+      "message-box": {
         "height": {
           "$type": "dimension",
           "$value": {
@@ -126,7 +126,7 @@
       }
     },
     "message-system-error": {
-      "inlinemessage-mng-web-ds": {
+      "message-box": {
         "height": {
           "$type": "dimension",
           "$value": {
@@ -137,7 +137,7 @@
       }
     },
     "message-social-sign-in-failed-apple": {
-      "inlinemessage-mng-web-ds": {
+      "message-box": {
         "height": {
           "$type": "dimension",
           "$value": {
@@ -148,7 +148,18 @@
       }
     },
     "message-social-sign-in-failed-facebook": {
-      "inlinemessage-mng-web-ds": {
+      "message-box": {
+        "height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 106,
+            "unit": "px"
+          }
+        }
+      }
+    },
+    "message-social-sign-in-failed-one-tap-apple": {
+      "message-box": {
         "height": {
           "$type": "dimension",
           "$value": {
@@ -158,41 +169,30 @@
         }
       }
     },
-    "message-social-sign-in-failed-one-tap-apple": {
-      "inlinemessage-mng-web-ds": {
-        "height": {
-          "$type": "dimension",
-          "$value": {
-            "value": 88,
-            "unit": "px"
-          }
-        }
-      }
-    },
     "message-social-sign-in-failed-one-tap-facebook": {
-      "inlinemessage-mng-web-ds": {
+      "message-box": {
         "height": {
           "$type": "dimension",
           "$value": {
-            "value": 88,
+            "value": 106,
             "unit": "px"
           }
         }
       }
     },
     "message-social-sign-in-failed-one-tap-google": {
-      "inlinemessage-mng-web-ds": {
+      "message-box": {
         "height": {
           "$type": "dimension",
           "$value": {
-            "value": 88,
+            "value": 84,
             "unit": "px"
           }
         }
       }
     },
     "base": {
-      "inlinemessage-mng-web-ds": {
+      "message-box": {
         "width": {
           "$type": "dimension",
           "$value": {

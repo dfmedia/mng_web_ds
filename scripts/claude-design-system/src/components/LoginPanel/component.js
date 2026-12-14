@@ -53,6 +53,19 @@ function LoginPanel(props) {
   var autoId = React.useId().replace(/[^A-Za-z0-9_-]/g, '');
   var headingId = bodyProps.headingId || 'mngds-oc-title-' + autoId;
   var rootRef = React.useRef(null), panelRef = React.useRef(null);
+  /* Sticky shadows only when the body is cut off (Karl, 2026-12-14): header once scrolled, footer while more is below. */
+  var cutState = React.useState({ above: false, below: false }), cut = cutState[0], setCut = cutState[1];
+  React.useEffect(function () {
+    var panel = panelRef.current; if (!panel) return;
+    var sc = panel.querySelector('.mngds-body__scroll'); if (!sc) return;
+    function check() {
+      var above = sc.scrollTop > 0, below = sc.scrollTop + sc.clientHeight < sc.scrollHeight - 1;
+      setCut(function (c) { return c.above === above && c.below === below ? c : { above: above, below: below }; });
+    }
+    check(); sc.addEventListener('scroll', check, { passive: true });
+    var ro = window.ResizeObserver ? new ResizeObserver(check) : null; if (ro) { ro.observe(sc); if (sc.firstElementChild) ro.observe(sc.firstElementChild); }
+    return function () { sc.removeEventListener('scroll', check); if (ro) ro.disconnect(); };
+  });
   var onCloseRef = React.useRef(props.onClose); onCloseRef.current = props.onClose;
   var modal = fixed && !oneTap;
 
@@ -110,9 +123,9 @@ function LoginPanel(props) {
 
   var panel = h('div', { ref: panelRef, className: cx('mngds-login-panel__panel', 'mngds-login-panel__panel--' + slug(position)),
       role: inline ? undefined : oneTap ? 'region' : 'dialog', 'aria-modal': modal ? 'true' : undefined, 'aria-labelledby': inline ? undefined : headingId },
-    h(HeaderSticky, Object.assign({ compact: compact, onClose: props.onClose, closeDisabled: waiting }, props.header)),
+    h(HeaderSticky, Object.assign({ compact: compact, onClose: props.onClose, closeDisabled: waiting, shadow: cut.above }, props.header)),
     h(Body, Object.assign({ waiting: waiting, compactExtras: extras }, bodyProps, { headingId: headingId, className: cx('mngds-login-panel__body', bodyProps.className) })),
-    showFooter ? h(FooterSticky, Object.assign({}, footerProps, { compact: compact })) : null);
+    showFooter ? h(FooterSticky, Object.assign({ shadow: cut.below }, footerProps, { compact: compact })) : null);
 
   var cls = cx('mngds-login-panel', 'mngds-login-panel--' + slug(position), keyboard && 'mngds-login-panel--keyboard',
     inline ? 'mngds-login-panel--inline' : 'mngds-login-panel--fixed', oneTap && 'mngds-login-panel--one-tap', props.className);

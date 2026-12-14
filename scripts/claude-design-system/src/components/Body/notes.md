@@ -124,6 +124,16 @@ Feature: Panel · Screen readers and keyboard
     When a field shows an error
     Then the error is announced
     And the field is marked invalid with the error text as its description
+
+Feature: Body · Social sign-in failed
+  # Log In and Register: "Unable to sign in with <provider>" / "Try again, or log in with your email and password." (approved, Karl, 2026-12-14)
+  # Social One Tap: "Please try again or log in with a different method."
+
+  Scenario: The reader selects the link in the error
+    Given the error banner says "Unable to sign in with <provider>"
+    When the reader selects "log in with your email and password"
+    Then the Log In view shows with focus on the email field
+    # On the Log In view the panel stays; on Register it switches to Log In.
 ```
 
 ```gherkin

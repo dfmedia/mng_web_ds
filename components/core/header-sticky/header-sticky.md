@@ -4,9 +4,9 @@ slug: header-sticky
 layer: core
 figma_file: jFHYqhZbJjvWQmDI4myCsd
 figma_set: "Header STICKY"
-figma_node: "7654:642"
-component_key: 8b7a2d6de8a2c001996929ec778aa495da9cea58
-variants: 1
+figma_node: "7922:46455"
+component_key: ef21aa7d88a5bdd44453416cc7d9948d042b7a34
+variants: 2
 tokens: header-sticky.tokens.json
 skeleton: header-sticky.html
 exported: 2026-12-14
@@ -19,24 +19,27 @@ exported: 2026-12-14
 ## Figma
 
 - File: **MNG Web Design System** (`jFHYqhZbJjvWQmDI4myCsd`), page **Modal Panels | 2026.11.10**
-- Component set: [`Header STICKY` · 7654:642](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-642) · key `8b7a2d6de8a2c001996929ec778aa495da9cea58`
+- Component set: [`Header STICKY` · 7922:46455](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7922-46455) · key `ef21aa7d88a5bdd44453416cc7d9948d042b7a34`
 - Documentation frame: [Header STICKY Container](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7852-24618) · overview: [previews/header-sticky--documentation.png](previews/header-sticky--documentation.png)
 
 ## Properties
 
-No variant properties (single component).
+| Property | Default | Options |
+|---|---|---|
+| Shadow | Off | Off, On |
 
 ## Variants
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `Header STICKY` | 324×64 | [7654:642](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-642) | 29 | ![](previews/header-sticky--default.png) |
+| `Off` | 324×64 | [7654:642](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-642) | 23 | ![](previews/header-sticky--off.png) |
+| `On` | 324×64 | [7922:46432](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7922-46432) | 6 | ![](previews/header-sticky--on.png) |
 
 ## Anatomy
 
-Default variant `Header STICKY` (hidden layers marked):
+Default variant `Off` (hidden layers marked):
 
-- **Header STICKY** `COMPONENT`: 324×64, horizontal, gap 8, padding 16/32/16/32, fixed×fixed
+- **Shadow=Off** `COMPONENT`: 324×64, horizontal, gap 8, padding 16/32/16/32, fixed×fixed
   - **Logo Container** `FRAME`: 260×32, vertical, gap 0, padding 0/0/0/0, fill×fill
     - **Logo** `GROUP`: 156.83×32, fixed×fill
       - **Vector** `VECTOR`: 8.29×10.53, fixed×fixed
@@ -72,9 +75,6 @@ From `header-sticky.tokens.json`. References point at system tokens (`tokens/cor
 | `header-sticky.base.logo-container.logo.vector.height` | 15.26px |
 | `header-sticky.base.logo-container.logo.vector.width` | 10.53px |
 | `header-sticky.base.root.background` | `{color.gray.max}` |
-| `header-sticky.base.root.border-bottom-width` | 1px |
-| `header-sticky.base.root.border-color` | `{color.gray.500}` |
-| `header-sticky.base.root.border-style` | solid |
 | `header-sticky.base.root.height` | 64px |
 | `header-sticky.base.root.padding-bottom` | 16px |
 | `header-sticky.base.root.padding-left` | 32px |
@@ -87,7 +87,7 @@ From `header-sticky.tokens.json`. References point at system tokens (`tokens/cor
 The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; Login Panel places the panel per device.
 
 - **Size:** 324px wide, 64px tall; compact mode (visible area under 560px) 48px, logo row only.
-- **Look:** `color/gray/max` background, a 1px `color/gray/500` bottom border, top corners 8px (`radius/lg`), bottom 0px; drop shadow blur 8px, #000000 at 25%. The header keeps its own shadow inside the panel, and the panel has its own (Karl, 2026-12-08).
+- **Look:** `color/gray/max` background, no line under it (Karl, 2026-12-14), top corners 8px (`radius/lg`), bottom 0px. **Shadow** = Off (default) / On: `shadow/sticky` (0 0 8, black 25%) only once the body has scrolled, so content is cut off above (Karl, 2026-12-14). The panel has its own shadow (Karl, 2026-12-08).
 - **Layout:** 16px top and bottom (compact mode 8px), 32px left and right in the component; the logo (`Logo Container`, the site logo, 32px tall) is centered across the header; the close button (Button In-Line Close, 40×40) sits at the right.
 - **Behavior:** stays in place while the body scrolls; shrinks to 48px when the keyboard opens and the visible area is under 560px, and returns to 64px when it closes.
 
@@ -106,7 +106,7 @@ Scope: instances in the Figma file **MNG Web Design System** only (other files t
 Inside components: Login Panel ×12.
 Placed on pages: Embedded Login | 2026.11.20 ×16.
 
-**Built from:** Button In-Line Close ×1
+**Built from:** Button In-Line Close ×2
 
 ## Production
 
@@ -114,8 +114,7 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 
 ## Known issues
 
-1. The drop shadow (blur 8px, #000000 at 25%) is a raw value, not a shadow token.
-2. **Values not bound to a token** (literal in the component tokens): `base` root padding-bottom = 16px; `base` root padding-left = 32px; `base` root padding-right = 32px; `base` root padding-top = 16px.
+1. **Values not bound to a token** (literal in the component tokens): `base` root padding-bottom = 16px; `base` root padding-left = 32px; `base` root padding-right = 32px; `base` root padding-top = 16px.
 
 ## Files
 

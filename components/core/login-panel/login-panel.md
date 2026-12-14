@@ -57,9 +57,9 @@ Default variant `XS-Fold / Closed / BottomDocked` (hidden layers marked):
 
 - **Device=XS-Fold, Position=BottomDocked, Keyboard=Closed** `COMPONENT`: 340×882, vertical, gap 0, padding 16/8/0/8, fixed×fixed
   - **Modal Frame** `FRAME`: 324×721, vertical, gap 0, padding 0/0/0/0, fill×hug
-    - **Header STICKY** `INSTANCE`: 324×64, horizontal, gap 8, padding 16/0/16/0, fixed×fixed, instance of Header STICKY ()
+    - **Header STICKY** `INSTANCE`: 324×64, horizontal, gap 8, padding 16/0/16/0, fixed×fixed, instance of Header STICKY (Shadow=Off)
     - **Body** `INSTANCE`: 324×500, vertical, gap 16, padding 16/16/16/16, fixed×hug, instance of Body (Content=Log In)
-    - **Footer STICKY** `INSTANCE`: 324×157, vertical, gap 0, padding 0/0/0/0, fixed×hug, instance of Footer STICKY ()
+    - **Footer STICKY** `INSTANCE`: 324×157, vertical, gap 0, padding 0/0/0/0, fixed×hug, instance of Footer STICKY (Shadow=Off)
 
 ## Component tokens
 
@@ -197,7 +197,7 @@ From `login-panel.tokens.json`. References point at system tokens (`tokens/core/
 
 *Screens narrower than 340px: the panel is the screen width minus 16px. Compact mode (header 48px, footer = main button only) whenever the visible area is under 560px, which is every phone with the keyboard open and iPad landscape.*
 
-- **Panel** (Modal Frame): 324px wide on every device and placement (screens narrower than 340px: screen width minus 16px), white, 8px corners (`radius/lg`; top corners only when bottom-docked), 1px `color/gray/400` outline inside (top and sides only when bottom-docked; Karl, 2026-12-10), `shadow/lg` (0 8 16, black 20%; Karl, 2026-12-10), clips its content. Header STICKY and Footer STICKY keep their own `shadow/sticky` (0 0 8, black 25%) inside it, drawn over the body (Karl, 2026-12-08). Height hugs the content; when it is taller than the visible area the panel fills it and only the body scrolls.
+- **Panel** (Modal Frame): 324px wide on every device and placement (screens narrower than 340px: screen width minus 16px), white, 8px corners (`radius/lg`; top corners only when bottom-docked), 1px `color/gray/400` outline inside (top and sides only when bottom-docked; Karl, 2026-12-10), `shadow/lg` (0 8 16, black 20%; Karl, 2026-12-10), clips its content. Header STICKY and Footer STICKY have no lines; their `shadow/sticky` (0 0 8, black 25%) shows only while the body is cut off: the header once scrolled, the footer while more is below (Shadow = On; Karl, 2026-12-14). In the variants, the footer shadow is on where the body scrolls (Keyboard=Open). Height hugs the content; when it is taller than the visible area the panel fills it and only the body scrolls.
 - **Placement:** phones (XS, SM) bottom-docked; tablets and desktop centered. Social One Tap view on tablets and desktop: 80px from the top of the viewport, right-aligned with a 40px margin (so the account menu stays visible behind it).
 - **Margins:** at least 16px top and bottom, 8px left and right.
 - **Overlay:** covers the whole viewport, `color/surface/overlay` (black 33%; Karl, 2026-12-10). **Social One Tap has no overlay** (Karl, 2026-12-14): it isn't a modal dialog, so the page behind stays visible and usable. Configurable (2026-11-17): footer items, overlay opacity, and tapping the overlay to close: Never, Always, or Only when the form is empty (default).

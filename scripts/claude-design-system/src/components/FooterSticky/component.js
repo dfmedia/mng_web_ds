@@ -12,8 +12,8 @@ function FooterSticky(props) {
   var loading = !!props.loading;
   var Main = primary ? ButtonPrimary : ButtonTertiary;
   var waitOff = loading || !!props.disabled;
-  return h('div', Object.assign(rest(props, ['compact', 'showMainButton', 'showLink', 'showTerms', 'mainStyle', 'hasInput', 'mainLabel', 'loading', 'loadingLabel', 'onMain', 'mainType', 'linkQuestion', 'linkLabel', 'linkHref', 'onLink', 'termsHref', 'privacyHref', 'disabled', 'className']), {
-      className: cx('mngds-footer-sticky', compact && 'mngds-footer-sticky--compact', props.className)
+  return h('div', Object.assign(rest(props, ['compact', 'showMainButton', 'showLink', 'showTerms', 'mainStyle', 'hasInput', 'mainLabel', 'loading', 'loadingLabel', 'onMain', 'mainType', 'linkQuestion', 'linkLabel', 'linkHref', 'onLink', 'termsHref', 'privacyHref', 'disabled', 'shadow', 'className']), {
+      className: cx('mngds-footer-sticky', compact && 'mngds-footer-sticky--compact', props.shadow && 'mngds-footer-sticky--shadow', props.className)
     }),
     showMain || showLink ? h('div', { className: 'mngds-footer-sticky__buttons' },
       showMain ? h(Main, { breakpoint: 'Mobile', label: props.mainLabel || 'Continue', loading: loading, loadingLabel: props.loadingLabel,

@@ -4,9 +4,9 @@ slug: footer-sticky
 layer: core
 figma_file: jFHYqhZbJjvWQmDI4myCsd
 figma_set: "Footer STICKY"
-figma_node: "7654:664"
-component_key: ca89ce049e5d7891089b4ab72d619b6bac5488ab
-variants: 1
+figma_node: "7922:46467"
+component_key: 2e7a364086f596e13c73c86425693280bebd8f4b
+variants: 2
 tokens: footer-sticky.tokens.json
 skeleton: footer-sticky.html
 exported: 2026-12-14
@@ -19,24 +19,35 @@ exported: 2026-12-14
 ## Figma
 
 - File: **MNG Web Design System** (`jFHYqhZbJjvWQmDI4myCsd`), page **Modal Panels | 2026.11.10**
-- Component set: [`Footer STICKY` · 7654:664](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-664) · key `ca89ce049e5d7891089b4ab72d619b6bac5488ab`
+- Component set: [`Footer STICKY` · 7922:46467](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7922-46467) · key `2e7a364086f596e13c73c86425693280bebd8f4b`
 - Documentation frame: [Footer STICKY Container](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7852-25591) · overview: [previews/footer-sticky--documentation.png](previews/footer-sticky--documentation.png)
 
 ## Properties
 
-No variant properties (single component).
+| Property | Default | Options |
+|---|---|---|
+| Shadow | Off | Off, On |
+
+| Other property | Type | Default |
+|---|---|---|
+| Main button | instance_swap | 7015:34896 |
+| Show main button | boolean | True |
+| Show link | boolean | True |
+| Link question | text | Need an account? |
+| Show Terms | boolean | True |
 
 ## Variants
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `Footer STICKY` | 324×157 | [7654:664](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-664) | 24 | ![](previews/footer-sticky--default.png) |
+| `Off` | 324×157 | [7654:664](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7654-664) | 13 | ![](previews/footer-sticky--off.png) |
+| `On` | 324×157 | [7922:46456](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7922-46456) | 11 | ![](previews/footer-sticky--on.png) |
 
 ## Anatomy
 
-Default variant `Footer STICKY` (hidden layers marked):
+Default variant `Off` (hidden layers marked):
 
-- **Footer STICKY** `COMPONENT`: 324×157, vertical, gap 0, padding 0/0/0/0, fixed×hug
+- **Shadow=Off** `COMPONENT`: 324×157, vertical, gap 0, padding 0/0/0/0, fixed×hug
   - **Button Container** `FRAME`: 324×102, vertical, gap 8, padding 8/8/8/8, fill×hug
     - **Main button + link** `FRAME`: 308×86, vertical, gap 8, padding 0/0/0/0, fill×hug
       - **Button Tertiary** `INSTANCE`: 308×40, vertical, gap 8, padding 0/8/0/8, fill×hug, instance of Button Tertiary (Breakpoint=Mobile, Icon=None, State=Default)
@@ -69,9 +80,6 @@ From `footer-sticky.tokens.json`. References point at system tokens (`tokens/cor
 | `footer-sticky.base.button-container.main-button-link.or-alternative.need-an-account.font-size` | 14px |
 | `footer-sticky.base.button-container.main-button-link.or-alternative.need-an-account.font-weight` | 400 |
 | `footer-sticky.base.root.background` | `{color.gray.max}` |
-| `footer-sticky.base.root.border-color` | `{color.gray.600}` |
-| `footer-sticky.base.root.border-style` | solid |
-| `footer-sticky.base.root.border-top-width` | 1px |
 | `footer-sticky.base.root.width` | 324px |
 | `footer-sticky.base.tos.background` | `{color.gray.200}` |
 | `footer-sticky.base.tos.gap` | 8px |
@@ -90,7 +98,7 @@ From `footer-sticky.tokens.json`. References point at system tokens (`tokens/cor
 The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; Login Panel places the panel per device.
 
 - **Size:** 324px wide; height hugs the content (157px with all parts).
-- **Look:** `color/gray/max` background, a 1px `color/gray/600` top border, bottom corners 8px (`radius/lg`); drop shadow blur 8px, #000000 at 25%. The footer keeps its own shadow inside the panel, and the panel has its own (Karl, 2026-12-08).
+- **Look:** `color/gray/max` background, no line above it (Karl, 2026-12-14), bottom corners 8px (`radius/lg`). **Shadow** = Off (default) / On: `shadow/sticky` (0 0 8, black 25%) only while content is cut off below the body (Karl, 2026-12-14). The panel has its own shadow.
 - **Button container:** 8px padding, 8px between the main button and the link row.
 - **Main button:** Button Tertiary or Button Primary (Mobile); the label is the button's own text (Title Case: "Continue", "Create Account", "Send Link", "Send Code", "Verify Code", "Save Password"). Tertiary while every field is empty, Primary once any field has a value.
 - **Link row:** the "Link question" text ("Need an account?", Noto Sans Regular 14px, `color/gray/min`) and a Button Linkstyle link ("Sign Up Now"), centered, 8px apart.
@@ -113,7 +121,7 @@ Scope: instances in the Figma file **MNG Web Design System** only (other files t
 Inside components: Login Panel ×12.
 Placed on pages: Embedded Login | 2026.11.20 ×11.
 
-**Built from:** Hyperlink ×2, Button Tertiary ×1, Button Linkstyle ×1
+**Built from:** Hyperlink ×4, Button Tertiary ×2, Button Linkstyle ×2
 
 ## Production
 
@@ -121,8 +129,7 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 
 ## Known issues
 
-1. The drop shadow (blur 8px, #000000 at 25%) is a raw value, not a shadow token.
-2. **Values not bound to a token** (literal in the component tokens): `base` button-container padding-bottom = 8px; `base` button-container padding-left = 8px; `base` button-container padding-right = 8px; `base` button-container padding-top = 8px; `base` button-container.main-button-link gap = 8px; `base` button-container.main-button-link.or-alternative gap = 8px; `base` button-container.main-button-link.or-alternative.need-an-account font-family = Noto Sans; `base` button-container.main-button-link.or-alternative.need-an-account font-size = 14px; `base` button-container.main-button-link.or-alternative.need-an-account font-weight = 400; `base` tos gap = 8px; `base` tos padding-bottom = 16px; `base` tos padding-top = 16px; and 3 more.
+1. **Values not bound to a token** (literal in the component tokens): `base` button-container padding-bottom = 8px; `base` button-container padding-left = 8px; `base` button-container padding-right = 8px; `base` button-container padding-top = 8px; `base` button-container.main-button-link gap = 8px; `base` button-container.main-button-link.or-alternative gap = 8px; `base` button-container.main-button-link.or-alternative.need-an-account font-family = Noto Sans; `base` button-container.main-button-link.or-alternative.need-an-account font-size = 14px; `base` button-container.main-button-link.or-alternative.need-an-account font-weight = 400; `base` tos gap = 8px; `base` tos padding-bottom = 16px; `base` tos padding-top = 16px; and 3 more.
 
 ## Files
 

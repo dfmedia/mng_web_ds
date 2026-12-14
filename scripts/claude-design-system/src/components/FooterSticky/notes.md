@@ -1,4 +1,4 @@
-- From Figma (2026-12-08): `color/gray/max`, a 1px `color/gray/600` top border, 8px bottom corners, `shadow/sticky` (0 0 8, black 25%; bound 2026-12-10).
+- From Figma (exported 2026-12-14): `color/gray/max`, 8px bottom corners, no line above the footer. Figma variant Shadow = Off (default) / On: `shadow/sticky` (0 0 8, black 25%) only while content is cut off below the body (Karl, 2026-12-14). Prop `shadow`; LoginPanel sets it from the body's scroll position.
 - The Terms row is `color/gray/200` with the links and the dot in `color/gray/max` (6.5:1). White on dark gray is right (Karl, 2026-12-08). Inside the panel the footer keeps its shadow, drawn over the body.
 - Main button: Button Tertiary or Button Primary, Breakpoint Mobile (fills the 324px footer inside its 8px margin). Labels are Title Case ("Continue", "Create Account", "Send Link", "Send Code", "Verify Code", "Save Password").
 - While the main button waits (`loading`), the link and the Terms links are disabled; the rest of the panel (sign-in buttons, close button) is the panel's job (`LoginPanel` / `Body` `waiting`).
@@ -77,4 +77,17 @@ Feature: Footer · Compact mode
     Given the on-screen keyboard is open
     When the reader types in any field
     Then the main button is visible above the keyboard
+
+Feature: Footer shadow
+  # No line above the footer (Karl, 2026-12-14). shadow/sticky: 0 0 8px, black 25%.
+
+  Scenario: Content is cut off below
+    Given the body is taller than its space
+    When the panel shows
+    Then the footer shows its shadow
+
+  Scenario: The reader reaches the end
+    Given the footer shows its shadow
+    When the reader scrolls to the end of the body
+    Then the footer shadow hides
 ```

@@ -9,7 +9,7 @@ component_key: c30d9a35e396b372598791867ffe74d6201c4e4e
 variants: 10
 tokens: body.tokens.json
 skeleton: body.html
-exported: 2026-12-09
+exported: 2026-12-14
 ---
 
 # Body
@@ -63,7 +63,7 @@ Default variant `Log In` (hidden layers marked):
     - **Line 3** `LINE`: 128×0, fill×fixed
     - **OR** `TEXT`: 20×19, hug×hug, "OR", Noto Sans Regular 14px
     - **Line 1** `LINE`: 128×0, fill×fixed
-  - **Error banner** `INSTANCE`: 292×133, vertical, gap 0, padding 0/0/0/0, fixed×hug, instance of Error banner (Message=Wrong email or password), **hidden**
+  - **Message box · error** `INSTANCE`: 292×151, vertical, gap 0, padding 0/0/0/0, fixed×hug, instance of Message box (Priority=High, Placement=Modal, Size=Mobile, Message style=Regular), **hidden**
   - **Fields** `FRAME`: 292×214, vertical, gap 14, padding 0/0/0/0, fill×hug
     - **Email field** `INSTANCE`: 292×81, vertical, gap 0, padding 0/0/0/0, fill×hug, instance of Form Field (Size=Mobile, State=Blank)
     - **Password + Reset link** `FRAME`: 292×119, vertical, gap 0, padding 0/0/0/0, fill×hug
@@ -358,4 +358,4 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 - `body.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-09 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-14 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
