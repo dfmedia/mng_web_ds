@@ -832,7 +832,7 @@
       "order": 3,
       "file": "jFHYqhZbJjvWQmDI4myCsd",
       "node": "7913:16851",
-      "documentationFrame": "7913:16999",
+      "documentationFrame": "7914:42397",
       "description": "The refined modal (Karl approved the design 2026-12-14): a centered card with a sticky header (icon, title, close), a body that scrolls, and a sticky footer (optional link, Button Primary, link). Built beside ModalsCenter, which it replaces once Karl approves moving instances. Device = Desktop / Mobile; Scroll = Fits / More below / Scrolled / At end (what the reader sees while the body scrolls); Body = Plain / Panel.",
       "rules": [
         "**Width** (Karl, 2026-12-14): 448px preferred, a maximum and not a variant (`max-width: 448px`); under 496px the card is the screen width less 24px (`spacing/300`) each side (312 at 360). A design may set another width where it needs one; padding, close and shadow stay the same.",
