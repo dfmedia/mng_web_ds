@@ -123,9 +123,10 @@ Every element Blocks Footer is built from, as found in all 5 Figma variants on 2
 
 **Decided**
 - It uses one of the design system's modal variants (Karl, 2026-12-10). Where it sits on screen (centered or elsewhere) isn't decided.
+- *2026-12-14 (Karl):* still on the list, after the Reader Dashboard work. Build it on the **Modal** component (main library, Modal Panels, set `7913:16851`: sticky header with optional subtitle, Body = Plain or Panel, optional Message box and Form Field, footer with link above / Button Primary / link below). ModalsCenter, which Frame 12995's layouts use, is OLD and no longer in the repo or the Claude design system.
 
 **Left to do**
-- [ ] Pick the modal variant and its placement.
+- [ ] Pick the Modal variant (Body, scroll states) and its placement.
 - [ ] Redesign the content (counter, article, Copy Link, email form, logged-out and non-subscriber states) on current components: Noto Sans only, Title Case button labels, links in `color/theme/primary`.
 - [ ] Check it live, logged in, on the 6 review sites; log differences in the drift doc.
 - [ ] Spec with Gherkin, export, and build it in the Claude design system.

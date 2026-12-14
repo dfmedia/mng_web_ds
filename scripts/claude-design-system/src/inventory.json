@@ -280,20 +280,12 @@
      "note": "Content=Text (explanation) or Content=Actions (buttons or links; was the Popover). The Tooltip and the Popover were deleted 2026-12-14 (Karl)."
     },
     {
-     "name": "ModalsCenter",
-     "where": "Modal Panels | 2026.11.10, 3040:2262",
-     "status": "In system",
-     "updated": "2026-11-24",
-     "component": "ModalsCenter",
-     "note": "OLD, don't use: use Modal. Kept only because live designs use it (2026-12-14)."
-    },
-    {
      "name": "Modal",
      "where": "Modal Panels | 2026.11.10, 7913:16851",
      "status": "In system",
      "updated": "2026-12-14",
      "component": "Modal",
-     "note": "The pop-up modal (built 2026-12-14 from the refined modal); replaces ModalsCenter (OLD). Subtitle, Message box and Form Field options; keyboard and compact-mode rules."
+     "note": "The pop-up modal (built 2026-12-14 from the refined modal); replaces ModalsCenter (OLD in Figma; removed from the design system 2026-12-14). Subtitle, Message box and Form Field options; keyboard and compact-mode rules."
     },
     {
      "name": "ModalsOffset",

@@ -1,5 +1,5 @@
 /* Modal (MNG Web Design System, Modal Panels page, 7913:16851). The refined modal (Karl approved the design
-   2026-12-14; replaces ModalsCenter, which is OLD): a centered card with a sticky header (icon, title, optional
+   2026-12-14; replaces ModalsCenter, removed 2026-12-14): a centered card with a sticky header (icon, title, optional
    subtitle, close), a body that scrolls (text, optional Message box and Form Field) and a sticky footer
    (optional link, Button Primary, link). 448px preferred width (a maximum), the screen less 24px each
    side on phones. Only the body scrolls; shadow/sticky shows on the header once the body has scrolled and on

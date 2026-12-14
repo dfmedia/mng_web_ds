@@ -1,4 +1,4 @@
-The pop-up modal (built 2026-12-14 from the refined modal; `ModalsCenter` is OLD, don't use it). Consumer supplies the `title`, the body (`text` or `children`), the footer labels and handlers, `onClose`, and the `device` for the screen. The card is a `role="dialog"` with `aria-modal="true"`, labelled by its title.
+The pop-up modal (built 2026-12-14 from the refined modal; it replaces `ModalsCenter`, removed 2026-12-14). Consumer supplies the `title`, the body (`text` or `children`), the footer labels and handlers, `onClose`, and the `device` for the screen. The card is a `role="dialog"` with `aria-modal="true"`, labelled by its title.
 
 ```js
 const { Modal } = window.mng_web_design_system;

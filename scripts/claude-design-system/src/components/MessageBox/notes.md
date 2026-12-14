@@ -7,7 +7,7 @@
 - **Details:** a slot under the message (customer-service hours, a payment mark, app-store badges and a QR code). Which kind-of-device content shows is decided by each message's own rule, not by a variant.
 - The Embedded Login error banners are this component (High, Modal, Mobile); `ErrorBanner` here draws them with it.
 - The old InLineMessage (2776:2) moves to Reader Dashboard v2.0 and its instances move to the Message box, InLine Panel and Status Notice (status open item 6). `InLineMessageDashSubsNonSub` stays until then.
-- 2026-12-10 (Karl, For You): **Show link**, an optional second action. `link: { label, href, onClick }` adds a Button Linkstyle 8px (`spacing/100`) under the Button Primary, both centered, at both sizes (as ModalsCenter's CTA); new in Figma the same day (Show link, an Actions stack around the button). Its label and hover box use `color/theme/primary-dark` (links on gray/600: 4.77:1 or more in every theme; `primary` is 4.13:1 on Orlando Sentinel). The exported token paths for the button moved under `actions` (`…content.actions.button.*`); this code doesn't use them.
+- 2026-12-10 (Karl, For You): **Show link**, an optional second action. `link: { label, href, onClick }` adds a Button Linkstyle 8px (`spacing/100`) under the Button Primary, both centered, at both sizes (as a modal's footer); new in Figma the same day (Show link, an Actions stack around the button). Its label and hover box use `color/theme/primary-dark` (links on gray/600: 4.77:1 or more in every theme; `primary` is 4.13:1 on Orlando Sentinel). The exported token paths for the button moved under `actions` (`…content.actions.button.*`); this code doesn't use them.
 
 ### Behavior (Gherkin)
 
