@@ -1753,7 +1753,7 @@ Lines: the drawer's top border (under the header, the full 300px) and the divide
 
 **Scrim (2026-12-14, Karl):** production's 50% black scrim behind the panel is `color/surface/overlay` in the design, black 33%, like every other overlay (Karl, 2026-12-10).
 
-**Action needed:** style the two links as Button Primary (as in 10.10), round the spacing to the values above, use the buttons on Cañon City (NEPA-PMP) too, add Esc and focus return, and make the scrim black 33% (`rgba(0, 0, 0, 0.33)`).
+**Action needed:** style the two links as Button Primary (as in 10.10), round the spacing to the values above, use the buttons on Cañon City (NEPA-PMP) too, add Esc and focus return, and make the scrim black 33% (`rgba(0, 0, 0, 0.33)`; with the logged-in scrim, 11.12).
 
 **Status:** Open. Added 2026-11-16; scrim added 2026-12-14.
 
@@ -1778,6 +1778,16 @@ Lines: the drawer's top border (under the header, the full 300px) and the divide
 **Status:** Open. Added 2026-11-17.
 
 **Not checked:** the payment alert (Status = alert; no test account had a payment issue), group and anonymous group accounts, and the logged-out panel at widths other than 1024px (its CSS is the same 300px panel at every width below 1040px).
+
+### 11.12 Scrim behind the open menu is darker than the design
+
+**Found:** 2026-12-14 (Karl: every overlay is 33%). Production's CSS (all 6 review sites, read 2026-11-16 for entry 11): black **40%** (`rgba(0, 0, 0, 0.4)`) behind the logged-in menu, and **50%** behind the logged-out panel below 1040px (11.9).
+
+**Design:** `color/surface/overlay`, black **33%** (`rgba(0, 0, 0, 0.33)`), behind both, like every overlay in the system (modals, the Login Panel, drawers). WordPress Elements AccountMenu spec and Gherkin say so; the red-dashed "Production differences" box lists it.
+
+**Action needed:** set both scrims to `rgba(0, 0, 0, 0.33)` (or `var(--mng-color-surface-overlay)`).
+
+**Status:** Open. Added 2026-12-14.
 
 ---
 

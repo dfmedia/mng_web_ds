@@ -15,7 +15,7 @@
   - The fixed rows don't close the menu when chosen (they're links that leave the page); only `items` rows do. A fixed row with both an href and a handler (`logOutHref` and `onLogOut`) only follows the link: the handler is dropped.
   - The "reader active with an alert" preview and UserPic's example still use "Account menu, Gritty McGee, 1 alert" as the override.
 - 2026-12-10: the panel slide uses `motion/duration/250` and `motion/easing/ease-in-out`, and the 50% scrim behind the logged-out panel used `opacity/50` with `color/gray/black` (same values; the 40% scrim has no token).
-- 2026-12-14 (Karl): the scrim behind the logged-out panel is `color/surface/overlay`, black 33%, like every other overlay (was 50%, production's value; drift 11). The 40% scrim behind the logged-in menu is unchanged.
+- 2026-12-14 (Karl): the scrim behind the logged-out panel is `color/surface/overlay`, black 33%, like every other overlay (was 50%, production's value; drift 11). Later the same day (Karl): the scrim behind the logged-in menu is `color/surface/overlay` too (was 40%, production's value; drift 11.12).
 
 ### Behavior (Gherkin)
 
@@ -42,7 +42,7 @@ Feature: AccountMenu
       Then a 300px panel opens under the trigger
       And the avatar and an up chevron stay where they were
       And the search icon is hidden
-      And a 40% black scrim covers the page
+      And a 33% black scrim covers the page
 
     Scenario: The menu on a narrow screen
       Given the screen is 340px wide or less
