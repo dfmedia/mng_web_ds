@@ -8,7 +8,7 @@ Every value below is an existing MNG Web Design System token (hex shown for Bold
 
 In `claude-design-v3/Main.dc.html`, update the For You prototype to match the MNG Web Design System components built from it. Use only the values given below. Don't add new colors, sizes or spacing, and don't change anything else on the page. When you're done, check at 340, 360, 768, 1024 and 1280 that nothing overflows the page.
 
-Reference specs for every component below (exported 2026-10-28; Markdown spec, DTCG tokens, an HTML/CSS skeleton and previews per component): https://github.com/kuscholdMNG/mng_web_ds/tree/main/components (`core/` for the MNG Web Design System, `wordpress/` for WordPress Elements; list in `components/index.json`). If a spec and this prompt disagree, follow this prompt and tell me.
+Reference specs for every component below (exported 2026-10-28; Markdown spec, DTCG tokens, an HTML/CSS skeleton and previews per component): https://github.com/dfmedia/mng_web_ds/tree/main/components (`core/` for the MNG Web Design System, `wordpress/` for WordPress Elements; list in `components/index.json`). If a spec and this prompt disagree, follow this prompt and tell me.
 
 Which design-system component each part of the page matches (all in WordPress Elements unless noted; specs under `components/wordpress/<slug>/`):
 - Feed cards (`.card`): **Blocks Card** (`blocks-card`).
@@ -16,12 +16,12 @@ Which design-system component each part of the page matches (all in WordPress El
 - Featured story (`.fy-lead`): **Blocks Lead Article Card** (`blocks-lead-article-card`), with **Zone 1 Slideshow** for galleries.
 - Gallery badge: **Gallery Icon Badge** (`gallery-icon-badge`).
 - Kicker, author and timestamp: **Article Section Kicker**, **Article Author**, **Article Timestamp**.
-- Tab bar: **Homepage Tabs** / **Homepage Tab**. Feed header: **Section Title / Eyebrow**. Load More: **Show More Affordance**.
+- Tab bar: **Tab Nav** / **Tab Nav Item**. Feed header: **Section Title / Eyebrow**. Load More: **Show More Affordance**.
 - Toggletip: **Tooltip** (MNG Web Design System, `components/core/tooltip/`). CTA panel: **InLineMessage DashSubsNonSub** (`components/core/inline-message-dashsubsnonsub/`). Welcome modal: **ModalsCenter** (`components/core/modals-center/`).
 
 The card and row hover (`border-color` and a 1px `box-shadow` ring in #007580, headline #007580) and their focus outline (2px solid #000000, offset 1px) already match Blocks Card and Blocks Article Row: keep them.
 
-## 1. Homepage tab bar (Editor's Picks / For You)
+## 1. Tab Nav bar (Editor's Picks / For You)
 
 Rebuild the tab bar to match the production World Cup tabs (staging.dailylocal.com/world-cup/), with token values. Keep the tab labels, the order and the existing tab-switching behavior (`st.tab`).
 

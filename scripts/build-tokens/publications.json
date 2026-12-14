@@ -23,7 +23,10 @@
       "panel": null
     },
     "surface": {
-      "nav-panel": null
+      "nav-panel": null,
+      "overlay": {
+        "$description": "Page overlay behind every modal, login panel and drawer: black at 33%; the alpha comes from Figma. Karl, 2026-12-10 (was 50%, ModalsCenter's old overlay)."
+      }
     },
     "tributes": {
       "primary-lighter": null,
@@ -142,10 +145,10 @@
             },
             {
               "token": "tertiary",
-              "design": "#00828f",
+              "design": "#1c8a97",
               "production": "#ff5722",
               "productionSource": "Theme default (body)",
-              "fix": "Change --tertiary from #ff5722 to #00828f (modernearthy.css, body).",
+              "fix": "Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.",
               "scope": "theme",
               "figmaCallout": true
             }
@@ -333,7 +336,7 @@
           "inFigma": true,
           "figmaMode": "The Mercury News + East Bay Times",
           "productionAudit": "2026-08-03",
-          "mismatchCount": 1,
+          "mismatchCount": 2,
           "mismatches": [
             {
               "token": "secondary",
@@ -345,6 +348,15 @@
               "sites": [
                 "eastbaytimes.com"
               ],
+              "figmaCallout": true
+            },
+            {
+              "token": "tertiary",
+              "design": "#e6411b",
+              "production": "#cd2709",
+              "productionSource": "div#page override",
+              "fix": "Change --tertiary from #cd2709 to #e6411b (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.",
+              "scope": "sub-theme",
               "figmaCallout": true
             }
           ],
@@ -446,7 +458,7 @@
           "inFigma": true,
           "figmaMode": "Petaluma Argus-Courier",
           "productionAudit": "2026-08-03",
-          "mismatchCount": 1,
+          "mismatchCount": 2,
           "mismatches": [
             {
               "token": "secondary",
@@ -454,6 +466,15 @@
               "production": "MISSING",
               "productionSource": "not set",
               "fix": "Define --secondary: #ffea00 (Customizer, div#page). It isn't set today.",
+              "scope": "sub-theme",
+              "figmaCallout": true
+            },
+            {
+              "token": "tertiary",
+              "design": "#2a81ce",
+              "production": "#006fb7",
+              "productionSource": "div#page override",
+              "fix": "Change --tertiary from #006fb7 to #2a81ce (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.",
               "scope": "sub-theme",
               "figmaCallout": true
             }
@@ -500,10 +521,10 @@
             },
             {
               "token": "tertiary",
-              "design": "#006fb7",
+              "design": "#2a81ce",
               "production": "#d10f14",
               "productionSource": "div#page override",
-              "fix": "Change --tertiary from #d10f14 to #006fb7 (Customizer, div#page).",
+              "fix": "Change --tertiary from #d10f14 to #2a81ce (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.",
               "scope": "sub-theme",
               "figmaCallout": true
             }
@@ -563,7 +584,7 @@
         "primary-dark": "#1c2551",
         "primary-darker": "#014a52",
         "secondary": "#98712a",
-        "tertiary": "#5f6264",
+        "tertiary": "#7b7e7f",
         "near-black": "#0a0908",
         "white": "#ffffff",
         "nav-text": "#0a0908",
@@ -578,12 +599,22 @@
           "inFigma": false,
           "figmaMode": null,
           "productionAudit": null,
-          "mismatchCount": 0,
-          "mismatches": [],
+          "mismatchCount": 1,
+          "mismatches": [
+            {
+              "token": "tertiary",
+              "design": "#7b7e7f",
+              "production": "#5f6264",
+              "productionSource": "div#page override (documented styles; not audited live)",
+              "fix": "Change --tertiary from #5f6264 to #7b7e7f (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.",
+              "scope": "sub-theme",
+              "figmaCallout": true
+            }
+          ],
           "sites": [
             "baltimoresun.com"
           ],
-          "note": "Uses its documented Figma styles as is. No production comparison is tracked."
+          "note": "Uses its documented Figma styles as is; no live production audit. Its tertiary changed 2026-12-03 (Karl, #5f6264 to #7b7e7f, so dark text passes), so that one fix is tracked against its documented value."
         }
       }
     },
@@ -595,7 +626,7 @@
         "primary-dark": "#004171",
         "primary-darker": "#04365a",
         "secondary": "#eaeaea",
-        "tertiary": "#5f6264",
+        "tertiary": "#7b7e7f",
         "near-black": "#0a0908",
         "white": "#ffffff",
         "nav-text": "#0a0908",
@@ -610,7 +641,7 @@
           "inFigma": false,
           "figmaMode": null,
           "productionAudit": "2026-08-03",
-          "mismatchCount": 3,
+          "mismatchCount": 4,
           "mismatches": [
             {
               "token": "primary-lighter",
@@ -636,6 +667,15 @@
               "production": "#014a52",
               "productionSource": "Theme default (inherited)",
               "fix": "Change --primary-darker from #014a52 to #04365a (Customizer, div#page).",
+              "scope": "sub-theme",
+              "figmaCallout": true
+            },
+            {
+              "token": "tertiary",
+              "design": "#7b7e7f",
+              "production": "#5f6264",
+              "productionSource": "div#page override",
+              "fix": "Change --tertiary from #5f6264 to #7b7e7f (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.",
               "scope": "sub-theme",
               "figmaCallout": true
             }
@@ -980,35 +1020,71 @@
           "name": "Chicago Tribune",
           "level": "sub-theme",
           "parentTheme": "Measured Vibrant",
-          "loads": "measuredvibrant.css (Measured Vibrant values; own Figma mode)",
+          "loads": "measuredvibrant.css (no Customizer override on div#page yet)",
           "inFigma": true,
           "figmaMode": "Chicago Tribune",
-          "productionAudit": null,
-          "mismatchCount": 2,
+          "productionAudit": "2026-11-18",
+          "mismatchCount": 6,
           "mismatches": [
             {
               "token": "primary-lighter",
-              "design": "#717fd1",
+              "design": "#1583db",
               "production": "MISSING",
               "productionSource": "inherits shared default #47b6ff",
-              "fix": "Define --primary-lighter: #717fd1 (measuredvibrant.css, body). It isn't set today; the page falls back to #47b6ff.",
-              "scope": "sub-theme (audited under Measured Vibrant)",
+              "fix": "Define --primary-lighter: #1583db (Customizer, div#page). It isn't set today; the page falls back to #47b6ff.",
+              "scope": "sub-theme",
+              "figmaCallout": true
+            },
+            {
+              "token": "primary-light",
+              "design": "#1378c8",
+              "production": "#5869ca",
+              "productionSource": "Measured Vibrant default (body)",
+              "fix": "Change --primary-light from #5869ca to #1378c8 (Customizer, div#page).",
+              "scope": "sub-theme",
+              "figmaCallout": true
+            },
+            {
+              "token": "primary",
+              "design": "#1063a5",
+              "production": "#3f51b5",
+              "productionSource": "Measured Vibrant default (body)",
+              "fix": "Change --primary from #3f51b5 to #1063a5 (Customizer, div#page).",
+              "scope": "sub-theme",
+              "figmaCallout": true
+            },
+            {
+              "token": "primary-dark",
+              "design": "#0e5995",
+              "production": "#32408f",
+              "productionSource": "Measured Vibrant default (body)",
+              "fix": "Change --primary-dark from #32408f to #0e5995 (Customizer, div#page).",
+              "scope": "sub-theme",
+              "figmaCallout": true
+            },
+            {
+              "token": "primary-darker",
+              "design": "#0c4b7e",
+              "production": "#171e44",
+              "productionSource": "Measured Vibrant default (body)",
+              "fix": "Change --primary-darker from #171e44 to #0c4b7e (Customizer, div#page).",
+              "scope": "sub-theme",
               "figmaCallout": true
             },
             {
               "token": "tertiary",
               "design": "#eb5300",
               "production": "#303f9f",
-              "productionSource": "Theme default (body)",
-              "fix": "Change --tertiary from #303f9f to #eb5300 (measuredvibrant.css, body).",
-              "scope": "sub-theme (audited under Measured Vibrant)",
+              "productionSource": "Measured Vibrant default (body)",
+              "fix": "Change --tertiary from #303f9f to #eb5300 (measuredvibrant.css, body; the Measured Vibrant theme fix covers it).",
+              "scope": "sub-theme",
               "figmaCallout": true
             }
           ],
           "sites": [
             "chicagotribune.com"
           ],
-          "note": "No style guide of its own; audited under Measured Vibrant, whose production callouts apply."
+          "note": "Own palette since 2026-11-18 (Karl; approved by Kristen 2026-11-18) and its own style guide on the Color Pallets page. Verified live 2026-11-18: loads measuredvibrant.css only, no Customizer override on div#page, so production still shows the Measured Vibrant defaults."
         }
       }
     },
@@ -1231,10 +1307,10 @@
             },
             {
               "token": "tertiary",
-              "design": "#6a54ca",
+              "design": "#836ae3",
               "production": "MISSING",
               "productionSource": "not set",
-              "fix": "Define --tertiary: #6a54ca (Customizer, div#page). It isn't set today.",
+              "fix": "Define --tertiary: #836ae3 (Customizer, div#page). It isn't set today. Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.",
               "scope": "sub-theme",
               "figmaCallout": true
             }
@@ -2208,7 +2284,7 @@
           "theme": "Bold Coastal",
           "subTheme": "The Mercury News + East Bay Times",
           "tokenSource": "color.theme.the-mercury-news-east-bay-times",
-          "mismatchCount": 1,
+          "mismatchCount": 2,
           "fixesFrom": "color.theme.the-mercury-news-east-bay-times"
         }
       }
@@ -2255,7 +2331,7 @@
           "theme": "Bold Coastal",
           "subTheme": "The Mercury News + East Bay Times",
           "tokenSource": "color.theme.the-mercury-news-east-bay-times",
-          "mismatchCount": 0,
+          "mismatchCount": 1,
           "fixesFrom": "color.theme.the-mercury-news-east-bay-times"
         }
       }
@@ -4881,7 +4957,7 @@
           "theme": "Bold Coastal",
           "subTheme": "Petaluma Argus-Courier",
           "tokenSource": "color.theme.petaluma-argus-courier",
-          "mismatchCount": 1,
+          "mismatchCount": 2,
           "fixesFrom": "color.theme.petaluma-argus-courier"
         }
       }
@@ -5175,7 +5251,7 @@
           "theme": "Bold Coastal",
           "subTheme": "Capital Gazette",
           "tokenSource": "color.theme.capital-gazette",
-          "mismatchCount": 3,
+          "mismatchCount": 4,
           "fixesFrom": "color.theme.capital-gazette"
         }
       }
@@ -5225,7 +5301,7 @@
           "theme": "Measured Vibrant",
           "subTheme": "Chicago Tribune",
           "tokenSource": "color.theme.chicago-tribune",
-          "mismatchCount": 2,
+          "mismatchCount": 6,
           "fixesFrom": "color.theme.chicago-tribune"
         }
       }
@@ -5412,8 +5488,9 @@
           "theme": "Bold Coastal",
           "subTheme": "The Baltimore Sun",
           "tokenSource": "color.theme.the-baltimore-sun",
-          "mismatchCount": 0,
-          "note": "Uses its documented Figma styles as is."
+          "mismatchCount": 1,
+          "fixesFrom": "color.theme.the-baltimore-sun",
+          "note": "Uses its documented Figma styles as is; its tertiary changed 2026-12-03 (one fix)."
         }
       }
     },

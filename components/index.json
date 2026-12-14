@@ -2,6 +2,70 @@
   "$description": "Components exported by scripts/component-export/export.py (EXPORT-STANDARD.md section 7). Never edit by hand.",
   "components": [
     {
+      "slug": "alert-level",
+      "name": "AlertLevel",
+      "group": "account",
+      "layer": "core",
+      "path": "components/core/alert-level/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7594:29470",
+        "set": "AlertLevel"
+      },
+      "variants": 8,
+      "instances": 98,
+      "knownIssues": 1,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "user-image",
+      "name": "UserImage",
+      "group": "account",
+      "layer": "core",
+      "path": "components/core/user-image/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7594:29516",
+        "set": "UserImage"
+      },
+      "variants": 12,
+      "instances": 69,
+      "knownIssues": 3,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "user-pic",
+      "name": "UserPic",
+      "group": "account",
+      "layer": "core",
+      "path": "components/core/user-pic/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7594:29564",
+        "set": "UserPic"
+      },
+      "variants": 6,
+      "instances": 43,
+      "knownIssues": 1,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "user-status",
+      "name": "UserStatus",
+      "group": "account",
+      "layer": "core",
+      "path": "components/core/user-status/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7594:29617",
+        "set": "UserStatus"
+      },
+      "variants": 4,
+      "instances": 6,
+      "knownIssues": 2,
+      "exported": "2026-11-25"
+    },
+    {
       "slug": "action-button",
       "name": "Action Button",
       "group": "buttons",
@@ -13,9 +77,9 @@
         "set": "Button Action"
       },
       "variants": 4,
-      "instances": 4,
+      "instances": 94,
       "knownIssues": 4,
-      "exported": "2026-10-28"
+      "exported": "2026-11-25"
     },
     {
       "slug": "button-linkstyle",
@@ -28,10 +92,10 @@
         "node": "5428:3953",
         "set": "Button Linkstyle"
       },
-      "variants": 24,
-      "instances": 85,
+      "variants": 30,
+      "instances": 129,
       "knownIssues": 1,
-      "exported": "2026-10-28"
+      "exported": "2026-11-25"
     },
     {
       "slug": "button-primary",
@@ -44,10 +108,10 @@
         "node": "5328:15928",
         "set": "Button Primary"
       },
-      "variants": 24,
-      "instances": 116,
+      "variants": 36,
+      "instances": 135,
       "knownIssues": 0,
-      "exported": "2026-10-28"
+      "exported": "2026-12-04"
     },
     {
       "slug": "button-secondary",
@@ -63,7 +127,23 @@
       "variants": 24,
       "instances": 4,
       "knownIssues": 0,
-      "exported": "2026-10-28"
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "button-social-login",
+      "name": "Button Social-Login",
+      "group": "buttons",
+      "layer": "core",
+      "path": "components/core/button-social-login/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "6516:5394",
+        "set": "Button Social-Login"
+      },
+      "variants": 50,
+      "instances": 124,
+      "knownIssues": 2,
+      "exported": "2026-12-08"
     },
     {
       "slug": "button-tertiary",
@@ -76,10 +156,10 @@
         "node": "5333:16089",
         "set": "Button Tertiary"
       },
-      "variants": 24,
-      "instances": 18,
+      "variants": 36,
+      "instances": 40,
       "knownIssues": 0,
-      "exported": "2026-10-28"
+      "exported": "2026-12-01"
     },
     {
       "slug": "in-line-close",
@@ -92,10 +172,10 @@
         "node": "5335:16200",
         "set": "Button In-Line Close"
       },
-      "variants": 4,
-      "instances": 112,
+      "variants": 5,
+      "instances": 165,
       "knownIssues": 2,
-      "exported": "2026-10-28"
+      "exported": "2026-11-25"
     },
     {
       "slug": "non-button-hyperlink",
@@ -109,9 +189,9 @@
         "set": "Hyperlink"
       },
       "variants": 4,
-      "instances": 8,
+      "instances": 122,
       "knownIssues": 1,
-      "exported": "2026-10-28"
+      "exported": "2026-11-25"
     },
     {
       "slug": "pop-up-modal-close",
@@ -125,9 +205,393 @@
         "set": "Button Modal Close"
       },
       "variants": 4,
-      "instances": 31,
+      "instances": 11,
       "knownIssues": 2,
-      "exported": "2026-10-28"
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "body",
+      "name": "Body",
+      "group": "embedded-login",
+      "layer": "core",
+      "path": "components/core/body/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7654:675",
+        "set": "Body"
+      },
+      "variants": 10,
+      "instances": 39,
+      "knownIssues": 2,
+      "exported": "2026-12-09"
+    },
+    {
+      "slug": "error-banner",
+      "name": "Error banner",
+      "group": "embedded-login",
+      "layer": "core",
+      "path": "components/core/error-banner/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7654:792",
+        "set": "Error banner"
+      },
+      "variants": 16,
+      "instances": 49,
+      "knownIssues": 1,
+      "exported": "2026-12-09"
+    },
+    {
+      "slug": "footer-sticky",
+      "name": "Footer STICKY",
+      "group": "embedded-login",
+      "layer": "core",
+      "path": "components/core/footer-sticky/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7654:664",
+        "set": "Footer STICKY"
+      },
+      "variants": 1,
+      "instances": 24,
+      "knownIssues": 2,
+      "exported": "2026-12-09"
+    },
+    {
+      "slug": "header-sticky",
+      "name": "Header STICKY",
+      "group": "embedded-login",
+      "layer": "core",
+      "path": "components/core/header-sticky/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7654:642",
+        "set": "Header STICKY"
+      },
+      "variants": 1,
+      "instances": 29,
+      "knownIssues": 2,
+      "exported": "2026-12-09"
+    },
+    {
+      "slug": "login-panel",
+      "name": "Login Panel",
+      "group": "embedded-login",
+      "layer": "core",
+      "path": "components/core/login-panel/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7654:903",
+        "set": "Login Panel"
+      },
+      "variants": 12,
+      "instances": 10,
+      "knownIssues": 3,
+      "exported": "2026-12-08"
+    },
+    {
+      "slug": "scroll-indicator",
+      "name": "Scroll indicator",
+      "group": "embedded-login",
+      "layer": "core",
+      "path": "components/core/scroll-indicator/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7654:809",
+        "set": "Scroll indicator"
+      },
+      "variants": 3,
+      "instances": 45,
+      "knownIssues": 0,
+      "exported": "2026-12-09"
+    },
+    {
+      "slug": "social-login-buttons",
+      "name": "Social Login Buttons",
+      "group": "embedded-login",
+      "layer": "core",
+      "path": "components/core/social-login-buttons/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7654:783",
+        "set": "Social Login Buttons"
+      },
+      "variants": 2,
+      "instances": 30,
+      "knownIssues": 1,
+      "exported": "2026-12-09"
+    },
+    {
+      "slug": "spinner",
+      "name": "Spinner",
+      "group": "feedback",
+      "layer": "core",
+      "path": "components/core/spinner/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7673:28421",
+        "set": "Spinner"
+      },
+      "variants": 4,
+      "instances": 19,
+      "knownIssues": 0,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "address-block",
+      "name": "Form Field Assembly / Address block",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/address-block/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7003:28741",
+        "set": "Form Field Assembly / Address block"
+      },
+      "variants": 2,
+      "instances": 0,
+      "knownIssues": 1,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "cc-details",
+      "name": "Form Field Assembly / CC details",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/cc-details/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7003:28816",
+        "set": "Form Field Assembly / CC details"
+      },
+      "variants": 2,
+      "instances": 6,
+      "knownIssues": 1,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "checkbox",
+      "name": "CheckBox",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/checkbox/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "4693:690",
+        "set": "CheckBox"
+      },
+      "variants": 15,
+      "instances": 35,
+      "knownIssues": 2,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "checkbox-terms",
+      "name": "Form Field Assembly / Checkbox + Terms",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/checkbox-terms/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7003:29236",
+        "set": "Form Field Assembly / Checkbox + Terms"
+      },
+      "variants": 2,
+      "instances": 15,
+      "knownIssues": 1,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "code-box",
+      "name": "Code Box",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/code-box/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "6964:7032",
+        "set": "Code Box"
+      },
+      "variants": 14,
+      "instances": 60,
+      "knownIssues": 1,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "dropdown-menu",
+      "name": "Dropdown Menu",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/dropdown-menu/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7543:1880",
+        "set": "Dropdown Menu"
+      },
+      "variants": 12,
+      "instances": 38,
+      "knownIssues": 1,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "dropdown-menu-item",
+      "name": "Dropdown Menu Item",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/dropdown-menu-item/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7543:1879",
+        "set": "Dropdown Menu Item"
+      },
+      "variants": 8,
+      "instances": 27,
+      "knownIssues": 1,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "form-field",
+      "name": "Form Field",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/form-field/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "6963:6863",
+        "set": "Form Field"
+      },
+      "variants": 14,
+      "instances": 201,
+      "knownIssues": 2,
+      "exported": "2026-12-09"
+    },
+    {
+      "slug": "name-pair",
+      "name": "Form Field Assembly / Name pair",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/name-pair/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7003:28636",
+        "set": "Form Field Assembly / Name pair"
+      },
+      "variants": 2,
+      "instances": 0,
+      "knownIssues": 1,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "password",
+      "name": "Form Field Assembly / Password",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/password/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7003:28940",
+        "set": "Form Field Assembly / Password"
+      },
+      "variants": 2,
+      "instances": 12,
+      "knownIssues": 1,
+      "exported": "2026-12-09"
+    },
+    {
+      "slug": "password-requirement",
+      "name": "Password Requirement",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/password-requirement/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7672:27628",
+        "set": "Password Requirement"
+      },
+      "variants": 4,
+      "instances": 33,
+      "knownIssues": 0,
+      "exported": "2026-12-08"
+    },
+    {
+      "slug": "radio-button",
+      "name": "Radio Button",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/radio-button/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7589:29335",
+        "set": "Radio Button"
+      },
+      "variants": 20,
+      "instances": 6,
+      "knownIssues": 3,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "toggle-switch",
+      "name": "Toggle Switch",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/toggle-switch/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "5216:61",
+        "set": "Toggle Switch"
+      },
+      "variants": 20,
+      "instances": 35,
+      "knownIssues": 4,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "verification-code",
+      "name": "Form Field Assembly / Verification Code",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/verification-code/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7003:29223",
+        "set": "Form Field Assembly / Verification Code"
+      },
+      "variants": 2,
+      "instances": 4,
+      "knownIssues": 1,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "zip-phone",
+      "name": "Form Field Assembly / Zip + Phone",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/zip-phone/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7003:28666",
+        "set": "Form Field Assembly / Zip + Phone"
+      },
+      "variants": 2,
+      "instances": 0,
+      "knownIssues": 1,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "zip-street",
+      "name": "Form Field Assembly / Zip + Street #",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/zip-street/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7003:28651",
+        "set": "Form Field Assembly / Zip + Street #"
+      },
+      "variants": 2,
+      "instances": 0,
+      "knownIssues": 1,
+      "exported": "2026-11-25"
     },
     {
       "slug": "inline-message-dashsubsnonsub",
@@ -143,7 +607,71 @@
       "variants": 1,
       "instances": 3,
       "knownIssues": 2,
-      "exported": "2026-10-28"
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "inline-panel",
+      "name": "InLine Panel",
+      "group": "in-line-content",
+      "layer": "core",
+      "path": "components/core/inline-panel/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7870:17486",
+        "set": "InLine Panel"
+      },
+      "variants": 2,
+      "instances": 0,
+      "knownIssues": 2,
+      "exported": "2026-12-09"
+    },
+    {
+      "slug": "message-box",
+      "name": "Message box",
+      "group": "in-line-content",
+      "layer": "core",
+      "path": "components/core/message-box/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7870:17287",
+        "set": "Message box"
+      },
+      "variants": 42,
+      "instances": 80,
+      "knownIssues": 3,
+      "exported": "2026-12-10"
+    },
+    {
+      "slug": "regiwall",
+      "name": "Regiwall",
+      "group": "in-line-content",
+      "layer": "core",
+      "path": "components/core/regiwall/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7654:18867",
+        "set": "Regiwall"
+      },
+      "variants": 5,
+      "instances": 1,
+      "knownIssues": 3,
+      "exported": "2026-12-08"
+    },
+    {
+      "slug": "status-notice",
+      "name": "Status Notice",
+      "group": "in-line-content",
+      "layer": "core",
+      "path": "components/core/status-notice/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7874:33517",
+        "set": "Status Notice"
+      },
+      "variants": 4,
+      "instances": 0,
+      "knownIssues": 2,
+      "exported": "2026-12-09"
     },
     {
       "slug": "modals-center",
@@ -157,25 +685,25 @@
         "set": "ModalsCenter"
       },
       "variants": 6,
-      "instances": 11,
-      "knownIssues": 3,
-      "exported": "2026-10-28"
+      "instances": 12,
+      "knownIssues": 2,
+      "exported": "2026-12-03"
     },
     {
-      "slug": "modals-offset",
-      "name": "ModalsOffset",
+      "slug": "popover",
+      "name": "Popover",
       "group": "overlays",
       "layer": "core",
-      "path": "components/core/modals-offset/",
+      "path": "components/core/popover/",
       "figma": {
         "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
-        "node": "6497:6263",
-        "set": "ModalsOffset"
+        "node": "7574:28804",
+        "set": "Popover"
       },
-      "variants": 9,
-      "instances": 0,
-      "knownIssues": 2,
-      "exported": "2026-10-28"
+      "variants": 2,
+      "instances": 2,
+      "knownIssues": 1,
+      "exported": "2026-11-25"
     },
     {
       "slug": "tooltip",
@@ -191,7 +719,7 @@
       "variants": 4,
       "instances": 1,
       "knownIssues": 2,
-      "exported": "2026-10-28"
+      "exported": "2026-11-25"
     },
     {
       "slug": "ad-blocks",
@@ -205,9 +733,9 @@
         "set": "Ad Blocks"
       },
       "variants": 37,
-      "instances": 241,
+      "instances": 245,
       "knownIssues": 6,
-      "exported": "2026-10-30"
+      "exported": "2026-11-25"
     },
     {
       "slug": "article-author",
@@ -221,9 +749,9 @@
         "set": "Article Author"
       },
       "variants": 1,
-      "instances": 46,
+      "instances": 44,
       "knownIssues": 1,
-      "exported": "2026-10-28"
+      "exported": "2026-11-25"
     },
     {
       "slug": "article-section-kicker",
@@ -237,9 +765,9 @@
         "set": "Article Section Kicker"
       },
       "variants": 1,
-      "instances": 46,
+      "instances": 44,
       "knownIssues": 1,
-      "exported": "2026-10-28"
+      "exported": "2026-11-25"
     },
     {
       "slug": "article-status-badge",
@@ -255,7 +783,7 @@
       "variants": 3,
       "instances": 248,
       "knownIssues": 3,
-      "exported": "2026-11-03"
+      "exported": "2026-11-25"
     },
     {
       "slug": "article-timestamp",
@@ -269,9 +797,25 @@
         "set": "Article Timestamp"
       },
       "variants": 1,
-      "instances": 48,
+      "instances": 46,
       "knownIssues": 0,
-      "exported": "2026-10-28"
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "related-article-card",
+      "name": "RelatedArticleCard",
+      "group": "article-parts",
+      "layer": "wordpress",
+      "path": "components/wordpress/related-article-card/",
+      "figma": {
+        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
+        "node": "1252:4225",
+        "set": "RelatedArticleCard"
+      },
+      "variants": 16,
+      "instances": 40,
+      "knownIssues": 3,
+      "exported": "2026-12-04"
     },
     {
       "slug": "related-article-list-item",
@@ -287,7 +831,23 @@
       "variants": 1,
       "instances": 75,
       "knownIssues": 5,
-      "exported": "2026-11-02"
+      "exported": "2026-12-04"
+    },
+    {
+      "slug": "related-articles-images",
+      "name": "RelatedArticlesImages",
+      "group": "article-parts",
+      "layer": "wordpress",
+      "path": "components/wordpress/related-articles-images/",
+      "figma": {
+        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
+        "node": "1232:2925",
+        "set": "RelatedArticlesImages"
+      },
+      "variants": 8,
+      "instances": 0,
+      "knownIssues": 3,
+      "exported": "2026-12-04"
     },
     {
       "slug": "blocks-article-row",
@@ -303,7 +863,7 @@
       "variants": 9,
       "instances": 0,
       "knownIssues": 1,
-      "exported": "2026-10-30"
+      "exported": "2026-12-10"
     },
     {
       "slug": "blocks-card",
@@ -319,7 +879,7 @@
       "variants": 3,
       "instances": 0,
       "knownIssues": 2,
-      "exported": "2026-10-30"
+      "exported": "2026-12-10"
     },
     {
       "slug": "blocks-footer",
@@ -334,8 +894,8 @@
       },
       "variants": 5,
       "instances": 0,
-      "knownIssues": 3,
-      "exported": "2026-10-30"
+      "knownIssues": 4,
+      "exported": "2026-11-25"
     },
     {
       "slug": "blocks-lead-article-card",
@@ -351,7 +911,55 @@
       "variants": 12,
       "instances": 0,
       "knownIssues": 2,
-      "exported": "2026-10-30"
+      "exported": "2026-12-10"
+    },
+    {
+      "slug": "button-save",
+      "name": "Button_Save",
+      "group": "buttons",
+      "layer": "wordpress",
+      "path": "components/wordpress/button-save/",
+      "figma": {
+        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
+        "node": "3788:44251",
+        "set": "Button_Save"
+      },
+      "variants": 8,
+      "instances": 19,
+      "knownIssues": 0,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "social-buttons",
+      "name": "SocialButtons",
+      "group": "buttons",
+      "layer": "wordpress",
+      "path": "components/wordpress/social-buttons/",
+      "figma": {
+        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
+        "node": "3788:44356",
+        "set": "SocialButtons"
+      },
+      "variants": 5,
+      "instances": 14,
+      "knownIssues": 0,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "social-media-button",
+      "name": "Social Media Button",
+      "group": "buttons",
+      "layer": "wordpress",
+      "path": "components/wordpress/social-media-button/",
+      "figma": {
+        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
+        "node": "3788:44313",
+        "set": "Social Media Button"
+      },
+      "variants": 120,
+      "instances": 238,
+      "knownIssues": 1,
+      "exported": "2026-11-25"
     },
     {
       "slug": "1col-article-card",
@@ -367,7 +975,7 @@
       "variants": 2,
       "instances": 56,
       "knownIssues": 1,
-      "exported": "2026-11-02"
+      "exported": "2026-11-25"
     },
     {
       "slug": "gallery-icon-badge",
@@ -381,9 +989,9 @@
         "set": "Gallery Icon Badge"
       },
       "variants": 4,
-      "instances": 108,
+      "instances": 103,
       "knownIssues": 3,
-      "exported": "2026-10-28"
+      "exported": "2026-11-25"
     },
     {
       "slug": "horizontal-feature-card",
@@ -399,7 +1007,7 @@
       "variants": 4,
       "instances": 32,
       "knownIssues": 3,
-      "exported": "2026-11-02"
+      "exported": "2026-11-25"
     },
     {
       "slug": "horizontal-thumbnail-card",
@@ -413,9 +1021,9 @@
         "set": "Horizontal Thumbnail Card"
       },
       "variants": 3,
-      "instances": 43,
+      "instances": 72,
       "knownIssues": 1,
-      "exported": "2026-10-30"
+      "exported": "2026-11-25"
     },
     {
       "slug": "topzone-article-card",
@@ -431,7 +1039,7 @@
       "variants": 5,
       "instances": 44,
       "knownIssues": 4,
-      "exported": "2026-11-03"
+      "exported": "2026-11-25"
     },
     {
       "slug": "zone-1-lead-article-card",
@@ -447,7 +1055,7 @@
       "variants": 6,
       "instances": 11,
       "knownIssues": 3,
-      "exported": "2026-11-02"
+      "exported": "2026-12-04"
     },
     {
       "slug": "zone-1-slideshow",
@@ -463,7 +1071,7 @@
       "variants": 3,
       "instances": 15,
       "knownIssues": 3,
-      "exported": "2026-10-28"
+      "exported": "2026-11-25"
     },
     {
       "slug": "blueconic-block",
@@ -479,7 +1087,7 @@
       "variants": 3,
       "instances": 6,
       "knownIssues": 4,
-      "exported": "2026-11-02"
+      "exported": "2026-11-25"
     },
     {
       "slug": "blueconic-list-item",
@@ -493,9 +1101,25 @@
         "set": "Blueconic List Item"
       },
       "variants": 2,
-      "instances": 110,
+      "instances": 120,
       "knownIssues": 4,
-      "exported": "2026-11-02"
+      "exported": "2026-12-04"
+    },
+    {
+      "slug": "breaking-news-banner",
+      "name": "Breaking News Banner",
+      "group": "homepage",
+      "layer": "wordpress",
+      "path": "components/wordpress/breaking-news-banner/",
+      "figma": {
+        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
+        "node": "506:5632",
+        "set": "Breaking News Banner"
+      },
+      "variants": 3,
+      "instances": 15,
+      "knownIssues": 6,
+      "exported": "2026-11-25"
     },
     {
       "slug": "feature-list-content-block",
@@ -511,7 +1135,7 @@
       "variants": 4,
       "instances": 28,
       "knownIssues": 3,
-      "exported": "2026-11-02"
+      "exported": "2026-11-25"
     },
     {
       "slug": "headline-list-item",
@@ -527,7 +1151,7 @@
       "variants": 3,
       "instances": 192,
       "knownIssues": 3,
-      "exported": "2026-11-02"
+      "exported": "2026-11-25"
     },
     {
       "slug": "latest-headlines",
@@ -543,7 +1167,7 @@
       "variants": 3,
       "instances": 11,
       "knownIssues": 4,
-      "exported": "2026-11-03"
+      "exported": "2026-11-25"
     },
     {
       "slug": "latest-headlines-list-item",
@@ -559,7 +1183,7 @@
       "variants": 3,
       "instances": 112,
       "knownIssues": 5,
-      "exported": "2026-11-03"
+      "exported": "2026-12-04"
     },
     {
       "slug": "newsletter-signup",
@@ -575,7 +1199,7 @@
       "variants": 2,
       "instances": 14,
       "knownIssues": 4,
-      "exported": "2026-11-02"
+      "exported": "2026-11-25"
     },
     {
       "slug": "photos-block",
@@ -591,7 +1215,7 @@
       "variants": 5,
       "instances": 6,
       "knownIssues": 4,
-      "exported": "2026-11-02"
+      "exported": "2026-11-25"
     },
     {
       "slug": "section-rail-card-narrow",
@@ -607,7 +1231,7 @@
       "variants": 2,
       "instances": 30,
       "knownIssues": 4,
-      "exported": "2026-11-02"
+      "exported": "2026-11-25"
     },
     {
       "slug": "section-rail-card-wide",
@@ -623,7 +1247,7 @@
       "variants": 4,
       "instances": 24,
       "knownIssues": 3,
-      "exported": "2026-11-02"
+      "exported": "2026-11-25"
     },
     {
       "slug": "section-title-eyebrow",
@@ -637,9 +1261,9 @@
         "set": "Section Title / Eyebrow"
       },
       "variants": 2,
-      "instances": 105,
+      "instances": 96,
       "knownIssues": 2,
-      "exported": "2026-10-28"
+      "exported": "2026-11-25"
     },
     {
       "slug": "show-more-affordance",
@@ -655,7 +1279,7 @@
       "variants": 1,
       "instances": 13,
       "knownIssues": 2,
-      "exported": "2026-10-28"
+      "exported": "2026-11-25"
     },
     {
       "slug": "top-zone-block",
@@ -671,7 +1295,7 @@
       "variants": 5,
       "instances": 6,
       "knownIssues": 4,
-      "exported": "2026-11-03"
+      "exported": "2026-11-25"
     },
     {
       "slug": "account-menu",
@@ -684,10 +1308,10 @@
         "node": "910:16425",
         "set": "AccountMenu"
       },
-      "variants": 21,
-      "instances": 246,
-      "knownIssues": 3,
-      "exported": "2026-10-30"
+      "variants": 7,
+      "instances": 253,
+      "knownIssues": 4,
+      "exported": "2026-11-25"
     },
     {
       "slug": "footer",
@@ -701,41 +1325,9 @@
         "set": "Footer"
       },
       "variants": 5,
-      "instances": 43,
+      "instances": 39,
       "knownIssues": 3,
-      "exported": "2026-10-30"
-    },
-    {
-      "slug": "homepage-tab",
-      "name": "Homepage Tab",
-      "group": "navigation",
-      "layer": "wordpress",
-      "path": "components/wordpress/homepage-tab/",
-      "figma": {
-        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
-        "node": "3629:44949",
-        "set": "Homepage Tab"
-      },
-      "variants": 4,
-      "instances": 6,
-      "knownIssues": 0,
-      "exported": "2026-10-28"
-    },
-    {
-      "slug": "homepage-tabs",
-      "name": "Homepage Tabs",
-      "group": "navigation",
-      "layer": "wordpress",
-      "path": "components/wordpress/homepage-tabs/",
-      "figma": {
-        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
-        "node": "3629:44974",
-        "set": "Homepage Tabs"
-      },
-      "variants": 2,
-      "instances": 0,
-      "knownIssues": 0,
-      "exported": "2026-10-28"
+      "exported": "2026-11-25"
     },
     {
       "slug": "masthead",
@@ -748,10 +1340,10 @@
         "node": "456:2572",
         "set": "Masthead"
       },
-      "variants": 90,
-      "instances": 70,
-      "knownIssues": 9,
-      "exported": "2026-11-03"
+      "variants": 110,
+      "instances": 68,
+      "knownIssues": 12,
+      "exported": "2026-12-04"
     },
     {
       "slug": "search-bar",
@@ -765,9 +1357,9 @@
         "set": "SearchBar"
       },
       "variants": 2,
-      "instances": 373,
+      "instances": 386,
       "knownIssues": 2,
-      "exported": "2026-10-30"
+      "exported": "2026-11-25"
     },
     {
       "slug": "section-menu",
@@ -780,10 +1372,26 @@
         "node": "456:5837",
         "set": "SectionMenu"
       },
-      "variants": 15,
-      "instances": 237,
-      "knownIssues": 1,
-      "exported": "2026-10-30"
+      "variants": 20,
+      "instances": 239,
+      "knownIssues": 2,
+      "exported": "2026-11-25"
+    },
+    {
+      "slug": "section-menu-group",
+      "name": "SectionMenuGroup",
+      "group": "navigation",
+      "layer": "wordpress",
+      "path": "components/wordpress/section-menu-group/",
+      "figma": {
+        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
+        "node": "3740:29156",
+        "set": "SectionMenuGroup"
+      },
+      "variants": 2,
+      "instances": 135,
+      "knownIssues": 2,
+      "exported": "2026-11-25"
     },
     {
       "slug": "section-menu-header",
@@ -797,9 +1405,9 @@
         "set": "SectionMenuHeader"
       },
       "variants": 6,
-      "instances": 254,
-      "knownIssues": 1,
-      "exported": "2026-10-30"
+      "instances": 261,
+      "knownIssues": 2,
+      "exported": "2026-11-25"
     },
     {
       "slug": "section-menu-item",
@@ -812,58 +1420,106 @@
         "node": "456:5781",
         "set": "SectionMenuItem"
       },
-      "variants": 9,
-      "instances": 159,
-      "knownIssues": 2,
-      "exported": "2026-10-30"
+      "variants": 27,
+      "instances": 1064,
+      "knownIssues": 3,
+      "exported": "2026-11-25"
     },
     {
-      "slug": "user-image",
-      "name": "UserImage",
+      "slug": "skip-link",
+      "name": "Skip Link",
       "group": "navigation",
       "layer": "wordpress",
-      "path": "components/wordpress/user-image/",
+      "path": "components/wordpress/skip-link/",
       "figma": {
         "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
-        "node": "456:5708",
-        "set": "UserImage"
+        "node": "3921:53243",
+        "set": "Skip Link"
       },
-      "variants": 12,
-      "instances": 259,
+      "variants": 2,
+      "instances": 178,
       "knownIssues": 2,
-      "exported": "2026-10-30"
+      "exported": "2026-12-02"
     },
     {
-      "slug": "user-pic",
-      "name": "UserPic",
+      "slug": "tab-nav",
+      "name": "Tab Nav",
       "group": "navigation",
       "layer": "wordpress",
-      "path": "components/wordpress/user-pic/",
+      "path": "components/wordpress/tab-nav/",
       "figma": {
         "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
-        "node": "456:5674",
-        "set": "UserPic"
+        "node": "3629:44974",
+        "set": "Tab Nav"
       },
-      "variants": 6,
-      "instances": 253,
-      "knownIssues": 0,
-      "exported": "2026-10-30"
+      "variants": 8,
+      "instances": 1,
+      "knownIssues": 1,
+      "exported": "2026-11-30"
     },
     {
-      "slug": "user-status",
-      "name": "UserStatus",
+      "slug": "tab-nav-item",
+      "name": "Tab Nav Item",
       "group": "navigation",
       "layer": "wordpress",
-      "path": "components/wordpress/user-status/",
+      "path": "components/wordpress/tab-nav-item/",
       "figma": {
         "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
-        "node": "456:5728",
-        "set": "UserStatus"
+        "node": "3629:44949",
+        "set": "Tab Nav Item"
       },
       "variants": 4,
-      "instances": 274,
+      "instances": 94,
+      "knownIssues": 0,
+      "exported": "2026-11-30"
+    },
+    {
+      "slug": "top-nav",
+      "name": "Top Nav",
+      "group": "navigation",
+      "layer": "wordpress",
+      "path": "components/wordpress/top-nav/",
+      "figma": {
+        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
+        "node": "3949:47041",
+        "set": "Top Nav"
+      },
+      "variants": 1,
+      "instances": 21,
+      "knownIssues": 3,
+      "exported": "2026-12-03"
+    },
+    {
+      "slug": "top-nav-item",
+      "name": "Top Nav Item",
+      "group": "navigation",
+      "layer": "wordpress",
+      "path": "components/wordpress/top-nav-item/",
+      "figma": {
+        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
+        "node": "3949:47039",
+        "set": "Top Nav Item"
+      },
+      "variants": 1,
+      "instances": 242,
       "knownIssues": 2,
-      "exported": "2026-10-30"
+      "exported": "2026-12-03"
+    },
+    {
+      "slug": "trending-bar",
+      "name": "Trending Bar",
+      "group": "navigation",
+      "layer": "wordpress",
+      "path": "components/wordpress/trending-bar/",
+      "figma": {
+        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
+        "node": "3965:51490",
+        "set": "Trending Bar"
+      },
+      "variants": 1,
+      "instances": 17,
+      "knownIssues": 3,
+      "exported": "2026-12-04"
     },
     {
       "slug": "weather-bug",
@@ -876,10 +1532,10 @@
         "node": "654:10020",
         "set": "Weather Bug"
       },
-      "variants": 2,
-      "instances": 39,
+      "variants": 4,
+      "instances": 63,
       "knownIssues": 3,
-      "exported": "2026-10-30"
+      "exported": "2026-11-25"
     }
   ]
 }

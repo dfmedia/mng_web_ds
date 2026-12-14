@@ -384,16 +384,16 @@
         "$value": {
           "colorSpace": "srgb",
           "components": [
-            0,
-            0.5098,
-            0.5608
+            0.1098,
+            0.5412,
+            0.5922
           ],
           "alpha": 1,
-          "hex": "#00828f"
+          "hex": "#1c8a97"
         },
         "$extensions": {
           "com.mng": {
-            "rgba": "rgba(0, 130, 143, 1)",
+            "rgba": "rgba(28, 138, 151, 1)",
             "figma": {
               "file": "MNG Web Design System",
               "collection": "Colors",
@@ -432,7 +432,7 @@
               "verified": "2026-08-03",
               "matches": false,
               "productionValue": "#ff5722",
-              "fix": "Change --tertiary from #ff5722 to #00828f (modernearthy.css, body).",
+              "fix": "Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.",
               "differencesEntry": 5
             }
           }

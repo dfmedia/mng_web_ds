@@ -1332,7 +1332,7 @@
           "loads": "boldcoastal.css + Customizer override (div#page)",
           "figmaMode": "The Mercury News + East Bay Times",
           "productionAudit": "2026-08-03",
-          "mismatchCount": 1,
+          "mismatchCount": 2,
           "sites": [
             "mercurynews.com",
             "eastbaytimes.com"
@@ -1358,7 +1358,7 @@
           "loads": "boldcoastal.css + Customizer override (div#page)",
           "figmaMode": "Petaluma Argus-Courier",
           "productionAudit": "2026-08-03",
-          "mismatchCount": 1,
+          "mismatchCount": 2,
           "sites": [
             "petalumanews.com"
           ]
@@ -1395,11 +1395,11 @@
           "loads": "boldcoastal.css + Customizer override (div#page)",
           "figmaMode": null,
           "productionAudit": null,
-          "mismatchCount": 0,
+          "mismatchCount": 1,
           "sites": [
             "baltimoresun.com"
           ],
-          "note": "Uses its documented Figma styles as is. No production comparison is tracked."
+          "note": "Uses its documented Figma styles as is; no live production audit. Its tertiary changed 2026-12-03 (Karl, #5f6264 to #7b7e7f, so dark text passes), so that one fix is tracked against its documented value."
         },
         "capital-gazette": {
           "name": "Capital Gazette",
@@ -1408,7 +1408,7 @@
           "loads": "boldcoastal.css + Customizer override (div#page)",
           "figmaMode": null,
           "productionAudit": "2026-08-03",
-          "mismatchCount": 3,
+          "mismatchCount": 4,
           "sites": [
             "capitalgazette.com"
           ]
@@ -1505,14 +1505,14 @@
           "name": "Chicago Tribune",
           "level": "sub-theme",
           "parentTheme": "measured-vibrant",
-          "loads": "measuredvibrant.css (Measured Vibrant values; own Figma mode)",
+          "loads": "measuredvibrant.css (no Customizer override on div#page yet)",
           "figmaMode": "Chicago Tribune",
-          "productionAudit": null,
-          "mismatchCount": 2,
+          "productionAudit": "2026-11-18",
+          "mismatchCount": 6,
           "sites": [
             "chicagotribune.com"
           ],
-          "note": "No style guide of its own; audited under Measured Vibrant, whose production callouts apply."
+          "note": "Own palette since 2026-11-18 (Karl; approved by Kristen 2026-11-18) and its own style guide on the Color Pallets page. Verified live 2026-11-18: loads measuredvibrant.css only, no Customizer override on div#page, so production still shows the Measured Vibrant defaults."
         },
         "south-florida-sun-sentinel": {
           "name": "South Florida Sun Sentinel",
@@ -1837,7 +1837,7 @@
             "bold-coastal",
             "the-mercury-news-east-bay-times"
           ],
-          "mismatchCount": 1
+          "mismatchCount": 2
         },
         "mercurynews.com": {
           "publication": "The Mercury News",
@@ -1850,7 +1850,7 @@
             "bold-coastal",
             "the-mercury-news-east-bay-times"
           ],
-          "mismatchCount": 0
+          "mismatchCount": 1
         },
         "siliconvalley.com": {
           "publication": "Silicon Valley",
@@ -2591,7 +2591,7 @@
             "bold-coastal",
             "petaluma-argus-courier"
           ],
-          "mismatchCount": 1
+          "mismatchCount": 2
         },
         "pressdemocrat.com": {
           "publication": "The Press Democrat",
@@ -2675,7 +2675,7 @@
             "bold-coastal",
             "capital-gazette"
           ],
-          "mismatchCount": 3
+          "mismatchCount": 4
         },
         "chicagotribune.com": {
           "publication": "Chicago Tribune",
@@ -2688,7 +2688,7 @@
             "measured-vibrant",
             "chicago-tribune"
           ],
-          "mismatchCount": 2,
+          "mismatchCount": 6,
           "overrides": "sites/chicagotribune-com.tokens.json"
         },
         "mcall.com": {
@@ -2741,7 +2741,7 @@
             "bold-coastal",
             "the-baltimore-sun"
           ],
-          "mismatchCount": 0
+          "mismatchCount": 1
         },
         "growthspotter.com": {
           "publication": "GrowthSpotter",

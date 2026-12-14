@@ -3,7 +3,7 @@ export interface LatestHeadlinesListItemProps extends React.HTMLAttributes<HTMLE
       Sponsored content badge, headline, "By <sponsor>" and the sponsor logo. First and Standard set the time inline
       after the headline. Default 'First' (the Figma default). */
   type?: 'First' | 'Standard' | 'Sponsored';
-  /** Headline (theme heading family, Bold 15 / 19px, color/gray/black). Default: the Figma sample for the type. */
+  /** Headline (theme heading family, SemiBold 15 / 19px, color/gray/black). Default: the Figma sample for the type. */
   headline?: React.ReactNode;
   /** Relative time after the headline (First, Standard). Default '56 mins ago' (First) or '57 mins ago' (Standard). */
   time?: React.ReactNode;

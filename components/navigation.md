@@ -1,5 +1,7 @@
 # Navigation
 
+> **Updated 2026-11-16** for when the header switches to its scrolled state (§2.2: 56px of scrolling, headroom offset 55px). **2026-11-12** for the top nav item count on all 97 sites (§10). **2026-11-09** for the Weather Bug's second e-Edition link and market labels (§3.11), and the five-width check of the section menu drawer and Karl's changes (§3.8, §3.9). **Earlier, 2026-11-06,** for the six-site section menu audit and Karl's decisions (§3).
+>
 > **Updated 2026-09-25 — read this first.**
 > - **Where the header lives now.** The production-accurate header is the **Masthead** component set (`456:2572`, 75 variants: Device × State × Page) on the "Menus and Parts" page of **WordPress Elements** (`b1iZxkFwtAYq9rElmnCAzd`, formerly "Website Page Templates"). Its breakpoint audit is `breakpoint-audit.md` (this folder), and its production gaps are design-vs-production entries 7, 9, 28.2 and 33. The account dropdown's source is **AccountMenu** (`910:16425`) in the same file. The pilot Header, Account Trigger, Off-Canvas Section Panel and Account Dropdown Menu components mentioned in §3.2 and §9 were retired on 2026-09-25; the measurements in those sections are still valid.
 > - **Token names.** `color/base/ink` is now `color/theme/near-black` / `color/theme/nav-text` in the main file's Colors collection (see `tokens/colors/`).
@@ -57,6 +59,8 @@ Real visual change on scroll is background/elevation only:
 | `background` | transparent | `#FBFBFB` / `rgb(251,251,251)` |
 | `box-shadow` | none | `0 3px 3px rgba(0,0,0,0.25)` |
 
+**When it switches** (checked 2026-11-16 by Karl's team in a 1728px window on denverpost.com and mcall.com): `header.site-header` gets `headroom--not-top` and becomes `position: fixed`, 65px tall (64px row + 1px rule), at **56px** of scrolling; at 55px it's still the full masthead. So production's headroom offset is 55px, not the ~450px recorded earlier (that was how far the 2026-09-15 check scrolled). The condensed bar stays shown scrolling down (`headroom--unpinned`) and back up (`headroom--pinned`). Its content and height match the Masthead's Scrolled / AdFree-Scrolled variants. The Claude design system's `Masthead` uses 55px at 1040px and up; 1040–1279px wasn't measured separately.
+
 ### 2.3 Logged-out vs. logged-in
 
 **Logged out:** clicking the account icon navigates to a full external login page (`login.npuserlogin.com`, Auth0-style), not a dropdown. Confirmed on Chicago Tribune and Orlando Sentinel.
@@ -83,41 +87,145 @@ Confirmed at a consistent 1280px width on Chicago Tribune, OC Register, and Orla
 
 ---
 
-## 3. Sub-component: off-canvas section panel ("All Sections")
+## 3. Sub-component: section menu drawer ("All Sections" / hamburger)
 
-One shared component serves two triggers: the desktop "All Sections" overflow toggle *and* every mobile/tablet hamburger menu (confirmed identical panel, same content, on Chicago Tribune at both desktop and 375px). Confirmed live again this pass, at desktop width, using the screenshot-space-click technique (§9) — the trigger is trusted-event-gated like the account/search icons, but a real `computer`-tool click opens it reliably.
+> **Six-site audit, 2026-11-06** (ocregister, denverpost, chicagotribune, orlandosentinel, canoncitydailyrecord, mcall; desktop width, homepages, Karl's own sign-ins). Replaces the Chicago Tribune–only notes from the pilot. Figma source: `SectionMenu` (`456:5837`), `SectionMenuHeader` (`456:5745`) and `SectionMenuItem` (`456:5781`) on Menus and Parts in WordPress Elements; exports in `components/wordpress/section-menu*` (2026-10-30).
 
-- Container: `.wrapper-nav.pushnav.pushnav-left.push-from-left`, `position: fixed`, `x: 0`, sits directly below the header (`y` = header height, `z-index: 1000`)
-- Fixed width: **300px**, does not scale with viewport (re-confirmed)
-- Background: `#FBFBFB` / `rgb(251,251,251)`
-- Full-height, scrollable list (`<ul id="pushnav" class="menu">`)
-- Top-level items: ~14px, weight 600, ~13px padding
-- Contents (Chicago Tribune, in order): Home Page, Subscriber Services, Today's E-Editions, Advertise with Us, Business, Dining, Entertainment, En Español, News, Opinion, Politics, Sports, Chicago Magazine, Suburbs, Classifieds, Jobs, Obituaries, Special Sections, BestReviews, Branded Content, Logout — plus a "Sign up for email newsletters" CTA pinned at the bottom
-- Dark backdrop dims the rest of the page while open
+One drawer serves both triggers: the desktop "All Sections" toggle and the hamburger below 1040px (§2.1). Same markup and CSS on all six sites; only the menu contents differ.
 
-Per-site content varies (this is expected — it mirrors each site's own section list).
+### 3.1 Container and behavior (same on all six sites)
 
-### 3.1 New finding: several top-level items expand into a nested sub-menu (accordion, not drill-down)
+- `.wrapper-nav.pushnav.pushnav-left` inside `nav[aria-label="Main Menu"]`. Closed: `transform: translateX(-315px)`. Open (`.push-from-left`): `position: fixed`, `left: 0`, `top` = header height (64px), `z-index: 1000`, `overflow-y: auto`, slides in with `transform 0.25s ease-in-out`.
+- Width **300px** at every width checked; doesn't scale with the viewport.
+- Page overlay: `body::before`, `rgba(0, 0, 0, 0.5)` (black 50%, the same overlay as the modals; no token yet).
+- Toggle: `div#menu-toggle[role=button][tabindex=0]`, `aria-label` "Open menu of all sections" / "Close menu", `aria-expanded`. Icon swaps `icon-hamburger` ↔ `icon-close`; the "All Sections" label (15px / 600) stays.
+- Order inside the drawer: **Subscribe Now** button → **weather / date / e-Edition** row → **Home Page** row (`icon-home3`, U+E936) → the section list (`ul#pushnav`) → **newsletter** prompt and Sign Up button.
+- No hover, focus-visible or current-page styling on any row (checked: hover leaves color, background and underline unchanged; `current-menu-ancestor` classes carry no style).
 
-Not previously documented — the panel isn't a flat list. On Chicago Tribune, **13 of the 21 top-level items carry sub-menus** (Subscriber Services, Today's E-Editions, Advertise with Us, Business, Dining, Entertainment, News, Opinion, Politics, Sports, Suburbs, Obituaries, Branded Content); the rest (Home Page, En Español, Chicago Magazine, Classifieds, Jobs, Special Sections, BestReviews, Logout, Subscribe/Log In) are plain leaf links.
+### 3.2 Rows
 
-**Trigger & indicator:** each expandable row's `<li>` carries class `menu-item-has-children`; the chevron/arrow glyph is not an `<svg>` or `<img>` — it's an **icon-font glyph** (`font-family: icomoon`) rendered via `::before` on the row's `<a>`, absolutely positioned, right-aligned with `padding-right: 0.9375em` (~15px), vertically centered. Easy to miss in a DOM scan if you're searching for `<svg>`/`<i>` elements or a `background-image`, since it's neither.
+| | Production (all six) | Figma today |
+|---|---|---|
+| Section row | Noto Sans 14px (14.06) / 15px line, weight 600, 13px padding (13.18); the link is 40.6px but its `li` clips it to **37.5px**, so rows are 37.5px apart (corrected 2026-11-09) | Noto Sans 16px Bold, 40px tall |
+| Sub-item row | Same type as the section row (no demotion); text starts 29px from the edge (16px indent + 13px padding) | Text at 40px (a hidden icon slot pushes it in) |
+| Chevron | icomoon `::before`, 9px (arrow 5.6 × 9 closed, 9 × 5.6 open). Closed `arrow-right` (U+E907), open `arrow-down` (U+E905) | `arrow-downSMALL` closed, `arrow-upSmall` open: a 12 × 8 arrow in a 16px icon (drift 10.4) |
+| Text color | Theme nav text: #0A0908 (OCR, DP), #1F1E1C (CT, OS), #1A1A1A (CCDR, MCall) | #141414 |
+| Row background | #FFFFFF (OCR, DP), #FBFBFB (CT, OS), #FAFAFA (CCDR, MCall) | #FFFFFF |
+| Subscribe Now | 230px, 15px / 600, 14px / 10px padding, radius 4px, site primary fill, white text | Button Primary, 268px |
+| Newsletter | Prompt 14px / 700; Sign Up 230px, radius 4px, site primary; divider above | CTAMessage (16px Bold prompt, Button Primary) |
 
-**Expand mechanism — CSS transform + parent-height accordion:**
-- Clicking a row toggles a `submenu-open` class on its `<li>`.
-- The nested `<ul class="sub-menu">` lives inside the parent `<li>` at all times (not injected/removed) and uses `transform: scaleY(...)` with a `0.25s ease-in-out` transition — collapsed state scales it to nothing visible, open state to full height.
-- The parent `<li>` itself has `overflow: hidden` and its `height` is animated between a collapsed value (just the row, e.g. `37.5px`) and an expanded value (row + full sub-menu height, e.g. `228.125px` for Business's 5 sub-items) — this is what actually clips/reveals the sub-menu, not `display`/`visibility`.
-- **Exclusive accordion — confirmed by direct test:** opening "Sports" while "Business" was already open automatically collapsed Business. Only one section can be open at a time; this is not a multi-expand accordion.
+### 3.3 Subcategories: exclusive accordion, two levels only
 
-**Sub-item styling:** same font-size/weight as the parent row (14px / 600 — no visual demotion), indented via the `sub-menu`'s own left offset (~16px), no bullet or icon. The only visual cues that an item is a child are the indent and its position directly under its (currently open) parent.
+- A section with subcategories is an `li.menu-item-has-children` holding its own `ul.sub-menu`. Opening one (`submenu-open`; parent `<a>` gets `aria-expanded="true"`) closes any other: only one open at a time, on every site.
+- **No third level on any of the six sites.**
+- The section row is an `<a href>` that opens its list instead of going anywhere, so most sites repeat the section as its first sub-item ("News › News"). Not consistent: Branded Content (all six), News on Denver Post, Chicago Tribune and Cañon City (they start with Latest Headlines or Local News), Chicago Tribune's Today's E-Editions and Cañon City's Entertainment have no repeat, so those section pages can't be reached from the drawer.
+- Subcategory counts per site (on the page checked):
 
-**A real, separate finding worth flagging — not a bug in what's documented above, but a DOM oddity:** for some categories (confirmed on Sports), the individual team/sub-section links (Chicago Bears, Bulls, Blackhawks, Cubs, White Sox, etc.) also exist as `class="hidden"` **top-level `<li>` siblings** directly in `#pushnav`, separate from the actual working sub-menu nested inside the Sports `<li>`. These hidden top-level duplicates appear to be unused WordPress nav-menu artifacts (leftover flat entries from how the menu was authored in the CMS) rather than part of the working accordion — the real, visible sub-items live inside the parent `<li>`'s own `<ul class="sub-menu">`. Worth flagging to engineering as menu cruft rather than modeling both structures in Figma.
+| Site | Rows (visible) | With subcategories | Largest groups | Site-specific rows |
+|---|---|---|---|---|
+| OC Register | 15 (13) | 8 | Sports 17, North OC 16, South OC 16, Things To Do 15, News 12 | SCNG Premium, The T.E.A. |
+| Denver Post | 14 (12) | 10 | News 17, Sports 15, Outdoors 13, The Know 12, Things To Do 12 | Outdoors, The Know |
+| Chicago Tribune | 34 (20) | 13 | News 14, Entertainment 11, Today's E-Editions 10 (one per paper) | Subscriber Services, Advertise with Us, Suburbs, Chicago Magazine |
+| Orlando Sentinel | 16 (16) | 12 | Sports, Business, Entertainment, Travel 6 each | Daily / Evening e-Edition first; "Services" group last |
+| Cañon City | 16 (15) | 9 | News 11, Marketplace 9 | Submit, On The Record, e-Edition |
+| Morning Call | 15 (15) | 10 | News 11, Sports 9, Things to Do 8 | Daily / Evening e-Edition first |
 
-**Not yet tested:** whether this same nested/accordion structure holds on Denver Post, OC Register, and Orlando Sentinel (only confirmed on Chicago Tribune this pass) — per the shared-theme pattern established throughout this doc, treated as very likely identical but not independently re-verified per-site.
+- Menu cruft for engineering: Chicago Tribune has 12 hidden top-level duplicates (5 team pages, 6 suburb papers, Immigration); Morning Call's "Public Notices" has a single sub-item, "Subscribe" (looks like a misplaced menu item).
 
-### 3.2 In Figma
+### 3.4 Account rows by sign-in state
 
-The live section panel is part of the Masthead set in WordPress Elements. A pilot rebuild modeled the exclusive accordion with a `State=Closed` / `State=Expanded — Business` pair (sub-items at 32px left padding vs. 16px for top-level rows, "›"/"⌄" chevrons) and used the real `icon-home3` glyph for the Home Page row. That pilot was retired on 2026-09-25; the measurements above are what matter.
+- Rows `Subscribe` (`subscribe-visibility`), `Log In` (`log-in-button`) and `Logout` (`log-out-button`) sit at the end of the list and are shown or hidden by state. Styled like any section row.
+- Seen: **subscriber** (OCR, DP, CT, MCall): Subscribe Now button hidden, Logout shown. **Signed in, not a subscriber** (CCDR): Subscribe Now button, a plain "Subscribe" row and Logout. **Orlando Sentinel** has no account rows in its menu at all.
+- **Logged out** (Denver Post, 768px and 360px, 2026-11-06): Subscribe Now button shown; the list ends with plain **"Subscribe"** and **"Log in"** rows (lowercase "in", styled like any section row); no Logout.
+- **Tablet and mobile** (Denver Post at 768px and 360px, Karl resized the window): the drawer is the same at both widths — 300px wide, below the 64px header, same 14px / 600 rows (41px). The toggle is the × icon alone (the "All Sections" label is hidden below 1040px).
+- **Weather / date / e-Edition row:** hidden at desktop width on all six (it's in the utility bar there); shown at 768px and 360px between Subscribe Now and Home Page: temperature (Helvetica 16px / 700, the Weather Bug exception) with the AccuWeather icon, the date (two lines), and an e-Edition link, **"Digital Replica Edition"** on Denver Post (Noto Sans 12px / 500). Figma's row says "Today's E Edition"; the label is per site.
+
+### 3.5 Decisions (Karl, 2026-11-06)
+
+- **Chevrons stay as designed** (down when closed, up when open), and so does their size: 12px wide, larger than production's 9px (Karl, 2026-11-09). Production's › / ⌄ and size are drift (10.4).
+- **Rows are 14px SemiBold**, matching production (was 16px Bold in Figma).
+- **Section rows are a toggle plus a landing link:** the row is a button that opens its list, and the first sub-item is always the section's own page. Production's link-that-toggles is drift.
+- **Add a logged-out state** to `SectionMenu`'s UserType.
+
+### 3.6 Build plan
+
+1. `SectionMenuItem`: 14px SemiBold, sub-item text at 32px (`spacing/400`), remove the leftover hidden icon / chevron layers, add hover and keyboard-focus states, bind text and background to theme tokens.
+2. New `SectionMenuGroup`: a section row plus its sub-items, Closed / Open, for the subcategories.
+3. `SectionMenu`: use `SectionMenuGroup`, one section shown open, UserType adds loggedOut; existing Figma menu items stay.
+4. Documentation container, contrast checks, export, drift doc and Google Sheet, status doc, Claude design system.
+
+### 3.7 Built in Figma (2026-11-06)
+
+WordPress Elements ▸ Menus and Parts:
+
+- **`SectionMenuItem`** (`456:5781`, 21 variants): rows Noto Sans SemiBold 14 (`font/size/14`, `font/style/semibold`), text `color/theme/nav-text`, background `color/surface/nav-panel`, 12px left padding (`spacing/150`), sub-item text at 32px (`spacing/400`; production's 29px rounds to 28, which has no token, so 32); the sub-item's stray visible icon is hidden; new **State** = Default / Hover (label underlined) / InFocus (2px `color/gray/black` ring inside the row, since the drawer clips outside it) on the 6 row variants; `View=open` is now just the row (its nested sub-item moved to `SectionMenuGroup`); newsletter prompt 14px Bold (production). Text case is the text as typed (was Title Case, which turned "and" into "And").
+- **`SectionMenuGroup`** (new, `3740:29156`): View = Closed / Open; Section Row (toggle) + Sub Items (6 subItem rows; the first is the section's own page). Hide or add rows in the instance.
+- **`SectionMenu`** (`456:5837`, now 20 variants): section rows replaced by `SectionMenuGroup` (News open with News, Latest Headlines, Politics, Crime and Public Safety, Education, Weather); nonSub gets a "Subscribe" row before Log Out; new **UserType=loggedOut** (Subscribe, Log In) for all 5 devices; drawer on `color/surface/nav-panel`. Existing menu items kept.
+- Production differences: red-dashed "Production differences" note under Section Menu Group; `design-vs-production.md` 10.4–10.8 (and 10.2 updated); Google Sheet "Other fixes" rows 10.4–10.8.
+- Contrast (row text on `color/surface/nav-panel` #FBFBFB): 16.1:1 (#1F1E1C) to 19.2:1 (#0A0908) in every theme mode; focus ring #000000 20.3:1.
+- **Still to do:** export (`section-menu`, `section-menu-item`, new `section-menu-group`) and the Claude design system, held until Karl signs off on the 2026-11-09 changes (§3.9).
+- ~~Open questions~~ answered 2026-11-09 (Karl): Home icon and rows both at 16px; LG-TabletH matches production (§3.9).
+
+### 3.8 Header and spacing at every width (Denver Post, logged out, 2026-11-09)
+
+Karl resized the window; the drawer was opened by script (no clicks). Same at every width unless noted:
+
+| Width | Toggle | × from the left | "All Sections" | Weather row | Newsletter: divider to prompt |
+|---|---|---|---|---|---|
+| 1728 | 140 × 64 | 58px (43px page margin + 15) | shown, 4px after the × | hidden | 15px |
+| 1280 (1249 page) | 140 × 64 | 46px | shown | hidden | 15px |
+| 1024 | 50 × 64 | 41px | hidden | shown, 61px | 30px |
+| 768 | 50 × 64 | 34px | hidden | shown | 30px |
+| 360 | 50 × 64 | 24px | hidden | shown | 30px |
+| 340 | 50 × 64 | 23.5px | hidden | shown | 30px |
+
+- Drawer: 300px, `top: 64px`, **1px #0A0908 top border** across the drawer (not under the toggle only), white on Denver Post; 12px top padding, 48px bottom padding, then a **1px #0A0908 divider** above the newsletter.
+- Subscribe Now: 230 × 44, margins 12px 35px. Home row: 36px, icon at 10px, 15px SemiBold #000000. Rows 37.5px apart, text at 13.18px. Newsletter: prompt 14px Bold centered, 12px, Sign Up 230 × 40, 15px below.
+- Weather row (below 1040px): padding 0 15px 5px; temperature Helvetica 16px Bold + 26px icon; date 15px SemiBold, 12px to the right; "Digital Replica Edition" 12px Medium, 10.87px below.
+
+### 3.9 Changes from the five-width check (Karl, 2026-11-09)
+
+- **Rows 36px** (production 37.5); **row text and Home icon 16px from the left** (`spacing/200`, design choice); sub-items stay at 32px. Text size unchanged. (The header × also moved to 16px here; replaced in §3.10.)
+- **Lines:** the drawer's top border and the newsletter divider use `color/gray/black` (#000000, the nearest gray to #0A0908); the drawer's top border spans the full 300px; the header's own divider is hidden in the open state.
+- **Spacing to production:** 12px drawer top padding (`spacing/150`); Subscribe Now 12px above and below, 36px sides (`spacing/450`, new); Button Primary keeps its 8px padding; weather row (replaced in §3.10 by production's exact values); 48px below the last row (`spacing/600`, new); newsletter 16px above the prompt at XL-Desktop and 32px on the other devices, 12px to the button, 16px below, 36px sides.
+- **States:** new **Pressed** (underline + `color/gray/600` tile); Hover stays underline only.
+- **Title Case forced** on row and sub-item labels (no automatic proper title case exists).
+- **LG-TabletH matches production:** × only (no "All Sections"), weather row shown; the closed toggle is the TabletV hamburger.
+- New tokens `spacing/450` (36) and `spacing/600` (48): added in the main file, pull request #14 (`review/spacing-450-600`, stacked on #13). Bound in WordPress Elements on 2026-11-09 after Karl published the library (§3.10).
+- Drift: `design-vs-production.md` 10.6 (rewritten), 10.7 (lines), 10.8 (Pressed).
+
+### 3.10 Toggle, label and weather row (Karl, later on 2026-11-09)
+
+- **Toggle is the same in both states.** Checked on Morning Call at 1728px: one element (`#menu-toggle`, 15px padding), only the icon swaps (`icon-hamburger` ↔ `icon-close`); position, size and the 4px gap to "All Sections" don't change (closed icon at 57.8px, open at 58.2px: scrollbar). In Figma the open × had been moved to 16px; `SectionMenuHeader`'s Open variants are now copies of the Closed ones with the `close` icon (XL-Desktop: icon at 20px, label at 56px; TabletV / Mobile: icon centered at 24px). The header's own divider stays hidden when open (the drawer's top border is the line). Drift: 10.6.
+- **"All Sections" label:** 16px SemiBold in both states (`font/style/semibold`; was Bold). Production is 15px SemiBold; size kept. Drift: 10.6.
+- **Subscribe Now:** Button Primary, 40px tall, 8px padding (production 44px). Drift: 10.6. Newsletter prompt spans the full drawer; only the Sign Up button has the 36px side margins (a "Button Container" frame, `spacing/450`).
+- **Weather row matches production exactly** (AccuWeather widget, not ours; raw values allowed, Karl; every variant, see §3.11): Weather Bug `Location=SectionMenu` (`654:10019`): padding 0 15 5, 12px gap (`spacing/150`), temperature Helvetica Bold 16 / 16 with a 26.41px icon in a 27.1px row (top-aligned), the pair centered on the date column; date Noto Sans SemiBold 15 / 16; e-Edition Noto Sans Medium 12 / 12.8, 10.87px below (production `margin-top: 5.5%`); text `color/theme/nav-text`; no fill (the drawer shows through); 60.87px tall (production 60.7). Instance overrides in `SectionMenuItem` and `SectionMenu` were reset.
+- `spacing/450` and `spacing/600` are now bound (library published): Subscribe Now and Sign Up side margins 36px, 48px above the newsletter divider.
+
+### 3.11 Weather Bug: two e-Edition links, labels by market, production-exact (Karl, 2026-11-09)
+
+- **Variant property `Evening e-Edition` = Off / On** on Weather Bug (`654:10020`), for both Locations. On adds a second link under the first ("Today’s e-Edition", "Evening e-Edition"). Several markets publish two editions; it's not specific to one site. Off is the default. The property is exposed through `SectionMenuItem`'s Weather row (nested instance), so it can be switched in any drawer.
+- **Every variant matches production exactly** (AccuWeather widget, third-party; raw values allowed, Karl): temperature Helvetica Bold 16 / 16px with a 26.41px icon in a 27.1px row (top-aligned), the pair centered on the date column; date Noto Sans SemiBold 15 / 16px, 12px after the icon (`spacing/150`); links Noto Sans Medium 12 / 12.8px, shown as typed. Link spacing is production's `margin-top: 5.5%`:
+
+| Location | Padding | Date column | One link: gap / height | Two links: gap / height |
+|---|---|---|---|---|
+| SectionMenu (drawer, below 1040px) | 0 15 5 | fills (197.6px) | 10.87px / 60.87 (production 60.7) | 4.94px / 72.88 (production 72.47) |
+| Masthead (1040px and up) | 0 (the masthead places it) | 213.37px fixed | 11.73px / 40.73 (production 40.53) | 5.33px / 52.66 (production 52.25) |
+
+  Measured on Denver Post (one link) and Morning Call (two links), 2026-11-09. The sample date is production's format, "Monday, November 9th 2026" (no comma before the year). The masthead block narrowed from 345px to 285.78px (production 285.74).
+- **Backgrounds** (Karl, for consistency): SectionMenu variants and the `SectionMenuItem` Weather row on `color/surface/nav-panel`; Masthead variants on `color/gray/max`.
+- **Reader Dashboard masthead** (Masthead `Page=Dashboard`, XL-Desktop Default `456:2715`): its invisible right-hand spacer (opacity 0, keeps the logo centered) was a detached copy of the old weather block; it's now a hidden Weather Bug instance (`Location=Masthead`, `Evening e-Edition=Off`). The Reader Dashboard v2.0 file uses the WordPress Elements Masthead, SectionMenu and Weather Bug as library instances, so it updates when WordPress Elements is published and the updates are accepted there. Re-check when the Reader Dashboard work starts.
+- **The e-Edition labels change by market.** The text in Figma is a placeholder; production uses each site's wording, for example "Digital Replica Edition", "Daily e-Edition" / "Evening e-Edition", or "e-Edition". Not built as options; noted here and in the Weather Bug component description.
+- **Note (2026-11-09):** a Figma relaunch lost the WordPress Elements edits made after the library publish that afternoon (toggle copy, label weight, weather row, spacing/450 and /600 bindings, Evening e-Edition, backgrounds, Dashboard spacer). All were re-applied and checked the same day.
+
+### 3.12 Signed off, exported and published (Karl, 2026-11-09)
+
+- **Toggle spacing stays as designed** (Karl): XL-Desktop 8px padding, 40px icon target, "All Sections" 20px after the icon; it's a design choice, logged in design-vs-production 10.6 so production changes to match.
+- **Visible button inset:** Subscribe Now and Sign Up sit in a 36px (`spacing/450`) side margin, and Button Primary keeps its own 8px margin, so the visible buttons start 44px from the drawer edge and are 212px wide (production 35px / 230px). Karl accepted this as the design (2026-11-09); recorded in 10.6.
+- **Export** (2026-11-09): `section-menu`, `section-menu-header`, `section-menu-item`, new `section-menu-group`, `weather-bug` and `masthead` re-exported to `components/wordpress/` on branch `feature/side-nav-export`, pull request #15 (stacked on #14, whose `spacing/450` / `600` the tokens reference). Merge order #12 → #13 → #14 → #15.
+- **Claude design system** (version 56, 2026-11-09): new `SectionMenu`, `SectionMenuHeader`, `SectionMenuItem`, `SectionMenuGroup` and `WeatherBug`; `Masthead` uses `WeatherBug` and a SemiBold "All Sections". Previews checked in a headless render in all three themes.
+- **Breakpoint:** the drawer's 1040px switch is listed in `components/breakpoint-audit.md` (site-wide catalog).
+- **Reader Dashboard v2.0:** gets the masthead changes through the main file's "ReaderDash Tempates" (MNG Web Design System ▸ Breakpoints and Page Templates). It updates once the main file accepts the WordPress Elements update and is republished.
 
 ---
 
@@ -373,3 +481,114 @@ This project already ran into this exact tension once before: `tokens/colors/col
   - **Reference-only / target** — exists in the idealized design file, no live pilot site confirmed to have it yet; still worth building as the system's intended direction, just don't hand it to engineering as "this is what site X does today"
   - **Drifted** — a live site has it, but the real content differs from the reference file's should-be version (the Endless Tributes precedent)
 - This same rule already explains an earlier decision without us naming it as a policy yet: choosing the audited 1039px breakpoint over the reference file's declared tablet tier was "prefer live content over reference content" in miniature. Worth treating as the same policy, not a one-off.
+
+
+## 10. Top nav items on every site (97-site audit, 2026-11-12)
+
+*Karl asked which sites have as many top nav items as Chicago Tribune or more.* Counted from the masthead's primary nav list (`.nav-primary ul.menu`, top-level items only) on the homepage of every site in the cluster audit, 2026-11-12. Chicago Tribune has **11**.
+
+**15 sites have 11 or more, besides Chicago Tribune:**
+- **12:** Hartford Courant, Vacaville Reporter, Vallejo Times-Herald.
+- **11:** Orlando Sentinel, Daily Press, The Virginian-Pilot, The Mercury News, East Bay Times, The Press Democrat, Petaluma Argus-Courier, The Sonoma Index-Tribune, Woodland Daily Democrat, Scranton Times-Tribune, The Citizens' Voice, Standard-Speaker (its list has "Newsletters" twice).
+
+Counts across all sites: 12 items (3 sites), 11 (13 including Chicago), 10 (11), 9 (24), 8 (24), 7 (10), 6 (3), 5 (1), 4 (1). Seven domains have no list of their own: five redirect to another site (Sonoma County Gazette, BoCoPreps, BuffZone, Brush News-Tribune, South Platte Sentinel), and Daily Herald and Sonoma Magazine aren't on the WordPress themes.
+
+| Items | Site | Domain | Items in order |
+|---|---|---|---|
+| 12 | Hartford Courant | courant.com | Local News · Politics · Sports · Top Workplaces · Opinion · Business · Things to Do · Obituaries · e-Edition · Advertising · Classifieds · BestReviews |
+| 12 | Vacaville Reporter | thereporter.com | News · Sports · Lifestyle · Obituaries · Opinion · Black Issues · Advertise · Special Sections · e-Edition · A&E Source · 2025 Best of Magaz · BestReviews |
+| 12 | Vallejo Times-Herald | timesheraldonline.com | News · Sports · Lifestyle · Obituaries · Place Obit · Opinion · Advertise · Special Sections · e-Edition · A&E Source · 2025 Best of Magaz · BestReviews |
+| 11 | Chicago Tribune | chicagotribune.com | Business · Entertainment · Education · Immigration · Opinion · Politics · Sports · Suburbs · Chicago Magazine · Obituaries · BestReviews |
+| 11 | Daily Press | dailypress.com | News · Local News · Weather · Sports · 757Teamz · Business · Things to do · Opinion · Obituaries · E-Edition · BestReviews |
+| 11 | East Bay Times | eastbaytimes.com | News · Local · Obituaries · Sports · Things to Do · Business · Real Estate · Opinion · Marketplace · e-Edition · BestReviews |
+| 11 | Orlando Sentinel | orlandosentinel.com | Hurricanes · News · Sports · Business · Opinion · Entertainment · Restaurants, Food  · Weather · Puzzles · Obituaries · BestReviews |
+| 11 | Petaluma Argus-Courier | petalumanews.com | News · Education · Obituaries · Sports · Opinion · Business · Food & Drink · Arts & Entertainme · Events · Sonoma Magazine · BestReviews |
+| 11 | Scranton Times-Tribune | thetimes-tribune.com | News · Obituaries · Sports · Opinion · Business · Things to Do · Newsletters · Comics · Submission Forms · Public Notices · BestReviews |
+| 11 | Standard-Speaker (Hazleton) | standardspeaker.com | News · Sports · Opinion · Obituaries · Newsletters · Hazleton Hoy · Submission Forms · Events · Newsletters · Public Notices · BestReviews |
+| 11 | The Citizens' Voice (Wilkes-Barre) | citizensvoice.com | News · Obituaries · Opinion · Business · Sports · Things to do · Newsletters · Comics · Submission Forms · Public Notices · BestReviews |
+| 11 | The Mercury News | mercurynews.com | News · Local · Sports · Obituaries · Things to Do · Business · Real Estate · Opinion · Marketplace · e-Edition · BestReviews |
+| 11 | The Press Democrat | pressdemocrat.com | News · Sports · Obituaries · Opinion · Business · Napa · Dining, Wine & Foo · Entertainment · Events · Sonoma Magazine · BestReviews |
+| 11 | The Sonoma Index-Tribune | sonomanews.com | News · Education · Sports · Obituaries · Opinion · Business · Dining, Wine & Foo · Entertainment · Events · Sonoma Magazine · BestReviews |
+| 11 | The Virginian-Pilot | pilotonline.com | News · Local News · Weather · Sports · 757Teamz · Business · Things to do · Opinion · Obituaries · e-Pilot · BestReviews |
+| 11 | Woodland Daily Democrat | dailydemocrat.com | News · Sports · Lifestyle · Obituaries · Opinion · Advertise · Special Sections · e-Edition · A&E Source · 2025 Best of Magaz · BestReviews |
+| 10 | Boston Herald | bostonherald.com | News · Opinion · Sports · Politics · Entertainment · Lifestyle · Multimedia/Video · Photo · Obituaries · BestReviews |
+| 10 | Chico Enterprise-Record | chicoer.com | News · Events · Sports · Lifestyle · Obituaries · Opinion · Advertise · Special Sections · e-Edition · BestReviews |
+| 10 | Eureka Times-Standard | times-standard.com | 2026 Best Of Magaz · News · Sports · Lifestyle · Obituaries · Opinion · Advertising Articl · Special Sections · e-Edition · BestReviews |
+| 10 | Norristown Times Herald | timesherald.com | News · Sports · Things to Do · Opinion · Obituaries · Classifieds · Contests · Sponsored Content · Public Notices · BestReviews |
+| 10 | Paradise Post | paradisepost.com | News · Camp Fire · Sports · Lifestyle · News Obituaries · Opinion · Advertise · Special Sections · e-Edition · BestReviews |
+| 10 | Red Bluff Daily News | redbluffdailynews.com | News · Sports · Agriculture · Obituaries · Lifestyle · Opinion · Advertise · Special Sections · e-Edition · BestReviews |
+| 10 | Republican Herald (Pottsville) | republicanherald.com | News · Sports · Things to do · Opinion · Obituaries · Classifieds · Newsletters · Submission Forms · Public Notices · BestReviews |
+| 10 | San Diego Union-Tribune | sandiegouniontribune.com | Sports · Business · Things to do · Opinion · Real Estate · eNewspaper · Obituaries · Newsletters · The T.E.A. · BestReviews |
+| 10 | Santa Cruz Sentinel | santacruzsentinel.com | News · Neighborhoods · Sports · Lifestyle · Obituaries · Opinion · Advertise · Special Sections · e-Edition · BestReviews |
+| 10 | South Florida Sun Sentinel | sun-sentinel.com | Storms & Hurricane · Sports · Local News · Restaurants · Real Estate · Things To Do · Opinion · Puzzles · Obituaries · BestReviews |
+| 10 | The Morning Call | mcall.com | News · Local News · Sports · Business · Opinion · Entertainment · Photos and Videos · Obituaries · Public Notices · BestReviews |
+| 9 | Boulder Daily Camera | dailycamera.com | News · Sports · Local News · Things to Do · Opinion · Obituaries · Election · Marketplace · BestReviews |
+| 9 | Capital Gazette | capitalgazette.com | eNewspaper · Latest News · Sports · High School Sports · Death Notices · Things To Do · Opinion · Weather · BestReviews |
+| 9 | Cañon City Daily Record | canoncitydailyrecord.com | News · Local News · Sports · Things to Do · Opinion · Obituaries · Marketplace · On the Record · BestReviews |
+| 9 | Delaware County Times | delcotimes.com | News · Sports · Things to Do · Opinion · Obituaries · Classifieds · Contests · Public Notices · BestReviews |
+| 9 | Fort Bragg Advocate-News | advocate-news.com | News · Sports · Lifestyle · Obituaries · Opinion · Advertising · e-Edition · Special Sections · BestReviews |
+| 9 | Julesburg Advocate | julesburgadvocate.com | News · Sports · Business · Lifestyles · Obituaries · Opinion · Marketplace · Local Events · BestReviews |
+| 9 | Lake County News-Herald | news-herald.com | News · Sports · Things to Do · Opinion · Obituaries · Classifieds · Contests · e-Edition · BestReviews |
+| 9 | Lake County Record-Bee | record-bee.com | News · Sports · Entertainment · Obituaries · Opinion · Advertise · e-Edition · Special Sections · BestReviews |
+| 9 | Marin Independent Journal | marinij.com | News · Local · Sports · Entertainment · Zest · Obituaries · Opinion · e-Edition · BestReviews |
+| 9 | Monterey Herald | montereyherald.com | News · Sports · Lifestyle · Obituaries · Opinion · Advertise · Special Sections · e-Edition · BestReviews |
+| 9 | New York Daily News | nydailynews.com | E-Newspaper · National News · NYC Crime · Sports · SNYDE · Photos · Puzzles & Games · Obituaries · BestReviews |
+| 9 | Oroville Mercury-Register | orovillemr.com | News · Sports · Lifestyle · News Obituaries · Opinion · Advertise · Special Sections · e-Edition · Best Reviews |
+| 9 | Reading Eagle | readingeagle.com | News · Sports · Things to Do · Business · Opinion · Obituaries · Classifieds · Public Notices · BestReviews |
+| 9 | St. Paul Pioneer Press | twincities.com | News · Local · Sports · Food · Things to Do · Opinion · Obituaries · Marketplace · BestReviews |
+| 9 | The Baltimore Sun | baltimoresun.com | eNewspaper · Latest Headlines · Sports · News Obituaries · Death Notices · Things To Do · Opinion · Weather · BestReviews |
+| 9 | The Denver Post | denverpost.com | News · Sports · Business · The Know · Outdoors · Opinion · Classifieds · Obituaries · BestReviews |
+| 9 | The Lansdale Reporter | thereporteronline.com | News · Sports · Things To Do · Opinion · Obituaries · Classifieds · Contests · Public Notices · BestReviews |
+| 9 | The Mendocino Beacon | mendocinobeacon.com | News · Sports · Lifestyle · Obituaries · Opinion · Special Sections · Advertise · e-Edition · BestReviews |
+| 9 | The News-Herald (Southgate) | thenewsherald.com | News · Sports · Opinion · Obituaries · Things to Do · Contests · Classifieds · e-Edition · BestReviews |
+| 9 | The Pottstown Mercury | pottsmerc.com | News · Sports · Things to Do · Opinion · Obituaries · Classifieds · Contests · Public Notices · BestReviews |
+| 9 | Trentonian | trentonian.com | News · Sports · Things to Do · Opinion · Obituaries · Classifieds · Contests · Public Notices · BestReviews |
+| 9 | Ukiah Daily Journal | ukiahdailyjournal.com | News · Sports · Lifestyle · Obituaries · Opinion · Advertise · e-Edition · Special Sections · BestReviews |
+| 9 | West Chester Daily Local | dailylocal.com | News · Sports · Things to Do · Opinion · Obituaries · Classifieds · Contests · Public Notices · BestReviews |
+| 9 | Wyoming County Examiner | wcexaminer.com | News · Sports · Opinion · Obituaries · Calendar · Classified · Newsletters · Public Notices · BestReviews |
+| 8 | Broomfield Enterprise | broomfieldenterprise.com | News · Sports · Entertainment · Opinion · Election · Obituaries · Marketplace · BestReviews |
+| 8 | Colorado Hometown Weekly | coloradohometownweekly.com | News · Sports · Things to Do · Election · Obituaries · Opinion · Marketplace · BestReviews |
+| 8 | Daily Oakland Press | theoaklandpress.com | News · Sports · Things to Do · Obituaries · Opinion · Marketplace · Contests · BestReviews |
+| 8 | Estes Park Trail-Gazette | eptrail.com | News · Sports · Entertainment · Lifestyles · Obituaries · Opinion · Marketplace · BestReviews |
+| 8 | Fort Morgan Times | fortmorgantimes.com | News · Sports · Entertainment · Obituaries · Opinion · Milestones · Marketplace · BestReviews |
+| 8 | Inland Valley Daily Bulletin | dailybulletin.com | News · Local News · Sports · Obituaries · Things to Do · Opinion · The T.E.A. · BestReviews |
+| 8 | LA Daily News | dailynews.com | News · Local News · Sports · Things to Do · Obituaries · Opinion · The T.E.A. · BestReviews |
+| 8 | Long Beach Press-Telegram | presstelegram.com | News · Local News · Sports · Things to Do · Obituaries · Opinion · The T.E.A. · BestReviews |
+| 8 | Longmont Times-Call | timescall.com | News · Sports · Things to Do · Opinion · Obituaries · Election · Marketplace · BestReviews |
+| 8 | Lorain Morning Journal | morningjournal.com | News · Sports · Things to Do · Opinion · Obituaries · Classifieds · Contests · BestReviews |
+| 8 | Loveland Reporter-Herald | reporterherald.com | News · Sports · Entertainment · Lifestyles · Obituaries · Opinion · Marketplace · BestReviews |
+| 8 | Macomb Daily | macombdaily.com | News · Sports · Things to Do · Opinion · Obituaries · Marketplace · Contests · BestReviews |
+| 8 | Main Line Media News | mainlinemedianews.com | News · Sports · Things to Do · Opinion · Obituaries · Classifieds · Contests · BestReviews |
+| 8 | Mount Pleasant Morning Sun | themorningsun.com | News · Sports · Things to Do · Obituaries · Opinion · Marketplace · Contests · BestReviews |
+| 8 | Orange County Register | ocregister.com | News · Orange County · Sports · Things to Do · Obituaries · Opinion · The T.E.A. · BestReviews |
+| 8 | Pasadena Star-News | pasadenastarnews.com | News · Local News · Sports · Things to Do · Obituaries · Opinion · The T.E.A. · BestReviews |
+| 8 | Press Enterprise (Riverside) | pressenterprise.com | News · Local · Sports · Things to Do · Obituaries · Opinion · The T.E.A. · BestReviews |
+| 8 | Redlands Daily Facts | redlandsdailyfacts.com | News · Local News · Sports · Things to Do · Obituaries · Opinion · The T.E.A. · BestReviews |
+| 8 | San Bernardino Sun | sbsun.com | News · Local News · Sports · Things to Do · Obituaries · Opinion · The T.E.A. · BestReviews |
+| 8 | San Gabriel Valley Tribune | sgvtribune.com | News · Local News · Sports · Things to Do · Obituaries · Opinion · The T.E.A. · BestReviews |
+| 8 | Sterling Journal-Advocate | journal-advocate.com | News · Business and Ag · Sports · Lifestyles · Opinion · Obituaries · Marketplace · BestReviews |
+| 8 | The Willits News | willitsnews.com | News · Sports · Lifestyle · News Obituaries · Opinion · Special Sections · Advertise · BestReviews |
+| 8 | Torrance Daily Breeze | dailybreeze.com | News · Local News · Sports · Obituaries · Things to Do · Opinion · The T.E.A. · BestReviews |
+| 8 | Whittier Daily News | whittierdailynews.com | News · Local News · Sports · Things to Do · Obituaries · Opinion · The T.E.A. · BestReviews |
+| 7 | Akron News-Reporter | akronnewsreporter.com | News · Sports · Opinion · Obituaries · Things to Do · Marketplace · BestReviews |
+| 7 | Greeley Tribune | greeleytribune.com | News · Sports · Things to Do · Opinion · Obituaries · Marketplace · BestReviews |
+| 7 | GrowthSpotter | growthspotter.com | Downtown Orlando · Lake County · Orange County · Osceola County · Polk County · Seminole County · Volusia County |
+| 7 | Kingston Daily Freeman | dailyfreeman.com | News · Sports · Things to Do · Opinion · Obituaries · Classifieds · BestReviews |
+| 7 | Lowell Sun | lowellsun.com | News · Sports · Entertainment · Lifestyle · Obituaries · Opinion · BestReviews |
+| 7 | Nashoba Valley Voice | nashobavalleyvoice.com | News · Sports · Entertainment · Lifestyle · Obituaries · Opinion · BestReviews |
+| 7 | Oneida Daily Dispatch | oneidadispatch.com | News · Sports · Things to Do · Obituaries · Opinion · Classifieds · BestReviews |
+| 7 | Saratogian | saratogian.com | News · Sports · Things to Do · Obituaries · Opinion · Classifieds · BestReviews |
+| 7 | Sentinel & Enterprise (Fitchburg) | sentinelandenterprise.com | News · Sports · Entertainment · Lifestyle · Obituaries · Opinion · BestReviews |
+| 7 | The Troy Record | troyrecord.com | News · Sports · Things to Do · Obituaries · Opinion · Classifieds · BestReviews |
+| 6 | Excelsior California | excelsiorcalifornia.com | Noticias · Local · Entretenimiento · Deportes · Opinion · Especiales |
+| 6 | Lamar Ledger | lamarledger.com | News · Sports · Things to Do · Obituaries · e-Edition · Marketplace |
+| 6 | Silicon Valley | siliconvalley.com | Business · Technology · Commercial Real Es · Housing · Marketplace · The Mercury News |
+| 5 | The Burlington Record | burlington-record.com | News · Sports · Things to Do · Obituaries · Marketplace |
+| 4 | Colorado Daily | coloradodaily.com | News · Sports · Things to Do · Classifieds |
+| — | Sonoma County Gazette | sonomacountygazette.com | redirects to pressdemocrat.com |
+| — | BoCoPreps | bocopreps.com | redirects to dailycamera.com (sports section) |
+| — | Brush News-Tribune | brushnewstribune.com | redirects to fortmorgantimes.com |
+| — | Buffzone | buffzone.com | redirects to dailycamera.com (sports section) |
+| — | South Platte Sentinel | southplattesentinel.com | redirects to journal-advocate.com |
+| — | Daily Herald | dailyherald.com | not on the WordPress themes |
+| — | Sonoma Magazine | sonomamag.com | not on the WordPress themes |

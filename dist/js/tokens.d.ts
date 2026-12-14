@@ -22,6 +22,7 @@ export declare const core: {
     };
     surface: {
       "nav-panel": string;
+      overlay: string;
     };
     tributes: {
       "primary-lighter": string;
@@ -68,6 +69,7 @@ export declare const core: {
       bold: number;
       medium: number;
       semibold: number;
+      extrabold: number;
     };
   };
   shared: {
@@ -94,17 +96,41 @@ export declare const core: {
     "250": string;
     "300": string;
     "400": string;
+    "450": string;
     "500": string;
+    "600": string;
   };
   radius: {
     sm: string;
     utility: string;
     lg: string;
+    field: string;
   };
   shadow: {
     sm: string;
     md: string;
     lg: string;
+    sticky: string;
+  };
+  opacity: {
+    "33": string;
+    "50": string;
+  };
+  motion: {
+    duration: {
+      "150": string;
+      "250": string;
+      "560": string;
+      "800": string;
+      "2000": string;
+      "3000": string;
+    };
+    easing: {
+      ease: string;
+      "ease-in-out": string;
+      linear: string;
+      panel: string;
+    };
   };
   breakpoint: {
     fold: string;
@@ -287,6 +313,9 @@ export declare const wordpress: {
       l: string;
       xl: string;
     };
+  };
+  shadow: {
+    masthead: string;
   };
 };
 

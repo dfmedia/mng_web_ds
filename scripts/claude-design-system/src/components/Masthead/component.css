@@ -17,7 +17,7 @@
 .mngds-masthead--xl-desktop .mngds-masthead__bar-end { justify-content: flex-end; padding-right: var(--mng-spacing-500); }
 .mngds-masthead__menus-middle { flex: 0 0 440px; height: 100%; }
 
-/* SectionMenu, Closed (SectionMenuHeader): 40px icon box with the 16px hamburger; "All Sections" Noto Sans Bold 16 at 1040px+ */
+/* SectionMenu, Closed (SectionMenuHeader): 40px icon box with the 16px hamburger; "All Sections" Noto Sans SemiBold 16 at 1040px+ (2026-11-09) */
 .mngds-masthead__menu-toggle {
   display: inline-flex; align-items: center; gap: var(--mng-spacing-100); height: 64px; margin: 0; padding: 0 var(--mng-spacing-100);
   border: 0; background: none; color: var(--mng-color-gray-min); font: inherit; cursor: pointer;
@@ -25,30 +25,15 @@
 .mngds-masthead:not(.mngds-masthead--xl-desktop) .mngds-masthead__menu-toggle { width: 64px; justify-content: center; padding: 0; }
 .mngds-masthead--md-tablet-v .mngds-masthead__menu-toggle { width: 88px; }
 .mngds-masthead__menu-icon { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; }
-.mngds-masthead__menu-title { font-size: var(--mng-font-size-16); font-weight: var(--mng-font-weight-bold); line-height: normal; white-space: nowrap; }
+.mngds-masthead__menu-title { font-size: var(--mng-font-size-16); font-weight: var(--mng-font-weight-semibold); line-height: normal; white-space: nowrap; }
 
 /* Logo: Fakeville Daily News placeholder, 235x48 at 800px and up, 147x30 below */
 .mngds-masthead__logo-link { display: inline-flex; align-items: center; justify-content: center; color: var(--mng-color-gray-min); text-decoration: none; flex-shrink: 0; }
 .mngds-masthead__logo-link .mngds-masthead__logo { width: 147px; height: 30px; }
 .mngds-masthead__logo-link--large .mngds-masthead__logo { width: 235px; height: 48px; }
 
-/* AccountMenu, Closed: 8px padding and gap; UserStatus; SearchBar (20px icon) */
-.mngds-masthead__account-menu { display: flex; align-items: center; gap: var(--mng-spacing-100); height: 64px; padding: 0 var(--mng-spacing-100); }
-.mngds-masthead__buttons { display: flex; align-items: center; gap: 15px; }
-.mngds-masthead__buttons .mngds-button-primary { padding: 0; }
-.mngds-masthead__account, .mngds-masthead__search {
-  display: inline-flex; align-items: center; gap: var(--mng-spacing-050); margin: 0; padding: 0; border: 0; background: none;
-  color: var(--mng-color-gray-min); font: inherit; cursor: pointer; height: 44px;
-}
-.mngds-masthead__search { width: 30px; justify-content: center; }
-.mngds-masthead__chevron { display: inline-flex; align-items: center; justify-content: center; width: 16px; height: 16px; }
-.mngds-masthead__avatar {
-  display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 50%; overflow: hidden;
-  background: var(--mng-color-gray-max); color: var(--mng-color-gray-min); flex-shrink: 0;
-}
-.mngds-masthead__avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.mngds-masthead__avatar--monogram { background: #ff702c; font-size: var(--mng-font-size-12); font-weight: var(--mng-font-weight-regular); line-height: 1; }
-.mngds-masthead__menu-toggle:focus-visible, .mngds-masthead__account:focus-visible, .mngds-masthead__search:focus-visible,
+/* AccountMenu (its own component since 2026-11-16): the account control and the search button. */
+.mngds-masthead__menu-toggle:focus-visible,
 .mngds-masthead__logo-link:focus-visible, .mngds-masthead a:focus-visible { outline: 2px solid var(--mng-color-gray-black); outline-offset: 2px; }
 
 /* 1040px and up, top of the page */
@@ -56,33 +41,13 @@
   display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 64px;
   padding: var(--mng-spacing-100) var(--mng-spacing-500);
 }
-.mngds-masthead__weather, .mngds-masthead__sponsorship { flex: 1 1 0; display: flex; min-width: 0; }
+.mngds-masthead__weather, .mngds-masthead__sponsorship { flex: 1 1 0; display: flex; align-items: center; min-width: 0; }
+/* Weather: the WeatherBug component (Location = Masthead), production values. */
 .mngds-masthead__sponsorship { justify-content: flex-end; }
-.mngds-masthead__weather { gap: var(--mng-spacing-150); align-items: flex-start; }
-.mngds-masthead__temp { display: flex; align-items: flex-start; }
-.mngds-masthead__temp-value, .mngds-masthead__date-text { font-size: var(--mng-font-size-16); font-weight: var(--mng-font-weight-bold); line-height: normal; white-space: nowrap; }
-/* Weather Bug temperature: a third-party widget, Helvetica Bold as in Figma and production (Karl, 2026-10-30). No token. */
-.mngds-masthead__temp-value { font-family: Helvetica, Arial, sans-serif; }
-.mngds-masthead__weather-icon { width: 26px; height: 26px; color: var(--mng-color-gray-min); }
-.mngds-masthead__date { display: flex; flex-direction: column; gap: var(--mng-spacing-050); }
-.mngds-masthead__e-edition { font-size: var(--mng-font-size-12); font-weight: var(--mng-font-weight-regular); line-height: normal; color: var(--mng-color-gray-min); text-decoration: none; }
-.mngds-masthead__e-edition:hover { text-decoration: underline; }
 
-/* Top Nav: natural width, centered, clipped at both edges when it overflows (production; design-vs-production 9.1) */
-.mngds-masthead__nav { display: flex; justify-content: center; overflow: hidden; }
-.mngds-masthead__nav-list {
-  display: flex; flex-shrink: 0; align-items: center; height: 48px; gap: var(--mng-spacing-400); margin: 0; padding: 0; list-style: none; white-space: nowrap;
-}
-.mngds-masthead__nav-item, .mngds-masthead__trending-item { margin: 0; padding: 0; }
-.mngds-masthead__nav-link { font-size: var(--mng-font-size-15); font-weight: var(--mng-font-weight-bold); line-height: 26px; color: var(--mng-color-gray-min); text-decoration: none; }
-.mngds-masthead__nav-link:hover, .mngds-masthead__trending-link:hover { text-decoration: underline; }
+/* Top Nav: the TopNav component (its own since 2026-12-03; natural width, centered, clipped at both edges, design-vs-production 9.1). */
 .mngds-masthead__rule { height: 1px; background: var(--mng-color-gray-400); }
-.mngds-masthead__trending {
-  display: flex; align-items: center; gap: var(--mng-spacing-400); padding: var(--mng-spacing-100) var(--mng-spacing-500); overflow: hidden; white-space: nowrap;
-}
-.mngds-masthead__trending-label { font-size: var(--mng-font-size-14); font-weight: var(--mng-font-weight-bold); line-height: normal; text-transform: uppercase; color: var(--mng-color-theme-primary); flex-shrink: 0; }
-.mngds-masthead__trending-list { display: flex; gap: var(--mng-spacing-400); margin: 0; padding: 0; list-style: none; }
-.mngds-masthead__trending-link { font-size: var(--mng-font-size-15); font-weight: var(--mng-font-weight-regular); line-height: normal; color: var(--mng-color-gray-min); text-decoration: none; }
+/* Trending: the TrendingBar component (its own since 2026-12-04, Karl); it lines up with the page content column itself. */
 
 /* Top Leaderboard under the rule: 16px around it at 640px and up, 8px below */
 .mngds-masthead__ad { display: flex; justify-content: center; padding: var(--mng-spacing-200); background: var(--mng-color-gray-max); }
@@ -90,14 +55,15 @@
 .mngds-masthead--sm-mobile .mngds-masthead__ad, .mngds-masthead--xs-fold .mngds-masthead__ad { padding: var(--mng-spacing-100); }
 
 /* Scrolled / AdFree-Scrolled: the 64px bar, its 1px color/gray/400 rule and shadow/masthead (0 3px 3px, black 25%) */
-.mngds-masthead--scrolled { box-shadow: 0 3px 3px 0 rgba(0, 0, 0, 0.25); border-bottom: 1px solid var(--mng-color-gray-400); }
+.mngds-masthead--scrolled { box-shadow: var(--mng-shadow-masthead); border-bottom: 1px solid var(--mng-color-gray-400); }
 /* The sticky wrapper takes no height, so the condensed content (64px, or more on Obituaries) overlays the page. */
 .mngds-masthead__sticky {
-  position: sticky; top: 0; z-index: 100; height: 0; overflow: visible; visibility: hidden; opacity: 0; pointer-events: none;
-  transition: opacity 0.15s ease;
+  position: sticky; top: 0; z-index: var(--mngds-layer-masthead); height: 0; overflow: visible; visibility: hidden; opacity: 0; pointer-events: none;
 }
 .mngds-masthead__sticky.is-stuck { visibility: visible; opacity: 1; pointer-events: auto; }
-@media (prefers-reduced-motion: reduce) { .mngds-masthead__sticky { transition: none; } }
+/* While the condensed bar shows, the full masthead keeps its space but isn't drawn (production's .header-placeholder);
+   the Top Leaderboard stays. The switch is instant, as production's, so the two never show together. */
+.mngds-masthead.is-placeheld > :not(.mngds-masthead__ad):not(.mngds-masthead__sentinel) { visibility: hidden; }
 
 /* ---- Section Front and Article, 1040px and up: logo in the menus row, the section name in the weather row ---- */
 .mngds-masthead__menus-middle { display: flex; align-items: center; justify-content: center; }
@@ -105,7 +71,14 @@
   margin: 0; flex-shrink: 0; text-align: center; font-family: var(--mng-font-family-noto-serif); font-weight: var(--mng-font-weight-bold);
   line-height: normal; color: var(--mng-color-theme-primary);
 }
-.mngds-masthead__section-name { font-size: var(--mng-font-size-40); }
+/* Section Front, Article and BestReviews: line height 100% (production 40px / 40px on the 6 review sites, 2026-11-25) */
+.mngds-masthead__section-name { font-size: var(--mng-font-size-40); line-height: 1; }
+/* Section Front and BestReviews, 1040px and up (Figma rebuilt 2026-11-24): the weather row is three equal columns (Left
+   column, Section Name, Right column). The name is centered in the middle one, line height 100%, and wraps instead of being
+   cut: a long name takes two lines and the row (64px minimum) grows; a word wider than its column breaks onto the next line
+   with no hyphen (production, 6 sites at 1728px). The sponsorship sits at the right of its column. */
+.mngds-masthead__weather-row--section { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); justify-content: initial; }
+.mngds-masthead__weather-row--section .mngds-masthead__section-name { flex-shrink: 1; min-width: 0; line-height: 1; overflow-wrap: anywhere; hyphens: manual; }
 
 /* Article, condensed at 1040px and up */
 .mngds-masthead__bar--article { gap: 14px; padding-right: var(--mng-spacing-500); }
@@ -117,16 +90,8 @@
 }
 .mngds-masthead__article-section { color: var(--mng-color-theme-primary-dark); }
 .mngds-masthead__article-headline { color: var(--mng-color-gray-min); }
-.mngds-masthead__social { display: flex; align-items: center; gap: var(--mng-spacing-100); flex-shrink: 0; }
-.mngds-masthead__save, .mngds-masthead__share {
-  display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; margin: 0; padding: 0; border: 0; cursor: pointer;
-}
-.mngds-masthead__save { background: none; color: var(--mng-color-theme-primary); box-shadow: inset -1px 0 0 var(--mng-color-gray-500); }
-.mngds-masthead__share {
-  border-radius: 50%; background: var(--mng-color-theme-primary); color: var(--mng-color-gray-max);
-  box-shadow: inset 0 -2px 0 var(--mng-color-theme-primary-dark);
-}
-.mngds-masthead__save:focus-visible, .mngds-masthead__share:focus-visible, .mngds-masthead__obits-icon:focus-visible,
+.mngds-masthead__social { flex-shrink: 0; }
+.mngds-masthead__obits-icon:focus-visible,
 .mngds-masthead__obits-input:focus-visible, .mngds-masthead__navmenu:focus-visible { outline: 2px solid var(--mng-color-gray-black); outline-offset: 2px; }
 
 /* ---- Obituaries ---- */
@@ -144,8 +109,8 @@
 .mngds-masthead--sm-mobile .mngds-masthead__sponsorship-row, .mngds-masthead--xs-fold .mngds-masthead__sponsorship-row { padding-bottom: var(--mng-spacing-100); }
 .mngds-masthead--sm-mobile .mngds-masthead__title-row, .mngds-masthead--xs-fold .mngds-masthead__title-row { min-height: 80px; }
 .mngds-masthead__title-row .mngds-masthead__sponsorship { flex: 0 0 300px; }
-.mngds-masthead__page-title { font-size: var(--mng-font-size-26); padding: 0 var(--mng-spacing-200); }
-.mngds-masthead--xl-desktop .mngds-masthead__page-title { font-size: var(--mng-font-size-40); padding: 0; }
+.mngds-masthead__page-title { font-size: var(--mng-font-size-26); line-height: 1; padding: 0 var(--mng-spacing-200); } /* production: the obituaries .section-header is 1.6em (25.6px) with line height 1em below 1040px, on all 6 review sites */
+.mngds-masthead--xl-desktop .mngds-masthead__page-title { font-size: var(--mng-font-size-40); line-height: 1; padding: 0; } /* the Section Front name's style (production: the same .section-header, 40px / 40px; Karl, 2026-11-25) */
 .mngds-masthead--page-obituaries.mngds-masthead--sm-mobile .mngds-masthead__logo-link .mngds-masthead__logo,
 .mngds-masthead--page-obituaries.mngds-masthead--xs-fold .mngds-masthead__logo-link .mngds-masthead__logo { width: 100px; height: 20.4px; }
 
@@ -199,7 +164,7 @@
 .mngds-masthead__obits-submit {
   display: flex; align-items: center; justify-content: center; flex: 1 1 auto; min-height: 38px; padding: var(--mng-spacing-100) 0;
   border-radius: var(--mng-radius-utility); background: var(--mng-color-theme-primary); color: var(--mng-color-gray-max); text-decoration: none;
-  font-size: var(--mng-font-size-16); font-weight: var(--mng-font-weight-bold); line-height: normal;
+  font-size: var(--mng-font-size-16); font-weight: var(--mng-font-weight-semibold); line-height: normal; /* SemiBold: production's .obits-button is 600 (Karl, 2026-12-04) */
 }
 .mngds-masthead--sm-mobile .mngds-masthead__obits-submit, .mngds-masthead--xs-fold .mngds-masthead__obits-submit { min-height: 49px; }
 .mngds-masthead__obits-submit:hover { background: var(--mng-color-theme-primary-dark); }
@@ -220,3 +185,23 @@
 .mngds-masthead--scrolled.mngds-masthead--xl-desktop .mngds-masthead__obits,
 .mngds-masthead--scrolled.mngds-masthead--lg-tablet-h .mngds-masthead__obits,
 .mngds-masthead--scrolled.mngds-masthead--md-tablet-v .mngds-masthead__obits { margin-top: var(--mng-spacing-100); }
+
+/* ---- "Skip to content" (Karl, 2026-12-01; WCAG 2.4.1; Figma: Skip Link) ----
+   Visually hidden until it has focus (production's .sr-only / .sr-only:focus on the 6 review sites), then at the top left of the
+   masthead (a zero-height wrapper keeps it there inside any scroll container): Noto Sans Regular 19, line height 100%, underlined, color/gray/max on color/theme/primary (4.75:1 or more on every
+   site), padding 8 / 32px (production 10 / 30px), bottom-right corner radius/utility. It sits above the masthead and ads. */
+.mngds-masthead__skip-wrap { position: relative; height: 0; }
+.mngds-masthead__skip { position: absolute; top: 0; left: 0; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0);
+  white-space: nowrap; border: 0; }
+.mngds-masthead__skip:focus, .mngds-masthead__skip.is-shown {
+  z-index: var(--mngds-layer-menu); width: auto; height: auto; margin: 0; clip: auto; overflow: visible;
+  padding: var(--mng-spacing-100) var(--mng-spacing-400); border-radius: 0 0 var(--mng-radius-utility) 0;
+  background: var(--mng-color-theme-primary); color: var(--mng-color-gray-max);
+  font-family: var(--mng-font-family-noto-sans); font-size: var(--mng-font-size-19); font-weight: var(--mng-font-weight-regular); line-height: 1;
+  text-decoration: underline;
+}
+/* Focus ring tight to the link, no gap, as production (Karl, 2026-12-02). */
+.mngds-masthead__skip:focus-visible { outline: 2px solid var(--mng-color-gray-black); outline-offset: 0; }
+
+/* The section name as a link (sectionHref): the name's own color and type, no underline, as production's article pages. */
+.mngds-masthead__section-link { color: inherit; font: inherit; text-decoration: none; }

@@ -159,16 +159,16 @@
         "$value": {
           "colorSpace": "srgb",
           "components": [
-            0.2275,
-            0.1451,
-            0.1686
+            0.1765,
+            0.5176,
+            0.7333
           ],
           "alpha": 1,
-          "hex": "#3a252b"
+          "hex": "#2d84bb"
         },
         "$extensions": {
           "com.mng": {
-            "rgba": "rgba(58, 37, 43, 1)",
+            "rgba": "rgba(45, 132, 187, 1)",
             "figma": {
               "file": "MNG Web Design System",
               "collection": "Colors",

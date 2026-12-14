@@ -1,0 +1,26 @@
+/* Status Notice: color/gray/600, radius/utility (5px), shadow/lg; padding 8 top and bottom, 48 each side so the
+   centered title never runs under the close; 56px tall. Fixed 40px (spacing/500) above the bottom of the screen
+   (plus the safe area), or above the Mobile Adhesion ad (set --sn-bottom / bottomOffset to the ad's height). */
+.mngds-status-notice {
+  --sn-bottom: 0px; --sn-title: var(--mng-color-gray-min); --sn-icon: var(--mng-color-gray-min);
+  position: fixed; z-index: 1000; left: 50%; transform: translateX(-50%);
+  bottom: calc(var(--sn-bottom) + var(--mng-spacing-500) + env(safe-area-inset-bottom, 0px));
+  box-sizing: border-box; width: min(878px, calc(100vw - 2 * var(--mng-spacing-200))); min-height: 56px;
+  display: flex; align-items: center; justify-content: center; padding: var(--mng-spacing-100) 48px;
+  background: var(--mng-color-gray-600); border-radius: var(--mng-radius-utility); box-shadow: var(--mng-shadow-lg);
+  opacity: 1; transition: opacity 200ms ease;
+}
+.mngds-status-notice--static { position: relative; left: auto; bottom: auto; transform: none; width: 100%; z-index: auto; }
+.mngds-status-notice--leaving { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .mngds-status-notice { transition: none; } }
+.mngds-status-notice--confirmation { --sn-icon: var(--mng-color-feedback-low-success); }
+.mngds-status-notice--low { --sn-title: var(--mng-color-feedback-medium); --sn-icon: var(--mng-color-feedback-medium); }
+.mngds-status-notice--high { --sn-title: var(--mng-color-feedback-high-error); --sn-icon: var(--mng-color-feedback-high-error); }
+.mngds-status-notice__title {
+  margin: 0; display: flex; align-items: flex-start; gap: var(--mng-spacing-100); text-align: center;
+  font-family: var(--mng-font-family-noto-sans), sans-serif; font-weight: var(--mng-font-weight-bold);
+  font-size: var(--mng-font-size-16); line-height: 22px; color: var(--sn-title);
+}
+.mngds-status-notice__icon-box { flex: none; width: 16px; height: 22px; display: inline-flex; align-items: center; justify-content: center; }
+.mngds-status-notice__icon { color: var(--sn-icon); }
+.mngds-status-notice__close { position: absolute; right: var(--mng-spacing-100); top: 50%; transform: translateY(-50%); }

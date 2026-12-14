@@ -1,0 +1,27 @@
+/* Trending Bar: values from components/wordpress/trending-bar (2026-12-04).
+   Its sides follow the page content column (1280px, the WordPress grid's xl container, centered, 8px sides, as the Tab Nav):
+   max(spacing/100, (100% - 1280px) / 2 + spacing/100); 100% is the bar's width (the Masthead is full width). */
+.mngds-trending-bar {
+  --mngds-trending-bar-inset: max(var(--mng-trending-bar-base-root-padding-left), calc((100% - var(--mng-breakpoint-wordpress-grid-xl)) / 2 + var(--mng-trending-bar-base-root-padding-left)));
+  box-sizing: border-box; display: flex; align-items: center; gap: var(--mng-trending-bar-base-root-gap);
+  padding: var(--mng-trending-bar-base-root-padding-top) var(--mngds-trending-bar-inset) var(--mng-trending-bar-base-root-padding-bottom);
+  overflow: hidden; white-space: nowrap; background: var(--mng-trending-bar-base-root-background);
+  font-family: var(--mng-font-family-noto-sans);
+}
+.mngds-trending-bar__label {
+  flex-shrink: 0; font-family: var(--mng-trending-bar-base-trending-label-font-family); font-size: var(--mng-trending-bar-base-trending-label-font-size);
+  font-weight: var(--mng-trending-bar-base-trending-label-font-weight); line-height: normal; text-transform: uppercase;
+  color: var(--mng-trending-bar-base-trending-label-color);
+}
+/* Clipped at the column's right edge only; the 8px kept on the other sides leaves the links' focus outline whole. */
+.mngds-trending-bar__list {
+  display: flex; gap: var(--mng-trending-bar-base-root-gap); min-width: 0; margin: 0; padding: 0; list-style: none;
+  clip-path: inset(calc(-1 * var(--mng-spacing-100)) 0 calc(-1 * var(--mng-spacing-100)) calc(-1 * var(--mng-spacing-100)));
+}
+.mngds-trending-bar__item { margin: 0; padding: 0; }
+.mngds-trending-bar__link {
+  font-family: var(--mng-trending-bar-base-trending-item-font-family); font-size: var(--mng-trending-bar-base-trending-item-font-size);
+  font-weight: var(--mng-trending-bar-base-trending-item-font-weight); line-height: normal; color: var(--mng-trending-bar-base-trending-item-color); text-decoration: none;
+}
+.mngds-trending-bar__link:hover { text-decoration: underline; }
+.mngds-trending-bar__link:focus-visible { outline: 2px solid var(--mng-color-gray-black); outline-offset: 2px; }

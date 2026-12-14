@@ -1,0 +1,19 @@
+<!-- @dsCard group="Core" height=620 subtitle="Figma: Status Notice · 4 variants (Priority)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>StatusNotice</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-500);}
+.w878{width:878px}.w328{width:328px}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  var titles = { Neutral: 'Saved', Confirmation: 'Resubscribed', Low: 'Unsubscribed', High: 'Not saved' };
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(I.SpecimenSection, { title: 'Priority', note: 'Drawn in place here; on a page it is fixed 40px above the bottom of the screen (or the Mobile Adhesion ad). Shows for max(6 s, 5 s + 50 ms × characters), paused on hover and focus. role="status".' },
+      h(I.Specimen, { columns: 1, items: NS.StatusNotice.priorities.map(function (p) { return { label: 'Priority=' + p + ' · ' + NS.StatusNotice.duration(titles[p]) / 1000 + ' s', node: h('div', { className: 'w878' }, h(NS.StatusNotice, { static: true, priority: p, title: titles[p] })) }; }) })),
+    h(I.SpecimenSection, { title: 'Narrow screen', note: 'The screen less 16px each side (328 on a 360 screen).' },
+      h('div', { className: 'w328' }, h(NS.StatusNotice, { static: true, priority: 'Low', title: 'Unsubscribed' })))));
+</script>
+</body>
+</html>

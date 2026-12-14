@@ -8,13 +8,19 @@
       "theme": "Bold Coastal",
       "subTheme": "The Mercury News + East Bay Times",
       "tokenSource": "the-mercury-news-east-bay-times",
-      "mismatchCount": 1,
+      "mismatchCount": 2,
       "fixes": [
         {
           "token": "secondary",
           "design": "#ffc518",
           "production": "#eeff41",
           "fix": "Change --secondary from #eeff41 to #ffc518 (Customizer, div#page). East Bay Times only; The Mercury News already matches. Rechecked live 2026-10-19: the East Bay Times Customizer sets #eeff41 explicitly, the stock Modern Earthy / Measured Vibrant secondary, copied in by mistake (Karl, 2026-10-19)."
+        },
+        {
+          "token": "tertiary",
+          "design": "#e6411b",
+          "production": "#cd2709",
+          "fix": "Change --tertiary from #cd2709 to #e6411b (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary."
         }
       ]
     }
@@ -146,17 +152,23 @@
         "$value": {
           "colorSpace": "srgb",
           "components": [
-            0.8039,
-            0.1529,
-            0.0353
+            0.902,
+            0.2549,
+            0.1059
           ],
           "alpha": 1,
-          "hex": "#cd2709"
+          "hex": "#e6411b"
         },
         "$extensions": {
           "com.mng": {
-            "rgba": "rgba(205, 39, 9, 1)",
+            "rgba": "rgba(230, 65, 27, 1)",
             "figma": null,
+            "production": {
+              "matches": false,
+              "productionValue": "#cd2709",
+              "fix": "Change --tertiary from #cd2709 to #e6411b (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.",
+              "differencesEntry": 5
+            },
             "resolvedFrom": "color.theme.the-mercury-news-east-bay-times.tertiary"
           }
         }

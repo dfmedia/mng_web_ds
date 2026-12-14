@@ -8,7 +8,7 @@
       "loads": "boldcoastal.css + Customizer override (div#page)",
       "figmaMode": null,
       "productionAudit": "2026-08-03",
-      "mismatchCount": 3,
+      "mismatchCount": 4,
       "sites": [
         "capitalgazette.com"
       ]
@@ -186,16 +186,16 @@
         "$value": {
           "colorSpace": "srgb",
           "components": [
-            0.3725,
-            0.3843,
-            0.3922
+            0.4824,
+            0.4941,
+            0.498
           ],
           "alpha": 1,
-          "hex": "#5f6264"
+          "hex": "#7b7e7f"
         },
         "$extensions": {
           "com.mng": {
-            "rgba": "rgba(95, 98, 100, 1)",
+            "rgba": "rgba(123, 126, 127, 1)",
             "figma": null,
             "production": {
               "source": "boldcoastal.css + Customizer override (div#page)",
@@ -203,7 +203,10 @@
                 "capitalgazette.com"
               ],
               "verified": "2026-08-03",
-              "matches": true
+              "matches": false,
+              "productionValue": "#5f6264",
+              "fix": "Change --tertiary from #5f6264 to #7b7e7f (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.",
+              "differencesEntry": 5
             }
           }
         }

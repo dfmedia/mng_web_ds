@@ -13,13 +13,14 @@ $mng-color-feedback-medium: #856a00;
 $mng-color-feedback-high-error: #cc2b27;
 $mng-color-neutral-panel: #f1f1f1;
 $mng-color-surface-nav-panel: #fbfbfb;
+$mng-color-surface-overlay: rgba(0, 0, 0, 0.33);
 $mng-color-tributes-primary-lighter: #f15f87;
 $mng-color-tributes-primary-light: #c00c3d;
 $mng-color-tributes-primary: #8d092d;
 $mng-color-tributes-primary-dark: #770000;
 $mng-color-tributes-primary-darker: #4d0000;
 $mng-color-tributes-secondary: #b3bc9c;
-$mng-color-tributes-tertiary: #3a252b;
+$mng-color-tributes-tertiary: #2d84bb;
 $mng-color-tributes-tan: #a39c8a;
 $mng-color-tributes-tan-light: #e8e6e2;
 $mng-font-family-noto-sans: "Noto Sans", "Helvetica Neue", "Arial", sans-serif;
@@ -49,6 +50,7 @@ $mng-font-weight-regular: 400;
 $mng-font-weight-bold: 700;
 $mng-font-weight-medium: 500;
 $mng-font-weight-semibold: 600;
+$mng-font-weight-extrabold: 800;
 $mng-shared-buttons-utility-size: 12px;
 $mng-shared-buttons-small-size: 13px;
 $mng-shared-buttons-medium-size: 14px;
@@ -60,13 +62,29 @@ $mng-spacing-200: 16px;
 $mng-spacing-250: 20px;
 $mng-spacing-300: 24px;
 $mng-spacing-400: 32px;
+$mng-spacing-450: 36px;
 $mng-spacing-500: 40px;
+$mng-spacing-600: 48px;
 $mng-radius-sm: 4px;
 $mng-radius-utility: 5px;
 $mng-radius-lg: 8px;
+$mng-radius-field: 3px;
 $mng-shadow-sm: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
 $mng-shadow-md: 0px 4px 8px 0px rgba(0, 0, 0, 0.2);
 $mng-shadow-lg: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+$mng-shadow-sticky: 0px 0px 8px 0px rgba(0, 0, 0, 0.25);
+$mng-opacity-33: 0.33;
+$mng-opacity-50: 0.5;
+$mng-motion-duration-150: 150ms;
+$mng-motion-duration-250: 250ms;
+$mng-motion-duration-560: 560ms;
+$mng-motion-duration-800: 800ms;
+$mng-motion-duration-2000: 2000ms;
+$mng-motion-duration-3000: 3000ms;
+$mng-motion-easing-ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+$mng-motion-easing-ease-in-out: cubic-bezier(0.42, 0, 0.58, 1);
+$mng-motion-easing-linear: cubic-bezier(0, 0, 1, 1);
+$mng-motion-easing-panel: cubic-bezier(0.2, 0.7, 0.2, 1);
 $mng-breakpoint-fold: 340px;
 $mng-breakpoint-mobile: 360px;
 $mng-breakpoint-tablet: 768px;
@@ -88,6 +106,7 @@ $mng-core: (
   "color-feedback-high-error": $mng-color-feedback-high-error,
   "color-neutral-panel": $mng-color-neutral-panel,
   "color-surface-nav-panel": $mng-color-surface-nav-panel,
+  "color-surface-overlay": $mng-color-surface-overlay,
   "color-tributes-primary-lighter": $mng-color-tributes-primary-lighter,
   "color-tributes-primary-light": $mng-color-tributes-primary-light,
   "color-tributes-primary": $mng-color-tributes-primary,
@@ -124,6 +143,7 @@ $mng-core: (
   "font-weight-bold": $mng-font-weight-bold,
   "font-weight-medium": $mng-font-weight-medium,
   "font-weight-semibold": $mng-font-weight-semibold,
+  "font-weight-extrabold": $mng-font-weight-extrabold,
   "shared-buttons-utility-size": $mng-shared-buttons-utility-size,
   "shared-buttons-small-size": $mng-shared-buttons-small-size,
   "shared-buttons-medium-size": $mng-shared-buttons-medium-size,
@@ -135,13 +155,29 @@ $mng-core: (
   "spacing-250": $mng-spacing-250,
   "spacing-300": $mng-spacing-300,
   "spacing-400": $mng-spacing-400,
+  "spacing-450": $mng-spacing-450,
   "spacing-500": $mng-spacing-500,
+  "spacing-600": $mng-spacing-600,
   "radius-sm": $mng-radius-sm,
   "radius-utility": $mng-radius-utility,
   "radius-lg": $mng-radius-lg,
+  "radius-field": $mng-radius-field,
   "shadow-sm": $mng-shadow-sm,
   "shadow-md": $mng-shadow-md,
   "shadow-lg": $mng-shadow-lg,
+  "shadow-sticky": $mng-shadow-sticky,
+  "opacity-33": $mng-opacity-33,
+  "opacity-50": $mng-opacity-50,
+  "motion-duration-150": $mng-motion-duration-150,
+  "motion-duration-250": $mng-motion-duration-250,
+  "motion-duration-560": $mng-motion-duration-560,
+  "motion-duration-800": $mng-motion-duration-800,
+  "motion-duration-2000": $mng-motion-duration-2000,
+  "motion-duration-3000": $mng-motion-duration-3000,
+  "motion-easing-ease": $mng-motion-easing-ease,
+  "motion-easing-ease-in-out": $mng-motion-easing-ease-in-out,
+  "motion-easing-linear": $mng-motion-easing-linear,
+  "motion-easing-panel": $mng-motion-easing-panel,
   "breakpoint-fold": $mng-breakpoint-fold,
   "breakpoint-mobile": $mng-breakpoint-mobile,
   "breakpoint-tablet": $mng-breakpoint-tablet,

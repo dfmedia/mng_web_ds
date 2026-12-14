@@ -14,16 +14,17 @@
   - [3. Color Tokens — Universal Grays and Alert colors (all three themes)](#3-color-tokens--universal-grays-and-alert-colors-all-three-themes)
   - [4. Color Tokens — Endless Tributes (obituaries) palette](#4-color-tokens--endless-tributes-obituaries-palette)
   - [5. Color Tokens — theme and sub-theme color fixes (every publication)](#5-color-tokens--theme-and-sub-theme-color-fixes-every-publication)
+  - [37. Check box — white checkmark on primary-lighter fails 3:1 (The Mercury News + East Bay Times)](#37-check-box--white-checkmark-on-primary-lighter-fails-31-the-mercury-news--east-bay-times)
 - **Spacing, radius and breakpoints**
   - [6. Spacing — 10px and 14px values off the 4/8 grid](#6-spacing--10px-and-14px-values-off-the-48-grid)
   - [7. Radius — buttons are 4px; 5px on a button is drift](#7-radius--buttons-are-4px-5px-on-a-button-is-drift)
   - [8. Breakpoints off the official sets — WordPress themes, trust indicators, digisubs (all 6 sites)](#8-breakpoints-off-the-official-sets--wordpress-themes-trust-indicators-digisubs-all-6-sites)
 - **Masthead and navigation**
-  - [9. Masthead — nav overflow, article scrolled-state headline and nav bottom border](#9-masthead--nav-overflow-article-scrolled-state-headline-and-nav-bottom-border)
-  - [10. Navigation menus — avatar, hidden duplicate links and device-class timing](#10-navigation-menus--avatar-hidden-duplicate-links-and-device-class-timing)
-  - [11. Account menu — dropdown shadow isn't the design token](#11-account-menu--dropdown-shadow-isnt-the-design-token)
-  - [12. Homepage tabs (World Cup tabs) — font, colors, spacing and breakpoint off the design system](#12-homepage-tabs-world-cup-tabs--font-colors-spacing-and-breakpoint-off-the-design-system)
-  - [13. Breaking News bar — Denver Post uses primary-lighter instead of secondary](#13-breaking-news-bar--denver-post-uses-primary-lighter-instead-of-secondary)
+  - [9. Masthead — nav overflow, article scrolled-state headline and logo, nav bottom border, skip link and Trending alignment](#9-masthead--nav-overflow-article-scrolled-state-headline-and-logo-nav-bottom-border-skip-link-and-trending-alignment)
+  - [10. Navigation menus — section menu drawer, avatar, hidden duplicate links and device-class timing](#10-navigation-menus--section-menu-drawer-avatar-hidden-duplicate-links-and-device-class-timing)
+  - [11. Account menu — shadow, keyboard, width, position and missing parts](#11-account-menu--shadow-keyboard-width-position-and-missing-parts)
+  - [12. Tab Nav (World Cup tabs) — font, colors, spacing and breakpoint off the design system](#12-tab-nav-world-cup-tabs--font-colors-spacing-and-breakpoint-off-the-design-system)
+  - [13. Breaking News bar — red overrides on 8 sites (ADA issues), sizes and date](#13-breaking-news-bar--red-overrides-on-8-sites-ada-issues-sizes-and-date)
   - [36. Footer — legal links fail WCAG AA contrast in the design (URGENT)](#36-footer--legal-links-fail-wcag-aa-contrast-in-the-design-urgent)
 - **Homepage blocks**
   - [14. Section title (eyebrow) — color, underline and spacing don't match the design](#14-section-title-eyebrow--color-underline-and-spacing-dont-match-the-design)
@@ -38,6 +39,8 @@
 - **Article page**
   - [23. Article breadcrumbs — label font family and text color](#23-article-breadcrumbs--label-font-family-and-text-color)
   - [35. Article "type of work" popup — should be the Toggletip](#35-article-type-of-work-popup--should-be-the-toggletip)
+  - [41. Hyperlink — Denver Post article links use the secondary color, not primary](#41-hyperlink--denver-post-article-links-use-the-secondary-color-not-primary)
+  - [39. Share bar (SocialButtons) — button spacing, old brand colors, button order and the More button](#39-share-bar-socialbuttons--button-spacing-old-brand-colors-button-order-and-the-more-button)
 - **Obituaries**
   - [24. Obituaries masthead — shadow and bottom border don't match the main masthead](#24-obituaries-masthead--shadow-and-bottom-border-dont-match-the-main-masthead)
   - [25. Obituaries navigation — hamburger and "All Sections" both visible at desktop width](#25-obituaries-navigation--hamburger-and-all-sections-both-visible-at-desktop-width)
@@ -46,12 +49,17 @@
 - **Ads and page layout**
   - [28. Ad slots — sizes, lazy registration, disclosure label and mobile adhesion](#28-ad-slots--sizes-lazy-registration-disclosure-label-and-mobile-adhesion)
   - [29. Main content container width — Chicago Tribune vs. Denver Post](#29-main-content-container-width--chicago-tribune-vs-denver-post)
+- **Subscription checkout (Naviga)**
+  - [42. Payment marks — Google Pay mark scaled to the other marks' size](#42-payment-marks--google-pay-mark-scaled-to-the-other-marks-size)
+  - [40. Radio button — payment-method choice: border contrast, no focus, keyboard and states](#40-radio-button--payment-method-choice-border-contrast-no-focus-keyboard-and-states)
 - **Reader Dashboard**
   - [30. Reader Dashboard — Typography (2026-09-10)](#30-reader-dashboard--typography-2026-09-10)
   - [31. Reader Dashboard — Modal](#31-reader-dashboard--modal)
   - [32. Reader Dashboard — Disclosure](#32-reader-dashboard--disclosure)
   - [33. Reader Dashboard masthead — shows the top nav-links row and "TRENDING:" bar, which the design excludes](#33-reader-dashboard-masthead--shows-the-top-nav-links-row-and-trending-bar-which-the-design-excludes)
   - [34. Reader Dashboard — breakpoints (questions for DigiScrum)](#34-reader-dashboard--breakpoints-questions-for-digiscrum)
+  - [38. Reader Dashboard — Subscription Access role picker: Button ActionMenu replaced by Dropdown Menu](#38-reader-dashboard--subscription-access-role-picker-button-actionmenu-replaced-by-dropdown-menu)
+  - [43. InLineMessage — replaced by the Message box, InLine Panel and Status Notice](#43-inlinemessage--replaced-by-the-message-box-inline-panel-and-status-notice)
 - [Notes (reading live colors, renumbering, removed entries)](#notes)
 
 ---
@@ -60,7 +68,7 @@
 
 **Found:** 2026-08-28 to 2026-08-31, icon font audit (`components/icons.md` §3, §5, §6). Added here 2026-09-25: `icons.md` said these were in this handoff, but they had never been logged.
 
-**Figma spec (source of truth):** the `Icons` component set in the main MNG Web Design System file (node `4693:5`, 95 variants) and the documented icon list on its Icons page.
+**Figma spec (source of truth):** the `Icons` component set in the main MNG Web Design System file (node `4693:5`, 103 variants as of 2026-11-24) and the documented icon list on its Icons page.
 
 **Production (live icon font, checked on chicagotribune.com):**
 
@@ -87,11 +95,12 @@
 | ~~`home`, `menu7`, `enlarge7`, "iTunes / Apple Music"~~ | **Resolved 2026-10-22 (Karl): production names win.** These are `icon-home3`, `icon-hamburger`, `icon-enlarge` and `icon-music5`; the design system now uses those names. | None. |
 | *(none)* | `icon-google-plus` (no glyph), `icon-mng-podcast1` (= android) and `icon-users4` (= user4) have no Figma entry. `google-plus` and `mng-podcast1` are in the table above; `users4` was set aside by Karl 2026-08-31. U+E941 (a second padlock) is in the font with no class and no Figma entry. | Remove the dead classes. U+E941: see the table above (remove, 2026-10-22). |
 
-### 1.2 Next font build (updated 2026-10-22)
+### 1.2 Next font build (updated 2026-12-02)
 
-Karl updated the MNG IcoMoon project and exported it on 2026-10-22 (187 icons). None of these is in the production font yet. Engineering gets the font package directly from the MNG IcoMoon project when they're ready (Karl, 2026-10-23). Codepoints are in `tokens/icons/icons.json` (`nextFontBuild`); artwork is in `tokens/icons/svg-missing/`.
+Karl updated the MNG IcoMoon project and exported it on 2026-10-22 (187 icons), then added 8 arrows on 2026-12-02 (195 icons). None of these is in the production font yet. Engineering gets the font package directly from the MNG IcoMoon project when they're ready (Karl, 2026-10-23). Codepoints are in `tokens/icons/icons.json` (`nextFontBuild`); artwork is in `tokens/icons/svg-missing/`.
 
 - **Add (17 new icons):** `plus-circle`, `plus-circle2`, `minus-circle`, `minus-circle2`, `list`, `grid` (square tiles), `crown`, `giving-hand`, `yield-filled`, `yield-outline`, `headphones`, `sort`, `sort2`, `sort-alpha-asc`, `sort-alpha-desc`, `filter3`, `filter4`.
+- **Add (8 new arrows, 2026-12-02):** `arrow-up8`, `arrow-right8`, `arrow-down8`, `arrow-left8` (filled arrows with rounded ends) and `circle-up2`, `circle-right2`, `circle-down2`, `circle-left2` (chevron in an outline circle). IcoMoon names, since they're brand new. Codepoints (font export `icomoon-v1.0`, 2026-12-02): `arrow-up8` U+EDDC, `arrow-right8` U+EDDE, `arrow-down8` U+EDE0, `arrow-left8` U+EDE2, `circle-up2` U+EDE7, `circle-right2` U+EDE8, `circle-down2` U+EDE9, `circle-left2` U+EDEA.
 - **New artwork, same class and codepoint:** `notification` (U+E94D, outline) and `notification2` (U+E94E, filled). Where they show today: `notification2` in the Reader Dashboard's inline-message headings (Saved Articles, Gifted Articles and Subscription pages; seen on Cañon City Daily Record 2026-10-21) and `notification` in the Save Article modal's "out of space" messages (`mng-digisubs` plugin CSS).
 - **Production class names are kept.** The IcoMoon project was renamed to match production: `hamburger` (was `menu7`), `enlarge` (was `enlarge7`), `threads` (was `Threads-square`), `user4` (was `users4`). Every production class is in the export's CSS with the same codepoint. Not in it: the duplicates `icon-users4` and `icon-mng-podcast1` and the dead `icon-google-plus` (see the table above). New in it: `icon-content_copy` and `icon-ios_share` (see 1.1).
 - **Removed:** U+E941, the unused second padlock (drawn off-center; never had a class). The centered `padlock` (U+EA26) stays.
@@ -116,6 +125,27 @@ The same two stacks apply on every theme; each theme only chooses which one its 
 **Fix:** in the theme font-family definitions, replace `Helvetica` with **Helvetica Neue** (then Arial) in the sans stack (Karl, 2026-10-14), and use Georgia, then Times New Roman, in the serif stack instead of Helvetica. The fallbacks only show when Noto doesn't load, so nothing changes visually when the web fonts work.
 
 **Status:** Open.
+
+### 2.1 Arvo, Droid Serif, Droid Sans, Source Sans Pro and Open Sans — replace with Noto
+
+**Found:** 2026-12-07, every `font-family` in the CSS read on the homepages of all 6 review sites (Chrome). **Team:** CMS. **Rule (Karl, 2026-12-07):** Arvo, Droid Sans, Droid Serif, Source Sans Pro and Open Sans don't belong in production anywhere or in the design system; every place in our code that points to them uses Noto instead. Third-party widgets and ads that set their own fonts are outside our control and aren't part of this fix.
+
+**Production:** none of these fonts is loaded on any of the 6 sites except Arvo, so text set in them falls back to Helvetica / Arial (or Georgia).
+
+| Font | Where (all 6 review sites) | Replace with |
+|---|---|---|
+| Arvo | Bold Coastal's Google Fonts request (`…\|Arvo:400,400i,700,700i`, ocregister and denverpost); no CSS rule on the homepages names it | Remove it from the request |
+| Droid Serif | `mng-digisubs.styles.css` (digisubs plugin): `#article-sharing-title` and `.explainer-text, .info-icon`; also a fallback in two Bold Coastal stacks | Noto Serif stack (`"Noto Serif", Georgia, "Times New Roman", serif`, entry 2) |
+| Source Sans Pro | `.subscriber-only-tag` in all three theme stylesheets (22.1) | Noto Sans stack (`"Noto Sans", "Helvetica Neue", Arial, sans-serif`, entry 2) |
+| Open Sans | `.publication-text` in the theme stylesheets; `.wx-widget-hdr` (weather widget header, in the WordPress CSS bundle `/_static/`) | Noto Sans stack |
+
+Droid Sans isn't named anywhere in our CSS on the 6 sites.
+
+**Design system:** no token, component, Figma documentation or Claude design system file uses these fonts (checked 2026-12-07).
+
+**Fix:** remove Arvo from Bold Coastal's Google Fonts request; set `#article-sharing-title`, `.explainer-text` and `.info-icon` to the Noto Serif stack and `.subscriber-only-tag`, `.publication-text` and `.wx-widget-hdr` to the Noto Sans stack. Every weight these elements use is loaded once 9.4 ships.
+
+**Status:** Open. Added 2026-12-07.
 
 ---
 
@@ -156,7 +186,7 @@ The same two stacks apply on every theme; each theme only chooses which one its 
 | primary-dark | `#770000` (rgb 119, 0, 0) |
 | primary-darker | `#4d0000` |
 | secondary ("Sage") | `#b3bc9c` |
-| tertiary ("Brown") | `#3a252b` |
+| tertiary ("Blue"; was Brown `#3a252b` until 2026-12-03) | `#2d84bb` |
 | tan | `#a39c8a` |
 | tan-light | `#e8e6e2` |
 
@@ -164,18 +194,18 @@ The same two stacks apply on every theme; each theme only chooses which one its 
 
 | Color | Live | Fix |
 |---|---|---|
-| primary `#8d092d` | Rendered, through the old widget variable `--primary-obit` | Keep the color; replace `--primary-obit` with the Endless Tributes primary. |
-| primary-light `#c00c3d` | Hover state of the primary button, through `--primary-obit-light` | Keep the color; replace `--primary-obit-light` with the Endless Tributes primary-light. |
+| primary `#8d092d` | Rendered, through the old widget variable `--primary-obit` | Remove `--primary-obit` (obituaries widget retired; see below). |
+| primary-light `#c00c3d` | Hover state of the primary button, through `--primary-obit-light` | Remove `--primary-obit-light` (obituaries widget retired; see below). |
 | primary-lighter `#f15f87` | Not in any stylesheet | Add it. |
 | primary-dark `#770000` | Not in any stylesheet | Add it. |
 | primary-darker `#4d0000` | Not in any stylesheet | Add it. |
-| Sage `#b3bc9c` | Declared as `--quaternary-obit`, not used on the pages checked | Replace `--quaternary-obit` with the Endless Tributes secondary (Sage). |
-| Brown `#3a252b` | Hard-coded on `.obits-homepage-*`, not on the pages checked | None. |
+| Sage `#b3bc9c` | Declared as `--quaternary-obit`, not used on the pages checked | Remove `--quaternary-obit` (obituaries widget retired; see below). |
+| tertiary `#2d84bb` (was Brown `#3a252b`) | Brown `#3a252b` hard-coded on `.obits-homepage-*`, not on the pages checked | Change the hard-coded `#3a252b` to `#2d84bb` (design changed 2026-12-03 so dark text passes on tertiary). |
 | tan `#a39c8a` | Hard-coded (search filter button) | None. |
 | tan-light `#e8e6e2` | Renders `#ecede7` | Change to `#e8e6e2`. |
-| `--secondary-obit` `#946c82`, `--tertiary-obit` `#227db4` | Declared at `:root`, not part of the palette | Remove. |
+| `--secondary-obit` `#946c82`, `--tertiary-obit` `#227db4` | Declared at `:root`, not part of the palette | Remove both (obituaries widget retired; see below). |
 
-**Remove the old obituaries widget variables from the code** (Figma: Shared Platform Reference style guide, "Obituaries Widget Colors (--*-obit vars) - NEED TO REMOVE THESE FROM CODE"). All five are still declared at `:root` on every site: `--primary-obit`, `--primary-obit-light`, `--secondary-obit`, `--tertiary-obit`, `--quaternary-obit`. Delete them all; the three that carry palette colors (`--primary-obit`, `--primary-obit-light`, `--quaternary-obit`) are replaced by the Endless Tributes colors above (same values), and `--secondary-obit` and `--tertiary-obit` have no replacement.
+**Remove the old obituaries widget colors from the code: the widget is retired** (Karl, 2026-12-03: the obituaries widget won't be in production anymore; Figma: Shared Platform Reference style guide, "Obituaries Widget Colors (--*-obit vars) - NEED TO REMOVE THESE FROM CODE"). All five are still declared at `:root` on every site: `--primary-obit`, `--primary-obit-light`, `--secondary-obit`, `--tertiary-obit`, `--quaternary-obit`. Delete the whole set and map nothing to it. Obituary pages use only the Endless Tributes palette (the `color/tributes/*` colors above, tertiary now Blue `#2d84bb`).
 
 **Beige `#ccc7bc` on obituary article pages:** not a palette color, still live on Denver Post obituary articles (rechecked 2026-10-19 on two articles): the "Click here to Send Flowers" banner (`.obit-tribute-wrapper`, black text), the guestbook "Post Your Message" button (`.guestbook-form-submit`), and the "Upcoming events" and "Sign Guestbook" buttons when they show. Set in `styleArticleObit.min.css`. **Fix:** replace it with tan-light `#e8e6e2` (Karl, 2026-10-19).
 
@@ -187,7 +217,7 @@ The same two stacks apply on every theme; each theme only chooses which one its 
 
 ## 5. Color Tokens — theme and sub-theme color fixes (every publication)
 
-**Source:** the production columns of the Color Pallets style guides, audited 2026-08-03 (PMP 2026-09-24, Hartford Courant 2026-09-25, NEPA and the disputed Tribune sites 2026-10-01, The Mercury News, East Bay Times, Chicago Tribune and Cañon City 2026-10-19).
+**Source:** the production columns of the Color Pallets style guides, audited 2026-08-03 (PMP 2026-09-24, Hartford Courant 2026-09-25, NEPA and the disputed Tribune sites 2026-10-01, The Mercury News, East Bay Times and Cañon City 2026-10-19, Chicago Tribune 2026-11-18 with its new palette).
 
 **Figma spec (source of truth):** each theme's or sub-theme's design spec column on the Color Pallets page, and the matching Colors collection mode. Every row in the tables below is a red-dashed callout in that theme's "in Production" column. Fix production; don't change the tokens.
 
@@ -218,13 +248,14 @@ Loads: `boldcoastal.css`. Figma mode: BoldCoastal. Production audited 2026-08-03
 
 Loads: `boldcoastal.css + Customizer override (div#page)`. Figma mode: none (not a Figma mode). Production audited 2026-08-03.
 
-**Capital Gazette** (capitalgazette.com) · sub-theme Capital Gazette · 3 fixes
+**Capital Gazette** (capitalgazette.com) · sub-theme Capital Gazette · 4 fixes
 
 | Token | Design | Production | Fix |
 |---|---|---|---|
 | `--primary-lighter` | `#3c6f95` | `#285f87` (div#page override) | Change --primary-lighter from #285f87 to #3c6f95 (Customizer, div#page). |
 | `--primary-dark` | `#004171` | `#004e87` (div#page override) | Change --primary-dark from #004e87 to #004171 (Customizer, div#page). |
 | `--primary-darker` | `#04365a` | `#014a52` (Theme default (inherited)) | Change --primary-darker from #014a52 to #04365a (Customizer, div#page). |
+| `--tertiary` | `#7b7e7f` | `#5f6264` (div#page override) | Change --tertiary from #5f6264 to #7b7e7f (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 ##### Sub-theme: The Baltimore Sun
 
@@ -232,9 +263,11 @@ Loads: `boldcoastal.css + Customizer override (div#page)`. Figma mode: none (not
 
 > Uses its documented Figma styles as is. No production comparison is tracked.
 
-**The Baltimore Sun** (baltimoresun.com) · sub-theme The Baltimore Sun · 0 fixes
+**The Baltimore Sun** (baltimoresun.com) · sub-theme The Baltimore Sun · 1 fix
 
-No fixes.
+| Token | Design | Production | Fix |
+|---|---|---|---|
+| `--tertiary` | `#7b7e7f` | `#5f6264` (div#page override (documented styles; not audited live)) | Change --tertiary from #5f6264 to #7b7e7f (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Bold Coastal — BANG cluster
 
@@ -246,15 +279,18 @@ Why the two sites differ (checked live 2026-10-19): both Customizers set the sam
 
 `--subsite-custom` is `#0097a7` in design since 2026-10-19 (Karl): it is the Bold Coastal value, and both sites already render it from `boldcoastal.css` (body), so there is no fix. It was blank in the old 2025 guide for these two sites.
 
-**East Bay Times** (eastbaytimes.com) · sub-theme The Mercury News + East Bay Times · 1 fix
+**East Bay Times** (eastbaytimes.com) · sub-theme The Mercury News + East Bay Times · 2 fixes
 
 | Token | Design | Production | Fix |
 |---|---|---|---|
 | `--secondary` | `#ffc518` | `#eeff41` (Customizer (div#page)) | Change --secondary from #eeff41 to #ffc518 (Customizer, div#page). East Bay Times only; The Mercury News already matches. Rechecked live 2026-10-19: the East Bay Times Customizer sets #eeff41 explicitly, the stock Modern Earthy / Measured Vibrant secondary, copied in by mistake (Karl, 2026-10-19). |
+| `--tertiary` | `#e6411b` | `#cd2709` (div#page override) | Change --tertiary from #cd2709 to #e6411b (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
-**The Mercury News** (mercurynews.com) · sub-theme The Mercury News + East Bay Times · 0 fixes
+**The Mercury News** (mercurynews.com) · sub-theme The Mercury News + East Bay Times · 1 fix
 
-No fixes.
+| Token | Design | Production | Fix |
+|---|---|---|---|
+| `--tertiary` | `#e6411b` | `#cd2709` (div#page override) | Change --tertiary from #cd2709 to #e6411b (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Bold Coastal — Denver cluster
 
@@ -292,11 +328,12 @@ Loads: `boldcoastal.css + Customizer override (div#page)`. Figma mode: DenverPos
 
 Loads: `boldcoastal.css + Customizer override (div#page)`. Figma mode: Petaluma Argus-Courier. Production audited 2026-08-03.
 
-**Petaluma Argus-Courier** (petalumanews.com) · sub-theme Petaluma Argus-Courier · 1 fix
+**Petaluma Argus-Courier** (petalumanews.com) · sub-theme Petaluma Argus-Courier · 2 fixes
 
 | Token | Design | Production | Fix |
 |---|---|---|---|
 | `--secondary` | `#ffea00` | `MISSING` (not set) | Define --secondary: #ffea00 (Customizer, div#page). It isn't set today. |
+| `--tertiary` | `#2a81ce` | `#006fb7` (div#page override) | Change --tertiary from #006fb7 to #2a81ce (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 ##### Sub-theme: The Press Democrat
 
@@ -309,14 +346,14 @@ Loads: `boldcoastal.css + Customizer override (div#page)`. Figma mode: The Press
 | Token | Design | Production | Fix |
 |---|---|---|---|
 | `--secondary` | `#ffea00` | `MISSING` (not set) | Define --secondary: #ffea00 (Customizer, div#page). It isn't set today. |
-| `--tertiary` | `#006fb7` | `#d10f14` (div#page override) | Change --tertiary from #d10f14 to #006fb7 (Customizer, div#page). |
+| `--tertiary` | `#2a81ce` | `#d10f14` (div#page override) | Change --tertiary from #d10f14 to #2a81ce (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **The Press Democrat** (pressdemocrat.com) · sub-theme The Press Democrat · 2 fixes
 
 | Token | Design | Production | Fix |
 |---|---|---|---|
 | `--secondary` | `#ffea00` | `MISSING` (not set) | Define --secondary: #ffea00 (Customizer, div#page). It isn't set today. |
-| `--tertiary` | `#006fb7` | `#d10f14` (div#page override) | Change --tertiary from #d10f14 to #006fb7 (Customizer, div#page). |
+| `--tertiary` | `#2a81ce` | `#d10f14` (div#page override) | Change --tertiary from #d10f14 to #2a81ce (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 ##### Sub-theme: The Sonoma Index-Tribune
 
@@ -356,7 +393,7 @@ Loads: `modernearthy.css`. Figma mode: ModernEarthy. Production audited 2026-08-
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Modern Earthy — 21C Michigan cluster
 
@@ -405,7 +442,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Oneida Daily Dispatch** (oneidadispatch.com) · theme Modern Earthy · 4 fixes
 
@@ -414,7 +451,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Saratogian** (saratogian.com) · theme Modern Earthy · 4 fixes
 
@@ -423,7 +460,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **The Troy Record** (troyrecord.com) · theme Modern Earthy · 4 fixes
 
@@ -432,7 +469,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Modern Earthy — 21C Ohio cluster
 
@@ -443,7 +480,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Lorain Morning Journal** (morningjournal.com) · theme Modern Earthy · 4 fixes
 
@@ -452,7 +489,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Modern Earthy — 21C Pennsylvania cluster
 
@@ -463,7 +500,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Main Line Media News** (mainlinemedianews.com) · theme Modern Earthy · 4 fixes
 
@@ -472,7 +509,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Norristown Times Herald** (timesherald.com) · theme Modern Earthy · 4 fixes
 
@@ -481,7 +518,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Reading Eagle** (readingeagle.com) · theme Modern Earthy · 4 fixes
 
@@ -490,7 +527,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **The Lansdale Reporter** (thereporteronline.com) · theme Modern Earthy · 4 fixes
 
@@ -499,7 +536,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **The Pottstown Mercury** (pottsmerc.com) · theme Modern Earthy · 4 fixes
 
@@ -508,7 +545,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Trentonian** (trentonian.com) · theme Modern Earthy · 4 fixes
 
@@ -517,7 +554,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **West Chester Daily Local** (dailylocal.com) · theme Modern Earthy · 4 fixes
 
@@ -526,7 +563,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Modern Earthy — BANG cluster
 
@@ -537,7 +574,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Modern Earthy — Boston cluster
 
@@ -548,7 +585,7 @@ Loads: `modernearthy.css + Customizer override (div#page), identical on all 4 si
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 ##### Sub-theme: Boston Herald
 
@@ -603,7 +640,7 @@ Greeley Tribune's `div#page` override of `--primary`, `--primary-light` and `--p
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Sentinel & Enterprise (Fitchburg)** (sentinelandenterprise.com) · theme Modern Earthy · 4 fixes
 
@@ -612,7 +649,7 @@ Greeley Tribune's `div#page` override of `--primary`, `--primary-light` and `--p
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Modern Earthy — NEPA cluster
 
@@ -790,7 +827,7 @@ Sub-theme notes: see its first cluster above.
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **LA Daily News** (dailynews.com) · theme Modern Earthy · 4 fixes
 
@@ -799,7 +836,7 @@ Sub-theme notes: see its first cluster above.
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Pasadena Star-News** (pasadenastarnews.com) · theme Modern Earthy · 4 fixes
 
@@ -808,7 +845,7 @@ Sub-theme notes: see its first cluster above.
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Press Enterprise (Riverside)** (pressenterprise.com) · theme Modern Earthy · 4 fixes
 
@@ -817,7 +854,7 @@ Sub-theme notes: see its first cluster above.
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **San Bernardino Sun** (sbsun.com) · theme Modern Earthy · 4 fixes
 
@@ -826,7 +863,7 @@ Sub-theme notes: see its first cluster above.
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **San Gabriel Valley Tribune** (sgvtribune.com) · theme Modern Earthy · 4 fixes
 
@@ -835,7 +872,7 @@ Sub-theme notes: see its first cluster above.
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 **Whittier Daily News** (whittierdailynews.com) · theme Modern Earthy · 4 fixes
 
@@ -844,7 +881,7 @@ Sub-theme notes: see its first cluster above.
 | `--primary-lighter` | `#fe521e` | `MISSING` (not set) | Define --primary-lighter: #fe521e (modernearthy.css, body). It isn't set today. |
 | `--primary` | `#cc3300` | `#bc3b10` (Theme default (body)) | Change --primary from #bc3b10 to #cc3300 (modernearthy.css, body). |
 | `--primary-darker` | `#a52804` | `MISSING` (not set) | Define --primary-darker: #a52804 (modernearthy.css, body). It isn't set today. |
-| `--tertiary` | `#00828f` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #00828f (modernearthy.css, body). |
+| `--tertiary` | `#1c8a97` | `#ff5722` (Theme default (body)) | Change --tertiary from #ff5722 to #1c8a97 (modernearthy.css, body). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 #### Modern Earthy — Tribune cluster
 
@@ -1059,16 +1096,20 @@ Loads: `measuredvibrant.css`. Figma mode: MeasuredVibrant. Production audited 20
 
 ##### Sub-theme: Chicago Tribune
 
-Loads: `measuredvibrant.css (Measured Vibrant values; own Figma mode)`. Figma mode: Chicago Tribune.
+Loads: `measuredvibrant.css (no Customizer override on div#page yet)`. Figma mode: Chicago Tribune. Production audited 2026-11-18.
 
-> No style guide of its own; audited under Measured Vibrant, whose production callouts apply.
+> Own palette since 2026-11-18 (Karl; approved by Kristen 2026-11-18) and its own style guide on the Color Pallets page. Verified live 2026-11-18: loads measuredvibrant.css only, no Customizer override on div#page, so production still shows the Measured Vibrant defaults.
 
-**Chicago Tribune** (chicagotribune.com) · sub-theme Chicago Tribune · 2 fixes
+**Chicago Tribune** (chicagotribune.com) · sub-theme Chicago Tribune · 6 fixes
 
 | Token | Design | Production | Fix |
 |---|---|---|---|
-| `--primary-lighter` | `#717fd1` | `MISSING` (inherits shared default #47b6ff) | Define --primary-lighter: #717fd1 (measuredvibrant.css, body). It isn't set today; the page falls back to #47b6ff. |
-| `--tertiary` | `#eb5300` | `#303f9f` (Theme default (body)) | Change --tertiary from #303f9f to #eb5300 (measuredvibrant.css, body). |
+| `--primary-lighter` | `#1583db` | `MISSING` (inherits shared default #47b6ff) | Define --primary-lighter: #1583db (Customizer, div#page). It isn't set today; the page falls back to #47b6ff. |
+| `--primary-light` | `#1378c8` | `#5869ca` (Measured Vibrant default (body)) | Change --primary-light from #5869ca to #1378c8 (Customizer, div#page). |
+| `--primary` | `#1063a5` | `#3f51b5` (Measured Vibrant default (body)) | Change --primary from #3f51b5 to #1063a5 (Customizer, div#page). |
+| `--primary-dark` | `#0e5995` | `#32408f` (Measured Vibrant default (body)) | Change --primary-dark from #32408f to #0e5995 (Customizer, div#page). |
+| `--primary-darker` | `#0c4b7e` | `#171e44` (Measured Vibrant default (body)) | Change --primary-darker from #171e44 to #0c4b7e (Customizer, div#page). |
+| `--tertiary` | `#eb5300` | `#303f9f` (Measured Vibrant default (body)) | Change --tertiary from #303f9f to #eb5300 (measuredvibrant.css, body; the Measured Vibrant theme fix covers it). |
 
 ##### Sub-theme: GrowthSpotter
 
@@ -1096,7 +1137,7 @@ Loads: `measuredvibrant.css + site-tribune style.min.css + Customizer override (
 | `--primary-dark` | `#084e6f` | `#2b7ea5` (same as --primary (div#page)) | Change --primary-dark from #2b7ea5 to #084e6f (Customizer, div#page). |
 | `--primary-darker` | `#171e44` | `MISSING` (not set) | Define --primary-darker: #171e44 (Customizer, div#page). It isn't set today. |
 | `--secondary` | `#eeff41` | `MISSING` (not set) | Define --secondary: #eeff41 (Customizer, div#page). It isn't set today. |
-| `--tertiary` | `#6a54ca` | `MISSING` (not set) | Define --tertiary: #6a54ca (Customizer, div#page). It isn't set today. |
+| `--tertiary` | `#836ae3` | `MISSING` (not set) | Define --tertiary: #836ae3 (Customizer, div#page). It isn't set today. Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary. |
 
 ##### Sub-theme: Orlando Sentinel
 
@@ -1136,14 +1177,14 @@ Ordered theme > cluster > sub-theme > site, as above.
 
 | Theme | Cluster | Sub-theme | Publication | Domain | Fixes |
 |---|---|---|---|---|---|
-| Bold Coastal | Baltimore | Capital Gazette | Capital Gazette | capitalgazette.com | 3 |
-| Bold Coastal | Baltimore | The Baltimore Sun | The Baltimore Sun | baltimoresun.com | 0 |
-| Bold Coastal | BANG | The Mercury News + East Bay Times | East Bay Times | eastbaytimes.com | 1 |
-| Bold Coastal | BANG | The Mercury News + East Bay Times | The Mercury News | mercurynews.com | 0 |
+| Bold Coastal | Baltimore | Capital Gazette | Capital Gazette | capitalgazette.com | 4 |
+| Bold Coastal | Baltimore | The Baltimore Sun | The Baltimore Sun | baltimoresun.com | 1 |
+| Bold Coastal | BANG | The Mercury News + East Bay Times | East Bay Times | eastbaytimes.com | 2 |
+| Bold Coastal | BANG | The Mercury News + East Bay Times | The Mercury News | mercurynews.com | 1 |
 | Bold Coastal | Denver | Denver Post | The Denver Post | denverpost.com | 3 |
 | Bold Coastal | SCNG | — | Orange County Register | ocregister.com | 2 |
 | Bold Coastal | SCNG | — | Torrance Daily Breeze | dailybreeze.com | 2 |
-| Bold Coastal | Sonoma | Petaluma Argus-Courier | Petaluma Argus-Courier | petalumanews.com | 1 |
+| Bold Coastal | Sonoma | Petaluma Argus-Courier | Petaluma Argus-Courier | petalumanews.com | 2 |
 | Bold Coastal | Sonoma | The Press Democrat | Sonoma County Gazette | sonomacountygazette.com | 2 |
 | Bold Coastal | Sonoma | The Press Democrat | The Press Democrat | pressdemocrat.com | 2 |
 | Bold Coastal | Sonoma | The Sonoma Index-Tribune | The Sonoma Index-Tribune | sonomanews.com | 1 |
@@ -1227,7 +1268,7 @@ Ordered theme > cluster > sub-theme > site, as above.
 | Measured Vibrant | Tribune | — | Daily Press | dailypress.com | 2 |
 | Measured Vibrant | Tribune | — | New York Daily News | nydailynews.com | 2 |
 | Measured Vibrant | Tribune | — | The Virginian-Pilot | pilotonline.com | 2 |
-| Measured Vibrant | Tribune | Chicago Tribune | Chicago Tribune | chicagotribune.com | 2 |
+| Measured Vibrant | Tribune | Chicago Tribune | Chicago Tribune | chicagotribune.com | 6 |
 | Measured Vibrant | Tribune | GrowthSpotter | GrowthSpotter | growthspotter.com | 2 |
 | Measured Vibrant | Tribune | Hartford Courant | Hartford Courant | courant.com | 6 |
 | Measured Vibrant | Tribune | Orlando Sentinel | Orlando Sentinel | orlandosentinel.com | 2 |
@@ -1249,7 +1290,7 @@ Ordered theme > cluster > sub-theme > site, as above.
 | Where | Live value | Fix |
 |---|---|---|
 | `.subscribe-button` (header, footer and article paywall CTA) | padding 14px / 10px | Use Button Primary Default: 16px / 20px (`spacing/200` / `spacing/250`). Same fix as entry 26. |
-| Main content wrapper (left/right page gutter) | padding 0 10px | Use `spacing/100` (8px) or `spacing/150` (12px); confirm with design which one. |
+| Main content wrapper (left/right page gutter) | padding 0 10px | Use `spacing/100` (8px) (Karl, 2026-12-04; the Tab Nav and the Trending row already use it): a 1280px column with 8px sides. |
 | `ul.footer-menus`, `div.colophon` | padding 0 10px | Same as the page gutter. |
 
 **Context:** on that page 10px appears 17 times. The grid values are far more common (16px 79, 12px 46, 32px 36, 8px 34, 4px 28). Other off-grid values also appear (15px 38, 17px 20, 19px 17, 3px 28) and should be reviewed in a later pass.
@@ -1263,18 +1304,18 @@ Ordered theme > cluster > sub-theme > site, as above.
   font-size: 14px;      /* was 15px */
 }
 
-/* 6b. Page gutter. GUTTER = 8px (spacing/100) or 12px (spacing/150), pending Karl */
+/* 6b. Page gutter: 8px (spacing/100), Karl 2026-12-04 */
 .main-content-wrapper,   /* placeholder: the wrapper with padding: 0 10px today */
 ul.footer-menus,
 div.colophon {
-  padding-left: GUTTER;  /* was 10px */
-  padding-right: GUTTER; /* was 10px */
+  padding-left: 8px;  /* was 10px */
+  padding-right: 8px; /* was 10px */
 }
 ```
 
 Check after the change: the subscribe CTA keeps its 44px min height and its fill color per masthead, and the header, body and footer edges still line up with each other.
 
-**Status:** Open. 6a is ready for Engineering. 6b needs one design decision first (8px or 12px).
+**Status:** Open. 6a and 6b are ready for Engineering (6b decided 2026-12-04: 8px, Karl; the Trending row has to follow it, 9.8).
 
 ---
 
@@ -1291,7 +1332,9 @@ Check after the change: the subscribe CTA keeps its 44px min height and its fill
 | Search submit button (`.search-button`, masthead search form; see `components/navigation.md`) | border-radius 5px | Use 4px (`radius/sm`). |
 | Account dropdown panel (masthead; see `components/navigation.md`) | border-radius 0 0 5px 5px | No fix. It's a container, so 5px (`radius/utility`) is correct. |
 
-**Containers keep 5px (`radius/utility`):** InLineMessage containers, ModalsCenter parts, Form Field shapes, check boxes, the status badge and the account dropdown. In Figma their 5px corners are bound to `radius/utility`.
+**Containers keep 5px (`radius/utility`):** InLineMessage containers, ModalsCenter parts, the check box's 40x40 hover / focus ring, the status badge and the account dropdown. In Figma their 5px corners are bound to `radius/utility`.
+
+**Form fields are 3px (`radius/field`)** (Karl, 2026-11-04; was listed above as 5px, which the Figma fields never were): the outline of Form Field, Code Box and Search Field / Obituaries, the outer corners of a field's icon frame, and the 14x14 check box square. Bound to the new `radius/field` token in Figma. Production's input radius hasn't been checked on the 6 review sites yet.
 
 **Engineering patch (ready to apply):**
 
@@ -1313,7 +1356,7 @@ Check after the change: the subscribe CTA keeps its 44px min height and its fill
 
 ---
 
-## 9. Masthead — nav overflow, article scrolled-state headline and nav bottom border
+## 9. Masthead — nav overflow, article scrolled-state headline and logo, nav bottom border, skip link and Trending alignment
 
 ### 9.1 Top nav bar overflows its container at the 1040–1279px (Tier 4) breakpoint
 
@@ -1373,26 +1416,114 @@ The headline's flex/width allocation fails to shrink correctly relative to the f
 
 **Fix:** change the border color to the gray/400 value (#A7A6A3). The obituaries masthead's own #CCCCCC border goes away with entry 24.
 
-### 9.4 Top nav items — CSS asks for semi-bold but renders Bold; row height and wrapping
+### 9.4 Top nav items — the SemiBold face isn't loaded, so they render Bold; row height and wrapping
 
-**Found:** 2026-11-02. CSS read on all 6 review sites (identical rules); what renders measured in Chrome on one site per theme (ocregister.com Bold Coastal, chicagotribune.com Measured Vibrant, mcall.com Modern Earthy) at 1046px (1040–1279 tier) and 1286px (1280 and up), plus ocregister.com at 1920px. **Team:** CMS. Figma: WordPress Elements ▸ Menus and Parts ▸ `Masthead` (`456:2572`), the Top Nav row in the XL-Desktop Home, SectionFront and Article variants (Default and AdFree).
+**Found:** 2026-11-02. CSS read on all 6 review sites (identical rules); what renders measured in Chrome on one site per theme (ocregister.com Bold Coastal, chicagotribune.com Measured Vibrant, mcall.com Modern Earthy) at 1046px (1040–1279 tier) and 1286px (1280 and up), plus ocregister.com at 1920px. **Team:** CMS. Figma: WordPress Elements ▸ Menus and Parts ▸ `Top Nav` (`3949:47041`) and `Top Nav Item` (`3949:47039`), inside the XL-Desktop Home, SectionFront, Article and BestReviews variants of `Masthead` (`456:2572`), Default and AdFree (its own component since 2026-12-03; it was a frame in each variant).
 
-**Production:** `.nav-primary .menu > li > a { font: 600 0.9375em/1.73333 "Noto Sans" }` = 15px, weight 600, 26px line height, at every desktop width (an earlier `700 1em/1` rule is overridden; the `max-width: 79.9375em` rule keeps 15px). But the themes' Google Fonts request (`family=Noto+Sans:400,700,800|Noto+Serif:…`) loads no 600 face, so the browser draws weight 600 with the **700 (Bold)** file. Checked two ways on all three themes: `document.fonts.load('600 15px "Noto Sans"')` returns the 700 face, and every nav item's rendered width equals Bold's to the hundredth of a pixel (e.g. "Entertainment" 109.88px Bold vs. 101.82px Regular). Same pattern as the Headline List Item and Related Article List Item (600 in CSS, rendered Bold).
+**Production:** `.nav-primary .menu > li > a { font: 600 0.9375em/1.73333 "Noto Sans" }` = 15px, weight 600, 26px line height, at every desktop width (an earlier `700 1em/1` rule is overridden; the `max-width: 79.9375em` rule keeps 15px). But the themes' Google Fonts request loads no 600 face, so the browser draws weight 600 with the **700 (Bold)** file. The request, read on all 6 review sites 2026-12-07 (all `display=swap`): **Bold Coastal** (ocregister, denverpost) `family=Noto+Sans:400,700|Noto+Serif:400,400i,700,700i|Arvo:400,400i,700,700i`, no 600 and no 800; **Measured Vibrant** (chicagotribune, orlandosentinel) and **Modern Earthy** (canoncitydailyrecord, mcall) `family=Noto+Sans:400,700,800|Noto+Serif:400,400i,700,700i,800`, no 600. (Before 2026-12-07 this entry said every theme loads Noto Sans 400 / 700 / 800 and Noto Serif 400 / 700; Bold Coastal has no 800 face and the other two themes do load Noto Serif 800. Arvo doesn't belong in production, 2.1.) Checked two ways on all three themes: `document.fonts.load('600 15px "Noto Sans"')` returns the 700 face, and every nav item's rendered width equals Bold's to the hundredth of a pixel (e.g. "Entertainment" 109.88px Bold vs. 101.82px Regular). Same pattern as the Headline List Item and Related Article List Item (600 in CSS, rendered Bold).
 
-**Design (changed 2026-11-02, Karl):** the nav items match what renders: Noto Sans **Bold 15** (`font/size/15`, `font/style/bold`), **26px** line height (no line-height token), `color/gray/min` on `color/gray/max` (18.4:1). Was Bold 16 (`font/size/16`) with auto line height (22px). The row is a fixed **48px** with the items centered, as production (Karl, 2026-11-03; it was 54px, then 58px for a day with 16px `spacing/200` padding).
+**Design (Karl, 2026-12-03: SemiBold; was Bold from 2026-11-02):** the nav items are Noto Sans **SemiBold 15** (`font/size/15`, `font/style/semibold`), the weight production's CSS asks for, **26px** line height (no line-height token), `color/gray/min` on `color/gray/max` (18.4:1). Was Bold 16 (`font/size/16`) with auto line height (22px). The row is a fixed **48px** with the items centered, as production (Karl, 2026-11-03; it was 54px, then 58px for a day with 16px `spacing/200` padding).
 
 **Production differs from the design:**
-- **Weight:** CSS 600, rendered 700. Either is fine visually today because 600 isn't loaded; set the CSS to 700 so the code says what renders. If semi-bold is ever wanted, load the 600 face and tell design, because the design would change too.
+- **Weight:** CSS 600, rendered 700 because the 600 face isn't loaded. The design is SemiBold (Karl, 2026-12-03), so the CSS is right; load the face (the request is under Fix). Until then readers see Bold. (Before 2026-12-03 the fix asked for `font-weight: 700`.)
+- **800 (ExtraBold) on Bold Coastal** (added 2026-12-07): Bold Coastal loads no 800 face, so the Trending label (`.trending-bar-wrapper > p`, 800; the design is ExtraBold, Karl 2026-12-04) renders Bold on ocregister and denverpost. Measured Vibrant and Modern Earthy load Noto Sans and Noto Serif 800, so it renders ExtraBold there.
+- **500 and Noto Sans italic aren't loaded either** (added 2026-12-07; part of the fix, Karl): the masthead's e-Edition links (`p.e-edition`, Noto Sans 500) render Regular on all 6 (the design's `font/weight/medium` is used by Article Author, ModalsOffset and the editorial type styles), and where the CSS asks for Noto Sans italic the browser slants the Regular face (no theme loads a Noto Sans italic).
+- **Noto Sans Mono** (checked 2026-12-07): no site uses it yet; production's monospace is JetBrains Mono, which every theme's CSS `@import`s (with Inter, Newsreader and Archivo) for templates not on the homepages. Noto Sans Mono is in the fix below because CI-14848 adds it (Karl, 2026-12-07: keep it).
+- **Other text that renders Bold for the same reason** (CSS 600 on all three themes, read 2026-12-04 on ocregister, chicagotribune and mcall, homepage and an article; SemiBold in the design): the section menu drawer's items, "All Sections", the weather date, the footer's Subscribe Now button (15px; the design is SemiBold 16), the article page's Related Articles widget title (18px) and its titles (16px), the Zone 1 Related header (16.11), Latest Headlines (16.5), the section rails' headlines (16.7), the Photos Block thumbnails (16.8), the Related list (16.10) and the Blueconic headlines (19.3), the obituaries masthead's Submit an Obituary button (15px `.obits-button`; the design is SemiBold 16, changed 2026-12-04) and, on the Reader Dashboard, Benefits' "Your Subscription:" (14px) and Newsletters' Subscriber Exclusive badge (10px). Checked logged in and out on 2026-12-04: the account menu and the Reader Dashboard's headings are 700; the Engage paywall has no 600 text. Not in the design yet: "More in <section>" (21px title, 18px headlines) and the promotion widget titles (17px). Loading the 600 face fixes all of them at once.
 - ~~**Row height:**~~ resolved 2026-11-03 (Karl): the design's row is now production's 48px (fixed height, items centered). Production keeps the row at 48px even when items wrap to two lines (52px), at every width measured (1046, 1234, 1286, 1920px).
 - **Wrapping at 1040–1279px:** items wrap onto two lines (52px tall; the nav row stays 48px). At 1046px: "Chicago / Magazine" on chicagotribune.com; "Local / News", "Photos and / Videos" and "Public / Notices" on mcall.com; nothing on ocregister.com (8 items). At 1234px only "Chicago Magazine" still wraps; at 1286px nothing wraps. The design doesn't show wrapping. Related to 9.1 (the row is still 1102px wide at 1046px on chicagotribune.com).
 
-**Fix:** set `.nav-primary .menu > li > a` to `font-weight: 700`; add `white-space: nowrap` to the nav links together with the overflow fix in 9.1.
+**Fix** (updated 2026-12-07, Karl: every Noto Sans and Noto Serif face the sites ask for, plus Noto Sans Mono): every theme loads these Noto faces:
 
-**Status:** Open. Added 2026-11-02.
+- **Noto Sans:** 400, 400 italic, 500, 600, 700, 800
+- **Noto Serif:** 400, 400 italic, 600, 700, 700 italic, 800
+- **Noto Sans Mono:** 400, 600, 700, 800
+
+```
+https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Noto+Serif:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700&family=Noto+Sans+Mono:wght@400;600;700;800&display=swap
+```
+
+Checked against Google Fonts 2026-12-07: all 16 faces return. In each theme's request the Noto families become exactly these. Arvo comes out of Bold Coastal's request (2.1). Then `.nav-primary .menu > li > a { font-weight: 600 }` and every other 600 rule above renders SemiBold, the Trending label renders ExtraBold on every theme, the e-Edition links render Medium and Noto Sans italic is a real italic. Add `white-space: nowrap` to the nav links together with the overflow fix in 9.1. SemiBold text is narrower than Bold, so the row gets a little shorter. Jira: CI-14848 (Wes; description, AC and a comment, 2026-12-07; Karl: the ticket's fonts are the Noto faces and DM Serif Display, Regular and Italic, for Special Article templates only).
+
+**Status:** Open. Added 2026-11-02; design changed to SemiBold 2026-12-03; 2026-12-07: the requests read on all 6 sites, and the fix asks for every Noto Sans and Noto Serif face the sites ask for (400, 400 italic, 500, 600, 700, 700 italic, 800 as listed) plus Noto Sans Mono 400–800 (CI-14848).
+
+### 9.5 "Skip to content" link — the site's primary color, padding and type
+
+**Found:** 2026-12-01, on all 6 review sites (home page, 1728px window; the same markup and CSS everywhere). **Team:** CMS. Figma: WordPress Elements ▸ Menus and Parts ▸ `Skip Link` (`3918:52690`), in every `Masthead` variant (`456:2572`, property "Skip link focused").
+
+**Production:** our WordPress theme renders `<a href="#content" class="sr-only">Skip to content</a>` as the first thing in `body`, before `<div id="page">`. `.sr-only:focus { padding: 10px 30px; background: var(--primary); color: #fff; font-size: 1.2em; text-decoration: underline; border-radius: 0 0 5px; z-index: 1000 }`, so it shows white underlined Helvetica 19.2px (line height 19.2px), about 187 × 39px, at the top left of the page. It works: it's the first Tab stop and points at `#content`.
+
+**Design (Karl, 2026-12-01):** Noto Sans Regular 19 (`font/size/19`), line height 100%, underlined, `color/gray/max` on `color/theme/primary` (4.75:1 or more on every site with a primary), padding 8 / 32px (`spacing/100`, `spacing/400`), bottom-right corner `radius/utility` (5px); 198 × 35px.
+
+**Production differs from the design:**
+- **Background color on 3 of the 6 sites:** the link sits outside `#page`, where each site sets its `--primary`, so it gets the theme's default from `body` instead: Denver Post shows #007580 (its primary is #8E1024), Orlando Sentinel #3F51B5 (#1776C4) and The Morning Call #BC3B10 (#014B78). OC Register, Chicago Tribune and Canon City match their `#page` color. White passes AA on all of these.
+- **Padding:** 10 / 30px; the design rounds to the 4 / 8 grid, 8 / 32px.
+- **Type:** Helvetica 19.2px; the design is Noto Sans 19px (entry 2).
+- **Focus ring** (added 2026-12-02): production has no focus style of its own, so it shows the browser's default ring (Chrome: blue `rgb(0, 95, 204)`, `outline: auto 1px`). The design keeps production's placement, tight to the link with no gap (Karl, 2026-12-02), but draws it 2px `color/gray/black` (Figma: Skip Link, State = Focus).
+
+**States** (checked 2026-12-02, the same CSS on all 6 review sites): two, and the design matches them: hidden (`.sr-only`) and focused (`.sr-only:focus`). Hover and pressed change nothing (`a:hover, a:active, a:focus { color: inherit }` is outranked by `.sr-only:focus`'s white).
+
+**Fix:** set the skip link's background from the site's primary (for example, move the link inside `#page` as its first child, or set `--primary` on `body` for each site); padding `8px 32px`; `font: 400 19px/1 "Noto Sans", …`; `.sr-only:focus-visible { outline: 2px solid #000; outline-offset: 0; }` (`color/gray/black`).
+
+**Status:** Open. Added 2026-12-01; focus ring and states 2026-12-02.
+
+### 9.6 "Skip to content" — keyboard behavior after the jump
+
+**Found:** 2026-12-02, tested with the real Enter and Tab keys on OC Register and Denver Post (home page, 1728px window), and the CSS read on The Morning Call and Chicago Tribune; the markup and CSS are the same on all 6 review sites. **Team:** CMS. WCAG 2.4.1 Bypass Blocks (A), 2.4.3 Focus Order (A), 2.4.11 Focus Not Obscured (Minimum) (AA, WCAG 2.2). Figma: WordPress Elements ▸ Masthead container ▸ "Production differences".
+
+**What happens now:** Enter scrolls the page to `#content` (about 240px down) and sets the URL to `#content`, but focus stays on the page itself: `#content` is a plain `div` that can't take focus. The browser carries on from that point, so the next Tab goes into the first thing in `#content`, the Top Leaderboard ad (`.header-banners`, 970 × 250), and only the Tab after that reaches the lead story in `main#main`. On OC Register the ad refreshed while it had focus, and the next Tab went back to "Skip to content" at the top of the page, so the reader had to start again. Production sets no `scroll-padding-top`, so when the masthead is pinned it covers the top 64px of `#content`.
+
+**Design:** the Masthead moves focus to the target (it adds `tabindex="-1"` if the target can't take focus), so the next Tab continues inside the content even if an ad refreshes; `scroll-padding-top: 65px` keeps the target and focused controls clear of the 64px pinned bar (Gherkin: "Keyboard focus near the top of the page"). The target stays `#content`, as production (Karl, 2026-12-02).
+
+**Fix:**
+1. Make the target take focus: `<div id="content" tabindex="-1">` (with `#content:focus { outline: none; }`, since it isn't a control), or focus it in script when the link is followed.
+2. `html { scroll-padding-top: 65px; }` while the masthead is pinned, so the jump and later Tab stops land below the bar.
+
+**Suggestion, not in the design** (Karl keeps `#content`, 2026-12-02): point the link at `main#main`, which starts at the lead story, so readers skip the Top Leaderboard ad too. WCAG lists advertising among the repeated blocks a skip link bypasses (Understanding 2.4.1), and W3C's newspaper example skips to the lead story (technique G1).
+
+**Note, no action:** when the Osano cookie banner is open, it comes before "Skip to content" in the page (a script inserts it first in `body`), so its links and Close button are reached first. Once it's closed, the skip link is first again.
+
+**Status:** Open. Added 2026-12-02.
 
 ---
 
-## 10. Navigation menus — avatar, hidden duplicate links and device-class timing
+### 9.7 Article scrolled bar — the logo and headline touch at 1040–1279px
+
+**Found:** 2026-10-30 in Figma (Masthead export); measured in production 2026-12-03 on an article page on all 6 review sites, scrolled, at 1040, 1100 and 1279px (fixed-width same-site frames inside the page, no window resizing). The bar's CSS is identical on all 6. **Team:** CMS. Figma: WordPress Elements ▸ Masthead container ▸ "Production differences".
+
+**What happens now:** on an article, once the masthead condenses (`.single-post .site-header.headroom--not-top`, from 1040px), the bar holds the menu button, the logo (`.hidden-logo`, `width: 20%`), the section name and headline (`.hidden_article_headline`, `width: 62%`, centered) and the share buttons (`.sharedaddy`, 231px). Nothing separates the logo from the headline, and the four parts are wider than the bar. At 1040px: logo box 55–250px, headline box 250–853px (0px between them), share buttons 768–999px (85px under the headline box). At 1100px the headline box still runs 76px under the share buttons. A short headline is centered, so it looks fine; a long one runs from the logo's edge to under the share buttons. The headline running under the share buttons is 9.2.
+
+**Design:** the XL-Desktop Article Scrolled variant draws it the same way as production (the logo and section name touch; 74px too wide for the 1000px row) so the bug stays visible (Karl, 2026-12-03: a bug for production to fix, like 9.1).
+
+**Fix:** keep the parts inside the bar with a gap between them: for example a flex row with `gap: 16px` (`spacing/200`), the logo and share buttons at their own width (`flex: none`), and the headline taking the rest (`flex: 1 1 auto; min-width: 0`) with one line and an ellipsis (`white-space: nowrap; overflow: hidden; text-overflow: ellipsis`). That also fixes 9.2.
+
+**Status:** Open. Added 2026-12-03.
+
+### 9.8 Trending row — doesn't line up with the page content (1040px and up)
+
+**Found:** 2026-12-04, measured on the homepage of all 6 review sites (identical CSS and results on all 6) at 1040, 1280, 1440 and 1920px (fixed-width same-site frames inside the page, no window resizing; Chrome with 15px classic scrollbars) and in a 1728px window. **Team:** CMS. Figma: WordPress Elements ▸ Masthead container ▸ "Production differences".
+
+**What happens now:** the Trending bar (`.trending-bar`, hidden below 1040px) is `width: 100vw` (at 1040–1279px `left: 10px; width: calc(100vw - 20px)`), and its `.trending-bar-wrapper` is centered inside it with `padding: 0 5px` and `max-width: 1280px` (80em, from 1280px; 1300px below). The page content is `#content`: `max-width: 1300px` (81.25em), `padding: 0 10px`, centered in the page, which doesn't include the scrollbar. So the two use different columns, different side padding and different centering widths:
+
+| Window | Content starts (`#primary`) | "TRENDING:" starts | Off by |
+|---|---|---|---|
+| 1040px | 10px | 15px | 5px right |
+| 1280px | 10px | 5px | 5px left |
+| 1440px | 72.5px | 85px | 12.5px right |
+| 1920px | 312.5px | 325px | 12.5px right |
+| 1728px window | 216.5px | 229px | 12.5px right |
+
+With overlay scrollbars (macOS default) the last three are 5px right. At 1040px the list also runs 10px past the content's right edge, under the scrollbar.
+
+**Design:** at 1040px and up the Trending row lines up with the page content column, the same column as the Tab Nav (12): 1280px, centered, 8px (`spacing/100`) sides. "TRENDING:" starts `max(8px, (100% − 1280px) / 2 + 8px)` from the left edge of the page and the list is clipped the same distance from the right: 8px at 1040 and 1280px, 88px at 1440px, 328px at 1920px (Karl, 2026-12-04; it was a fixed 40px, `spacing/500`). Production's 10px page gutter (6b) is 8px in the design (Karl, 2026-12-04), and the content column is 1280px with the gutter inside it, not 1300px with the gutter added.
+
+**Fix:** give the Trending wrapper the page content's column, centered on the page (not the window): for example `.trending-bar { width: 100%; left: auto; }` and `.trending-bar .trending-bar-wrapper { max-width: 1280px; margin: 0 auto; padding: 0 8px; }`, with `#content` on the same column (6b). The list keeps `overflow: hidden`, so it's clipped at the column's right edge.
+
+**Status:** Open. Added 2026-12-04.
+
+---
+
+## 10. Navigation menus — section menu drawer, avatar, hidden duplicate links and device-class timing
 
 ### 10.1 Cross-site avatar inconsistency for the same logged-in account
 
@@ -1406,6 +1537,8 @@ Cross-site SSO is confirmed working (same session carries from one site to anoth
 
 On some categories (confirmed on Sports), the individual sub-section links (e.g. Chicago Bears, Bulls, Blackhawks, Cubs, White Sox) exist twice: once in the real working sub-menu, and again as `class="hidden"` top-level `<li>` siblings directly in the nav — apparent unused WordPress nav-menu artifacts.
 
+Six-site check 2026-11-06 (section menu drawer): only Chicago Tribune has them, 12 rows (5 team pages, 6 suburb papers, Immigration); none on the other 5 review sites.
+
 **Status:** Open — worth a cleanup pass, low risk/low priority.
 
 ### 10.3 Device-class first-paint timing (Denver Post, mcall.com)
@@ -1416,27 +1549,246 @@ A device-signal CSS class is added client-side (confirmed not server-side) sligh
 
 **Status:** Open — low priority, likely closable with a single confirmation.
 
+### 10.4 Section menu drawer — chevrons point the other way and are larger (all 6 sites)
+
+**Figma spec (source of truth):** WordPress Elements ▸ Menus and Parts ▸ `SectionMenuItem` (456:5781) and `SectionMenuGroup` (3740:29156). A section with subcategories shows `arrow-downSMALL` (⌄) when closed and `arrow-upSmall` (⌃) when open (Karl, 2026-11-06: keep the design). Each is a 12 × 8 arrow (12px wide; 12px tall if it pointed sideways) centered in a 16px icon, in a 40px box at the right edge (Karl, 2026-11-09: keep the 12px size).
+
+**Production:** icomoon `::before` on the row link, 9px: `arrow-right` (U+E907, ›) when closed, `arrow-down` (U+E905, ⌄) when open. Same CSS on all 6 review sites. At 9px the visible arrow is 5.6 × 9 closed and 9 × 5.6 open (Denver Post, measured 2026-11-09), about three quarters of the design's size, and it sits 7–9px from the drawer's right edge.
+
+**Action needed:** use ⌄ closed and ⌃ open on every theme (the design icons, or `arrow-down` and a rotated `arrow-down` / an up arrow from the font), drawn 12px wide: the font icons at `font-size: 12px` (up from 9px).
+
+**Status:** Open. Added 2026-11-06. Team: CMS.
+
+### 10.5 Section menu drawer — section rows are links that only open their list; some section pages can't be reached
+
+**Figma spec (source of truth):** `SectionMenuGroup`. The section row is a **button** that opens and closes its list (`aria-expanded`, `aria-controls` on the list); the first sub-item is always the section's own page (Karl, 2026-11-06). One group open at a time; two levels only (matches production).
+
+**Production:** the row is an `<a href>` (with `aria-expanded`) whose click opens the list instead of following the link. Most sections repeat themselves as the first sub-item ("News › News"), but not all: Branded Content (all 6), News on Denver Post, Chicago Tribune and Cañon City (they start with Latest Headlines or Local News), Chicago Tribune's Today's E-Editions and Cañon City's Entertainment have no repeat, so those section pages can't be reached from the drawer.
+
+**Action needed:** make the row a `<button>` with `aria-expanded` and `aria-controls`; make the first sub-item of every group the section's page (a CMS menu change where it's missing). Also clean up two menus: Morning Call's "Public Notices" has one sub-item, "Subscribe" (misplaced); Chicago Tribune's 12 hidden duplicate rows are 10.2.
+
+**Status:** Open. Added 2026-11-06. Team: CMS (markup) and each site's menu editors (menu content).
+
+### 10.6 Section menu drawer — row height, padding, spacing and title case
+
+**Figma spec (source of truth):** `SectionMenuItem`, `SectionMenuGroup`, `SectionMenuHeader` and `SectionMenu` (WordPress Elements ▸ Menus and Parts), updated 2026-11-09 (Karl) from Denver Post measured at 1728, 1280, 1024, 768, 360 and 340px (logged out). Noto Sans SemiBold 14 rows (`font/size/14`, `font/style/semibold`; matches production).
+
+| | Production (Denver Post at all six widths; row CSS identical on all 6 review sites) | Design | Why |
+|---|---|---|---|
+| Row height | 37.5px (the `li` clips its 40.6px link) | 36px | Rounded to the 4 / 8 grid (Karl) |
+| Row text and Home icon from the left | text 13.18px, Home icon 10px | 16px (`spacing/200`), all aligned | **Design choice** (Karl, 2026-11-09) |
+| Sub-item text from the left | 29.2px | 32px (`spacing/400`) | Rounded; 28px has no token |
+| Toggle (hamburger closed, × open; same element, only the icon changes) | 15px padding inside the page margin: icon at 58px at 1728, 46 at 1280, 41 at 1024, 34 at 768, 24 at 360, 23.5 at 340; "All Sections" 4px after the icon | Both states the same (`SectionMenuHeader`): XL-Desktop 8px padding (`spacing/100`) + 40px target, icon at 20px, "All Sections" 20px after the icon; below desktop the icon is centered in a 64px box (24px) | **Design choice** (Karl, 2026-11-09): the design's spacing stays; production should change to match |
+| "All Sections" label | Noto Sans 15px SemiBold | 16px SemiBold (`font/size/16`, `font/style/semibold`) | Drift: size kept (Karl, 2026-11-09) |
+| Space above Subscribe Now | 12px drawer padding + 12px margin | 12 + 12 (`spacing/150`) | Matches |
+| Subscribe Now / Sign Up side margins | 35px (230px buttons) | 36px (`spacing/450`) plus Button Primary's own 8px side margin: the visible buttons start 44px from the drawer edge and are 212px wide; the newsletter prompt spans the full 300px | Rounded; new token (pull request #14); Button Primary unchanged. The 44px / 212px result is accepted as the design (Karl, 2026-11-09) |
+| Subscribe Now height | 44px (14px / 10px padding) | 40px (Button Primary styling and 8px padding kept) | Drift: design component (Karl, 2026-11-09) |
+| Below Subscribe Now | 12px | 12px (`spacing/150`) | Matches |
+| Below the last row | 48px | 48px (`spacing/600`) | Matches; new token (pull request #14) |
+| Newsletter: divider to prompt | 15px at desktop; 30px below 1040px | 16px (`spacing/200`) at desktop; 32px (`spacing/400`) below 1040px | Rounded |
+| Newsletter: prompt to button / below button | 12px / 15px | 12px / 16px | Rounded |
+| Label case | as typed in the CMS menu (no `text-transform`) | Title Case forced (Karl, 2026-11-09) | No automatic "proper" title case exists in CSS or Figma; `capitalize` also capitalizes "and", "of" |
+
+**Weather row (below 1040px):** not drift. It's the AccuWeather widget, which we don't control, so the design matches production exactly with raw values (Karl, 2026-11-09): padding 0 15px 5px; temperature Helvetica Bold 16 / 16px with a 26.41px icon, top-aligned, the pair centered on the date column; date Noto Sans SemiBold 15 / 16px, 12px to the right; e-Edition link Noto Sans Medium 12 / 12.8px, 10.87px below the date (production: `margin-top: 5.5%` of the 197.6px column); 60.7px tall. Measured on Denver Post and Morning Call. Several markets show two links (a second, evening edition); the design has both (Weather Bug `Evening e-Edition` = Off / On), and the masthead's weather block matches production exactly too.
+
+**Action needed:** `#pushnav > li` 36px tall with the text vertically centered; 16px left padding on rows and the Home link, 32px on sub-items; the toggle as in the design, a deliberate design choice (XL-Desktop: 8px padding, 40px icon target, label 20px after the icon, 16px SemiBold; below desktop: icon centered in a 64px box); Subscribe Now and Sign Up as Button Primary (40px tall) with their edges 44px from the drawer edge (212px wide); newsletter 16px above the prompt at desktop and 32px below 1040px, 16px below the button; `text-transform: capitalize` on row and sub-item labels.
+
+**Status:** Open. Added 2026-11-06; rewritten 2026-11-09 after the five-width check; toggle, label and weather row updated later on 2026-11-09 (Karl). Team: CMS.
+
+### 10.7 Section menu drawer — background, text and line colors
+
+**Figma spec (source of truth):** drawer and rows `color/surface/nav-panel` (#FBFBFB, every theme); row text `color/theme/nav-text`. Contrast on #FBFBFB: 16.1:1 (#1F1E1C) to 19.2:1 (#0A0908), every mode passes AA.
+
+**Production:**
+
+| Site (theme) | Drawer background | Row text | Design `nav-text` mode |
+|---|---|---|---|
+| OC Register (Bold Coastal) | #FFFFFF | #0A0908 | #0A0908 ✓ |
+| Denver Post | #FFFFFF | #0A0908 | #141414 |
+| Chicago Tribune | #FBFBFB ✓ | #1F1E1C ✓ | #1F1E1C |
+| Orlando Sentinel | #FBFBFB ✓ | #1F1E1C ✓ | #1F1E1C |
+| Cañon City (Modern Earthy) | #FAFAFA | #1A1A1A ✓ | #1A1A1A |
+| Morning Call | #FAFAFA | #1A1A1A | #141414 |
+
+Lines: the drawer's top border (under the header, the full 300px) and the divider above the newsletter are 1px **#0A0908** in production (all 6 sites); the design uses the nearest gray, `color/gray/black` (#000000) (Karl, 2026-11-09).
+
+**Action needed:** set the drawer and row background to #FBFBFB on Bold Coastal, Denver Post and Modern Earthy; set the row text to #141414 on Denver Post and Morning Call; set the drawer's top border and the newsletter divider to #000000. Don't change the tokens.
+
+**Status:** Open. Added 2026-11-06. Team: CMS.
+
+### 10.8 Section menu drawer — no hover or keyboard-focus styling (accessibility)
+
+**Figma spec (source of truth):** `SectionMenuItem` State = Default / Hover / Pressed / InFocus. Hover underlines the label; Pressed underlines it and fills the row with `color/gray/600` (#F1EFEB; text 14.5:1 or better) (Karl, 2026-11-09); InFocus draws a 2px `color/gray/black` ring inside the row (inside, because the drawer clips anything outside its 300px).
+
+**Production:** no style change on hover or focus on any row (all 6 sites); keyboard users can't see where they are.
+
+**Action needed:** add `:hover` (underline), `:active` (underline and #F1EFEB background) and `:focus-visible` (2px #000000 inset outline) to `#pushnav a` and the section toggles. The focus indicator is required (WCAG 2.4.7).
+
+**Status:** Open, focus required. Added 2026-11-06. Team: CMS.
+
+### 10.9 Masthead avatar — no status dots, no focus style
+
+**Found:** 2026-11-13, logged in, on all 6 review sites (`#anchorProfileDropDown` in `mng-digisubs.styles.css`; Denver Post also at 360, 700 and 1100px). **Team:** digisubs.
+
+**Design:** MNG Web Design System (main library) ▸ User Avatars and Status ▸ **UserPic** (`7594:29564`) with **UserImage** (`7594:29516`) and **AlertLevel** (`7594:29470`), rebuilt 2026-11-13 and moved from WordPress Elements the same day.
+
+| Property | Production | Design |
+|---|---|---|
+| Shape | `border-radius: 60%` | a full circle |
+| Status dots | none | top left: the reader is active (green); bottom right: an alert or message to see (low / medium / high) (Karl, 2026-11-13) |
+| Keyboard focus | `outline: none` on the link and the image: no visible focus | a visible 2px `color/gray/black` focus ring (as on the other components) |
+
+**Action needed:** add `:focus-visible { outline: 2px solid #000; outline-offset: 2px }` to `#anchorProfileDropDown` (WCAG 2.4.7). The status dots are a design proposal: add them when the account data can drive them (active reader; unread alerts), and name them in the link's label (color alone isn't enough).
+
+**Status:** Open, focus required. Added 2026-11-13. The 30px avatar size matches the design (Karl, 2026-11-13: the design uses production's 30px), so it was taken out of this entry the same day.
+
+### 10.10 Masthead Subscribe button — 15px SemiBold, 45px tall, 15px from the avatar
+
+**Found:** 2026-11-13 on all 6 review sites (`#dfm-digisubs-menu .subscribe-visibility a`, shown to readers who aren't subscribers). **Team:** digisubs.
+
+**Design:** MNG Web Design System (main library) ▸ User Avatars and Status ▸ **UserStatus** (`7594:29617`): Subscribe (and Log In when logged out) is **Button Primary**, 16px (`spacing/200`) from the next part.
+
+| Property | Production | Design |
+|---|---|---|
+| Button | `color/theme/primary-dark` fill, white Noto Sans SemiBold 15 / 26px, padding 10 / 7px, 120 × 45, 4px corners | Button Primary: `color/theme/primary`, Noto Sans SemiBold 16 (Bold until 2026-12-03), 40px tall, 4px corners |
+| Space to the avatar | 15px | 16px (`spacing/200`) |
+
+**Action needed:** style the header Subscribe link as Button Primary (the same fix as the `.subscribe-button` CTA in entry 6) and set the gap to 16px.
+
+**Status:** Open. Added 2026-11-13.
+
 ---
 
-## 11. Account menu — dropdown shadow isn't the design token
+## 11. Account menu — shadow, keyboard, width, position and missing parts
 
-**Found:** 2026-10-23, in `mng-digisubs.styles.css` (loaded on every review site): `.dropdown-menu { box-shadow: 0 8px 16px -4px rgba(0,0,0,.2) }`. **Team:** digisubs.
+**Found:** 2026-10-23 (shadow) and 2026-11-13 (everything else), logged in on all 6 review sites at 340, 360, 768, 1024 and 1175px, and logged out at 1024px. Production is the digisubs plugin: `#anchorProfileDropDown` and `#account-content` (logged in, every width), `#digisubs-toggle` and `.wrapper-nav-subs` (logged out, below 1040px), styles in `mng-digisubs.styles.css` and the theme CSS. **Team:** digisubs.
 
-**Design:** the account menu uses the effect style **shadow/lg**, `0 8px 16px 0 rgba(0,0,0,.2)`, like every floating element (Karl, 2026-10-23). Applied in WordPress Elements ▸ Menus and Parts ▸ AccountMenu (`910:16425`) and its documentation frames (56 layers; Figma used 8px 6px 16px 0 · 25% before).
+**Design:** WordPress Elements ▸ Menus and Parts ▸ **AccountMenu** (`910:16425`), 7 variants since 2026-11-16 (Karl), documented in the white container `910:15618`. Its avatar parts are in the main library (UserStatus, UserPic; entry 10.9). The closed avatar and chevron sit 4px apart (`spacing/050`; Karl, 2026-11-17: no gap looked too tight, see 11.11); the open panel's avatar sits 17px from the top and the name 8px below the avatar row, as production.
+
+### 11.1 Dropdown shadow isn't the design token
+
+**Production:** `.dropdown-menu { box-shadow: 0 8px 16px -4px rgba(0,0,0,.2) }`.
+
+**Design:** the effect style **shadow/lg**, `0 8px 16px 0 rgba(0,0,0,.2)`, like every floating element (Karl, 2026-10-23).
 
 **Fix:** change the spread from −4px to 0: `box-shadow: 0 8px 16px 0 rgba(0,0,0,.2)`. The digisubs `.dropdown-content`, `.digisubs-modal-skin` and the e-edition menu already use exactly this value; `.paywall-container` (`0 9px 16px 0 rgba(0,0,0,.25)`) should move to it too.
 
+**Status:** Open. Added 2026-10-23.
+
+### 11.2 Keyboard and screen readers — Esc doesn't close the menu, focus isn't managed
+
+**Production (logged in, all 6 sites):** the trigger is `<a id="anchorProfileDropDown" tabindex="0" aria-label="Account menu dropdown" aria-expanded>` with no `aria-haspopup`. Esc does nothing. Tab moves through the links and then out to the search icon and the rest of the masthead while the menu stays open. Clicking outside closes it, but focus goes to `body`, not back to the avatar. The focus indicator is the browser's default ring (Chrome's blue), no designed style.
+
+**Design:** a button named "Account menu" with `aria-haspopup="true"` and `aria-expanded`. Enter or Space opens the menu and moves focus to the first link; Tab and Shift+Tab move through the links; Esc, tabbing past the last link or a click outside closes it, and focus returns to the trigger. Focus: a 2px `color/gray/black` ring 2px outside the trigger (entry 10.9) and a 2px `color/gray/black` line inside each row.
+
+**Action needed:** add the Esc and focus-out handling, return focus to the trigger on close, add `aria-haspopup`, and style `:focus-visible` (WCAG 2.1.1, 2.4.3, 2.4.7).
+
+**Status:** Open, accessibility. Added 2026-11-16.
+
+### 11.3 Log Out and the marketing link can't be reached with the keyboard
+
+**Production:** Log Out (`a.dropdown-item` > `.digisubs-logout-content`) and the marketing slot's wrapper (`a.dropdown-item` > `.digisubs-marketing-content`) are `<a>` elements with no `href`, so they aren't focusable and aren't announced as links. Log Out only works with a mouse.
+
+**Design:** every row is a real link or button; Log Out is reachable with Tab and works with Enter.
+
+**Action needed:** give Log Out an `href` (or make it a `<button>`), and do the same for the marketing link when the slot is used (WCAG 2.1.1).
+
+**Status:** Open, accessibility. Added 2026-11-16.
+
+### 11.4 A click outside goes through the scrim to the page
+
+**Production:** the 40% black scrim (`#account-content-container::before`, `rgba(0,0,0,.4)`) sits on a container with `pointer-events: none`, so a click outside the menu closes it **and** activates whatever is under it (a test click opened an article).
+
+**Design:** the scrim takes the click; a click outside only closes the menu.
+
+**Action needed:** let the scrim receive pointer events and close the menu on click, without passing the click through.
+
+**Status:** Open. Added 2026-11-16.
+
+### 11.5 At 340px and below the menu should span the full width
+
+**Production:** `@media (max-width: 340px) { #account-content { width: 100%; min-width: 300px; min-height: 100% } }` has no effect: 100% of the 46px avatar link is less than 300px, so the menu stays 300px wide, 6px from the right edge, at 340px.
+
+**Design:** at 340px and below the open menu spans the full width of the screen (Karl, 2026-11-16); above that it is 300px.
+
+**Action needed:** size the menu to the viewport at 340px and below (e.g. `position: fixed; left: 0; right: 0; width: auto`).
+
+**Status:** Open. Added 2026-11-16.
+
+### 11.6 The menu's position moves with the width
+
+**Production:** `.dropdown-menu` uses `right: -120%` (1024px and below), `-93%` (820px and below), `-90%` (770px and below) and `-70%` (450px and below), so the menu's right edge sits 25px past the chevron at 1040px and up, 55px at 1024, 42px at 768 and 32px at 360 and 340px. The top is always 17px above the avatar (matches).
+
+**Design:** the right edge 54px past the chevron at every width from 341px up, where the closed menu ends: the search icon's space (16px `spacing/200`, 30px, 8px `spacing/100`) stays, empty, so the avatar and chevron don't move when the menu opens (Karl, 2026-11-17; was 24px). Full width at 340px and below (11.5).
+
+**Action needed:** replace the percentage offsets with one fixed offset: the menu's right edge where the closed account area ends, 54px past the chevron. Updated 2026-11-17.
+
+**Status:** Open, low priority. Added 2026-11-16.
+
+### 11.7 No newsletter sign-up in the logged-in menu
+
+**Production:** the logged-in menu ends with Log Out (and the hidden marketing slot). The newsletter prompt and Sign Up button appear only in the logged-out panel.
+
+**Design:** the newsletter block (prompt Bold 14 centered, Button Primary "Sign Up") closes every open menu, logged in or out.
+
+**Action needed:** add the newsletter block to `#account-content` after the marketing slot.
+
+**Status:** Open. Added 2026-11-16.
+
+### 11.8 Subscribe Now (non-subscribers) — size and overflow
+
+**Production (Orlando Sentinel, a "Limited Access" account):** `.digisubs-subscribe-now-button` is 254 × 43px, Noto Sans Bold 14, 12px top and bottom padding, 4px corners, inset 8px inside a 270px wrapper (`.digisubs-user-information-subscribe-button`) that overflows the 268px column by 2px.
+
+**Design:** Button Primary (Noto Sans SemiBold 16 since 2026-12-03, 40px tall, 4px corners), 8px (`spacing/100`) below the email; Button Primary's 8px margins put its edges 24px from the panel's sides, the same as production (252px wide).
+
+**Action needed:** style the link as Button Primary and remove the 270px wrapper width.
+
+**Status:** Open. Added 2026-11-16.
+
+### 11.9 Logged-out panel (below 1040px) — buttons, spacing and keyboard
+
+**Production (all 6 sites, 1024px):** the panel slides in from the right under the masthead, 300px wide, with a 50% scrim. Subscribe and Log In are 230 × 41px, Noto Sans SemiBold 14.06px, 5px corners, 24px above and between them, 35px from the sides (Cañon City: full-width text rows on `#FAFAFA` instead of buttons). The newsletter block has 15px margin plus 15px padding above and below; Sign Up is 230 × 40px. The panel's top line and the line above the newsletter are the theme's near-black (`#0A0908`, `#1F1E1C`, `#141414`). Focus stays inside the panel (good), but Esc doesn't close it and focus goes to `body` on close.
+
+**Design:** Button Primary for Subscribe and Log In, 24px (`spacing/300`) above and between, their edges 36px from the panel's sides (`spacing/200` + `spacing/150` + Button Primary's 8px margin; 228px wide); newsletter 32px (`spacing/400`) above and below, Sign Up the same 36px from the sides; lines `color/gray/min`. Esc closes the panel and focus returns to the user icon.
+
+**Action needed:** style the two links as Button Primary (as in 10.10), round the spacing to the values above, use the buttons on Cañon City (NEPA-PMP) too, and add Esc and focus return.
+
+**Status:** Open. Added 2026-11-16.
+
+### 11.10 Saved Articles is missing on 3 of the 6 review sites
+
+**Production:** the Saved Articles row shows on OC Register, Denver Post and Cañon City, and is missing on Chicago Tribune, Orlando Sentinel and The Morning Call.
+
+**Design:** Saved Articles always shows, between Gifted Articles and Contact us (Karl, 2026-11-16: every site will have it).
+
+**Action needed:** none until saved articles launch on those sites; then show the row.
+
+**Status:** Open, waiting on the feature. Added 2026-11-16.
+
+### 11.11 Avatar to chevron: 5px of padding inside the caret
+
+**Production (logged in, all 6 sites):** the avatar (30px) and `span#icon-caret` (16.2 × 30px) touch, but the caret has `padding-left: 5px`, so the 11.2px icomoon glyph sits about 5px from the avatar.
+
+**Design:** UserPic Small and the 16px chevron icon 4px (`spacing/050`) apart (Karl, 2026-11-17; a 0 gap, tried on 2026-11-16, left only the icon's own 2px). The glyph sits about 6px from the avatar.
+
+**Action needed:** make the caret's left padding 4px, or replace it with a 4px gap between the avatar and the caret.
+
+**Status:** Open. Added 2026-11-17.
+
+**Not checked:** the payment alert (Status = alert; no test account had a payment issue), group and anonymous group accounts, and the logged-out panel at widths other than 1024px (its CSS is the same 300px panel at every width below 1040px).
+
 ---
 
-## 12. Homepage tabs (World Cup tabs) — font, colors, spacing and breakpoint off the design system
+## 12. Tab Nav (World Cup tabs) — font, colors, spacing and breakpoint off the design system
 
 **Found:** 2026-10-23, on staging.dailylocal.com/world-cup/ (`ul.sr-nav-tabs` > `button.tab-btn`), while building the For You tab bar. **Team:** CMS.
 
-**Design:** WordPress Elements ▸ Menus and Parts ▸ **Homepage Tabs** (set `3629:44974`, Breakpoint = Desktop / Mobile) built from **Homepage Tab** (set `3629:44949`, State = Default / Hover / Active / Focus). The layout is production's. Every value is an existing MNG token: where production uses a value with no token, it's rounded to the nearest one, and production should change to match (Karl, 2026-10-23).
+**Design:** WordPress Elements ▸ Menus and Parts ▸ **Tab Nav** (set `3629:44974`, Breakpoint = Desktop / Mobile) built from **Tab Nav Item** (set `3629:44949`, State = Default / Hover / Active / Focus). The layout is production's. Every value is an existing MNG token: where production uses a value with no token, it's rounded to the nearest one, and production should change to match (Karl, 2026-10-23).
 
 | Property | Production | Design |
 |---|---|---|
 | Tab font | Inter 600 12px | Noto Sans SemiBold, `font/size/12` |
+| Tab text case | Uppercase (`text-transform: uppercase`; checked on staging 2026-11-30) | Title case as typed, e.g. "Editor's Picks" (Karl, 2026-11-30; was uppercase) |
 | Tab letter spacing | 0.14em (1.68px) | 0 (no token; the production top nav and Subscriber Only badge use none) |
 | Default text | `#6B7280` | `color/gray/200` (#5E5D5C, 6.6:1 on white) |
 | Hover text | `#111827` | `color/gray/min` (#141414) |
@@ -1445,35 +1797,59 @@ A device-signal CSS class is added client-side (confirmed not server-side) sligh
 | Bar background | `#FAFAFA` | `color/gray/max` |
 | Bar bottom border (1px) | `#808080` | `color/gray/300` (#838280) |
 | Tab top/bottom padding | 12px | `spacing/150` (12) |
-| Tab side padding | 18px | `spacing/200` (16) |
-| Gap between tabs | 32px | `spacing/300` (24) |
-| Nav side padding | 24px | `spacing/300` (24) |
-| No side padding below | `(max-width: 500px)` | `(max-width: 639px)` (WordPress grid; see entry 8) |
+| Tab side padding | 18px | `spacing/100` (8) (Karl, 2026-11-24; was `spacing/200` (16)) |
+| Gap between tabs | 32px | `spacing/100` (8) (Karl, 2026-11-24; was `spacing/300` (24)) |
+| Nav side padding | 24px | `spacing/100` (8) at every width, so the first tab lines up with the page content (Karl, 2026-11-03; was `spacing/300` (24)) |
+| No side padding below | `(max-width: 500px)` | None: 8px at every width (was none below 640px) |
+| Nav width | — | 1280px max, centered (was 1200px) |
+| More tabs than fit | Not checked live yet (the staging page's tabs fit) | Option C1 (Karl, 2026-11-24): the bar stays full width; the tabs are 8px apart and the tab at the edge always shows part way (if it wouldn't, the gap narrows or widens in 4px steps: 12, 4, 16px); the side with more tabs fades over 48px; a 36px chevron (16px `arrow-left` / `arrow-right` icon in `color/gray/300`, no fill or shadow) on that side slides about one screen of tabs in 250ms ease-in-out (the section menu drawer's speed); the fade ends inside the chevron. Chevrons are aria-hidden pointer aids; arrow keys work as before. Labels never get an ellipsis. Replaces the 2026-11-23 cut-in-half rule. |
 
 **Fix:** update the `sr-nav-tabs` styles to the design column.
 
 ---
 
-## 13. Breaking News bar — Denver Post uses primary-lighter instead of secondary
+## 13. Breaking News bar — red overrides on 8 sites (ADA issues), sizes and date
 
-**Found:** 2026-10-02, live check of the six review sites (theme CSS read on `#page`; no breaking bar was active, so the color was read from the site's own `.breaking-bar` rule).
+**Found:** 2026-10-02 (Denver Post's color); **updated 2026-11-12:** the six review sites rechecked (CSS scan, test bar built from each site's markup, live bars on Cañon City, Denver Post and Morning Call), the bar color read on all 97 sites in the cluster audit, and the component rebuilt in Figma. Details and the full site table: `components/breaking-news-banner.md`.
 
-**Figma spec (source of truth):** the Breaking News Banner (WordPress Elements, `506:5632`) background is `color/theme/secondary` and its text is `color/theme/near-black` (bound 2026-10-02).
+**Design:** WordPress Elements ▸ Menus and Parts ▸ **Breaking News Banner** (`506:5632`), `Device` = `XS (≤639px)` / `S (640–799px)` / `(≥800px)`. Bar `color/theme/secondary`; title and headline `color/theme/near-black`; date `color/gray/100`; close icon `color/theme/near-black`. Production's breakpoints (640 / 800) are the component's own (`components/breakpoint-audit.md`), not drift.
 
-**Production:**
+### 13.1 Eight sites override the bar to red: kept as they are; their contrast fails (ADA)
 
-| Site | `.breaking-bar` background | Text | Token |
-|---|---|---|---|
-| ocregister.com | #FFEA00 | #0A0908 | secondary |
-| chicagotribune.com | #EEFF41 | #1F1E1C | secondary |
-| orlandosentinel.com | #EEFF41 | #1F1E1C | secondary |
-| canoncitydailyrecord.com | #EEFF41 | #141414 | secondary |
-| mcall.com | #EEFF41 | #141414 | secondary |
-| **denverpost.com** | **#AF1628** | #0A0908 | **primary-lighter** (Denver Post override) |
+**Decision (Karl, 2026-11-12):** the overrides stay as they are; they are not moved to `secondary`. Their contrast failures are ADA issues for Engineering. (On 2026-10-02 only Denver Post was red; the others have been added since.)
 
-**Open question (Karl):** keep Denver Post's red bar as a documented Denver Post exception, or have Engineering align it to `secondary` (`#003459`, navy, on Denver Post). Until decided, Figma stays on `secondary`.
+| Site | Bar | Fails |
+|---|---|---|
+| The Denver Post (`.breaking-bar { background: var(--primary-lighter) }`) | #AF1628 | close icon #0A0908 2.8:1 (needs 3:1); date #5D5B5A 1.1:1 (the live bar hides the date) |
+| The Morning Call (`#content .breaking-bar`) | #AD1700 | close icon #141414 2.5:1 |
+| Orlando Sentinel, South Florida Sun Sentinel, The Virginian-Pilot (`#content .breaking-bar`) | #D80000 | date #5D5B5A 1.3:1 |
+| Capital Gazette (`#content .breaking-bar`) | #D80000 | date #5D5B5A 1.3:1 |
+| Daily Press (`#content .breaking-bar`) | #F22400 | white title and headline 4.2:1 (needs 4.5:1); date #5D5B5A 1.6:1 |
+| The Baltimore Sun (`#content .breaking-bar`) | #D80000 | none (white text 5.4:1, white date, close #0A0908 3.7:1) |
 
-**Status:** Open, waiting on that decision.
+**Fix (Engineering, ADA):** on each red bar make the date white (as The Morning Call and The Baltimore Sun already do) and the close icon white; on Daily Press darken the red to #D80000 (white 5.4:1) like the other Tribune sites.
+
+### 13.2 Sizes and spacing
+
+| Property | Production | Design (4 / 8 grid) |
+|---|---|---|
+| Bar height, 800px and up | `min-height: 35px`, padding 0 / 10px | at least 36px, 12px (`spacing/150`) sides |
+| Padding below 800px | 10 / 10 / 5px | 12 / 12 / 4px (`spacing/150`, `spacing/050`) |
+| Title to headline | 11.25px (21.25px below 640) | 12px (`spacing/150`), 20px below 640 |
+| Close button from the right | 10px | 12px (`spacing/150`) |
+| Space before the close button, 800px and up | none: a long headline pushes the date under the close button (seen at 800px) | at least 16px (`spacing/200`) |
+
+The 10px values were a tie between 8 and 12 (Karl, 2026-11-12: 12). Title width 160px, close icon 28px, type sizes and line heights already match.
+
+**Fix:** padding 0 12px and `min-height: 36px` from 800px; `padding: 12px 12px 4px` below 800; title `margin-right: 12px` (and the headline's first-line offset 20px below 640); close button `right: 12px`; from 800px reserve 44px on the right (`padding-right` on `.breaking-bar-inner`) so the date can't run under the close button.
+
+### 13.3 Date color
+
+Production's date is #5D5B5A on every site. It fails on The Mercury News (#FFC518, 4.3:1) and the four Michigan sites with the #9DAABD secondary (The Oakland Press, The Macomb Daily, The Morning Sun, The News-Herald: 2.9:1), and on the red bars (13.1). Design: `color/gray/100` (#393938): 4.9:1 or more on every light secondary (Karl, 2026-11-12).
+
+**Fix:** `.breaking-bar .headline-only time` to #393938 on the three themes.
+
+**Status:** Open. 13.1 waits on Engineering (ADA); 13.2 and 13.3 are ready for Engineering.
 
 ---
 
@@ -1486,13 +1862,21 @@ A device-signal CSS class is added client-side (confirmed not server-side) sligh
 | Property | Production | Design |
 |---|---|---|
 | Title color | wrong on all 6 sites | `color/gray/100` |
-| Underline | only on Modern Earthy (mcall, canoncitydailyrecord): `2px solid` primary. Missing on Bold Coastal (ocregister, denverpost) and Measured Vibrant (chicagotribune, orlandosentinel) | 2px `color/theme/primary` on every theme, as wide as the title |
+| Underline | only on Modern Earthy (mcall, canoncitydailyrecord): `2px solid` primary. Missing on Bold Coastal (ocregister, denverpost) and Measured Vibrant (chicagotribune, orlandosentinel). See 14.1 | 2px `color/theme/primary` on every theme, as wide as the title; across the block's column in Latest Headlines, Section Rail Cards and Photos Block (Karl, 2026-11-03) |
 | Title to underline | `padding-bottom: 0.3125em` = 6.56px (Modern Earthy, 21px); 0.5em = 8.5px with no underline (Measured Vibrant, 17px); 0 with no underline (Bold Coastal, 20px) | `spacing/100` (8px) on every theme |
 | Title to arrow | no gap; the `icon-arrow-right` glyph has `padding-left: 0.3em` (4.14px Measured Vibrant, 4.88px Bold Coastal, 5.12px Modern Earthy) | `spacing/100` (8px), then the 16px arrow icon |
 
 **Fix:** on every theme: set the title color to `color/gray/100`; add the 2px `--primary` underline; set the title's bottom padding to 8px; set the space between the title and its arrow to 8px.
 
 **Status:** Open. Ready for Engineering.
+
+### 14.1 Underline width in blocks (2026-11-03)
+
+**Found:** 2026-11-03 on ocregister.com and dailynews.com (signed in), at 360, 768, 900, 1100 and 1280px: `.headline-list-title span` has a ~1.67px primary bottom border across the whole Latest Headlines column (224px at 1280), and every section title's underline spans its block. sun-sentinel.com's Latest Headlines title has none (Bold style). This differs from what was recorded for ocregister.com on 2026-10-27; the other review sites weren't rechecked.
+
+**Design:** inside Latest Headlines, the Section Rail Cards and Photos Block the title fills the column, so the 2px underline spans it (Figma's Latest Headlines header draws it at the column width; the code's Latest Headlines title was fixed to match on 2026-11-03).
+
+**Fix:** none new; the underline weight (2px) and color are still entry 14.
 
 ---
 
@@ -1560,13 +1944,13 @@ Sizes, gaps and type otherwise match Figma at both widths (L: 507 card, 280×157
 **Production (still different):**
 - **Title to the first item:** the title's `margin-bottom` is 15px on Bold Coastal (ocregister, denverpost), 17px on Measured Vibrant (chicagotribune, orlandosentinel) and 21px on Modern Earthy (mcall, canoncitydailyrecord). The design is 16px (`spacing/200`) on every theme.
 - **Rule between items:** #D7D6D2 (Bold Coastal), #C8C4C0 (Measured Vibrant), #DDD8D5 (Modern Earthy). The design is `color/gray/500` (#CCCAC7). The Bold Coastal value is also entry 3 (`--site-branding-gray-500`).
-- **Headline weight:** CSS `font-weight: 600`, but the sites load only the 400 and 700 faces of Noto Sans and Noto Serif, so it renders Bold. The design is Bold (`font/weight/bold`).
+- **Headline weight:** CSS `font-weight: 600`, but the sites load only the 400 and 700 faces of Noto Sans and Noto Serif, so it renders Bold. The design is SemiBold (`font/weight/semibold`; Karl, 2026-12-03; was Bold), the weight the CSS asks for.
 
 Everything else matches: one column at every width (capped at 540px below 640px, full width at 640–799px, a 40% / 30.77% / 25% side column from 800px), 12px between items, 1px top rule with 16px below it, headline 15 / 19px #000000 in the theme heading family, time Noto Sans 13 #5D5B5A inline after the headline.
 
-**Fix:** set `.headline-list-title` `margin-bottom` to 16px on every theme; set the rule to `color/gray/500`; set the headline weight to 700 (or load a 600 face and confirm the lighter weight is wanted).
+**Fix:** set `.headline-list-title` `margin-bottom` to 16px on every theme; set the rule to `color/gray/500`; keep the headline at 600 and load the 600 (SemiBold) faces of Noto Sans and Noto Serif in the themes' Google Fonts request, so it renders SemiBold (before 2026-12-03 the fix asked for 700).
 
-**Status:** Open. Added 2026-10-30.
+**Status:** Open. Added 2026-10-30; headline weight changed to SemiBold in the design 2026-12-03.
 
 ### 16.6 Newsletter Signup (end of Latest Headlines) — button style, block color and prompt color
 
@@ -1582,7 +1966,7 @@ Everything else matches: one column at every width (capped at 540px below 640px,
 
 Everything else matches: spacing (16px `li` padding + 16px block padding, 12px prompt margin), the prompt's family, size, weight and 16px line height, centered text. The theme rule `.newsletter-simple .newsletter-item { padding: 1em 0 }` below 1040px is overridden inside Latest Headlines (0 at 900 and 700px), so the block has no breakpoint there.
 
-**Fix:** make the Sign Up link the Button Primary style on every theme (Title Case, 16px Bold, 8px / 16px padding, 40px tall, `color/theme/primary` fill); set the block to `color/gray/600` and the prompt to `color/gray/min` on every theme.
+**Fix:** make the Sign Up link the Button Primary style on every theme (Title Case, 16px SemiBold, 8px / 16px padding, 40px tall, `color/theme/primary` fill); set the block to `color/gray/600` and the prompt to `color/gray/min` on every theme.
 
 **Status:** Open. Added 2026-11-02.
 
@@ -1641,19 +2025,37 @@ Everything else matches: spacing (16px `li` padding + 16px block padding, 12px p
 
 **Found:** 2026-11-02. CSS `.feature-primary .primary-related` read on all 6 review sites (identical item rules; the title follows each theme's heading family: Noto Serif in Bold Coastal and Measured Vibrant, Noto Sans in Modern Earthy); measured on ocregister.com at 360, 778, 900, 1100, 1280 and 1371px. orlandosentinel.com and mcall.com read from their stylesheets (their homepages had no Related list that day). **Team:** CMS. Figma: WordPress Elements ▸ Homepage ▸ Related Article List Item (`3334:43017`), used in Zone 1 Lead Article Card (`3336:46157`) and TOP ZONE Block (`3352:19482`).
 
-**Design:** matches production on the 4 / 8 grid (`CLAUDE.md`, Design vs. production): a 16px bullet column (`spacing/200`) with a 4px `color/gray/black` dot, the title (`font/theme/heading-family` Bold 12, 19px line height, −1%, `color/gray/black`) with the time inline after it (Noto Sans Regular 11, 20.625px line height, `color/gray/200`), items 4px (`spacing/050`) apart and hugging their text. Before 2026-11-02 Figma had a 22px bullet column, a 6px `color/gray/min` dot and fixed 41 / 45px items.
+**Design:** matches production on the 4 / 8 grid (`CLAUDE.md`, Design vs. production): a 16px bullet column (`spacing/200`) with a 4px `color/gray/black` dot, the title (`font/theme/heading-family` SemiBold 12 (Karl, 2026-12-03; was Bold), 19px line height, −1%, `color/gray/black`) with the time inline after it (Noto Sans Regular 11, 20.625px line height, `color/gray/200`), items 4px (`spacing/050`) apart and hugging their text. Before 2026-11-02 Figma had a 22px bullet column, a 6px `color/gray/min` dot and fixed 41 / 45px items.
 
 **Production (differs from the design):**
 - **Title size 12.25px** (`0.875em` of the list's `0.625em`): the design is 12px (`font/size/12`).
 - **Item spacing 4.375px** (`li { margin-bottom: 0.4375em }`): the design is 4px (`spacing/050`).
-- **Weight:** the title link is CSS 600, but the themes load only the 400, 700 and 800 faces, so it renders Bold, as the design is.
+- **Weight:** the title link is CSS 600, but no theme loads a 600 face (9.4 lists each theme's request), so it renders Bold. The design is SemiBold (Karl, 2026-12-03), so the CSS is right; load the 600 face (9.4).
 - **Time color #5D5B5A:** the design is `color/gray/200` (#5E5D5C). Both pass (6.6:1).
 - **Bullet:** production draws the browser's `disc` marker (about 3.3px) in a 1rem indent; the design draws a 4px dot in a 16px column.
 - **Hover:** production turns the title `--primary`; Figma has no hover state.
 
-**Fix:** in `.feature-primary .primary-related`: title 12px (`0.75rem`) at weight 700, `li` margin-bottom 4px (`0.25rem`), time color #5E5D5C (`color/gray/200`). Keep the disc marker or draw the 4px dot, either is fine.
+**Fix:** in `.feature-primary .primary-related`: title 12px (`0.75rem`) at weight 600 with the 600 (SemiBold) faces of Noto Sans and Noto Serif loaded, `li` margin-bottom 4px (`0.25rem`), time color #5E5D5C (`color/gray/200`). Keep the disc marker or draw the 4px dot, either is fine.
 
-**Status:** Open. Added 2026-11-02.
+**Status:** Open. Added 2026-11-02; weight changed to SemiBold in the design 2026-12-03.
+
+### 16.11 Zone 1 Lead Article Card — "Related" header: weight and text color
+
+**Found:** 2026-12-04. CSS `.feature-primary .primary-related-title` read on all 6 review sites at 1728px (the same rule everywhere; only the family changes by theme); computed styles and the full rule on ocregister.com, the only homepage with a Related list that day. **Team:** CMS. Figma: WordPress Elements ▸ Homepage ▸ Zone 1 Lead Article Card (`3336:46157`), layer "Related Articles Header".
+
+**Design (changed 2026-12-04 to match production, Karl):** "Related" in `font/theme/heading-family` SemiBold 12 (Noto Serif on Bold Coastal and Measured Vibrant, Noto Sans on Modern Earthy, as production; was fixed to Noto Serif), `color/gray/200` (#5E5D5C); 4px (`spacing/050`) to a 1px `color/gray/400` rule (production #AAA7A4; was `color/gray/200`), 8px (`spacing/100`) to the first Related item. Production's 3px and 9px are rounded to the 4 / 8 grid (was 0 and 4px).
+
+**Production (still different):**
+- **Weight:** CSS `font-weight: 600` on all 6, but no site loads a 600 face (9.4 lists each theme's request), so it renders Bold. The design is SemiBold, so the CSS is right; load the 600 face (9.4).
+- **Spacing:** `padding-bottom: 0.25em` (3px) and `margin-bottom: 0.75em` (9px); the design is 4px and 8px.
+- **Rule:** #AAA7A4 (`--site-branding-gray-400`); the design is `color/gray/400` (#A7A6A3), the same step (entry 3 asks for the gray-400 value).
+- **Text color #5D5B5A:** the design is `color/gray/200` (#5E5D5C).
+
+**Contrast:** `color/gray/200` on white 6.6:1 (passes AA for 12px text).
+
+**Fix:** keep `.primary-related-title` at 600 and load the 600 (SemiBold) faces (9.4); `padding-bottom: 0.25rem` (4px), `margin-bottom: 0.5rem` (8px); text color #5E5D5C (`color/gray/200`).
+
+**Status:** Open. Added 2026-12-04; Figma changed to match production the same day (Karl).
 
 ---
 
@@ -1737,6 +2139,8 @@ The gaps of **11, 19, 21 and 22** px come from production's fluid layout and are
 | | Production (all widths) | Design (`Most Popular List Item`) |
 |---|---|---|
 | Headline | Noto Serif **600**, 16px / **17.07px** | Noto Serif **Bold (700)**, 16px / **auto (~22px)** |
+
+**Update 2026-12-03 (Karl):** the Blueconic List Item headline (`Editorial/Titles/BlueconicItem`) is now **SemiBold**, the weight production's CSS asks for, so the design matches production's CSS. Readers see Bold until the sites load the Noto Serif 600 face (as 9.4).
 
 One-line items are unaffected (the 44px height holds), but every extra line adds about 5px more in design than in production. Two-line rows are 66px plus the gap in design versus 77px in production, and three-line rows grow further apart. **Decision (Karl, 2026-10-07): keep the Figma item as is** — 44px tall, Noto Serif Bold 16 / auto. This is a known difference, not a Figma bug; production should move to the design's type if it's ever aligned.
 
@@ -2010,19 +2414,19 @@ Chicago Tribune's `main` container measures 1260px at a 1280px viewport; Denver 
 
 ### 31.1 Card border mismatch
 
-Figma's ModalsCenter has a 1px `color/gray/300` border on the card; the live card was recorded relying on shadow only, with no border distinguished. Both may be true (a subtle border could be present but visually indistinguishable from the shadow) — not resolved either way.
+Figma's ModalsCenter has a 1px `color/gray/400` border on the card (was `color/gray/300` until 2026-12-14; Karl, 2026-12-10: every modal and login panel); the live card was recorded relying on shadow only, with no border distinguished. Both may be true (a subtle border could be present but visually indistinguishable from the shadow) — not resolved either way.
 
 **Status:** Open.
 
 ### 31.2 Backdrop opacity mismatch
 
-Live backdrop is 45% black; the Figma-modeled value is 50% black — close, and not even built into the component as a literal property either way.
+Live backdrop is 45% black. The design is `color/surface/overlay`, black 33%, bound in ModalsCenter since 2026-12-14 (Karl, 2026-12-10: 33% for every overlay; was 50%, unbound). Production should move to 33%.
 
 **Status:** Open — low priority.
 
 ### 31.3 Fixed 444px width, narrow-viewport behavior untested
 
-The modal card is a fixed 444px, not fluid/responsive. Behavior at narrow viewports has not been tested.
+The live modal card is a fixed 444px, not fluid/responsive. Behavior at narrow viewports has not been tested. Design (Karl, 2026-12-14): 448px preferred width, a maximum and not a variant (444 rounded to a multiple of 8); below 496px the card fills the screen less 24px each side. Production should change 444 to `max-width: 448px` with the 24px side margins.
 
 **Status:** Open.
 
@@ -2126,6 +2530,247 @@ Only one instance of the disclosure pattern (Login Methods on Profile) was found
 **Fix (production):** `.colophon` links to #5E5D5C (`color/gray/200`; 1 step from today's #5D5B5A), and the band to #F1EFEB (`color/gray/600`) instead of #F5F5F5. The type size difference (16px design vs 13.44px production) is a separate open question.
 
 **Status:** Open, URGENT: design fixed 2026-10-30; production change next.
+
+
+### 36.1 Subscribe Now button — the design is Button Primary
+
+**Found:** 2026-12-04, computed styles of `.site-footer #footer-menu .subscribe-button` on all 6 review sites at 1728px (identical except the fill). **Team:** CMS. Figma: WordPress Elements ▸ Menus and Parts ▸ Footer (`354:1282`) and Blocks Footer (`801:1755`), a Button Primary instance.
+
+**Design (Karl, 2026-12-04: keep Button Primary for footer buttons):** Button Primary: `color/theme/primary` fill, white Noto Sans SemiBold 16 in Title Case ("Subscribe Now"), 8px / 16px padding, 40px tall, 4px corners (`radius/sm`).
+
+**Production (differs from the design):**
+- **Type:** Noto Sans 600 15px / 16px, uppercase ("SUBSCRIBE NOW"). It renders Bold (no 600 face loads, 9.4).
+- **Size:** 300 × 44px, padding 14px / 10px (the design hugs its label, 40px tall, 8px / 16px).
+- **Fill:** `color/theme/primary` on ocregister (#007580), denverpost (#8E1024), orlandosentinel (#1776C4) and canoncitydailyrecord (#3F51B5); `color/theme/primary-dark` on mcall (#014B78); #3F51B5 on chicagotribune, which is none of Chicago Tribune's colors (its primary is #1063A5).
+- Matches: white text, 4px corners, no border.
+
+**Fix:** make the footer's Subscribe Now a Button Primary on every theme: 16px, Title Case with no `text-transform`, 8px / 16px padding, 40px tall, `color/theme/primary` fill (mcall and chicagotribune included). The 300px width can stay if the footer column needs it.
+
+**Status:** Open. Added 2026-12-04.
+---
+
+## 37. Check box — white checkmark on primary-lighter fails 3:1 (The Mercury News + East Bay Times)
+
+**Found:** 2026-11-04, while cleaning up the Check Boxes page (main file, CheckBox `4693:690`). A contrast failure in the design: colors are frozen as of 2026-10-19, so this is logged for a decision, not changed.
+
+**Design (Figma):** a selected or partial check box shows a white (`color/gray/max`) checkmark or minus on a `color/theme/primary` box, and on hover and pressed the box changes to `color/theme/primary-lighter`. The icon is a graphic, so it needs 3:1 against the box.
+
+| Publication (Colors mode) | `theme/primary` | White on it | `theme/primary-lighter` (hover / pressed) | White on it |
+|---|---|---|---|---|
+| The Mercury News + East Bay Times | #006DA3 | 5.7:1 | #A0D0ED | **1.6:1 (fails)** |
+| The Sonoma Index-Tribune | #0E70A4 | 5.4:1 | #149DE6 | 3.0:1 (just passes) |
+| Endless Tributes, Orlando Sentinel, Morning Call | | 9.5 / 4.7 / 6.6:1 | | 3.1:1 |
+
+Every other mode is 3.2:1 or more on `primary-lighter`, and every mode passes on `primary`. The light `primary-lighter` box is also only 1.6:1 against the white page on Mercury News, but the 2px black hover / pressed ring marks the control there.
+
+**Production:** not checked (Karl, 2026-11-04).
+
+**To decide (Karl):** (a) keep the box `theme/primary` on hover and pressed (the ring alone shows the state); (b) use a `color/gray/min` checkmark wherever `primary-lighter` is too light; or (c) darken Mercury News's `primary-lighter` (a color change, on a `review/...` branch).
+
+**Status:** Open. The Mercury News + East Bay Times need a different solution (Karl, 2026-11-05); not being worked on yet. Noted on the Figma Check Boxes page and in the Claude design system.
+
+---
+
+## 38. Reader Dashboard — Subscription Access role picker: Button ActionMenu replaced by Dropdown Menu
+
+**Found:** 2026-11-11. A design change, not a production finding: Button ActionMenu was rebuilt as the **Dropdown Menu** (main file, Dropdown Menus page: `Dropdown Menu` `7543:1880`, rows `Dropdown Menu Item` `7543:1879`) and replaced Button ActionMenu everywhere (Karl, 2026-11-11): in InLineMessage (Location=DashSubsAcctShareALL; Desktop, Mobile, FOLD), and through it in Reader Dashboard v2.0 and Account Selector Feat. Button ActionMenu was removed from the Buttons page.
+
+**Where:** the role column (Owner / Guest) of the Subscription Access panel (Reader Dashboard ▸ Subscription ▸ Shared Account Members). Spec: [`components/core/dropdown-menu/dropdown-menu.md`](components/core/dropdown-menu/dropdown-menu.md) and [`dropdown-menu-item.md`](components/core/dropdown-menu-item/dropdown-menu-item.md); live demo: `DropdownMenu` in the MNG Web Design System in Claude.
+
+**Production:** was built from Button ActionMenu; not checked live. Dev won't have time for these changes soon (Karl, 2026-11-11), so they're logged here for later.
+
+**Team:** DigiScrum, not CMS (Karl, 2026-11-11). When they get to this update, the Dropdown Menu (and its Dropdown Menu Item rows) should exist in the React component library and be used here.
+
+**Figma:** the role pickers on Account Selector Feat.'s Account Sharing v3 page carry a Development annotation saying the component was updated after the feature went to production, pointing here.
+
+### 38.1 Closed size: 100x40 (was 99x42)
+
+The closed dropdown is 100px wide and 40px tall (8px `spacing/100` side padding, 4px `spacing/050` gaps), so each user row in the panel is 2px shorter (Desktop user list 370px to 360px). Label (Noto Sans Bold 12px, `color/gray/min`), crown, chevron position and colors are unchanged: `color/gray/max` on white rows, `color/gray/600` on gray rows (labels 18:1 and 16:1). Hover and pressed add a 1px inside `color/gray/400` border, as before.
+
+**Status:** Open. Low priority (Karl, 2026-11-11).
+
+### 38.2 Open menu lists every choice, with a check on the current one
+
+Before: the open menu showed only the other choice (Owner open showed one Guest row, 82px tall in all). Now every choice is listed in order as a 40px row, with a `checkmark3` (12px wide) at the right edge of the current one: Owner (checked), then Guest. With two choices the open dropdown is 120px tall, so it covers more of what's below it (in Account Sharing v3 it overlaps the Add Another User button; it opens over the page and doesn't push content down). Rows: `color/gray/500` with a 1px inside `color/gray/400` border (label 11.3:1), `color/gray/400` on hover and pressed (7.6:1); the menu has `shadow/lg`; the open trigger keeps its gray/400 border. Every label starts after a 16px icon slot, so Guest (no crown) lines up with Owner.
+
+**Status:** Open. Low priority (Karl, 2026-11-11).
+
+### 38.3 Focus ring: 2px, 1px outside, square, on top of the menu
+
+Keyboard focus shows a 2px `color/gray/black` ring 1px outside the trigger with square corners, closed or open; when the menu is open the ring is drawn over the menu, not behind it (Karl, 2026-11-11). A focused menu row gets the same ring, square, drawn over its neighbors. Button ActionMenu only drew a focus state with the menu open.
+
+**Status:** Open. Low priority (Karl, 2026-11-11).
+
+### 38.4 Keyboard and screen readers
+
+The trigger is a button with `aria-haspopup="listbox"` and `aria-expanded`, named by its label (e.g. "Role: Owner"); the menu is a `listbox` of `option` rows with `aria-selected` on the current one. Enter, Space or Down Arrow opens it on the current choice; Up / Down, Home and End move; Enter or Space picks; Esc closes and returns focus to the trigger; Tab closes and moves on; a click outside closes it. The account owner's own row is read-only: no chevron and not a button.
+
+**Status:** Open. Low priority (Karl, 2026-11-11).
+
+---
+
+## 39. Share bar (SocialButtons) — button spacing, old brand colors, button order and the More button
+
+**Found:** 2026-11-12, checking one article on each of the 6 review sites plus twincities.com at desktop width (1728–1920px). Both share bars were read: the one in the condensed article header and the one at the end of the article (`#sharing-sticky`, `#sharing-bottom`); they match.
+
+**Where:** article pages, every theme. Figma: WordPress Elements, Menus and Parts: `SocialButtons` (`3788:44356`), `Social Media Button` (`3788:44313`), `Button_Save` (`3788:44251`), cleaned up 2026-11-12 to match production: 40px round buttons, 18px icons (gift 22px), Bold Coastal filled with the theme color with a 2px `color/theme/primary-dark` bottom border (hover `color/theme/primary-light`; the border stays), Measured Vibrant outlined in `color/theme/primary-dark` with a `color/theme/primary` icon (hover fills `color/theme/primary`), Modern Earthy outlined 2px in each network's brand color (hover fills it). Save (only shown on ocregister.com) is a 24px bookmark in the theme color, followed by a 1px `color/gray/500` divider (Karl, 2026-11-12: the divider is supposed to be in production).
+
+**Matches production:** button size (40x40, round), icon size (18px icon-font glyphs; the gift is a 22px-tall image), theme colors and hover fills, and Bold Coastal's 2px bottom border in the theme's dark primary on every button but More (`border-bottom: 2px solid var(--primary-dark)`, kept on hover; on screen #0A5962 ocregister.com, #7D161E denverpost.com, #0065A8 twincities.com; restored in Figma 2026-11-12 after the cleanup had dropped it). Cañon City renders the NEPA-PMP palette (primary `#3F51B5`, primary-dark `#32408F`; Subscribe button `#32408F` on screen), so its Gift outline in `color/theme/primary` is right.
+
+### 39.1 Space between share buttons: 6.25px; the design is 8px
+
+Every share button has `margin-right: 6.25px` (all 7 sites, both bars). The design uses 8px (`spacing/100`), the nearest step on the 4 / 8 grid.
+
+**Status:** Open.
+
+### 39.2 Modern Earthy outlines use old brand colors (Cañon City, Morning Call)
+
+Facebook is outlined in the old Facebook blue `#3B5998` (both sites) and Cañon City's X button in the old Twitter blue `#00ACED`. The design uses the current brand colors (Karl, 2026-11-12): Facebook `#1877F2`, X black (`color/gray/black`, as Morning Call already shows), Reddit `#FF4500`, Bluesky `#1185FE`. Print, Email, Share more, Gift and Link use `color/theme/primary`.
+
+**Status:** Open.
+
+### 39.3 Button order differs by site
+
+ocregister.com: Facebook, X, Reddit, Print, Gift. denverpost.com: Facebook, Reddit, X, Gift. chicagotribune.com: Facebook, Bluesky, X, Print, Email, Gift. orlandosentinel.com: Facebook, Bluesky, X, Gift. canoncitydailyrecord.com and mcall.com: Facebook, X, Gift. twincities.com: Facebook, Bluesky, Reddit, X, Print, Email, More, Gift. The design keeps one order (Facebook, Bluesky, Reddit, X, Print, Email, LinkedIn, Link, then Gift, then More), and each site turns on the buttons it uses; Gift is always the last button before More (Karl, 2026-11-12). Which buttons a site shows is its own choice and isn't drift.
+
+**Status:** Open (order only).
+
+### 39.4 Twin Cities' More button and panel are broken; one rule for when More appears
+
+Checked live with Karl, 2026-11-12. **End of the article:** More is 43x43 with a 2.5px border; clicking it opens a transparent panel laid over the start of the bar, holding LinkedIn and a second Gift, which pile up on top of Facebook, Bluesky and Reddit. **Article header:** More shrinks to 20x20; its panel (white, 1px `#AAA7A4` border, 3px corners, caret) is 30px tall, so the 40px LinkedIn button spills out of it.
+
+**Design:** More is a 40x40 white circle with a 2px `color/theme/primary` border in both bars (filled with the theme color while open). It opens a **Popover** (main library, Tooltips page; the Toggletip's look: white, 1px border, 4px corners, shadow/lg, caret) below the button, 8px from it, with the extra buttons in a row, 8px apart; no second Gift. **Rule (Karl, 2026-11-12):** a site shows up to 6 share buttons with no More; with more than 6, the first 6 show (Gift is always one of them) and More is the 7th, holding the rest. Twin Cities: Facebook, Bluesky, Reddit, X, Print, Gift, More (Email, LinkedIn). Chicago (6 buttons) keeps no More. Figma: SocialButtons' `More open` property shows the panel.
+
+**Status:** Open.
+
+### 39.5 Save: no divider between Save and the share buttons
+
+ocregister.com shows the bookmark and then the share buttons with only an 8px gap. The design has a 1px `color/gray/500` divider, 40px tall, right after the Save button (Karl, 2026-11-12: it's supposed to be in production).
+
+**Status:** Open.
+
+### 39.6 Obituaries: share buttons 11.69px apart with 14.85px icons; the design is 8px and 18px
+
+The obituary page's "Share this obituary:" buttons (Facebook, Email, Copy link; ocregister.com and denverpost.com, the same Endless Tributes template) are the same feature as the article share bar (Karl, 2026-11-12). Their colors match the design, which uses the obituaries theme's color tokens: 40x40 circles in `color/theme/primary` (`#8D092D` on screen), hover `color/theme/primary-light` (`#C00C3D`; `#C00D3D` on screen), icons `color/gray/max`. The design (Karl, 2026-11-12): 40x40 buttons, 8px (`spacing/100`) apart, 18px icons centered, the same as the article share bar (22px icons were compared and not chosen). Production: 11.69px apart (`margin-right`), 14.85px icons.
+
+**Status:** Open.
+
+### 39.7 Obituaries: a dotted blue line under each share button
+
+The obituary page's share buttons (Facebook, Email, Copy link; denverpost.com, checked on screen 2026-11-12) each have a 1px dotted `#003459` bottom border, a link underline style leaking onto the buttons. It shows as a faint dotted blue arc along the bottom of each dark-red circle. The design has no border or shadow on obituary share buttons at all (Karl, 2026-11-12: the obituary theme doesn't have them). Remove the dotted border.
+
+**Status:** Open.
+
+---
+
+## 40. Radio button — payment-method choice: border contrast, no focus, keyboard and states
+
+**Found:** 2026-11-12, while building the **Radio Button** component (main file, Radio Buttons page, `7589:29335`). The only radio buttons in production are on the subscription checkouts: the payment-method choice ("Credit/Debit Card", "Google Pay"). Our WordPress themes have no radio styles. Same rules on all 6 review sites (checked in Chrome, 2026-11-12): `checkout.<site>.com` for ocregister, denverpost and canoncitydailyrecord (`style_simple*.css`), `subscription.<site>.com` for chicagotribune, orlandosentinel and mcall (`style_tribunecustom*.css`).
+
+**Design (Figma):** a 16px circle in a 40x40 touch area (12px around it); a label starts 8px after the circle, inside the touch area, and the control stays 40px tall. Unselected: `color/gray/max` fill, 1px inside `color/gray/200` border (6.6:1 on white). Selected: `color/theme/primary` circle with an 8px `color/gray/max` dot; hover and pressed `color/theme/primary-lighter`. Label Noto Sans SemiBold 18 / 24, `color/gray/100`, 8px from the circle. Disabled: `color/gray/600` circle, `color/gray/500` border or dot, `color/gray/300` label. Focus: a 2px `color/gray/black` ring outside the 40x40 touch area around the circle, not the label (Karl, 2026-11-12).
+
+| | Production | Design |
+|---|---|---|
+| Border | 1px `#d6d6d6` (**1.4:1 on white, fails 3:1**) | 1px `color/gray/200` (6.6:1) |
+| Fill | `#f8f8f8` | `color/gray/max` |
+| Selected | 5px black dot on the light circle | `color/theme/primary` circle, 8px white dot |
+| Label gap | 10px (`margin-right`) | 8px (`spacing/100`; Karl, 2026-11-12: a tie, 8 chosen) |
+| Label | Lato (MNG checkouts) 18px / 600, line height 25.71px, `#333` | Noto Sans SemiBold 18, 24px line height, `color/gray/100` |
+| Hover, pressed, disabled | none | see Design |
+| Focus | **none: the input is `display: none`**, so it can't be reached or chosen with the keyboard | 2px `color/gray/black` ring |
+
+### 40.1 The radio input is hidden with `display: none`
+
+`.radio input[type=radio]{display:none}` removes the input from the keyboard and screen reader order; only the styled `span.radio__switch` shows. Keep a real `input type="radio"` in the tab order (visually hidden, not `display: none`), grouped by `name` in a `fieldset` with a `legend`, and show the focus ring around the circle's 40x40 touch area.
+
+**Status:** Open.
+
+### 40.2 The circle's border fails non-text contrast
+
+`#d6d6d6` on white is 1.4:1; WCAG 1.4.11 needs 3:1. Use `color/gray/200` (`#5E5D5C`, 6.6:1).
+
+**Status:** Open.
+
+### 40.3 Selected, hover, pressed and disabled states
+
+Production has no hover, pressed or disabled styles, and shows selected as a 5px black dot. Use the design's states (above). The Mercury News + East Bay Times have the same light `primary-lighter` as the check box (entry 37): a white dot on it is 1.6:1.
+
+**Status:** Open.
+
+---
+
+## 41. Hyperlink — Denver Post article links use the secondary color, not primary
+
+**Found:** 2026-12-09, checking links in article body copy on the 6 review sites (Karl: "links should use primary; check the 6 review sites").
+
+**Design (Figma):** Non-Button Hyperlink (`components/core/non-button-hyperlink/`): `color/theme/primary`, underlined with a 1px bottom border in the same color. On gray containers (`color/gray/600`, e.g. the Message box and the Embedded Login error banner) links are `color/theme/primary-dark`, because `primary` is under 4.5:1 there on Orlando Sentinel (4.13:1) and Daily Herald (4.497:1) (Karl, 2026-12-09).
+
+**Production** (`.body-copy p a`, computed, 2026-12-09):
+
+| Site | Link color | Theme primary | Underline | Matches |
+|---|---|---|---|---|
+| ocregister | #007580 | #007580 | 1px bottom border, same color | ✅ |
+| denverpost | **#003459** (`color/theme/secondary`, navy) | #8E1024 | 1px bottom border, same color | ❌ |
+| chicagotribune | #3F51B5 | #3F51B5 | 1px bottom border | ✅ |
+| orlandosentinel | #1776C4 | #1776C4 | 1px bottom border | ✅ |
+| canoncitydailyrecord | #3F51B5 | #3F51B5 | 1px bottom border | ✅ |
+| mcall | #014B78 | #014B78 | 1px bottom border | ✅ |
+
+Not body links: the newsletter sign-up's Terms of Use and Privacy Policy links under articles are Bootstrap's #337AB7 with a text underline on canoncitydailyrecord and mcall (a separate form, not checked further).
+
+**Fix (production):** Denver Post body links (color and the 1px bottom border) to `color/theme/primary` (#8E1024, 8.1:1 on white). Decided (Karl, 2026-12-09): all links are primary; Denver Post's navy is drift, and the design (Figma and the Claude design system) uses primary for Denver Post too.
+
+**Status:** Open (production fix).
+
+### 41.1 Links on gray panels should be primary-dark (bug)
+
+**Design** (Karl, 2026-12-09; CLAUDE.md): on `color/gray/600` containers (messages, error banners, InLine panels and any other #F1EFEB-family panel) links are `color/theme/primary-dark`, because `color/theme/primary` is under 4.5:1 there on Orlando Sentinel (#1776C4, 4.13:1) and Daily Herald (#0072B4, 4.497:1). `primary-dark` passes in every theme (4.77:1 or more).
+
+**Production:** links use `primary` everywhere, gray panels included.
+
+**Fix (production):** inside gray panels, links (color and the 1px bottom border) use the theme's `--primary-dark`, e.g. `.<gray-panel> a { color: var(--primary-dark); border-bottom-color: var(--primary-dark); }`. Where it matters most: Reader Dashboard messages and the embedded login error banner when they ship.
+
+**Status:** Open (bug; failing contrast on two themes).
+
+## 42. Payment marks — Google Pay mark scaled to the other marks' size
+
+**Found:** 2026-12-09, while sizing the Payment Options marks (Karl: every pay mark fits the badge size we already have, even where a brand asks for a different size).
+
+**Design (Figma):** every payment mark fits the existing badge: 62.48 × 40 (66.48 × 44 with the Icons set's 2px padding; the Payment Badges row's 63 × 40). Google's pill-shaped Google Pay mark is 78 × 41 at 40px tall, so it's scaled down to 62.48 × 32 (Icons set `GooglePay`, `4693:149`) and 63 × 32.3 (Payment Badges row).
+
+**Google's rules:** Google asks that the mark's height be adjusted to match the other brands shown and that it never be smaller than them (Google Pay Web brand guidelines, https://developers.google.com/pay/api/web/guides/brand-guidelines). At 32px tall it is shorter than the 40px card badges, so this is out of Google's spec.
+
+**Fix:** none in production yet (the marks aren't on the sites). If Google's review flags it, show the mark at 40px tall (78px wide) and let it be wider than the others.
+
+**Status:** Open (known vendor-spec gap, accepted by Karl 2026-12-09).
+
+---
+
+## 43. InLineMessage — replaced by the Message box, InLine Panel and Status Notice
+
+**Found:** 2026-12-09. A design change, not a production finding: the old InLineMessage (main file, `2776:2`, 114 variants) is replaced by three new components (Karl, 2026-12-09): the **Message box** (`7870:17287`) for messages, the **InLine Panel** (`7870:17486`) for forms, lists and settings shown inside a page, and the **Status Notice** (`7874:33517`) for one-line results at the bottom of the screen. The old set moves to Reader Dashboard v2.0 and its instances move to the new components (status open item 6).
+
+**Where:** Reader Dashboard messages and panels (subscription, gift articles, saved articles, profile, SMS), the account menu, newsletter opt-out / opt-in, and the Embedded Login error banners. Specs: [`components/core/message-box/message-box.md`](components/core/message-box/message-box.md), [`inline-panel.md`](components/core/inline-panel/inline-panel.md), [`status-notice.md`](components/core/status-notice/status-notice.md); live demos: `MessageBox`, `InLinePanel` and `StatusNotice` in the MNG Web Design System in Claude, with each one's behavior in Gherkin.
+
+**Production:** today's InLineMessage; not rebuilt yet. Logged here so the React components can be built from the new specs when the team gets to it (DigiScrum for the Reader Dashboard, CMS for the newsletter pages).
+
+### 43.1 Message box: priorities, icons and title colors
+
+Priorities follow the Alerts and Icons page: Neutral (`info2`, title `color/gray/min`), Confirmation (`checkmark3` in `color/feedback/low-success`, title `color/gray/min`), Low (`notification2`, `color/feedback/medium`, 4.51:1 on `gray/600`) and High (`yield-filled`, `color/feedback/high-error`, 4.64:1). Old names: InLineMessage low is Neutral, Medium is Low. Production's green confirmation titles (4.35:1) fail AA; the green stays on the icon. Message text is Italic only for wait states ("No shares remain …"). Links inside messages: see 41.1.
+
+**Status:** Open (Karl, 2026-12-09).
+
+### 43.2 InLine Panel for the 7 form panels
+
+DashProfileDisplayName, DashSMSEdit, DashSMSSetUpMVP, DashSMSSetUpv2, DashSubsCCupdate, DashSubscriptionCCinfo and DashSubsAcctShareALL (Panel) become an InLine Panel: white (`color/gray/max`) with a 1px `color/gray/500` border, 5px corners, padding 24 / 16, title Noto Sans Bold 20. It's a `role="region"` named by its title; focus moves to the title when the reader opens it and back to the opener when it closes without saving.
+
+**Status:** Open (Karl, 2026-12-09).
+
+### 43.3 Status Notice for Unsubscribed / Resubscribed
+
+The newsletter OptOutUnsub / OptOutReSub bars become a Status Notice: fixed 40px above the bottom of the screen (or the Mobile Adhesion ad), `shadow/lg` (production's 6 / 8 / 16px shadow isn't a token), Resubscribed title in `color/gray/min` with a green icon (production's green title is 4.35:1). It shows for max(6 s, 5 s + 50 ms × title characters), pauses on hover and focus, has a close, is announced with `role="status"` and never takes focus.
+
+**Status:** Open (Karl, 2026-12-09).
 
 ---
 

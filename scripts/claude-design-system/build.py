@@ -42,17 +42,51 @@ COMPONENTS = [
     ("button-primary", "ButtonPrimary", "Button Primary", "Core"),
     ("button-secondary", "ButtonSecondary", "Button Secondary", "Core"),
     ("button-tertiary", "ButtonTertiary", "Button Tertiary", "Core"),
+    ("button-social-login", "ButtonSocialLogin", "Button Social-Login", "Core"),
     ("button-linkstyle", "ButtonLinkstyle", "Button Linkstyle", "Core"),
     ("action-button", "ButtonAction", "Button Action", "Core"),
     ("in-line-close", "ButtonInLineClose", "Button In-Line Close", "Core"),
     ("pop-up-modal-close", "ButtonModalClose", "Button Modal Close", "Core"),
+    ("spinner", "Spinner", "Spinner", "Core"),
     ("non-button-hyperlink", "Hyperlink", "Hyperlink", "Core"),
     ("tooltip", "Tooltip", "Tooltip", "Core"),
+    ("popover", "Popover", "Popover", "Core"),
     ("modals-center", "ModalsCenter", "ModalsCenter", "Core"),
+    ("login-panel", "LoginPanel", "Login Panel", "Core"),
+    ("header-sticky", "HeaderSticky", "Header STICKY", "Core"),
+    ("body", "Body", "Body", "Core"),
+    ("footer-sticky", "FooterSticky", "Footer STICKY", "Core"),
+    ("social-login-buttons", "SocialLoginButtons", "Social Login Buttons", "Core"),
+    ("message-box", "MessageBox", "Message box", "Core"),
+    ("inline-panel", "InLinePanel", "InLine Panel", "Core"),
+    ("status-notice", "StatusNotice", "Status Notice", "Core"),
+    ("error-banner", "ErrorBanner", "Error banner", "Core"),
+    ("scroll-indicator", "ScrollIndicator", "Scroll indicator", "Core"),
+    ("regiwall", "Regiwall", "Regiwall", "Core"),
     ("inline-message-dashsubsnonsub", "InLineMessageDashSubsNonSub", "InLineMessage DashSubsNonSub", "Core"),
+    ("form-field", "FormField", "Form Field", "Core"),
+    ("code-box", "CodeBox", "Code Box", "Core"),
+    ("checkbox", "CheckBox", "CheckBox", "Core"),
+    ("name-pair", "NamePair", "Form Field Assembly / Name pair", "Core"),
+    ("zip-street", "ZipStreet", "Form Field Assembly / Zip + Street #", "Core"),
+    ("zip-phone", "ZipPhone", "Form Field Assembly / Zip + Phone", "Core"),
+    ("address-block", "AddressBlock", "Form Field Assembly / Address block", "Core"),
+    ("cc-details", "CcDetails", "Form Field Assembly / CC details", "Core"),
+    ("password-requirement", "PasswordRequirement", "Password Requirement", "Core"),
+    ("password", "Password", "Form Field Assembly / Password", "Core"),
+    ("verification-code", "VerificationCode", "Form Field Assembly / Verification Code", "Core"),
+    ("checkbox-terms", "CheckboxTerms", "Form Field Assembly / Checkbox + Terms", "Core"),
+    ("toggle-switch", "ToggleSwitch", "Toggle Switch", "Core"),
+    ("radio-button", "RadioButton", "Radio Button", "Core"),
+    ("dropdown-menu-item", "DropdownMenuItem", "Dropdown Menu Item", "Core"),
+    ("dropdown-menu", "DropdownMenu", "Dropdown Menu", "Core"),
+    ("alert-level", "AlertLevel", "AlertLevel", "Core"),
+    ("user-image", "UserImage", "UserImage", "Core"),
+    ("user-pic", "UserPic", "UserPic", "Core"),
+    ("user-status", "UserStatus", "UserStatus", "Core"),
     # WordPress Elements
-    ("homepage-tabs", "HomepageTabs", "Homepage Tabs", "WordPress Elements"),
-    ("homepage-tab", "HomepageTab", "Homepage Tab", "WordPress Elements"),
+    ("tab-nav", "TabNav", "Tab Nav", "WordPress Elements"),
+    ("tab-nav-item", "TabNavItem", "Tab Nav Item", "WordPress Elements"),
     ("section-title-eyebrow", "SectionTitleEyebrow", "Section Title / Eyebrow", "WordPress Elements"),
     ("blocks-card", "BlocksCard", "Blocks Card", "WordPress Elements"),
     ("blocks-article-row", "BlocksArticleRow", "Blocks Article Row", "WordPress Elements"),
@@ -81,13 +115,31 @@ COMPONENTS = [
     ("section-rail-card-wide", "SectionRailCardWide", "Section Rail Card Wide", "WordPress Elements"),
     ("photos-block", "PhotosBlock", "Photos Block", "WordPress Elements"),
     ("top-zone-block", "TopZoneBlock", "TOP ZONE Block", "WordPress Elements"),
+    ("breaking-news-banner", "BreakingNewsBanner", "Breaking News Banner", "WordPress Elements"),
+    ("weather-bug", "WeatherBug", "Weather Bug", "WordPress Elements"),
+    ("section-menu-header", "SectionMenuHeader", "SectionMenuHeader", "WordPress Elements"),
+    ("section-menu-item", "SectionMenuItem", "SectionMenuItem", "WordPress Elements"),
+    ("section-menu-group", "SectionMenuGroup", "SectionMenuGroup", "WordPress Elements"),
+    ("section-menu", "SectionMenu", "SectionMenu", "WordPress Elements"),
+    ("social-media-button", "SocialMediaButton", "Social Media Button", "WordPress Elements"),
+    ("button-save", "ButtonSave", "Button_Save", "WordPress Elements"),
+    ("social-buttons", "SocialButtons", "SocialButtons", "WordPress Elements"),
+    ("top-nav-item", "TopNavItem", "Top Nav Item", "WordPress Elements"),
+    ("top-nav", "TopNav", "Top Nav", "WordPress Elements"),
+    ("trending-bar", "TrendingBar", "Trending Bar", "WordPress Elements"),
+    ("account-menu", "AccountMenu", "AccountMenu", "WordPress Elements"),
     ("masthead", "Masthead", "Masthead", "WordPress Elements"),
     ("footer", "Footer", "Footer", "WordPress Elements"),
+    ("blocks-footer", "BlocksFooter", "Blocks Footer", "WordPress Elements"),
     ("ad-blocks", "AdBlocks", "Ad Blocks", "WordPress Elements"),
 ]
 # ModalsOffset is left out on purpose (Karl, 2026-10-29: not part of the design system).
 # Not an exported component set: the icon font as a component (icons.json names).
-EXTRA = [("Icon", "Icon", "Core")]
+EXTRA = [("Icon", "Icon", "Core"), ("PaymentBadge", "PaymentBadge", "Core")]
+# Built in code from Figma documentation, not an exported component set (README written by hand in src/components/<id>/):
+# (identifier, display name, section, (file key, node) for the Figma link). LoadingAnimation (2026-12-10, Karl): the
+# Loading Animation page's two animations, Spinner (7673:28421) and the Newspaper pulse (Body Content=Loading), as one component.
+HANDWRITTEN = [("LoadingAnimation", "Loading Animation (Spinner, Newspaper pulse)", "Core", ("jFHYqhZbJjvWQmDI4myCsd", "7682:25714"))]
 
 # Figma files (CLAUDE.md, "Figma files"). Links open the component set or page in Figma.
 FIGMA_FILES = {
@@ -95,6 +147,7 @@ FIGMA_FILES = {
     "wordpress": ("b1iZxkFwtAYq9rElmnCAzd", "WordPress Elements"),
 }
 ICONS_PAGE = ("jFHYqhZbJjvWQmDI4myCsd", "1082:55553")  # main file, Icons page
+ICONS_SET = ("jFHYqhZbJjvWQmDI4myCsd", "4693:5")  # main file, Icons component set (payment badge variants at the end)
 
 def figma_url(key, node=None):
     return f"https://www.figma.com/design/{key}/" + (f"?node-id={node.replace(':', '-')}" if node else "")
@@ -196,13 +249,18 @@ def clamp(s, n):
     return s if len(s) <= n else s[: n - 1].rsplit(" ", 1)[0] + "…"
 
 def updated_date():
-    """Date of the repo's last commit, e.g. "October 30, 2026": when the system was last updated."""
+    """Date and time of the repo's last commit in Mountain Time, e.g. "December 4th, 2026 at 8:14am MT": when the
+    system was last updated (Karl, 2026-12-04: the time too). Mountain Time whatever zone the commit was made in."""
+    from zoneinfo import ZoneInfo
     try:
-        d = subprocess.check_output(["git", "-C", str(REPO), "log", "-1", "--format=%cs"], text=True).strip()
-        dt = datetime.date.fromisoformat(d)
+        iso = subprocess.check_output(["git", "-C", str(REPO), "log", "-1", "--format=%cI"], text=True).strip()
+        dt = datetime.datetime.fromisoformat(iso).astimezone(ZoneInfo("America/Denver"))
     except Exception:
-        dt = datetime.date.today()
-    return f"{dt.strftime('%B')} {dt.day}, {dt.year}"
+        dt = datetime.datetime.now(ZoneInfo("America/Denver"))
+    d = dt.day
+    suffix = "th" if 11 <= d % 100 <= 13 else {1: "st", 2: "nd", 3: "rd"}.get(d % 10, "th")
+    hour = dt.hour % 12 or 12
+    return f"{dt.strftime('%B')} {d}{suffix}, {dt.year} at {hour}:{dt.minute:02d}{'am' if dt.hour < 12 else 'pm'} MT"
 
 
 def git_ref():
@@ -232,6 +290,7 @@ def build_tokens(notes):
     bps = load("tokens/core/breakpoint.tokens.json")
     wp_bps = load("tokens/wordpress/breakpoint.tokens.json")
     shadows = load("tokens/core/shadow.tokens.json")
+    wp_shadows = load("tokens/wordpress/shadow.tokens.json")  # shadow.masthead (2026-12-10)
     editorial = load("tokens/wordpress/typography-editorial.tokens.json")
     themes = {tid: load(f"tokens/themes/{tid}.tokens.json") for tid, _ in THEMES}
     type_theme = {tid: load(f"tokens/wordpress/type-theme/{tid}.tokens.json") for tid, _ in THEMES}
@@ -325,7 +384,7 @@ def build_tokens(notes):
         (rad if p[0] == "radius" else sp).append(e)
     spmap = {".".join(p): px(t["$value"]) for p, t in walk(spacing)}
     sh = []
-    for p, t in walk(shadows):
+    for p, t in list(walk(shadows)) + list(walk(wp_shadows)):
         v = t["$value"]
         def L(x):
             if isinstance(x, str):
@@ -345,9 +404,9 @@ def build_tokens(notes):
 
     tokens = {
         "name": TITLE, "version": 1,
-        "meta": {"source": "github", "repo": "kuscholdMNG/mng_web_ds", "ref": "main@" + git_ref(),
+        "meta": {"source": "github", "repo": "dfmedia/mng_web_ds", "ref": "main@" + git_ref(),
                  "paths": {"tokens": ["tokens/core/", "tokens/themes/", "tokens/wordpress/"],
-                           "fonts": ["tokens/icons/icomoon.woff2"], "assets": ["logos/", "tokens/icons/svg-missing/"],
+                           "fonts": ["tokens/icons/icomoon.woff2"], "assets": ["logos/", "tokens/icons/svg-missing/", "tokens/icons/payment-badges/"],
                            "docs": ["components/"]},
                  "components": {ident: f"components/{lay}/{slug}/" for slug, ident, _, lay in
                                 [(s, i, f, "core" if sec == "Core" else "wordpress") for s, i, f, sec in COMPONENTS]},
@@ -356,7 +415,7 @@ def build_tokens(notes):
         "type": type_block,
         "spacing": {"tokens": sp},
         "radius": {"tokens": rad},
-        "shadow": {"note": "Black only. Offsets and blur are spacing tokens. shadow/masthead (WordPress Elements) isn't exported yet.", "tokens": sh},
+        "shadow": {"note": "Black only. Offsets and blur are spacing tokens, except shadow/masthead (WordPress Elements), kept at production's 0 3px 3px on purpose.", "tokens": sh},
         "breakpoint": {"note": "Two official sets for now: MNG Device (core) and WordPress grid (legacy). The goal is the Device set only.", "tokens": bp},
         "fontSize": {"note": "Type primitives (Type Primitives collection). Editorial styles and components reference these.", "tokens": fs},
         "fontWeight": {"note": "Font weight primitives. Figma style names: Regular, Medium, SemiBold, Bold.", "tokens": fw},
@@ -437,6 +496,33 @@ def theme_css(role_map, type_theme):
             else:
                 out.append(f"  {var(p)}: {css_value(t['$value'])};")
         out.append("}")
+    # opacity and motion (2026-12-10): plain variables (the Design System page has no opacity or motion family)
+    out.append("/* ---- Opacity and motion (tokens/core/opacity.tokens.json, motion.tokens.json; dist/css/core.css names). */\n:root {")
+    for f in ("tokens/core/opacity.tokens.json", "tokens/core/motion.tokens.json"):
+        doc = load(f)
+        for p, t in walk(doc):
+            v = t["$value"]
+            if isinstance(v, list):
+                v = "cubic-bezier(" + ", ".join(str(x) for x in v) + ")"
+            elif isinstance(v, dict):
+                v = f"{v['value']}{v['unit']}"
+            out.append(f"  {var(p)}: {v};")
+    out.append("}")
+    # theme looks (2026-12-10): src/theme-looks.json says which look each theme's components use
+    looks = json.loads((SRC / "theme-looks.json").read_text())
+    st = looks["sectionTitleEyebrow"]
+    out.append("/* ---- Theme looks (src/theme-looks.json): Section Title / Eyebrow, Underline or Bold per theme. */")
+    for tid, name in THEMES:
+        look = st[tid]
+        if look not in ("Underline", "Bold"):
+            sys.exit(f"theme-looks.json: sectionTitleEyebrow.{tid} must be Underline or Bold, not {look!r}")
+        sel = f':root, [data-theme="{tid}"]' if tid == first else f'[data-theme="{tid}"]'
+        k = look.lower()
+        out.append(f"{sel} {{ /* {name}: {look} */")
+        out.append(f"  --mngds-section-title-look-color: var(--mng-section-title-eyebrow-style-{k}-title-row-latest-headlines-color);")
+        out.append("  --mngds-section-title-look-line-height: " + ("var(--mng-section-title-eyebrow-style-underline-title-row-latest-headlines-line-height);" if k == "underline" else "normal;"))
+        out.append("  --mngds-section-title-look-underline: " + ("block;" if k == "underline" else "none;"))
+        out.append("}")
     # editorial composites, as dist/css/wordpress.css names them
     out.append("/* ---- Editorial type styles as variables (dist/css/wordpress.css names). */\n:root, [data-theme] {")
     for p, t in walk(load("tokens/wordpress/typography-editorial.tokens.json")):
@@ -477,7 +563,7 @@ def md_sections(md):
 
 def fix_links(text, rel):
     """Spec-relative links (previews/x.png, ../x.md) -> GitHub links."""
-    gh = "https://github.com/kuscholdMNG/mng_web_ds/blob/main/"
+    gh = "https://github.com/dfmedia/mng_web_ds/blob/main/"
     def rep(m):
         label, href = m.group(1), m.group(2)
         if re.match(r"https?:", href):
@@ -502,7 +588,7 @@ def component_readme(slug, ident, figma, sec, layer):
     lead = summary if summary else f"{figma}."
     url = spec_figma_url(slug, layer)
     lines += [lead, "",
-              f"**Part of:** {sec} · **Figma:** [{figma}]({url}) · **Spec:** [`{rel}/{slug}.md`](https://github.com/kuscholdMNG/mng_web_ds/blob/main/{rel}/{slug}.md)", ""]
+              f"**Part of:** {sec} · **Figma:** [{figma}]({url}) · **Spec:** [`{rel}/{slug}.md`](https://github.com/dfmedia/mng_web_ds/blob/main/{rel}/{slug}.md)", ""]
     if api:
         lines += ["## Use", "", api, ""]
     if notes:
@@ -517,6 +603,63 @@ def component_readme(slug, ident, figma, sec, layer):
 
 
 # ---------------------------------------------------------------- icons
+def next_icons_svg(d):
+    """The next font build's artwork (icons.json nextFontBuild): the 25 new icons and the redrawn notification /
+    notification2 (pendingChange artwork). Karl, 2026-12-09: treat them as in production, so Icon draws this artwork
+    for those names (black fills turned into currentColor, sized 1em) until the new font replaces icomoon.woff2."""
+    def svg_of(rel):
+        f = REPO / "tokens/icons" / rel
+        if not rel or not f.is_file():
+            return None
+        svg = re.sub(r"\s+", " ", f.read_text()).strip()
+        svg = re.sub(r'fill="(black|#000000|#000)"', 'fill="currentColor"', svg)
+        return re.sub(r'<svg([^>]*?) width="[^"]*" height="[^"]*"', r'<svg\1 width="1em" height="1em" aria-hidden="true" focusable="false"', svg, count=1)
+    out = {}
+    for i in d.get("nextFontBuild", {}).get("add", []):
+        svg = svg_of(i.get("artwork", ""))
+        if svg:
+            out[i["name"]] = svg
+    for i in d["icons"]:
+        pc = i.get("pendingChange") or {}
+        if pc.get("type") == "artwork":
+            svg = svg_of(pc.get("artwork", ""))
+            if svg:
+                out[i["name"]] = svg
+    return out
+
+def payment_badges_payload():
+    """The payment badges (tokens/icons/payment-badges/badges/, built from the brands' official files by
+    scripts/payment-badges/build.py), as inline SVG for PaymentBadge: brand[-small] -> svg, size, name."""
+    d = load("tokens/icons/payment-badges/payment-badges.json")
+    out = {}
+    for b in d["badges"]:
+        svg = (REPO / "tokens/icons/payment-badges" / b["file"]).read_text().strip()
+        svg = re.sub(r"<title>.*?</title>", "", svg)
+        svg = re.sub(r'\s(role|aria-label)="[^"]*"', "", svg)
+        svg = svg.replace("<svg ", '<svg aria-hidden="true" focusable="false" ', 1)
+        out[b["brand"] + ("-small" if b["size"] == "small" else "")] = {
+            "svg": svg, "w": b["width"], "h": b["height"], "name": d["brands"][b["brand"]]["name"]}
+    for m in d.get("wallets", {}).get("marks", []):  # Apple Pay, Google Pay, PayPal (Karl, 2026-12-09)
+        svg = (REPO / "tokens/icons/payment-badges" / m["file"]).read_text().strip()
+        svg = re.sub(r"<title>.*?</title>", "", svg)
+        svg = re.sub(r'\s(role|aria-label)="[^"]*"', "", svg)
+        svg = svg.replace("<svg ", '<svg aria-hidden="true" focusable="false" ', 1)
+        out[m["brand"]] = {"svg": svg, "w": m["width"], "h": m["height"], "name": m["name"]}
+    return out
+
+# The next font build's 25 new icons, in the system's regular groups (Karl, 2026-12-09: "assume they are already
+# available to be built with in production"). The group follows their nearest production relatives.
+NEW_ICON_CATEGORY = {
+    "plus-circle": "User Interface", "plus-circle2": "User Interface", "minus-circle": "User Interface",
+    "minus-circle2": "User Interface", "list": "User Interface", "grid": "User Interface", "crown": "Account Management",
+    "giving-hand": "Engagement", "yield-filled": "User Interface", "yield-outline": "User Interface",
+    "headphones": "Multimedia", "sort": "User Interface", "sort2": "User Interface", "sort-alpha-asc": "User Interface",
+    "sort-alpha-desc": "User Interface", "filter3": "User Interface", "filter4": "User Interface",
+    "arrow-up8": "User Interface", "arrow-right8": "User Interface", "arrow-down8": "User Interface",
+    "arrow-left8": "User Interface", "circle-up2": "User Interface", "circle-right2": "User Interface",
+    "circle-down2": "User Interface", "circle-left2": "User Interface",
+}
+
 def icons_payload():
     d = load("tokens/icons/icons.json")
     icons = {i["name"]: i["codepoint"].replace("U+", "").lower() for i in d["icons"]}
@@ -528,12 +671,26 @@ def icons_payload():
     for i in d["icons"]:
         if i.get("layers"):  # multi-color glyphs (google-color): stacked pieces with their own colors
             meta[i["name"]]["layers"] = [[l["codepoint"].replace("U+", "").lower(), l["color"].lower()] for l in i["layers"]]
+        pc = i.get("pendingChange") or {}
+        if pc.get("type") == "artwork" and (REPO / "tokens/icons" / pc.get("artwork", "")).is_file():
+            meta[i["name"]]["artwork"] = pc.get("artworkSource", meta[i["name"]]["artwork"])
+            meta[i["name"]]["redrawn"] = True
+    nxt = [i for i in d.get("nextFontBuild", {}).get("add", []) if (REPO / "tokens/icons" / i.get("artwork", "")).is_file()]
+    for i in nxt:
+        cat = NEW_ICON_CATEGORY.get(i["name"])
+        if not cat:
+            raise SystemExit(f"build.py NEW_ICON_CATEGORY: no group for the new icon {i['name']}")
+        cats.setdefault(cat, []).append(i["name"])
+        icons.setdefault(i["name"], i["codepoint"].replace("U+", "").lower())
+        meta[i["name"]] = {"status": "match", "artwork": i.get("artworkSource"), "icomoon": i.get("icomoonName"),
+                           "codepoint": i.get("codepoint"), "new": True,
+                           "description": i.get("description") or i["name"]}
     return icons, cats, meta, d
 
 
 # ---------------------------------------------------------------- inventory
 
-# Figma pages, for links in the Inventory's "In Figma" column (page ids read 2026-10-29).
+# Figma pages, for links in the Inventory's "In Figma" column (page ids read 2026-10-29; Embedded Login 2026-12-07).
 MAIN, WP, RD, LOGOS = "jFHYqhZbJjvWQmDI4myCsd", "b1iZxkFwtAYq9rElmnCAzd", "PhXogWaQcnNSnQqxyRu4b2", "oXaN4tEoa4GsH4x7kWpAFZ"
 FIGMA_PAGES = [  # (text at the start of an Inventory "where", file, page node)
     ("Main file, Colors collection; Color Pallets", MAIN, "2321:5"), ("Main file, Shadows", MAIN, "7376:25745"),
@@ -541,7 +698,7 @@ FIGMA_PAGES = [  # (text at the start of an Inventory "where", file, page node)
     ("Buttons", MAIN, "1079:34282"), ("Tooltips", MAIN, "7372:25702"), ("Modal Panels", MAIN, "1079:12064"),
     ("In-Line Content Containers", MAIN, "1079:15767"), ("Check Boxes", MAIN, "1079:30579"),
     ("Toggle Switches", MAIN, "1235:46"), ("Style Guide | Radio Buttons", MAIN, "1415:3442"),
-    ("Form Fields", MAIN, "1079:19470"), ("*** Dropdown Menus", MAIN, "1079:23173"), ("Icons", MAIN, "1082:55553"),
+    ("Form Fields", MAIN, "1079:19470"), ("Embedded Login", MAIN, "7651:2"), ("*** Dropdown Menus", MAIN, "1079:23173"), ("Icons", MAIN, "1082:55553"),
     ("Style Guide | Themes", MAIN, "1079:955"), ("Slider Carousel", MAIN, "1079:41688"),
     ("***Breakpoints and Page Templates", MAIN, "1782:1151"), ("Elements to be detailed still", MAIN, "0:1"),
     ("Menus and Parts", WP, "14:499"), ("Homepage", WP, "0:1"), ("Article Page", WP, "14:1697"),
@@ -582,9 +739,9 @@ def inventory_md(comps):
             counts[it["status"]] = counts.get(it["status"], 0) + 1
     order = list(inv["statuses"])
     out = ["## Inventory", "",
-           "Everything in the MNG Web Design System, present and future, from the Figma libraries (MNG Web Design System, WordPress Elements, Reader Dashboard v2.0). "
-           + ", ".join(f"{counts[k]} {k.lower()}" for k in order if k in counts) + ". Updated in Claude = the date the item was last built or changed here.", "",
-           "**Still to audit:** Obits isn't connected to the design system yet (audit it in the future), and the Reader Dashboard v2.0 audit isn't complete (its list below is good for now; review the whole file before building from it).", ""]
+           "Everything in the MNG Web Design System, what's built and what's still to come, from the Figma files (MNG Web Design System, WordPress Elements, Reader Dashboard v2.0). "
+           + ", ".join(f"{counts[k]} {k.lower()}" for k in order if k in counts) + ". \"Updated in Claude\" is the date the item was last built or changed here; the Figma links open each item.", "",
+           "**Not checked yet:** the Obituaries pages aren't part of the system yet, and the Reader Dashboard v2.0 list below is a first pass (good for now; check the whole Figma file before building from it).", ""]
     out += [f"- **{k}:** {v}" for k, v in inv["statuses"].items()]
     for g in inv["groups"]:
         out += ["", f"### {g['name']}"] + (["", f"> {g['note']}"] if g.get("note") else [])
@@ -633,17 +790,22 @@ def main():
     wanted = set(a.only) if a.only else None
     comps = [c for c in COMPONENTS if (SRC / "components" / c[1] / "component.js").exists()
              and (wanted is None or c[1] in wanted)]
-    order = [("Icon", "Core")] + [(c[1], c[3]) for c in comps]
+    hand = [x for x in HANDWRITTEN if wanted is None or x[0] in wanted]
+    order = [("Icon", "Core"), ("PaymentBadge", "Core")] + [(c[1], c[3]) for c in comps] + [(x[0], x[2]) for x in hand]
     js = [(SRC / "runtime.js").read_text()
           .replace("/*ICONS*/{}", json.dumps(icons, separators=(",", ":")))
           .replace("/*ICON_CATEGORIES*/{}", json.dumps(cats, separators=(",", ":")))
           .replace("/*ICON_META*/{}", json.dumps(imeta, separators=(",", ":"), ensure_ascii=False))
-          .replace("/*PLACEHOLDER_LOGO*/''", json.dumps(placeholder_logo_svg()))]
+          .replace("/*NEXT_ICONS*/{}", json.dumps(next_icons_svg(idoc), separators=(",", ":")))
+          .replace("/*PLACEHOLDER_LOGO*/''", json.dumps(placeholder_logo_svg())),
+          "/* ---- PaymentBadge (Icons set, payment variants) */\n" + (SRC / "components/PaymentBadge/component.js").read_text()
+          .replace("/*PAYMENT_BADGES*/{}", json.dumps(payment_badges_payload(), separators=(",", ":")))]
     css = [(SRC / "base.css").read_text(), theme_css(role_map, type_theme)]
     ctcss, ntok = component_tokens_css()
     css.append(ctcss)
     css.append((SRC / "components/Icon/component.css").read_text())
-    dts = [(SRC / "index.d.ts").read_text()]
+    css.append((SRC / "components/PaymentBadge/component.css").read_text())
+    dts = [(SRC / "index.d.ts").read_text(), (SRC / "components/PaymentBadge/types.d.ts").read_text()]
     for slug, ident, figma, sec in comps:
         d = SRC / "components" / ident
         js.append(f"/* ---- {ident} ({figma}) */\n" + (d / "component.js").read_text())
@@ -651,7 +813,12 @@ def main():
             css.append(f"/* ---- {ident} ({figma}) */\n" + (d / "component.css").read_text())
         if (d / "types.d.ts").exists():
             dts.append((d / "types.d.ts").read_text())
-    exports = ", ".join(["Icon"] + [c[1] for c in comps])
+    for ident, name, sec, _ in hand:
+        d = SRC / "components" / ident
+        js.append(f"/* ---- {ident} ({name}) */\n" + (d / "component.js").read_text())
+        css.append(f"/* ---- {ident} ({name}) */\n" + (d / "component.css").read_text())
+        dts.append((d / "types.d.ts").read_text())
+    exports = ", ".join(["Icon", "PaymentBadge"] + [c[1] for c in comps] + [x[0] for x in hand])
     header = "/* @ds-bundle: " + json.dumps({"format": 4, "namespace": NAMESPACE,
                                              "components": [{"name": n} for n, _ in order]}, separators=(",", ":")) + " */\n"
     bundle = header + "(function () {\n'use strict';\n" + "\n".join(js) + \
@@ -664,6 +831,12 @@ def main():
     bcss = "\n".join(css)
     if "</style" in bcss.lower():
         raise SystemExit("bundle.css contains </style")
+    # Every --mng- variable a component uses must exist (a renamed or removed token otherwise fails silently;
+    # ModalsCenter's MobileScroll did, 2026-11-10).
+    defined = set(re.findall(r"(--mng-[a-z0-9-]+)\s*:", (proj / "tokens.css").read_text() + bcss))
+    missing = sorted(set(re.findall(r"var\(\s*(--mng-[a-z0-9-]+)", bcss)) - defined)
+    if missing:
+        raise SystemExit("bundle.css uses CSS variables that no token defines:\n  " + "\n  ".join(missing))
     (proj / "components/bundle.css").write_text(bcss)
     (proj / "components/index.d.ts").write_text("\n".join(dts))
 
@@ -680,6 +853,17 @@ def main():
     shutil.copy(SRC / "components/Icon/README.md", icd / "README.md")
     prev = (SRC / "components/Icon/preview.html").read_text()
     (icd / "preview.html").write_text(with_card_head(prev, card_head("Core", "Icons (icon font)", "Icon", figma_url(*ICONS_PAGE))))
+    pbd = proj / "components/PaymentBadge"
+    pbd.mkdir()
+    shutil.copy(SRC / "components/PaymentBadge/README.md", pbd / "README.md")
+    prev = (SRC / "components/PaymentBadge/preview.html").read_text()
+    (pbd / "preview.html").write_text(with_card_head(prev, card_head("Core", "Payment badges (Icons set)", "PaymentBadge", figma_url(*ICONS_SET))))
+    for ident, name, sec, fig in hand:
+        hd = proj / "components" / ident
+        hd.mkdir()
+        shutil.copy(SRC / "components" / ident / "README.md", hd / "README.md")
+        prev = (SRC / "components" / ident / "preview.html").read_text()
+        (hd / "preview.html").write_text(with_card_head(prev, card_head(sec, name, ident, figma_url(*fig))))
     cov = proj / "components/Cover"
     if (SRC / "cover.html").exists():
         cov.mkdir()
@@ -688,16 +872,20 @@ def main():
     # README
     readme = (SRC / "README.md").read_text()
     def comp_table(section):
-        rows = ["| Component | Code name | Figma |", "|---|---|---|"]
+        rows = ["| Component | Name in Claude | Figma |", "|---|---|---|"]
         if section == "Core":
             rows.append(f"| Icons (icon font) | `Icon` | [Icons page]({figma_url(*ICONS_PAGE)}) |")
+            rows.append(f"| Payment badges (Icons set: AmEx, MasterCard, Visa, Discover) | `PaymentBadge` | [Open in Figma]({figma_url(*ICONS_SET)}) |")
+        for i, f, sec, fig in HANDWRITTEN:
+            if sec == section:
+                rows.append(f"| {f} | `{i}` | [Open in Figma]({figma_url(*fig)}) |")
         for slug, i, f, sec in comps:
             if sec == section:
                 layer = "core" if sec == "Core" else "wordpress"
                 rows.append(f"| {f} | `{i}` | [Open in Figma]({spec_figma_url(slug, layer)}) |")
         return "\n".join(rows)
     readme = readme.replace("{{CORE_TABLE}}", comp_table("Core")).replace("{{WORDPRESS_TABLE}}", comp_table("WordPress Elements"))
-    readme = readme.replace("{{INVENTORY}}", inventory_md(comps))
+    readme = readme.replace("{{INVENTORY}}", inventory_md(comps + [(None, x[0], x[1], x[2]) for x in hand]))
     readme = readme.replace("{{NAMESPACE}}", NAMESPACE).replace("{{REF}}", tokens["meta"]["ref"]).replace("{{UPDATED}}", updated_date())
     (proj / "README.md").write_text(readme)
 
@@ -713,7 +901,10 @@ def main():
                         assets.append({"group": g, "name": Path(f).name, "src": f"logos/{f}"})
     for f in sorted((REPO / "tokens/icons/svg-missing").glob("*.svg")):
         assets.append({"group": "Icons Next Build", "name": f.name, "src": f"tokens/icons/svg-missing/{f.name}"})
-    for g in ("Placeholder Logos", "Icons Next Build"):
+    pbj = load("tokens/icons/payment-badges/payment-badges.json")
+    for b in pbj["badges"] + pbj.get("wallets", {}).get("marks", []):
+        assets.append({"group": "Payment Badges", "name": Path(b["file"]).name, "src": f"tokens/icons/payment-badges/{b['file']}"})
+    for g in ("Placeholder Logos", "Icons Next Build", "Payment Badges"):
         rd = SRC / "assets" / g / "README.md"
         if rd.exists():
             (proj / "assets" / g).mkdir(parents=True, exist_ok=True)
@@ -721,7 +912,7 @@ def main():
     (out / "assets.json").write_text(json.dumps(assets, indent=1))
     print(f"wrote {proj}: {len(tokens['color']['tokens'])} colors x {len(THEMES)} themes, "
           f"{len(tokens['type']['groups'][0]['styles'])} type styles, {ntok} component tokens, "
-          f"{len(comps)} components + Icon, {len(assets)} assets to upload")
+          f"{len(comps)} components + Icon + PaymentBadge + {len(hand)} hand-written, {len(assets)} assets to upload")
 
 if __name__ == "__main__":
     main()

@@ -2,7 +2,7 @@
 """Save the Figma read (extract.js) as scripts/build-tokens/figma-variables.json. Never edit that file by hand.
 
 Usage, from the repo top:
-  python3 scripts/build-tokens/save-snapshot.py --summary SUMMARY.json [PART.json ...] [--read YYYY-MM-DD]
+  python3 scripts/build-tokens/save-snapshot.py --summary SUMMARY.json [PART.json ...] [--wordpress WP.json] [--read YYYY-MM-DD]
 
   SUMMARY.json  the result of extract.js with SEND = 'summary' (or any SEND; every run includes the summary).
                 It describes the WHOLE file as it is now: every collection's variable count and fingerprint, and
@@ -13,6 +13,10 @@ Usage, from the repo top:
 For every collection in the summary (and the effect styles), the data comes from a PART if one has it, otherwise
 from the saved snapshot. Either way its fingerprint and count must equal the summary's, or nothing is written:
 the saved file always equals Figma at the time of the summary read. The "read" date is set to today (or --read).
+
+WP.json       (2026-12-10) the result of extract.js run in WordPress Elements: that file's shadow/* effect styles
+                (shadow/masthead), saved as wordpressEffectStyles after its own fingerprint check. Without it the saved
+                snapshot's wordpressEffectStyles are kept.
 
 Colors (Karl, 2026-10-27: keep last week's color tokens): if the Colors fingerprint changed, this script stops
 unless --allow-color-changes is given. A color change goes on a review/... branch for Karl.
@@ -25,11 +29,13 @@ import argparse, datetime, json, os, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SNAPSHOT = os.path.join(ROOT, 'scripts/build-tokens/figma-variables.json')
 FIGMA_FILE = 'jFHYqhZbJjvWQmDI4myCsd'
+WORDPRESS_FILE = 'b1iZxkFwtAYq9rElmnCAzd'
 DESCRIPTION = ('Snapshot of the MNG Web Design System Figma variables and shadow/* effect styles (file '
                'jFHYqhZbJjvWQmDI4myCsd), from one full read with scripts/build-tokens/extract.js through the '
                'Desktop Bridge plugin, saved by scripts/build-tokens/save-snapshot.py; never edit by hand. "read" is '
                'the date of that read; "counts" and "hashes" are what the read reported, and the saved data matches '
-               'them. Input for make-tokens.py. Dashboard Typography is not included yet (Reader Dashboard tokens are '
+               'them. wordpressEffectStyles: the WordPress Elements shadow/* effect styles (shadow/masthead), read the same '
+               'way in that file. Input for make-tokens.py. Dashboard Typography is not included yet (Reader Dashboard tokens are '
                'added to core when ready).')
 
 
@@ -73,6 +79,7 @@ def main():
     ap.add_argument('parts', nargs='*')
     ap.add_argument('--read', default=datetime.date.today().isoformat())
     ap.add_argument('--allow-color-changes', action='store_true')
+    ap.add_argument('--wordpress', help="extract.js result from WordPress Elements (shadow/masthead)")
     a = ap.parse_args()
 
     summ = load(a.summary)
@@ -127,6 +134,20 @@ def main():
     if effect is None:
         problems.append("effectStyles changed in Figma: read them with SEND = ['effectStyles'] and pass the result")
 
+    wp_effect, wp_hash = old.get('wordpressEffectStyles'), (old.get('hashes') or {}).get('wordpressEffectStyles')
+    if a.wordpress:
+        w = load(a.wordpress)
+        ws = w.get('summary') or {}
+        weff = w.get('effectStyles')
+        if ws.get('file') != WORDPRESS_FILE:
+            problems.append('%s: not a read of WordPress Elements (%s)' % (a.wordpress, WORDPRESS_FILE))
+        elif weff is None or len(weff) != (ws.get('effectStyles') or {}).get('count') or fingerprint(weff) != ws['effectStyles']['hash']:
+            problems.append('%s: WordPress Elements effectStyles do not match their summary - cut off or edited?' % a.wordpress)
+        else:
+            if weff != wp_effect:
+                changed.append('wordpressEffectStyles')
+            wp_effect, wp_hash = weff, ws['effectStyles']['hash']
+
     if problems:
         sys.exit('Nothing saved:\n  ' + '\n  '.join(problems))
     if ('Colors' in changed or 'Colors' in removed) and not a.allow_color_changes:
@@ -144,6 +165,10 @@ def main():
         'collections': collections,
         'effectStyles': effect,
     }
+    if wp_effect is not None:
+        out['counts']['wordpressEffectStyles'] = len(wp_effect)
+        out['hashes']['wordpressEffectStyles'] = wp_hash
+        out['wordpressEffectStyles'] = wp_effect
     with open(SNAPSHOT, 'w', encoding='utf-8') as f:
         json.dump(out, f, indent=1, ensure_ascii=False)
         f.write('\n')

@@ -1,0 +1,60 @@
+/* The body fills the space the panel gives it and scrolls inside; the scroll indicator sits on the root, outside
+   the scrolling element, so it stays put. */
+.mngds-body {
+  position: relative; box-sizing: border-box; width: 100%; max-width: var(--mng-body-base-root-width);
+  display: flex; flex-direction: column; min-height: 0; background: var(--mng-color-gray-max);
+}
+.mngds-body__scroll {
+  box-sizing: border-box; flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain;
+  display: flex; flex-direction: column; gap: var(--mng-spacing-200); padding: var(--mng-spacing-200);
+  outline: none; scrollbar-width: none;
+}
+.mngds-body__scroll::-webkit-scrollbar { display: none; }
+.mngds-body__scroll:focus-visible { outline: 2px solid var(--mng-color-gray-black); outline-offset: -2px; }
+.mngds-body__scroll > * { flex: none; }
+/* Heading and OR rows: a line, the text, a line; 8px apart, 8px above and below; lines 1px color/gray/500. */
+.mngds-body__rule { display: flex; align-items: center; gap: var(--mng-body-base-heading-gap); padding: var(--mng-body-base-heading-padding-top) 0 var(--mng-body-base-heading-padding-bottom); }
+.mngds-body__rule-line { flex: 1 1 0; min-width: 0; border-top: 1px solid var(--mng-color-gray-500); }
+.mngds-body__rule-text {
+  flex: none; max-width: 85%; margin: 0; text-align: center;
+  font-family: var(--mng-font-family-noto-sans), sans-serif; font-weight: var(--mng-font-weight-regular);
+  font-size: var(--mng-body-base-or-divider-or-font-size); line-height: normal; color: var(--mng-body-base-or-divider-or-color);
+}
+.mngds-body__rule--upper .mngds-body__rule-text { text-transform: uppercase; }
+/* Body copy: Noto Sans Regular 14 / 140%, color/gray/min. */
+.mngds-body__text {
+  margin: 0; font-family: var(--mng-font-family-noto-sans), sans-serif; font-weight: var(--mng-font-weight-regular);
+  font-size: var(--mng-body-base-help-font-size); line-height: var(--mng-body-base-help-line-height); color: var(--mng-body-base-help-color);
+}
+.mngds-body__text strong { font-weight: var(--mng-font-weight-bold); }
+.mngds-body__fields { display: flex; flex-direction: column; gap: var(--mng-body-base-fields-gap); }
+.mngds-body__password-row { display: flex; flex-direction: column; align-items: flex-end; }
+.mngds-body__password-row > .mngds-form-field { align-self: stretch; }
+.mngds-body__sent { display: flex; flex-direction: column; align-items: flex-end; }
+.mngds-body__resend { display: flex; justify-content: center; }
+.mngds-body__code-buttons { display: flex; flex-direction: column; align-items: center; gap: var(--mng-spacing-100); }
+.mngds-body__code-buttons > .mngds-button-tertiary { align-self: stretch; }
+.mngds-body__extras { display: flex; flex-direction: column; gap: var(--mng-spacing-100); }
+/* Loading (Karl, 2026-11-24, option A2b): 324 × 324, 48px top and bottom, 24px between, 16px at the sides. */
+.mngds-body--loading .mngds-body__scroll {
+  min-height: var(--mng-body-content-loading-root-height); justify-content: center; align-items: center;
+  padding: var(--mng-body-content-loading-root-padding-top) var(--mng-body-content-loading-root-padding-right) var(--mng-body-content-loading-root-padding-bottom) var(--mng-body-content-loading-root-padding-left);
+  gap: var(--mng-body-content-loading-root-gap);
+}
+.mngds-body__loading-graphic { width: 96px; height: 96px; display: flex; align-items: center; justify-content: center; }
+.mngds-body__newspaper { color: var(--mng-body-content-loading-graphic-newspaper-icon-font-newspaper-pulsing-icon-color); animation: mngds-body-pulse 3s ease-in-out infinite; }
+.mngds-body__loading-row {
+  margin: 0; text-align: center; font-family: var(--mng-font-family-noto-sans), sans-serif;
+  font-size: var(--mng-body-content-loading-message-row-message-font-size); line-height: var(--mng-body-content-loading-message-row-message-line-height);
+  color: var(--mng-body-content-loading-message-row-message-color); font-weight: var(--mng-font-weight-regular);
+}
+/* The dots follow the last word (no break between them); bold, each fades in about 0.33s after the last, 2s cycle. */
+.mngds-body__dots { font-weight: var(--mng-body-content-loading-message-row-animated-dots-each-fades-in-turn-static-here-font-weight); white-space: nowrap; letter-spacing: 1px; }
+.mngds-body__dots span { animation: mngds-body-dot 2s infinite; }
+.mngds-body__dots span:nth-child(2) { animation-delay: 0.33s; }
+.mngds-body__dots span:nth-child(3) { animation-delay: 0.66s; }
+@keyframes mngds-body-pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.33; transform: scale(0.92); } }
+@keyframes mngds-body-dot { 0% { opacity: 0; } 20%, 70% { opacity: 1; } 100% { opacity: 0; } }
+/* Reduced motion (Karl, 2026-12-07): the newspaper stays still; the dots keep fading in turn. */
+@media (prefers-reduced-motion: reduce) { .mngds-body__newspaper { animation: none; } }
+.mngds-body__rule-text:focus { outline: none; }

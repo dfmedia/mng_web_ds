@@ -1,0 +1,4 @@
+/* Drawn by MessageBox (High, Modal, Mobile): color/gray/600, 5px corners, 8px padding and gaps, links in
+   primary-dark. The banner only keeps the body column's width. */
+.mngds-error-banner { max-width: var(--mng-error-banner-base-root-width); }
+.mngds-error-banner__link { white-space: nowrap; }

@@ -12,7 +12,7 @@
 }
 .mngds-latest-headlines-list-item--sponsored { gap: var(--mng-latest-headlines-list-item-type-sponsored-content-card-gap); }
 
-/* Headline: theme heading family Bold 15 / 19px, color/gray/black (21:1 on color/gray/max). */
+/* Headline: theme heading family SemiBold 15 / 19px, color/gray/black (21:1 on color/gray/max). */
 .mngds-latest-headlines-list-item__headline {
   margin: 0; text-align: left;
   font-family: var(--mng-latest-headlines-list-item-type-first-headline-container-headline-and-time-font-family);

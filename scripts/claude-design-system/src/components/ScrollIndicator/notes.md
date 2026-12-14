@@ -1,0 +1,3 @@
+- Track and thumb: 4px wide, `color/gray/300` (#838280; 3.84:1 on white, passes the 3:1 non-text check), `radius/sm`, 4px in from the top, bottom and right of the body. The same as ModalsCenter (2026-11-04); it replaced black at 35% (about 2.4:1).
+- Figma draws three thumb positions (Top, Middle, Bottom) with a 96px thumb. Live, `Body` sizes the thumb to the visible share of the content (at least 24px, as ModalsCenter) and moves it with the scroll position.
+- Decorative (`aria-hidden`): the body itself scrolls with the keyboard and screen readers.

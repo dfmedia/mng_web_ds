@@ -22,6 +22,12 @@
   color: var(--mng-section-title-eyebrow-style-bold-title-row-latest-headlines-color);
   line-height: normal;
 }
+/* Theme look (no `style` given; 2026-12-10): the active theme's Underline or Bold, from src/theme-looks.json. */
+.mngds-section-title-eyebrow--theme .mngds-section-title-eyebrow__title {
+  color: var(--mngds-section-title-look-color, var(--mng-section-title-eyebrow-style-underline-title-row-latest-headlines-color));
+  line-height: var(--mngds-section-title-look-line-height, var(--mng-section-title-eyebrow-style-underline-title-row-latest-headlines-line-height));
+}
+.mngds-section-title-eyebrow--theme .mngds-section-title-eyebrow__underline { display: var(--mngds-section-title-look-underline, block); }
 .mngds-section-title-eyebrow__chevron {
   display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden;
   width: var(--mng-section-title-eyebrow-base-title-row-icons-width); height: var(--mng-section-title-eyebrow-base-title-row-icons-height);

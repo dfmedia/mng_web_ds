@@ -1,0 +1,5 @@
+/* Full width: stacked, 8px apart, filling the 292px column. Icons only: one centered row (the buttons' own 8px
+   side margins make the circles 16px apart). */
+.mngds-social-login-buttons { box-sizing: border-box; width: 100%; max-width: var(--mng-social-login-buttons-base-root-width); display: flex; }
+.mngds-social-login-buttons--full-width { flex-direction: column; gap: var(--mng-social-login-buttons-layout-full-width-root-gap); }
+.mngds-social-login-buttons--icons-only { flex-direction: row; justify-content: center; }

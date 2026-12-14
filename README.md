@@ -1,7 +1,7 @@
 # MNG Web Design System — Project Folder
 
 > Folder map and filing rules. **Every session working on this project reads this first and follows it.**
-> Set up 2026-09-30, when duplicate copies made by different sessions were removed. **Updated 2026-10-01:** the project moved from Google Drive to GitHub (now `kuscholdMNG/mng_web_ds`). See "Working in GitHub" below. **Updated 2026-10-02:** added `scripts/`; the homepage template audit was deleted from `_archive/`. **Updated 2026-10-08:** added `tokens/icons/`, `logos/` and `scripts/logos-export/`. **Updated 2026-10-09:** added `figma-exports/mng-ads-export/` and `scripts/ads-export/`. **Updated 2026-10-13:** added `EXPORT-STANDARD.md`; `figma-exports/` is now legacy (frozen). **Updated 2026-10-14:** added `components/core/` and `scripts/component-export/` (shared component exporter; buttons exported, the legacy buttons export and `_archive/` deleted); added `tokens/core/`, `tokens/themes/`, `tokens/wordpress/`, `dist/`, `package.json` and `scripts/build-tokens/` (open item 11, step 2; merged 2026-10-14, pull request #2); renamed from "MNG Design System" to **MNG Web Design System** (see "Names" below); local copy moved to `~/Github/`. **Updated 2026-10-20:** GitHub repo renamed to `mng_web_ds` (Karl); the local folder was renamed to match (`~/Github/mng_web_ds`). **Updated 2026-10-23:** added `CLAUDE.md` (how Claude works in this project: session start, rules, Figma files; replaces the long Claude project instructions and the status doc's standing rules). **Updated 2026-10-27:** added `.github/workflows/validate.yml`, `scripts/validate/` and `scripts/build-tokens/save-snapshot.py` (Seth's issue #7: checks on every push; the Figma snapshot is saved only by the script); the GitHub token needs the Workflows permission. **Updated 2026-10-29:** added `scripts/claude-design-system/` (builds the Design System artifact in Claude from the exports). **Updated 2026-10-22:** added `scripts/icon-font/` (rebuilds the icon CSS and preview from `tokens/icons/icons.json`).
+> Set up 2026-09-30, when duplicate copies made by different sessions were removed. **Updated 2026-10-01:** the project moved from Google Drive to GitHub (now `dfmedia/mng_web_ds`). See "Working in GitHub" below. **Updated 2026-10-02:** added `scripts/`; the homepage template audit was deleted from `_archive/`. **Updated 2026-10-08:** added `tokens/icons/`, `logos/` and `scripts/logos-export/`. **Updated 2026-10-09:** added `figma-exports/mng-ads-export/` and `scripts/ads-export/`. **Updated 2026-10-13:** added `EXPORT-STANDARD.md`; `figma-exports/` is now legacy (frozen). **Updated 2026-10-14:** added `components/core/` and `scripts/component-export/` (shared component exporter; buttons exported, the legacy buttons export and `_archive/` deleted); added `tokens/core/`, `tokens/themes/`, `tokens/wordpress/`, `dist/`, `package.json` and `scripts/build-tokens/` (open item 11, step 2; merged 2026-10-14, pull request #2); renamed from "MNG Design System" to **MNG Web Design System** (see "Names" below); local copy moved to `~/Github/`. **Updated 2026-10-20:** GitHub repo renamed to `mng_web_ds` (Karl); the local folder was renamed to match (`~/Github/mng_web_ds`). **Updated 2026-10-23:** added `CLAUDE.md` (how Claude works in this project: session start, rules, Figma files; replaces the long Claude project instructions and the status doc's standing rules). **Updated 2026-10-27:** added `.github/workflows/validate.yml`, `scripts/validate/` and `scripts/build-tokens/save-snapshot.py` (Seth's issue #7: checks on every push; the Figma snapshot is saved only by the script); the GitHub token needs the Workflows permission. **Updated 2026-10-29:** added `scripts/claude-design-system/` (builds the Design System artifact in Claude from the exports). **Updated 2026-11-25:** added `gute-scootin-boogie/` (the GuteScootinBoogie to-do list, Karl). **Updated 2026-12-02:** added `tokens/icons/selection.json` (the MNG IcoMoon project file). **Updated 2026-12-04:** added `tokens/icons/payment-badges/` and `scripts/payment-badges/` (credit card badges with the brands' official artwork). **Updated 2026-10-22:** added `scripts/icon-font/` (rebuilds the icon CSS and preview from `tokens/icons/icons.json`).
 
 ## Names
 
@@ -10,7 +10,7 @@ The design system was renamed on 2026-10-14 (Karl). Use these forms everywhere:
 | Where | Form |
 |---|---|
 | Prose, docs, Figma file name and labels | **MNG Web Design System** |
-| GitHub repo and local folder (renamed 2026-10-20) | **mng_web_ds** (`kuscholdMNG/mng_web_ds`, `~/Github/mng_web_ds`) |
+| GitHub repo and local folder (renamed 2026-10-20) | **mng_web_ds** (`dfmedia/mng_web_ds`, `~/Github/mng_web_ds`) |
 | Claude project, anything else without spaces | **MNGWebDesignSystem** |
 | Code identifiers, the `dist/` package name, snake_case contexts | **mng_web_design_system** |
 | Status file | `MNG-Web-Design-System-Status.md` |
@@ -28,6 +28,7 @@ mng_web_ds/
 ├── MNG-Web-Design-System-Status.md         ← project status (the entry point)
 ├── EXPORT-STANDARD.md                      ← format rules for every token and component export (DTCG)
 ├── design-vs-production.md     ← production gaps for Engineering
+├── gute-scootin-boogie/         ← GuteScootinBoogie: the to-do list for cleaning up and building the new design system (moves to its own repo later)
 ├── Reader-Dashboard-Library-Impact-Map.md
 ├── components/                             ← component audits and checklists (.md), plus the exports:
 │   ├── core/<slug>/                        ← <slug>.md spec, <slug>.tokens.json, <slug>.html skeleton, previews/
@@ -36,14 +37,14 @@ mng_web_ds/
 │   └── index.json                          ← every exported component (generated)
 ├── package.json                            ← makes dist/ installable (package mng_web_design_system)
 ├── tokens/
-│   ├── core/                               ← DTCG core tokens: color, typography, spacing, breakpoint
+│   ├── core/                               ← DTCG core tokens: color, typography, spacing, shadow, opacity, motion, breakpoint
 │   │                                         (generated by scripts/build-tokens/make-tokens.py)
 │   ├── themes/                             ← one DTCG file per theme, sub-theme and product, sites/ (site
 │   │                                         overrides) and mng.resolver.json (theme → sub-theme → site)
 │   ├── sites/                              ← one resolved DTCG color file per publication (97, every site in the
 │   │                                         cluster audit) + index.json (theme > cluster > sub-theme > site);
 │   │                                         generated by scripts/build-tokens/make-tokens.py
-│   ├── wordpress/                          ← WordPress layer: editorial type styles, type-theme/ (font.theme.*
+│   ├── wordpress/                          ← WordPress layer: editorial type styles, shadow.masthead, type-theme/ (font.theme.*
 │   │                                         per theme), WordPress grid breakpoints
 │   ├── colors/                             ← 2026-10-01 color export: .tokens.json (input for make-tokens.py),
 │   │                                         .css, sites .csv and fixes .csv checklist (generated by
@@ -54,7 +55,9 @@ mng_web_ds/
 │   ├── breakpoint-inventory.json           ← production breakpoints in MNG code, classified (official /
 │   │                                         component / drift), from scripts/breakpoint-inventory/
 │   └── icons/                              ← production icon font (icomoon .ttf/.woff/.woff2), glyph map,
-│                                             CSS and preview
+│                                             CSS and preview, IcoMoon project file (selection.json)
+│       └── payment-badges/                 ← credit card badges: the brands' official files (source/), payment-badges.json,
+│                                             badges/ (one SVG per Figma variant) and preview, built by scripts/payment-badges/
 ├── logos/                                  ← newspaper logos: transparent SVGs (publications/, placeholder/),
 │                                             logos.json manifest, preview.html, README, missing-logos.md (what Marketing still owes)
 ├── figma-exports/                          ← LEGACY, frozen 2026-10-13: older Figma → spec exports.
@@ -75,6 +78,7 @@ mng_web_ds/
     │                                         design-vs-production, from Figma + publications.json) + notes.json
     ├── breakpoint-inventory/               ← scan.js (live CSS scan in Chrome) + scans/ + build-inventory.py
     ├── icon-font/                          ← build.py (tokens/icons/icomoon.css and preview.html, from icons.json)
+    ├── payment-badges/                     ← build.py (tokens/icons/payment-badges/badges/ and preview.html, from the brands' files)
     ├── claude-design-system/               ← build.py + src/ (component code, previews, README prose): the
     │                                         MNG Web Design System artifact in Claude (link in the status doc)
     ├── component-export/                   ← shared component exporter: extract.js (Figma plugin code) +
@@ -91,12 +95,14 @@ mng_web_ds/
 |---|---|
 | Project status update | Edit `MNG-Web-Design-System-Status.md` in place |
 | A new design-vs-production gap | Add an entry to `design-vs-production.md` |
+| A to-do for the cleanup and the new design system | Add an item to `gute-scootin-boogie/gute-scootin-boogie.md` (written to stand on its own, for the new repo) |
 | Component export (spec, component tokens, skeleton, previews) | Add the component to `scripts/component-export/registry.json`, run `extract.js` in Figma, then `export.py`. Writes `components/<layer>/<slug>/`. |
 | Component audit or checklist | `components/<component-name>.md` |
 | Token values (color, type, spacing, radius, shadows, breakpoints) | Change Figma (shadows are the `shadow/*` effect styles), rerun `scripts/build-tokens/extract.js` and save it with `scripts/build-tokens/save-snapshot.py` (never by hand; CLAUDE.md, Exports), then `npm run build` and `npm run validate`. Writes `tokens/core/`, `tokens/themes/`, `tokens/wordpress/` and `dist/`. On a `review/...` branch with a pull request. |
 | Color decisions, sites CSV | Decisions: `tokens/colors/color-tokens-decision-log.md`. Color values: change Figma (as for token values). Publications, sites, production audits and mismatches: `scripts/build-tokens/publications.json`, then run `scripts/colors-docs/build-color-docs.py` (rewrites the sites CSV, `mng-colors.css` and the per-site part of entry 5; notes per theme in `scripts/colors-docs/notes.json`) and `npm run build`. |
 | Typography tokens or decisions | `tokens/typography/` |
 | Icon font, glyph map, icon previews | `tokens/icons/` (edit `icons.json`, then run `scripts/icon-font/build.py` to rebuild `icomoon.css` and `preview.html`) |
+| Credit card payment badges | `tokens/icons/payment-badges/` (brand files in `source/`, never edited; sizes and sources in `payment-badges.json`; run `scripts/payment-badges/build.py` to rebuild `badges/` and `preview.html`) |
 | Newspaper logo SVGs, manifest, preview | `logos/` (rebuilt by `scripts/logos-export/build-logos.py`; don't hand-edit the SVGs) |
 | Missing newspaper logos (what to ask Marketing for) | Update `logos/missing-logos.md` in place |
 | A token or component export | Follow `EXPORT-STANDARD.md` (DTCG `.tokens.json`, layers, `dist/`). Never add to `figma-exports/` (legacy). |
@@ -118,10 +124,10 @@ mng_web_ds/
 
 ## Working in GitHub
 
-- **Repo:** https://github.com/kuscholdMNG/mng_web_ds (branch `main`; renamed from `MNGWebDesignSystem` 2026-10-20, old links redirect).
+- **Repo:** https://github.com/dfmedia/mng_web_ds (branch `main`; renamed from `MNGWebDesignSystem` 2026-10-20 and moved from `kuscholdMNG` to `dfmedia`; old links redirect).
 - **Local copy:** `~/Github/mng_web_ds` on Karl's Mac (moved 2026-10-14, renamed 2026-10-20; `~/Github` also holds `for_you_tab_mvp` and the `mng_apps_*_ds` repos). Work only there. The old Google Drive folder is retired; don't save anything to it.
 - **Commit every change** with a short message that says what changed and why (for example "Add card-teaser hover states"). Git history replaces the dates in file names, so rule 5 still applies: put the date inside the file.
 - **Value changes that need Karl's review** (token values, decisions in the decision logs) go on a branch, such as `review/primary-blue-fix`, with a pull request. Everything else can go straight to `main`.
-- **Push after committing.** Pushing uses a GitHub token saved in `.git/claude-credentials`, which is never committed (git uses it for github.com only). If a push fails with a sign-in error, the token has expired: Karl makes a new fine-grained token (only `mng_web_ds`; Contents, Workflows and Pull requests: read and write; Issues: read) and saves it in Terminal with `cd ~/Github/mng_web_ds && read -s "T?Paste token, then Return: " && printf 'https://kuscholdMNG:%s@github.com\n' "$T" > .git/claude-credentials && chmod 600 .git/claude-credentials && unset T && echo " saved"` (Karl, 2026-10-27).
+- **Push after committing.** Claude pushes from its cloud session, which has access to `dfmedia/mng_web_ds` (Karl, 2026-11-05): commit in `~/Github/mng_web_ds` as usual, bundle the new commits (`git bundle create .export-tmp/push.bundle origin/main..<branch>`, with `.export-tmp/` excluded in `.git/info/exclude`), bring the bundle into the cloud session, push from there, open pull requests with `gh api` (REST), then delete the bundle. The old token in `.git/claude-credentials` (for `kuscholdMNG`) is retired: don't use it or ask for a new one.
 - **Checks.** `npm run validate` before committing (the pre-commit hook runs it once installed: `cp scripts/validate/pre-commit .git/hooks/pre-commit`). GitHub runs the same check on every push; keep it green.
 - **Never commit** credentials, `.DS_Store` files, `__pycache__` / `.pyc` files or zips. `.gitignore` blocks them.

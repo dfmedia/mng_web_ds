@@ -1,0 +1,7 @@
+/* Top Nav: natural width, centered, clipped at both edges when it overflows (production; design-vs-production 9.1). */
+.mngds-top-nav { display: flex; justify-content: center; overflow: hidden; background: var(--mng-top-nav-base-root-background); }
+.mngds-top-nav__list {
+  display: flex; flex-shrink: 0; align-items: center; height: var(--mng-top-nav-base-root-height);
+  gap: var(--mng-top-nav-base-root-gap); margin: 0; padding: 0; list-style: none; white-space: nowrap;
+}
+.mngds-top-nav__item { margin: 0; padding: 0; }

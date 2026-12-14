@@ -6,6 +6,9 @@ var h = React.createElement;
 var ICONS = /*ICONS*/{};
 var ICON_CATEGORIES = /*ICON_CATEGORIES*/{};
 var ICON_META = /*ICON_META*/{};
+/* The next font build's artwork (25 new icons, redrawn notification / notification2), drawn from SVG until the new
+   font replaces icomoon.woff2; treated as production (Karl, 2026-12-09). */
+var NEXT_ICONS = /*NEXT_ICONS*/{};
 
 function cx() {
   var out = [];
@@ -40,7 +43,8 @@ function rest(props, used) {
 function Icon(props) {
   var name = props.name;
   var cp = ICONS[name];
-  if (!cp && typeof console !== 'undefined') console.warn('[mng_web_design_system] Unknown icon "' + name + '". Names: tokens/icons/icons.json.');
+  var next = NEXT_ICONS[name];
+  if (!cp && !next && typeof console !== 'undefined') console.warn('[mng_web_design_system] Unknown icon "' + name + '". Names: tokens/icons/icons.json.');
   var size = props.size == null ? 16 : props.size;
   var label = props.label;
   var layers = ICON_META[name] && ICON_META[name].layers;
@@ -51,12 +55,14 @@ function Icon(props) {
     role: label ? 'img' : undefined,
     'aria-label': label || undefined,
     'aria-hidden': label ? undefined : 'true',
-    'data-icon': name
-  }), layers ? layers.map(function (l, i) {
+    'data-icon': name,
+    dangerouslySetInnerHTML: next ? { __html: next } : undefined
+  }), next ? undefined : layers ? layers.map(function (l, i) {
       return h('span', { key: i, className: 'mngds-icon__layer', style: { color: l[1] } }, String.fromCodePoint(parseInt(l[0], 16)));
     }) : cp ? String.fromCodePoint(parseInt(cp, 16)) : '');
 }
-Icon.names = Object.keys(ICONS);
+/* Every icon in the system, the next font build's included (Karl, 2026-12-09: treat as production). */
+Icon.names = Object.keys(ICONS).concat(Object.keys(NEXT_ICONS).filter(function (n) { return !ICONS[n]; }));
 Icon.categories = ICON_CATEGORIES;
 Icon.meta = ICON_META;
 

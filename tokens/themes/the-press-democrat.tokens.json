@@ -217,16 +217,16 @@
         "$value": {
           "colorSpace": "srgb",
           "components": [
-            0,
-            0.4353,
-            0.7176
+            0.1647,
+            0.5059,
+            0.8078
           ],
           "alpha": 1,
-          "hex": "#006fb7"
+          "hex": "#2a81ce"
         },
         "$extensions": {
           "com.mng": {
-            "rgba": "rgba(0, 111, 183, 1)",
+            "rgba": "rgba(42, 129, 206, 1)",
             "figma": {
               "file": "MNG Web Design System",
               "collection": "Colors",
@@ -242,7 +242,7 @@
               "verified": "2026-08-03",
               "matches": false,
               "productionValue": "#d10f14",
-              "fix": "Change --tertiary from #d10f14 to #006fb7 (Customizer, div#page).",
+              "fix": "Change --tertiary from #d10f14 to #2a81ce (Customizer, div#page). Design changed 2026-12-03 (Karl) so dark text (color/gray/min) passes 4.5:1 on tertiary.",
               "differencesEntry": 5
             }
           }

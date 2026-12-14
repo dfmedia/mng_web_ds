@@ -1,0 +1,39 @@
+/* Root: the screen with the 25% black overlay (Figma: #000000 @ 25%). Margins: 16px top and bottom, 8px at the
+   sides (keyboard open: 8px top, the panel sits 8px above the keyboard area). */
+.mngds-login-panel {
+  box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: var(--mng-spacing-200) var(--mng-spacing-100); background: var(--mng-login-panel-base-root-background);
+}
+.mngds-login-panel--fixed { position: fixed; left: 0; right: 0; top: 0; height: 100vh; z-index: 1000; }
+.mngds-login-panel--inline { position: relative; overflow: hidden; }
+/* Social One Tap isn't modal: no overlay over the page, so the account menu stays usable. */
+.mngds-login-panel--fixed.mngds-login-panel--one-tap { background: none; pointer-events: none; }
+.mngds-login-panel--fixed.mngds-login-panel--one-tap .mngds-login-panel__panel { pointer-events: auto; }
+.mngds-login-panel--bottom-docked { justify-content: flex-end; padding-bottom: 0; }
+/* NearLogin: 80px from the top, right-aligned with a 40px margin (tablets and desktop). */
+.mngds-login-panel--near-login { justify-content: flex-start; align-items: flex-end; padding: 80px var(--mng-spacing-500) var(--mng-spacing-200) var(--mng-spacing-100); }
+.mngds-login-panel--keyboard { padding-top: var(--mng-spacing-100); }
+.mngds-login-panel--keyboard.mngds-login-panel--fixed { padding-bottom: var(--mng-spacing-100); }
+.mngds-login-panel--keyboard.mngds-login-panel--bottom-docked.mngds-login-panel--fixed { padding-bottom: 0; }
+/* The panel (Modal Frame): 324px (screens under 340px: the screen width minus 16px), hugs its content, never taller
+   than the space; only the body scrolls. */
+.mngds-login-panel__panel {
+  box-sizing: border-box; width: var(--mng-login-panel-base-modal-frame-width); max-width: calc(100vw - 16px); max-height: 100%; min-height: 0;
+  display: flex; flex-direction: column; overflow: hidden;
+  background: var(--mng-login-panel-base-modal-frame-background); border-radius: var(--mng-login-panel-base-modal-frame-border-radius);
+  box-shadow: 6px 8px 16px rgba(0, 0, 0, 0.25); /* Figma: drop shadow blur 16, offset 6 / 8, #000000 25% (no shadow token matches) */
+}
+.mngds-login-panel--inline .mngds-login-panel__panel { max-width: 100%; }
+.mngds-login-panel__panel--bottom-docked { border-radius: var(--mng-login-panel-base-modal-frame-border-radius) var(--mng-login-panel-base-modal-frame-border-radius) 0 0; }
+.mngds-login-panel__panel > .mngds-header-sticky, .mngds-login-panel__panel > .mngds-footer-sticky { flex: none; max-width: none; position: relative; z-index: 1; } /* both keep their own shadow inside the panel, over the body (Figma; Karl, 2026-12-08) */
+.mngds-login-panel__panel > .mngds-header-sticky { padding-left: 0; padding-right: 0; }
+.mngds-login-panel__panel--bottom-docked > .mngds-footer-sticky { border-radius: 0; }
+.mngds-login-panel__body { flex: 0 1 auto; max-width: none; }
+.mngds-login-panel__extras { display: flex; flex-direction: column; gap: var(--mng-spacing-100); }
+/* Documentation only: the keyboard mock-up area of the Figma screens. */
+.mngds-login-panel__keyboard {
+  position: absolute; left: 0; right: 0; bottom: 0; display: flex; align-items: flex-start; justify-content: center;
+  padding-top: var(--mng-spacing-100); background: #d1d4da; /* Figma keyboard overlay */
+}
+.mngds-login-panel__keyboard-label { font-family: var(--mng-font-family-noto-sans), sans-serif; font-size: var(--mng-font-size-12); color: var(--mng-color-gray-100); }
+@media (prefers-reduced-motion: no-preference) { .mngds-login-panel--fixed { transition: top 0.22s ease-out, height 0.22s ease-out; } }

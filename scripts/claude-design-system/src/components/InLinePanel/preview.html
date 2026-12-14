@@ -1,0 +1,23 @@
+<!-- @dsCard group="Core" height=760 subtitle="Figma: InLine Panel · 2 variants (Size) · content slot" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>InLinePanel</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-500);}
+.w546{width:546px}.w328{width:328px}
+.ph{box-sizing:border-box;height:120px;border:1px dashed var(--mng-color-gray-400);border-radius:5px;display:flex;align-items:center;justify-content:center;font:14px var(--mng-font-family-noto-sans),sans-serif;color:var(--mng-color-gray-200)}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(I.SpecimenSection, { title: 'Size', note: 'gray/max panel, 1px gray/500 border, 5px corners. Padding 24 / 16, title to content 16 / 8. Title Noto Sans Bold 20, gray/min (18.4:1).' },
+      h(I.Specimen, { columns: 2, items: [
+        { label: 'Size=Desktop (drawn 546)', node: h('div', { className: 'w546' }, h(NS.InLinePanel, { title: 'Panel Title', showClose: true }, h('div', { className: 'ph' }, 'Content slot'))) },
+        { label: 'Size=Mobile (drawn 328)', node: h('div', { className: 'w328' }, h(NS.InLinePanel, { size: 'Mobile', title: 'Panel Title', showClose: true }, h('div', { className: 'ph' }, 'Content slot'))) }
+      ] })),
+    h(I.SpecimenSection, { title: 'Example', note: 'A form in the Content slot.' },
+      h('div', { className: 'w546' }, h(NS.InLinePanel, { title: 'Edit Display Name', showClose: true },
+        h(NS.FormField, { label: 'Display name' }), h('div', { style: { height: 16 } }), h(NS.ButtonPrimary, { label: 'Save' }))))));
+</script>
+</body>
+</html>

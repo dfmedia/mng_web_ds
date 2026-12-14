@@ -22,28 +22,28 @@
     },
     {
      "name": "Per-site color themes (sub-themes and site overrides, 97 publications)",
-     "where": "tokens/themes/, tokens/sites/",
+     "where": "Color Pallets page (one color guide per site); color files in the repo",
      "status": "To add",
-     "note": "At most 8 themes fit in one system; plan which ones. color/theme/subsite-custom comes with them."
+     "note": "Each site's own colors. At most 8 themes fit in one system, so we'll choose which sites come first."
     },
     {
      "name": "Endless Tributes (obituaries) theme",
-     "where": "tokens/themes/endless-tributes.tokens.json",
+     "where": "Color Pallets page; color file in the repo",
      "status": "To add",
-     "note": "Its colors are in the system as mng-color-tributes-*; the theme file isn't a theme here yet."
+     "note": "Its colors are already here as the Tributes colors (mng-color-tributes-*); the obituary pages aren't a theme here yet."
     },
     {
      "name": "Typography: families, sizes, weights, Editorial styles, per-theme roles and eyebrow",
      "where": "Main file, Type Primitives, Typography Tokens, Typography Theme",
      "status": "In system",
-     "note": "No italic or Black token.",
+     "note": "No italics and no Black weight.",
      "updated": "2026-10-29"
     },
     {
      "name": "Dashboard Typography",
      "where": "Reader Dashboard v2.0 collection",
      "status": "To add",
-     "note": "Reader Dashboard isn't in the token files yet."
+     "note": "The Reader Dashboard's text styles aren't in the system yet."
     },
     {
      "name": "Spacing and radius",
@@ -58,51 +58,61 @@
      "updated": "2026-10-29"
     },
     {
-     "name": "shadow/masthead",
+     "name": "Masthead shadow",
      "where": "WordPress Elements effect style",
      "status": "To add",
-     "note": "Not exported yet (tokens/wordpress/ when it is)."
+     "note": "The masthead's own shadow (once the reader scrolls). Not in the system's shadow list yet."
     },
     {
      "name": "Breakpoints: MNG Device and WordPress grid",
-     "where": "tokens/core/, tokens/wordpress/",
+     "where": "Breakpoints and Page Templates page",
      "status": "In system",
      "updated": "2026-10-29"
     },
     {
-     "name": "Icon font (171 icons)",
+     "name": "Icon font (171 icons) and the next font build (25 new icons, 2 redrawn)",
      "where": "Main file, Icons | 2026.08.28",
      "status": "In system",
-     "note": "Icon component.",
-     "updated": "2026-10-29",
+     "note": "Icon component. The next font build is treated as production (Karl, 2026-12-09): the 25 new icons are in their regular groups and notification / notification2 draw their new artwork, all from SVG until the new font file replaces icomoon.woff2.",
+     "updated": "2026-12-09",
      "component": "Icon"
     },
     {
-     "name": "Icons, next font build (17 new, 2 redrawn)",
-     "where": "tokens/icons/svg-missing/",
-     "status": "Partial",
-     "note": "Assets only until the font ships.",
-     "updated": "2026-10-29"
+     "name": "Payment badges (American Express, Mastercard, Visa, Discover) and payment marks (Apple Pay, Google Pay, PayPal, Venmo, Amazon Pay, Square, Stripe)",
+     "where": "Main file, Icons | 2026.08.28, Icons set 4693:5 (8 payment variants)",
+     "status": "In system",
+     "note": "Card badges built 2026-12-04 with each brand's official vector artwork (Visa Brand Center, Mastercard Brand Center, American Express Checkout Logos, Discover Acceptance Marks), at the sizes the Figma variants already had; Default and Small. Payment marks added 2026-12-09 (Karl), from the Icons page's Payment Options artwork: Apple Pay (pure black), Google Pay and its logo, PayPal and its logo (PayPal's current wordmark), Venmo, Amazon Pay, Square, Stripe.",
+     "updated": "2026-12-09",
+     "component": "PaymentBadge"
+    },
+    {
+     "name": "Icons, next font build (25 new, 2 redrawn)",
+     "where": "Icons page, Pending Updates",
+     "status": "In system",
+     "note": "Treated as production (Karl, 2026-12-09): the 25 new icons are in the Icon component's regular groups and the 2 redrawn icons (notification, notification2) draw their new artwork; drawn from SVG (Assets › Icons Next Build) until the new font file is in the repo. 8 new arrows added 2026-12-02.",
+     "updated": "2026-12-09",
+     "component": "Icon"
     },
     {
      "name": "Placeholder logos (Fakeville Daily News, Newspaper Town Times, Newspaper Town News)",
      "where": "Main file, FAKE NEWSPAPER LOGOS 3051:2728; logos/placeholder/",
      "status": "In system",
-     "note": "Assets › Placeholder Logos.",
+     "note": "In Assets › Placeholder Logos.",
      "updated": "2026-10-29"
     },
     {
      "name": "Newspaper logos (124 publications)",
-     "where": "Newspaper Logos, Favicons, User Pics (oXaN4tEoa4GsH4x7kWpAFZ); logos/",
-     "status": "Removed",
-     "note": "Kept out of the system on purpose (Karl, 2026-10-29); the Overview links to Figma and the repo's logos folder.",
-     "updated": "2026-10-29"
+     "where": "Newspaper Logos, Favicons, User Pics; SVG files in the repo's logos folder",
+     "status": "To add",
+     "note": "Coming here with the Logo component (Karl, 2026-12-03). Until then the Overview links to Figma and the logos folder.",
+     "updated": "2026-12-03"
     },
     {
-     "name": "Logo component (Publication × Layout × Color, 190 variants)",
+     "name": "Logo component (Publication × Layout × Color, 885 variants)",
      "where": "Newspaper Logos, Favicons, User Pics (oXaN4tEoa4GsH4x7kWpAFZ), 389:385",
      "status": "To add",
-     "note": "Not in the main library yet."
+     "note": "Part of the main system, in Core (Karl, 2026-12-03). It moves into the main Figma file first, then gets built here.",
+     "updated": "2026-12-03"
     },
     {
      "name": "Fonts page (fallbacks, font changes)",
@@ -119,7 +129,7 @@
      "name": "Button Primary",
      "where": "Buttons | 2026.09.30, 5328:15928",
      "status": "In system",
-     "updated": "2026-10-29",
+     "updated": "2026-12-04",
      "component": "ButtonPrimary"
     },
     {
@@ -133,21 +143,21 @@
      "name": "Button Tertiary",
      "where": "Buttons, 5333:16089",
      "status": "In system",
-     "updated": "2026-10-29",
+     "updated": "2026-12-01",
      "component": "ButtonTertiary"
     },
     {
      "name": "Button Linkstyle",
      "where": "Buttons, 5428:3953",
      "status": "In system",
-     "updated": "2026-10-29",
+     "updated": "2026-12-01",
      "component": "ButtonLinkstyle"
     },
     {
      "name": "Button Action",
      "where": "Buttons, 7075:6357",
      "status": "In system",
-     "note": "Exported as Action Button.",
+     "note": "Called \"Action Button\" in older files.",
      "updated": "2026-10-29",
      "component": "ButtonAction"
     },
@@ -155,42 +165,95 @@
      "name": "Button Modal Close",
      "where": "Buttons, 5335:16196",
      "status": "In system",
-     "note": "Exported as Pop-Up Modal Close.",
-     "updated": "2026-10-29",
+     "note": "Called \"Pop-Up Modal Close\" in older files.",
+     "updated": "2026-11-10",
      "component": "ButtonModalClose"
     },
     {
      "name": "Button In-Line Close",
      "where": "Buttons, 5335:16200",
      "status": "In system",
-     "note": "Exported as In-Line Close.",
-     "updated": "2026-10-29",
+     "note": "Called \"In-Line Close\" in older files.",
+     "updated": "2026-11-24",
      "component": "ButtonInLineClose"
+    },
+    {
+     "name": "Spinner",
+     "where": "Loading Animation | 2026.11.25, 7673:28421",
+     "status": "In system",
+     "note": "Size 20 (in a button) / 48 (content area) × Color On dark / On light; Button Primary / Tertiary State=Loading draw it.",
+     "updated": "2026-11-24",
+     "component": "Spinner"
+    },
+    {
+     "name": "Loading Animation (Spinner, Newspaper pulse)",
+     "where": "Loading Animation | 2026.11.25: Spinner Container 7682:25714 and Newspaper Pulse Container 7715:26486",
+     "status": "Partial",
+     "note": "One component, Type = Newspaper pulse / Spinner, with the message and animated dots (For You, 2026-12-10). Built from the two documented animations; Figma has no Loading Animation component set (the newspaper pulse is drawn inside Body Content=Loading).",
+     "updated": "2026-12-10",
+     "component": "LoadingAnimation"
     },
     {
      "name": "Hyperlink",
      "where": "Buttons, 6282:5568",
      "status": "In system",
-     "note": "Exported as Non-Button Hyperlink.",
-     "updated": "2026-10-29",
+     "note": "Called \"Non-Button Hyperlink\" in older files.",
+     "updated": "2026-12-10",
      "component": "Hyperlink"
     },
     {
      "name": "Button ActionMenu",
      "where": "Buttons, 6037:4652",
-     "status": "To add"
+     "status": "Removed",
+     "note": "Called \"Action Button\" in older files.",
+     "updated": "2026-11-11"
     },
     {
      "name": "Button Pay",
      "where": "Buttons, 5333:16009",
-     "status": "To add",
-     "note": "No export yet; its radius isn't recorded."
+     "status": "Removed",
+     "note": "Retired (Karl, 2026-11-12): Apple, Google and PayPal allow only their own wallet buttons, and the checkouts draw those with the vendors' code. Reference set for the product owners: Button Pay Vendor (proposal, Figma only).",
+     "updated": "2026-11-12"
     },
     {
-     "name": "Button Social, SocialButtons, Social Media Button, Button_Save",
-     "where": "Buttons, 6516:5394, 5672:4839, 6267:16476, 6267:16477",
-     "status": "To review",
-     "note": "Several social / save button sets; pick the current one."
+     "name": "Button Social-Login",
+     "where": "Buttons, 6516:5394",
+     "status": "In system",
+     "updated": "2026-12-08",
+     "component": "ButtonSocialLogin",
+     "note": "The \"Continue with Apple / Google / Facebook\" sign-in buttons, drawn the way each company requires, plus a plain version. 50 variants: one State property (Default, Hover, Pressed, InFocus, Disabled) since 2026-12-07; Disabled on every version is the look while the Embedded Login panel waits for a response (Karl, 2026-12-08). Rebuilt 2026-11-11; brand versions added 2026-11-17."
+    },
+    {
+     "name": "SocialButtons",
+     "where": "WordPress Elements, Menus and Parts (3788:44356)",
+     "status": "In system",
+     "updated": "2026-11-24",
+     "component": "SocialButtons",
+     "note": "The share buttons on articles and obituaries: up to 6 buttons, then a More button that opens the rest. Checked against the live sites 2026-11-12. Differences from the live sites: drift doc entry 39."
+    },
+    {
+     "name": "Social Media Button",
+     "where": "WordPress Elements, Menus and Parts (3788:44313)",
+     "status": "In system",
+     "updated": "2026-11-12",
+     "component": "SocialMediaButton",
+     "note": "Network (10, with LinkedIn) x Theme (Bold Coastal, Measured Vibrant, Modern Earthy) x interaction x inFocus; 40x40, 18px icons; Modern Earthy uses current brand colors (2026-11-12)."
+    },
+    {
+     "name": "Button_Save",
+     "where": "WordPress Elements, Menus and Parts (3788:44251)",
+     "status": "In system",
+     "updated": "2026-11-12",
+     "component": "ButtonSave",
+     "note": "Checked x interaction x inFocus; 24px bookmark in color/theme/primary (2026-11-12)."
+    },
+    {
+     "name": "Popover",
+     "where": "Main file, Tooltips page (7574:28804)",
+     "status": "In system",
+     "updated": "2026-11-24",
+     "component": "Popover",
+     "note": "A small floating panel that opens from a button or link, above or below it. First used for the share bar's More button. Added 2026-11-12."
     },
     {
      "name": "Action Button (older set)",
@@ -220,74 +283,250 @@
      "name": "Tooltip / Toggletip",
      "where": "Tooltips | 2026.10.23, 7372:25744",
      "status": "In system",
-     "updated": "2026-10-29",
+     "updated": "2026-11-24",
      "component": "Tooltip"
     },
     {
      "name": "ModalsCenter",
-     "where": "Modal Panels | 2025.12.29, 3040:2262",
+     "where": "Modal Panels | 2026.11.10, 3040:2262",
      "status": "In system",
-     "updated": "2026-10-29",
+     "updated": "2026-11-24",
      "component": "ModalsCenter"
     },
     {
      "name": "ModalsOffset",
      "where": "Modal Panels, 6497:6263",
      "status": "Removed",
-     "note": "Not part of the design system (Karl, 2026-10-29).",
-     "updated": "2026-10-29"
+     "note": "Not part of the design system (Karl, 2026-10-29). Deleted from Figma 2026-12-10; Social One Tap uses the Login Panel's Position=NearLogin.",
+     "updated": "2026-12-10"
+    },
+        {
+     "name": "Login Panel",
+     "where": "Embedded Login | 2026.11.20, 7654:903 (12 variants)",
+     "status": "In system",
+     "note": "The sign-in panel (renamed from OverlayContainers, Karl, 2026-12-08): Header, Body and Footer for every device, placement (bottom-docked on phones, centered, or near login for Social One Tap) and keyboard state (compact mode under 560px).",
+     "updated": "2026-12-08",
+     "component": "LoginPanel"
     },
     {
-     "name": "Modals/Desktop",
-     "where": "Modal Panels, 4694:1966",
-     "status": "To review",
-     "note": "Older modal on the same page."
+     "name": "Header STICKY",
+     "where": "Modal Panels, 7654:642 (moved from Embedded Login 2026-12-09)",
+     "status": "In system",
+     "note": "Site logo and close button; fixed at the top of the panel.",
+     "updated": "2026-12-08",
+     "component": "HeaderSticky"
+    },
+    {
+     "name": "Body",
+     "where": "Modal Panels, 7654:675 (10 variants; moved from Embedded Login 2026-12-09)",
+     "status": "In system",
+     "note": "The panel's scrolling content. Content = Log In, Register, Social One Tap, Reset 1 Email · Link, Reset 1 Email · Code, Reset 2 Link sent, Reset 3 New password, Reset 4 Password updated, Reset Alt Enter code, Loading. Properties: Show error banner, Show scroll indicator, Message.",
+     "updated": "2026-12-08",
+     "component": "Body"
+    },
+    {
+     "name": "Footer STICKY",
+     "where": "Modal Panels, 7654:664 (moved from Embedded Login 2026-12-09)",
+     "status": "In system",
+     "note": "Main button + \"or\" question and link, and the Terms row, set by properties; compact mode keeps only the main button.",
+     "updated": "2026-12-08",
+     "component": "FooterSticky"
+    },
+    {
+     "name": "Social Login Buttons",
+     "where": "Buttons, 7654:783 (2 variants; moved from Embedded Login 2026-12-09)",
+     "status": "In system",
+     "note": "Apple, Facebook and Google sign-in buttons; Layout = Full width (panel) or Icons only (Regiwall). Called SocialLoginButtons here (SocialButtons is the article share bar).",
+     "updated": "2026-12-08",
+     "component": "SocialLoginButtons"
+    },
+    {
+     "name": "Message box",
+     "where": "In-Line Content Containers, 7870:17287 (42 variants)",
+     "status": "In system",
+     "note": "New 2026-12-09 (Karl): messages in a gray panel, replacing the old InLineMessage for messages. Priority (Neutral, Confirmation, Low, High) × Placement (Header, Menu, Page, Modal) × Size × Message style (Italic for wait states). Links on gray use primary-dark. The Embedded Login error banners are Message boxes (High, Modal, Mobile).",
+     "updated": "2026-12-10",
+     "component": "MessageBox"
+    },
+    {
+     "name": "InLine Panel",
+     "where": "In-Line Content Containers, 7870:17486 (2 variants)",
+     "status": "In system",
+     "note": "New 2026-12-09 (Karl): a bordered white panel for forms, lists and settings inside a page (the 7 old InLineMessage form panels). Title, close and a Content slot; Size = Desktop / Mobile.",
+     "updated": "2026-12-09",
+     "component": "InLinePanel"
+    },
+    {
+     "name": "Status Notice",
+     "where": "In-Line Content Containers, 7874:33517 (4 variants)",
+     "status": "In system",
+     "note": "New 2026-12-09 (Karl): a one-line status at the bottom of the screen after something the reader did (Unsubscribed, Resubscribed). Not called a toast: timer max(6 s, 5 s + 50 ms × characters), paused on hover and focus, 40px above the bottom of the screen or the Mobile Adhesion ad, role=\"status\", never takes focus.",
+     "updated": "2026-12-09",
+     "component": "StatusNotice"
+    },
+    {
+     "name": "Error banner",
+     "where": "In-Line Content Containers, 7654:792 (16 variants; retired in Figma 2026-12-09)",
+     "status": "In system",
+     "note": "The Embedded Login panel's single error slot. Since 2026-12-09 the Embedded Login screens use Message box (High, Modal, Mobile) instances directly and the Figma set is retired; here ErrorBanner is drawn with MessageBox and keeps the 16 messages' copy and links. Social sign-in failed comes per provider for Log In and Register, and as a One Tap version.",
+     "updated": "2026-12-09",
+     "component": "ErrorBanner"
+    },
+    {
+     "name": "Scroll indicator",
+     "where": "Scroll Indicator | 2026.12.10, 7654:809 (3 variants; its own page since 2026-12-10, Modal Panels before that)",
+     "status": "In system",
+     "note": "4px track on the panel body when it overflows; Position Top / Middle / Bottom.",
+     "updated": "2026-12-08",
+     "component": "ScrollIndicator"
+    },
+    {
+     "name": "Regiwall",
+     "where": "In-Line Content Containers | 2026.01.02, 7654:18867 (5 variants)",
+     "status": "In system",
+     "note": "Inline registration wall in articles: Subscribe, email field and icon-only social sign-in (\"Or continue with:\").",
+     "updated": "2026-12-08",
+     "component": "Regiwall"
+    },
+    {
+     "name": "Keyboard",
+     "where": "Icons | 2026.08.28, 7654:988 (9 variants)",
+     "status": "Not a component",
+     "note": "Mock-ups of phone and iPad on-screen keyboards, used only to draw keyboard-open screens.",
+     "updated": "2026-12-07"
+    },
+    {
+     "name": "Account Activation panel content",
+     "where": "(none yet; Embedded Login file, Flow · Account Activation)",
+     "status": "To design",
+     "note": "A Body content for linking a print subscription (DSUB-2907), in design.",
+     "updated": "2026-12-07"
     },
     {
      "name": "InLineMessage",
      "where": "In-Line Content Containers | 2026.01.02, 2776:2 (114 variants)",
      "status": "Partial",
-     "note": "Only the DashSubsNonSub panel is built. Rebuild to about 25 variants is open item 6.",
-     "updated": "2026-10-29",
+     "note": "Only the subscription message panel is built here. The old InLineMessage set is replaced by the Message box, InLine Panel and Status Notice (2026-12-09); it moves to Reader Dashboard v2.0 and its instances move over (status open item 6), then this panel is rebuilt on MessageBox.",
+     "updated": "2026-12-10",
      "component": "InLineMessageDashSubsNonSub"
     },
     {
      "name": "CheckBox",
-     "where": "Check Boxes | 2026.02.27, 4693:690",
-     "status": "To add"
+     "where": "Check Boxes | 2026.11.04, 4693:690",
+     "status": "In system",
+     "updated": "2026-11-24",
+     "component": "CheckBox"
     },
     {
-     "name": "Toggle switch (selection/toggle)",
-     "where": "Toggle Switches | 2026.03.02, 5216:61",
-     "status": "To add"
+     "name": "Toggle Switch",
+     "where": "Toggle Switches | 2026.11.10, 5216:61",
+     "status": "In system",
+     "updated": "2026-11-24",
+     "component": "ToggleSwitch"
     },
     {
-     "name": "Switch (on the Radio Buttons page)",
-     "where": "Style Guide | Radio Buttons, 1415:3456",
-     "status": "To review",
-     "note": "Likely belongs on Toggle Switches (open item 3)."
+     "name": "Dropdown Menu",
+     "where": "Dropdown Menus | 2026.11.11, 7543:1880",
+     "status": "In system",
+     "updated": "2026-11-24",
+     "component": "DropdownMenu",
+     "note": "Replaced Button ActionMenu (2026-11-11). Production not updated yet: design-vs-production.md entry 38."
     },
     {
-     "name": "Radio buttons",
-     "where": "Style Guide | Radio Buttons",
-     "status": "To design",
-     "note": "No radio component yet."
+     "name": "Dropdown Menu Item",
+     "where": "Dropdown Menus | 2026.11.11, 7543:1879",
+     "status": "In system",
+     "updated": "2026-11-11",
+     "component": "DropdownMenuItem",
+     "note": "Replaced Button ActionMenu (2026-11-11). Production not updated yet: design-vs-production.md entry 38."
+    },
+    {
+     "name": "Radio Button",
+     "where": "Radio Buttons | 2026.11.12, 7589:29335",
+     "status": "In system",
+     "updated": "2026-11-24",
+     "component": "RadioButton"
     },
     {
      "name": "Form Field",
-     "where": "Form Fields | 2026.09.24, 6963:6863 (10) and 2832:766 (102)",
-     "status": "To add",
-     "note": "Two sets; confirm which is current."
+     "where": "Form Fields | 2026.11.04, 6963:6863",
+     "status": "In system",
+     "note": "The Embedded Login file uses this main-library set (checked 2026-12-07).",
+     "updated": "2026-12-08",
+     "component": "FormField"
     },
     {
-     "name": "Form Field Assemblies (Name pair, Zip + Street #, Zip + Phone, Address block, CC details, Password, Verification Code, Checkbox + Terms)",
-     "where": "Form Fields",
-     "status": "To add"
+     "name": "Form Field Assembly / Name pair",
+     "where": "Form Fields | 2026.11.04, 7003:28636",
+     "status": "In system",
+     "updated": "2026-11-04",
+     "component": "NamePair"
+    },
+    {
+     "name": "Form Field Assembly / Zip + Street #",
+     "where": "Form Fields | 2026.11.04, 7003:28651",
+     "status": "In system",
+     "updated": "2026-11-04",
+     "component": "ZipStreet"
+    },
+    {
+     "name": "Form Field Assembly / Zip + Phone",
+     "where": "Form Fields | 2026.11.04, 7003:28666",
+     "status": "In system",
+     "updated": "2026-11-04",
+     "component": "ZipPhone"
+    },
+    {
+     "name": "Form Field Assembly / Address block",
+     "where": "Form Fields | 2026.11.04, 7003:28741",
+     "status": "In system",
+     "updated": "2026-11-04",
+     "component": "AddressBlock"
+    },
+    {
+     "name": "Form Field Assembly / CC details",
+     "where": "Form Fields | 2026.11.04, 7003:28816",
+     "status": "In system",
+     "updated": "2026-11-04",
+     "component": "CcDetails"
+    },
+    {
+     "name": "Password Requirement",
+     "where": "Form Fields | 2026.11.04, 7672:27628",
+     "status": "In system",
+     "updated": "2026-12-08",
+     "component": "PasswordRequirement",
+     "note": "Mobile text is 14px since 2026-12-07 (no 12px text on mobile); Desktop 13px."
+    },
+    {
+     "name": "Form Field Assembly / Password",
+     "where": "Form Fields | 2026.11.04, 7003:28940",
+     "status": "In system",
+     "updated": "2026-12-08",
+     "component": "Password",
+     "note": "The Embedded Login file uses this main-library set (checked 2026-12-07)."
+    },
+    {
+     "name": "Form Field Assembly / Verification Code",
+     "where": "Form Fields | 2026.11.04, 7003:29223",
+     "status": "In system",
+     "updated": "2026-11-24",
+     "component": "VerificationCode",
+     "note": "The Embedded Login file uses this main-library set (checked 2026-12-07)."
+    },
+    {
+     "name": "Form Field Assembly / Checkbox + Terms",
+     "where": "Form Fields | 2026.11.04, 7003:29236",
+     "status": "In system",
+     "updated": "2026-11-04",
+     "component": "CheckboxTerms"
     },
     {
      "name": "Code Box",
-     "where": "Form Fields, 6964:7032",
-     "status": "To add"
+     "where": "Form Fields | 2026.11.04, 6964:7032",
+     "status": "In system",
+     "updated": "2026-11-04",
+     "component": "CodeBox"
     },
     {
      "name": "Search Field / Obituaries",
@@ -298,7 +537,7 @@
      "name": "Dropdown menu (Bootstrap-style)",
      "where": "*** Dropdown Menus page; source AccountMenu 910:15610 (WordPress Elements)",
      "status": "To design",
-     "note": "Open item 1."
+     "note": "Planned."
     },
     {
      "name": "Cursors",
@@ -307,16 +546,16 @@
      "note": "Cursor set; decide whether it belongs."
     },
     {
-     "name": "Date selector, progress indicators, loading animation",
+     "name": "Date selector, progress indicators",
      "where": "Style Guide pages (no components)",
      "status": "To design",
-     "note": "Loading animation needs timing and easing docs (open item 4)."
+     "note": "The loading animation is now the Spinner component (2026-11-24)."
     },
     {
      "name": "Themes style guide",
      "where": "Style Guide | Themes",
      "status": "To design",
-     "note": "Placeholder text (open item 5)."
+     "note": "The Figma page still has placeholder text."
     },
     {
      "name": "Slider carousel",
@@ -335,6 +574,38 @@
      "where": "Elements to be detailed still",
      "status": "Not a component",
      "note": "Superseded by Reader Dashboard v2.0."
+    },
+    {
+     "status": "In system",
+     "updated": "2026-11-13",
+     "name": "UserImage",
+     "where": "User Avatars and Status, 7594:29516 (12 variants)",
+     "component": "UserImage",
+     "note": "The reader's avatar art: 30px small (production's size, Karl 2026-11-13), 40, 64. Photo and monogram colors change by reader; sample readers Gritty McGee and Phillie Phanatic in Figma only. Initials 12 / 16 / 26; white on the green sample (5.0:1). Moved from WordPress Elements to the main library 2026-11-13 (Karl)."
+    },
+    {
+     "status": "In system",
+     "updated": "2026-11-13",
+     "name": "UserPic",
+     "where": "User Avatars and Status, 7594:29564 (6 variants)",
+     "component": "UserPic",
+     "note": "The avatar with two AlertLevel dots (Karl, 2026-11-13): top left = active, bottom right = alert or message. The Masthead uses it. Production has no dots and no focus style: design-vs-production 10.9. Moved from WordPress Elements to the main library 2026-11-13 (Karl)."
+    },
+    {
+     "status": "In system",
+     "updated": "2026-11-13",
+     "name": "UserStatus",
+     "where": "User Avatars and Status, 7594:29617 (4 variants)",
+     "component": "UserStatus",
+     "note": "The masthead account area by reader status (none, nonSub, subscriber); Button Primary, 16px gap (production 15). Production's header Subscribe differs: design-vs-production 10.10. Moved from WordPress Elements to the main library 2026-11-13 (Karl)."
+    },
+    {
+     "name": "AlertLevel",
+     "where": "User Avatars and Status, 7594:29470 (8 variants)",
+     "status": "In system",
+     "note": "A status dot (none, low, medium, high; 8 or 16px). Level none draws nothing (fixed 2026-11-13). Used twice in UserPic. Moved from WordPress Elements to the main library 2026-11-13 (Karl).",
+     "component": "AlertLevel",
+     "updated": "2026-11-13"
     }
    ]
   },
@@ -342,52 +613,54 @@
    "name": "WordPress Elements",
    "items": [
     {
-     "name": "Homepage Tabs",
+     "name": "Tab Nav",
      "where": "Menus and Parts, 3629:44974",
      "status": "In system",
-     "updated": "2026-10-29",
-     "component": "HomepageTabs"
+     "updated": "2026-11-24",
+     "component": "TabNav"
     },
     {
-     "name": "Homepage Tab",
+     "name": "Tab Nav Item",
      "where": "Menus and Parts, 3629:44949",
      "status": "In system",
-     "updated": "2026-10-29",
-     "component": "HomepageTab"
+     "updated": "2026-11-16",
+     "component": "TabNavItem"
     },
     {
      "name": "Section Title / Eyebrow",
      "where": "Homepage, 3333:42278",
      "status": "In system",
-     "updated": "2026-10-29",
+     "updated": "2026-12-10",
      "component": "SectionTitleEyebrow"
     },
     {
      "name": "Blocks Card",
      "where": "Homepage, 3663:31072",
      "status": "In system",
-     "updated": "2026-10-29",
+     "updated": "2026-12-10",
      "component": "BlocksCard"
     },
     {
      "name": "Blocks Article Row",
      "where": "Homepage, 3663:31214",
      "status": "In system",
-     "updated": "2026-10-29",
+     "updated": "2026-12-10",
      "component": "BlocksArticleRow"
     },
     {
      "name": "Blocks Lead Article Card",
      "where": "Homepage, 3663:31557",
      "status": "In system",
-     "updated": "2026-10-29",
+     "updated": "2026-12-10",
      "component": "BlocksLeadArticleCard"
     },
     {
      "name": "Blocks Footer (was Footer_w_signup)",
      "where": "Homepage, Blocks section, 801:1755",
-     "status": "To add",
-     "note": "Future footer with the email signup. Exported 2026-10-30; left out of the Claude system for now (Karl, 2026-10-30)."
+     "status": "In system",
+     "note": "Future footer with the Stay Informed email signup (not in production yet). In the system 2026-11-24 (Karl); its Terms and Conditions and a sign-up button aren't drawn in Figma yet.",
+     "updated": "2026-11-24",
+     "component": "BlocksFooter"
     },
     {
      "name": "Gallery Icon Badge",
@@ -442,16 +715,16 @@
      "name": "Zone 1 Lead Article Card",
      "where": "Homepage, 3336:46157",
      "status": "In system",
-     "note": "Related items are Related Article List Item since 2026-11-02.",
-     "updated": "2026-11-02",
+     "note": "Related items are Related Article List Item since 2026-11-02. Fills its column at production's split, photo 3:2 (2026-11-03).",
+     "updated": "2026-12-04",
      "component": "Zone1LeadArticleCard"
     },
     {
      "name": "Zone 1 Slideshow (with Slideshow Arrow)",
      "where": "Homepage, 3640:50278 and 3641:50772",
      "status": "Partial",
-     "note": "One variant of the SlideShow component. Next step (Karl, 2026-10-29): build the SlideShow family together with the Obits slideshow.",
-     "updated": "2026-10-29",
+     "note": "The homepage lead slideshow. Next (Karl, 2026-10-29): a full slideshow family, together with the obituaries slideshow.",
+     "updated": "2026-11-24",
      "component": "Zone1Slideshow"
     },
     {
@@ -492,38 +765,38 @@
      "where": "Homepage, 3334:43017",
      "status": "In system",
      "note": "Matches production on the 4 / 8 grid (all 6 review sites). Zone 1 Lead Article Card and TOP ZONE Block draw their Related lists with it.",
-     "updated": "2026-11-02",
+     "updated": "2026-12-04",
      "component": "RelatedArticleListItem"
     },
     {
      "name": "TopZone Article Card",
      "where": "Homepage, 3336:46079 (4 variants)",
      "status": "In system",
-     "note": "Device = production's ranges XS / S / M / L / XL. Headlines follow the theme; the 15px headline-group gap stays raw (Karl). The Article Status Badge is hidden in Figma and not drawn.",
-     "updated": "2026-10-30",
+     "note": "Versions for each of the live sites' screen widths (XS to XL). Headlines follow the theme. The subscriber-only badge is hidden in Figma and not drawn here.",
+     "updated": "2026-11-24",
      "component": "TopZoneArticleCard"
     },
     {
      "name": "Latest Headlines List Item",
      "where": "Homepage, 3336:46118 (3 variants)",
      "status": "In system",
-     "note": "Type = First, Standard, Sponsored. Matches production (Karl, 2026-10-30): time inline after the headline, 15/19 color/gray/black headline in the theme heading family.",
-     "updated": "2026-11-02",
+     "note": "Three versions by screen width: up to 639px, 640–799px, 800px and wider. Ends with the Newsletter Signup.",
+     "updated": "2026-12-04",
      "component": "LatestHeadlinesListItem"
     },
     {
      "name": "Latest Headlines",
      "where": "Homepage, 3476:62396 (3 variants)",
      "status": "In system",
-     "note": "Device = XS (≤639px), S (640–799px), (≥800px): production's breakpoints. Ends with Newsletter Signup.",
-     "updated": "2026-11-02",
+     "note": "Three versions by screen width: up to 639px, 640–799px, 800px and wider. Ends with the Newsletter Signup.",
+     "updated": "2026-12-10",
      "component": "LatestHeadlines"
     },
     {
      "name": "Newsletter Signup",
      "where": "Homepage, 3336:44765 (2 variants)",
      "status": "In system",
-     "note": "Device = (≤799px), (≥800px): the widths Latest Headlines uses (no production breakpoint). Matches production (Karl, 2026-11-02); Button Primary on every theme.",
+     "note": "Two versions: up to 799px and 800px and wider. Matches the live sites (2026-11-02); the button is the main button on every theme.",
      "updated": "2026-11-02",
      "component": "NewsletterSignup"
     },
@@ -531,16 +804,16 @@
      "name": "Blueconic List Item",
      "where": "Homepage, 3704:40676 (2 variants)",
      "status": "In system",
-     "note": "Was Most Popular List Item. Built raw in production's values (a Blueconic block, Karl 2026-11-02). Device = (≤1039px), (≥1040px).",
-     "updated": "2026-11-02",
+     "note": "Was \"Most Popular List Item\". Built to the live sites' exact sizes, because Blueconic is an outside platform (Karl, 2026-11-02). Two versions: up to 1039px and 1040px and wider.",
+     "updated": "2026-12-04",
      "component": "BlueconicListItem"
     },
     {
      "name": "Blueconic Block",
      "where": "Homepage, 3352:20526 (3 variants)",
      "status": "In system",
-     "note": "Was Blueconic Block (Most Popular). Built raw in production's values (Karl 2026-11-02). Device = XS (≤639px), (640–1039px), (≥1040px).",
-     "updated": "2026-11-02",
+     "note": "Was \"Blueconic Block (Most Popular)\". Built to the live sites' exact sizes (Karl, 2026-11-02). Three versions: up to 639px, 640–1039px, 1040px and wider.",
+     "updated": "2026-11-24",
      "component": "BlueconicBlock"
     },
     {
@@ -561,7 +834,7 @@
      "name": "Horizontal Feature Card",
      "where": "Homepage, 3709:41113 (4 variants)",
      "status": "In system",
-     "note": "The wide rail's lead. Device = (≤799px), M, L, XL: production's breakpoints. Built raw in production's values (Karl, 2026-11-02).",
+     "note": "The lead story of the wide section rail. Versions for each of the live sites' screen widths. Built to the live sites' exact sizes (Karl, 2026-11-02).",
      "updated": "2026-11-02",
      "component": "HorizontalFeatureCard"
     },
@@ -569,7 +842,7 @@
      "name": "Feature + List Content Block",
      "where": "Homepage, 3484:66933 (4 variants)",
      "status": "In system",
-     "note": "Horizontal Feature Card and Headline List Items. Device = (≤799px), M, L, XL (was Size = Default / Narrow). Built raw in production's values (Karl, 2026-11-02).",
+     "note": "A Horizontal Feature Card with a list of headlines. Versions for each of the live sites' screen widths. Built to the live sites' exact sizes (Karl, 2026-11-02).",
      "updated": "2026-11-02",
      "component": "FeatureListContentBlock"
     },
@@ -577,39 +850,39 @@
      "name": "Section Rail Card Narrow",
      "where": "Homepage, 3352:22067 (2 variants)",
      "status": "In system",
-     "note": "Split from Section Rail Card (Layout = Narrow), 2026-11-02 (Karl). Device = (≤799px), (≥800px). 1Col lead with in-card overrides. Built raw in production's values.",
-     "updated": "2026-11-02",
+     "note": "The narrow section rail: a lead story and a list of headlines. Two versions: up to 799px and 800px and wider. Built to the live sites' exact sizes (Karl, 2026-11-02).",
+     "updated": "2026-12-10",
      "component": "SectionRailCardNarrow"
     },
     {
      "name": "Section Rail Card Wide",
      "where": "Homepage, 3709:43975 (4 variants)",
      "status": "In system",
-     "note": "Split from Section Rail Card (Layout = Wide), 2026-11-02 (Karl). Device = (≤799px), M, L, XL. Built raw in production's values.",
-     "updated": "2026-11-02",
+     "note": "The wide section rail. Versions for each of the live sites' screen widths. Built to the live sites' exact sizes (Karl, 2026-11-02).",
+     "updated": "2026-12-10",
      "component": "SectionRailCardWide"
     },
     {
      "name": "TOP ZONE Block",
      "where": "Homepage, 3352:19482 (5 variants)",
      "status": "In system",
-     "note": "Zone 1: Zone 1 Lead Article Card, 4 TopZone Article Cards, Latest Headlines, the Cube ad. Device = XS, S, M, L, XL: production's breakpoints. Matches production on the 4 / 8 grid (2026-11-02).",
-     "updated": "2026-11-02",
+     "note": "The top of the homepage: the lead story, 4 more stories, Latest Headlines and an ad. Versions for each of the live sites' screen widths (XS to XL), matching the live sites (2026-11-02). For subscribers without ads, the ad column stays, empty or with other content (2026-11-03).",
+     "updated": "2026-11-03",
      "component": "TopZoneBlock"
     },
     {
      "name": "Photos Block",
      "where": "Homepage, 3352:20865 (5 variants)",
      "status": "In system",
-     "note": "Zone 7: 1Col Article Card (Media Lead), 6 Horizontal Thumbnail Cards, Show More Affordance. Device = XS, S, M, L, XL: production's breakpoints. Matches production on the 4 / 8 grid (2026-11-02).",
-     "updated": "2026-11-02",
+     "note": "The homepage photo block: a lead photo story, 6 smaller photo stories and a Show More button. Versions for each of the live sites' screen widths (XS to XL), matching the live sites (2026-11-02).",
+     "updated": "2026-12-10",
      "component": "PhotosBlock"
     },
     {
      "name": "Upcoming Events: Widget, Block, Event Card, Date Picker Day, Date Picker Calendar Icon, Calendar Glyph, Header Button, Side Arrow",
      "where": "Homepage, 3557:24236 and parts",
      "status": "To add",
-     "note": "Event Card also has a copy on Menus and Parts (3395:51867)."
+     "note": "The events calendar widget. The Event Card also has a copy on the Menus and Parts page."
     },
     {
      "name": "Show More Affordance (tokens, future reference)",
@@ -619,59 +892,112 @@
     },
     {
      "name": "Masthead",
-     "where": "Menus and Parts, 456:2572 (90 variants)",
+     "where": "Menus and Parts, 456:2572 (110 variants)",
      "status": "In system",
-     "note": "All 5 pages built (Home, Section Front, Article, Obituaries, Dashboard) with every state at all 5 devices and the sticky condensed state on scroll. AdFree-Scrolled added for Home, Section Front and Article 2026-10-30. Top Nav items Bold 15 / 26px 2026-11-02 (what production renders). Not built: the open section menu, account dropdown and search field.",
-     "updated": "2026-11-02",
+     "note": "The site header, on every page type (Home, Section Front, BestReviews, Article, Obituaries, Dashboard), at every screen width, at the top of the page and as the slim bar that stays at the top once the reader scrolls (from 55px of scrolling on desktop, as the live sites). Subscribers see no ads. Its parts are their own components: the section menu, account menu, weather, Top Nav and share buttons. \"Skip to content\" is the first thing keyboard users reach (since 2026-12-01). 2026-12-03: the Top Nav is its own component, its links in SemiBold. 2026-12-04: the Trending row lines up with the page content at every desktop width. 2026-12-07: a page can name the account button and add rows to the account menu. Not built here: the search field.",
+     "updated": "2026-12-10",
      "component": "Masthead"
     },
     {
-     "name": "Breaking News Banner",
-     "where": "Menus and Parts, 506:5632; Article Page, 148:640",
-     "status": "To add",
-     "note": "Two copies."
+     "name": "Skip Link",
+     "where": "Menus and Parts, 3921:53243",
+     "status": "In system",
+     "note": "\"Skip to content\": the first thing keyboard users reach on every page, hidden until they reach it (2026-12-01). Shown inside the Masthead.",
+     "component": "Masthead",
+     "updated": "2026-12-10"
     },
     {
-     "name": "Section menu: SectionMenu, SectionMenuHeader, SectionMenuItem",
-     "where": "Menus and Parts, 456:5837, 456:5745, 456:5781",
-     "status": "To add",
-     "note": "Exported 2026-10-30 (components/wordpress/). The closed toggle is drawn inside Masthead; the open drawer isn’t built."
+     "name": "Top Nav",
+     "where": "Menus and Parts, 3949:47041",
+     "status": "In system",
+     "note": "New 2026-12-03 (Karl): the row of section links in the desktop masthead (1040px and wider), now its own component; up to 11 links. Coming next: arrows, a mark on the current page and drop-down menus.",
+     "updated": "2026-12-03",
+     "component": "TopNav"
+    },
+    {
+     "name": "Trending Bar",
+     "where": "Menus and Parts, 3965:51490",
+     "status": "In system",
+     "note": "New 2026-12-04 (Karl): the \"TRENDING:\" row of links under the desktop masthead's nav (1040px and wider), now its own component. Its edges line up with the page content at every width.",
+     "updated": "2026-12-04",
+     "component": "TrendingBar"
+    },
+    {
+     "name": "Top Nav Item",
+     "where": "Menus and Parts, 3949:47039",
+     "status": "In system",
+     "note": "New 2026-12-03 (Karl): the row of section links in the desktop masthead (1040px and wider), now its own component; up to 11 links. Coming next: arrows, a mark on the current page and drop-down menus.",
+     "updated": "2026-12-03",
+     "component": "TopNavItem"
+    },
+    {
+     "name": "Breaking News Banner",
+     "where": "Menus and Parts, 506:5632 (3 variants)",
+     "status": "In system",
+     "note": "Built 2026-11-12 to match the live sites. Three versions by screen width: up to 639px, 640–799px, 800px and wider. Eight sites keep their own red bar, which is hard to read (drift doc entry 13).",
+     "component": "BreakingNewsBanner",
+     "updated": "2026-11-24"
+    },
+    {
+     "name": "SectionMenu (section menu toggle and drawer)",
+     "where": "Menus and Parts, 456:5837 (20 variants)",
+     "note": "Built 2026-11-09 after the six-site audit and the five-width check (components/navigation.md §3): toggle, drawer with Subscribe Now, weather row below 1040px, Home, sections (one open at a time), account rows by reader type, newsletter sign-up. Drift: design-vs-production 10.4–10.8.",
+     "component": "SectionMenu",
+     "status": "In system",
+     "updated": "2026-11-24"
+    },
+    {
+     "name": "SectionMenuHeader",
+     "where": "Menus and Parts, 456:5745 (6 variants)",
+     "note": "Built 2026-11-09: hamburger / × in the same place; \"All Sections\" SemiBold 16 at 1040px and up.",
+     "component": "SectionMenuHeader",
+     "status": "In system",
+     "updated": "2026-11-09"
+    },
+    {
+     "name": "SectionMenuItem",
+     "where": "Menus and Parts, 456:5781 (27 variants)",
+     "note": "Built 2026-11-09: main, subItem, Weather, CTAButton, CTAMessage; Default, Hover, Pressed, InFocus.",
+     "component": "SectionMenuItem",
+     "status": "In system",
+     "updated": "2026-11-09"
+    },
+    {
+     "name": "SectionMenuGroup",
+     "where": "Menus and Parts, 3740:29156 (2 variants)",
+     "note": "New 2026-11-06, built here 2026-11-09: a section and its subcategories (toggle + landing link).",
+     "component": "SectionMenuGroup",
+     "status": "In system",
+     "updated": "2026-11-09"
     },
     {
      "name": "AccountMenu",
-     "where": "Menus and Parts, 910:16425",
-     "status": "To add",
-     "note": "Exported 2026-10-30. The closed control is drawn inside Masthead; the dropdown isn’t built."
-    },
-    {
-     "name": "User: UserImage, UserPic, UserStatus",
-     "where": "Menus and Parts, 456:5708, 456:5674, 456:5728",
-     "status": "To add",
-     "note": "Exported 2026-10-30; drawn inside Masthead (30px avatar, Subscribe / Log In). UserImage monogram sizes are avatar art (open item 9)."
-    },
-    {
-     "name": "AlertLevel",
-     "where": "Menus and Parts, 456:5683",
-     "status": "To add"
+     "where": "Menus and Parts, 910:16425 (7 variants)",
+     "note": "Built 2026-11-16: the account button (logged in or out), the open menu (subscriber, non-subscriber, payment problem) and the logged-out slide-in panel. 7 variants. On Obituaries and BestReviews it has no search button. 2026-12-07: the button is named \"Account menu\" without the reader's name, and a page can add rows at the top of the menu (such as \"For You\").",
+     "component": "AccountMenu",
+     "status": "In system",
+     "updated": "2026-12-07"
     },
     {
      "name": "SearchBar",
      "where": "Menus and Parts, 456:5910",
      "status": "To add",
-     "note": "Exported 2026-10-30. The search button is drawn inside Masthead; the open field isn’t built."
+     "note": "The search button is drawn inside the Masthead; the open search field isn't built yet."
     },
     {
      "name": "Weather Bug",
      "where": "Menus and Parts, 654:10020",
-     "status": "To add",
-     "note": "Exported 2026-10-30; drawn inside Masthead. The temperature is a third-party widget and stays Helvetica (Karl, 2026-10-30)."
+     "status": "In system",
+     "note": "Built 2026-11-09: both Locations, one or two e-Edition links, every value from production (AccuWeather, third-party; Karl). The link labels change by market.",
+     "updated": "2026-11-09",
+     "component": "WeatherBug"
     },
     {
      "name": "Footer",
      "where": "Menus and Parts, 354:1282",
      "status": "In system",
      "note": "All 5 devices; production spacing kept on purpose. Legal links color/gray/200 since 2026-10-30 (contrast fix).",
-     "updated": "2026-10-30",
+     "updated": "2026-11-24",
      "component": "Footer"
     },
     {
@@ -707,8 +1033,8 @@
      "name": "Ad Blocks",
      "where": "Ads and Sponsored, 517:4304 (37 variants)",
      "status": "In system",
-     "note": "All 37 units; Mobile Adhesion close button and fixed position.",
-     "updated": "2026-10-30",
+     "note": "All 37 ad units, including the Mobile Adhesion bar at the bottom of phone screens, with its close button. Ads always sit under pop-up panels.",
+     "updated": "2026-12-10",
      "component": "AdBlocks"
     },
     {
@@ -753,7 +1079,7 @@
      "name": "The rest of its 21 component sets",
      "where": "Reader Dashboard v2.0 (PhXogWaQcnNSnQqxyRu4b2)",
      "status": "To review",
-     "note": "Full list when the file is read again with the Desktop Bridge plugin. A v2.1 upgrade is planned (open item 2)."
+     "note": "The full list comes when the Reader Dashboard file is reviewed. An upgrade to v2.1 is planned."
     }
    ],
    "note": "Audit not complete (Karl, 2026-10-29): this list comes from Reader-Dashboard-Library-Impact-Map.md (2026-09-02), not a full read of the file. It's good enough for now; review the whole file before building any of it."

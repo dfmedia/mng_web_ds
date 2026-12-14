@@ -29,10 +29,11 @@ function AdBlocks(props) {
       className: cx('mngds-ad-blocks', props.children ? 'mngds-ad-blocks--filled' : null, props.fixed && adhesion && 'mngds-ad-blocks--fixed', props.className),
       style: Object.assign({}, size, props.style),
       'data-ad-unit': name,
-      role: props.children ? undefined : 'img',
-      'aria-label': props.children ? undefined : (props['aria-label'] || 'Ad placeholder: ' + name)
+      'aria-label': undefined
     }),
-    props.children || h(React.Fragment, null,
+    /* The placeholder art carries role="img" and its name on an inner element (2026-12-10), so the close button sits
+       outside it (axe nested-interactive: an img can't hold a focusable control). No visual change. */
+    props.children || h('div', { className: 'mngds-ad-blocks__placeholder', role: 'img', 'aria-label': props['aria-label'] || 'Ad placeholder: ' + name },
       h('svg', { className: 'mngds-ad-blocks__x', viewBox: '0 0 100 100', preserveAspectRatio: 'none', 'aria-hidden': 'true', focusable: 'false' },
         h('line', { x1: 0, y1: 0, x2: 100, y2: 100, vectorEffect: 'non-scaling-stroke' }),
         h('line', { x1: 100, y1: 0, x2: 0, y2: 100, vectorEffect: 'non-scaling-stroke' })),

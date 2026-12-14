@@ -27,6 +27,11 @@ export interface BlocksLeadArticleCardProps extends React.HTMLAttributes<HTMLDiv
   /** Article URL: the headline becomes the link. */
   href?: string;
   target?: string;
+  /** Figma Show Subscriber Badge (2026-12-10): the Article Status Badge above the kicker. 'Subscriber' (or true) = Subscriber Only,
+   *  'Sponsored' = Sponsored content (the badge's other type); off by default. */
+  badge?: boolean | 'Subscriber' | 'Sponsored' | 'None';
+  /** Badge text; default the badge's own ('Subscriber Only' / 'Sponsored content'). */
+  badgeLabel?: React.ReactNode;
   /** Heading level of the headline. Default 2. */
   headingLevel?: 1 | 2 | 3 | 4 | 5 | 6;
 }

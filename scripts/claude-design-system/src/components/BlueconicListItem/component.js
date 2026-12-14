@@ -1,6 +1,6 @@
 /* Blueconic List Item (WordPress Elements, Homepage, 3704:40676): one numbered headline in the Blueconic Block, built raw
    in production's values (a Blueconic block, outside our WordPress themes; Karl 2026-11-02). Was "Most Popular List Item".
-   32px theme-primary number circle, 10px, then the headline (theme heading family, Bold 16, #000). 16px above, 5px below
+   32px theme-primary number circle, 10px, then the headline (theme heading family, SemiBold 16, #000). 16px above, 5px below
    (Bold Coastal). Device = production's breakpoint for the font metrics: (≤1039px) 17.07px line height, (≥1040px)
    16.94px with -0.32px letter spacing. The headline is the link when `href` is given. Fills its column. */
 function BlueconicListItem(props) {

@@ -114,6 +114,22 @@
         }
       }
     },
+    "450": {
+      "$value": {
+        "value": 36,
+        "unit": "px"
+      },
+      "$description": "36px. Added 2026-11-09 (Karl) for the section menu drawer: Subscribe Now and Sign Up side margins (production 35px).",
+      "$extensions": {
+        "com.mng": {
+          "figma": {
+            "file": "MNG Web Design System",
+            "collection": "Spacing & Radius",
+            "variable": "spacing/450"
+          }
+        }
+      }
+    },
     "500": {
       "$value": {
         "value": 40,
@@ -126,6 +142,22 @@
             "file": "MNG Web Design System",
             "collection": "Spacing & Radius",
             "variable": "spacing/500"
+          }
+        }
+      }
+    },
+    "600": {
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      },
+      "$description": "48px. Added 2026-11-09 (Karl) for the section menu drawer: space below the last row, above the newsletter divider (production 48px).",
+      "$extensions": {
+        "com.mng": {
+          "figma": {
+            "file": "MNG Web Design System",
+            "collection": "Spacing & Radius",
+            "variable": "spacing/600"
           }
         }
       }
@@ -154,7 +186,7 @@
         "value": 5,
         "unit": "px"
       },
-      "$description": "5px. Containers only: Reader Dashboard InLineMessage, modals, form fields, check boxes, status badge, masthead account dropdown. Not for buttons (buttons use radius/sm, 4px).",
+      "$description": "5px. Containers only: Reader Dashboard InLineMessage, modals, the check box hover / focus ring, status badge, masthead account dropdown. Not for buttons (radius/sm, 4px) or form fields and the check box square (radius/field, 3px).",
       "$extensions": {
         "com.mng": {
           "figma": {
@@ -177,6 +209,22 @@
             "file": "MNG Web Design System",
             "collection": "Spacing & Radius",
             "variable": "radius/lg"
+          }
+        }
+      }
+    },
+    "field": {
+      "$value": {
+        "value": 3,
+        "unit": "px"
+      },
+      "$description": "3px. Form fields: the outline of Form Field, Code Box and Search Field / Obituaries, the outer corners of a field's icon frame, and the check box square (Karl, 2026-11-04). Not for buttons (radius/sm, 4px) or containers (radius/utility, 5px).",
+      "$extensions": {
+        "com.mng": {
+          "figma": {
+            "file": "MNG Web Design System",
+            "collection": "Spacing & Radius",
+            "variable": "radius/field"
           }
         }
       }

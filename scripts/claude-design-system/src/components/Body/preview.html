@@ -1,0 +1,26 @@
+<!-- @dsCard group="Core" height=2300 subtitle="Figma: Body · 10 variants (Content)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Body</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}
+.demo-col{width:324px;background:var(--mng-color-gray-max);}
+.demo-fixed{height:500px;display:flex;flex-direction:column;}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  var CONTENTS = ['Log In', 'Register', 'Social One Tap', 'Reset 1 Email · Link', 'Reset 1 Email · Code', 'Reset 2 Link sent', 'Reset 3 New password', 'Reset 4 Password updated', 'Reset Alt Enter code', 'Loading'];
+  function col(x, cls) { return h('div', { className: 'demo-col' + (cls ? ' ' + cls : '') }, x); }
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(I.SpecimenSection, { title: 'Content', note: '324px, 16px padding and gaps. Headings, the OR divider and copy Noto Sans 14 (no 12px text on mobile). Each body hugs its content here; in the panel it gets the space between the header and footer and scrolls.' },
+      h(I.Specimen, { columns: 3, items: CONTENTS.map(function (c) { return { label: 'Content=' + c, node: col(h(NS.Body, { content: c })) }; }) })),
+    h(I.SpecimenSection, { title: 'Error banner and scroll indicator', note: 'Show error banner: one slot (Log In and Register: below the OR divider; Social One Tap: between the heading and the buttons). The scroll indicator shows by itself when the content is taller than the body (here Register in a 500px panel body).' },
+      h(I.Specimen, { items: [
+        { label: 'Log In · Show error banner', node: col(h(NS.Body, { content: 'Log In', showErrorBanner: true })) },
+        { label: 'Social One Tap · Show error banner', node: col(h(NS.Body, { content: 'Social One Tap', showErrorBanner: true })) },
+        { label: 'Register in a 500px body (scrolls)', node: col(h(NS.Body, { content: 'Register' }), 'demo-fixed') } ] })),
+    h(I.SpecimenSection, { title: 'While the main button waits', note: 'waiting: every control in the body is disabled; the sign-in buttons show Button Social-Login State=Disabled.' },
+      h(I.Specimen, { items: [ { label: 'Log In · waiting', node: col(h(NS.Body, { content: 'Log In', waiting: true })) } ] }))));
+</script>
+</body>
+</html>

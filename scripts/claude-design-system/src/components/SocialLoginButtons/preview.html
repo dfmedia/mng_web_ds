@@ -1,0 +1,23 @@
+<!-- @dsCard group="Core" height=520 subtitle="Figma: Social buttons · 2 variants (Layout)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>SocialLoginButtons</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}
+.demo-col{width:292px;}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  function col(x) { return h('div', { className: 'demo-col' }, x); }
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(I.SpecimenSection, { title: 'Layout', note: 'Button Social-Login, Brand = Apple, Facebook, Google. Full width: stacked, 8px apart, filling the 292px column (Body Log In and Register). Icons only: 40px circles in a centered row, 16px apart (the Regiwall). Labels stay sentence case.' },
+      h(I.Specimen, { items: [
+        { label: 'Layout=Full width', node: col(h(NS.SocialLoginButtons, {})) },
+        { label: 'Layout=Icons only', node: col(h(NS.SocialLoginButtons, { layout: 'Icons only' })) } ] })),
+    h(I.SpecimenSection, { title: 'While the panel waits for a response', note: 'Every button disabled: Button Social-Login State=Disabled (Karl, 2026-12-08).' },
+      h(I.Specimen, { items: [
+        { label: 'Full width, disabled', node: col(h(NS.SocialLoginButtons, { disabled: true })) },
+        { label: 'Icons only, disabled', node: col(h(NS.SocialLoginButtons, { layout: 'Icons only', disabled: true })) } ] }))));
+</script>
+</body>
+</html>

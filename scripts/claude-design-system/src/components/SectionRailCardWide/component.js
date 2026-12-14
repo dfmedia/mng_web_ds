@@ -12,7 +12,7 @@ function SectionRailCardWide(props) {
   });
   return h('div', root,
     h('div', { className: 'mngds-section-rail-card-wide__header' },
-      h(SectionTitleEyebrow, { style: 'Underline', chevron: true, title: props.title != null ? props.title : 'Section Title', href: props.href,
+      h(SectionTitleEyebrow, { chevron: true, title: props.title != null ? props.title : 'Section Title', href: props.href,
         className: 'mngds-section-rail-card-wide__title' })),
     h(FeatureListContentBlock, { device: figmaDevice, feature: props.feature, items: props.items, headingLevel: props.headingLevel }));
 }

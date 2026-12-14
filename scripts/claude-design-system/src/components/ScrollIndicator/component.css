@@ -1,0 +1,12 @@
+/* Track: 4px wide, inset 4px (spacing/050) from the parent's top, bottom and right; the parent is position: relative. */
+.mngds-scroll-indicator {
+  position: absolute; top: var(--mng-spacing-050); bottom: var(--mng-spacing-050); right: var(--mng-spacing-050);
+  width: var(--mng-scroll-indicator-base-root-width); display: flex; flex-direction: column; pointer-events: none;
+}
+.mngds-scroll-indicator__thumb {
+  display: block; width: var(--mng-scroll-indicator-base-thumb-width); height: var(--mng-scroll-indicator-base-thumb-height);
+  background: var(--mng-scroll-indicator-base-thumb-background); border-radius: var(--mng-scroll-indicator-base-thumb-border-radius);
+}
+.mngds-scroll-indicator--middle { justify-content: center; }
+.mngds-scroll-indicator--bottom { justify-content: flex-end; }
+.mngds-scroll-indicator--live .mngds-scroll-indicator__thumb { position: absolute; left: 0; }

@@ -433,6 +433,20 @@
             "figmaStyle": "SemiBold"
           }
         }
+      },
+      "extrabold": {
+        "$value": 800,
+        "$description": "Weight 800 (ExtraBold). Production's CSS asks for 800 on the Trending label (.trending-bar-wrapper > p) and a few template elements; Karl, 2026-12-04: use 800 where production asks for it.",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Type Primitives",
+              "variable": "font/weight/extrabold"
+            },
+            "figmaStyle": "ExtraBold"
+          }
+        }
       }
     }
   },

@@ -125,6 +125,7 @@
   --mng-breakpoint-wordpress-grid-m: 800px;
   --mng-breakpoint-wordpress-grid-l: 1040px;
   --mng-breakpoint-wordpress-grid-xl: 1280px;
+  --mng-shadow-masthead: 0px 3px 3px 0px rgba(0, 0, 0, 0.25);
 }
 
 /* One class per complete editorial style. */

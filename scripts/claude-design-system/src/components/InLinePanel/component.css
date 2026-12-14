@@ -1,0 +1,16 @@
+/* InLine Panel: color/gray/max, 1px color/gray/500 border inside, radius/utility (5px). Padding 24 / 16
+   (Desktop / Mobile), title to content 16 / 8. Title Noto Sans Bold 20, color/gray/min (18.4:1 on white). */
+.mngds-inline-panel {
+  position: relative; box-sizing: border-box; width: 100%;
+  background: var(--mng-color-gray-max); border: 1px solid var(--mng-color-gray-500); border-radius: var(--mng-radius-utility);
+  --ilp-pad: var(--mng-spacing-300); --ilp-gap: var(--mng-spacing-200);
+}
+.mngds-inline-panel--mobile { --ilp-pad: var(--mng-spacing-200); --ilp-gap: var(--mng-spacing-100); }
+.mngds-inline-panel__contents { display: flex; flex-direction: column; gap: var(--ilp-gap); padding: calc(var(--ilp-pad) - 1px); }
+.mngds-inline-panel__title {
+  margin: 0; font-family: var(--mng-font-family-noto-sans), sans-serif; font-weight: var(--mng-font-weight-bold);
+  font-size: var(--mng-font-size-20); line-height: normal; color: var(--mng-color-gray-min); outline: none;
+}
+/* The title row keeps room for the close: 40px less the padding (16 / 24). */
+.mngds-inline-panel--close .mngds-inline-panel__title { padding-right: calc(40px - var(--ilp-pad)); }
+.mngds-inline-panel__close { position: absolute; top: 0; right: 0; }

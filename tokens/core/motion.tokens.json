@@ -1,0 +1,179 @@
+{
+  "$description": "MNG Web Design System motion: durations and easing curves. Generated from the Figma \"Motion\" collection; never edit by hand. Durations are named by value (ms). With prefers-reduced-motion, each component says what stops or slows.",
+  "motion": {
+    "duration": {
+      "$type": "duration",
+      "150": {
+        "$value": {
+          "value": 150,
+          "unit": "ms"
+        },
+        "$description": "150ms. Card hover: the Blocks cards' border and shadow (ease). Added 2026-12-10 (Karl, For You).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Motion",
+              "variable": "motion/duration/150"
+            }
+          }
+        }
+      },
+      "250": {
+        "$value": {
+          "value": 250,
+          "unit": "ms"
+        },
+        "$description": "250ms. Push navigation drawer and the account menu panel slide; Tab Nav scroll (ease-in-out). Added 2026-12-10 (Karl, For You).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Motion",
+              "variable": "motion/duration/250"
+            }
+          }
+        }
+      },
+      "560": {
+        "$value": {
+          "value": 560,
+          "unit": "ms"
+        },
+        "$description": "560ms. BestReviews nav dropdown panel pull-down (motion/easing/panel). Added 2026-12-10 (Karl, For You).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Motion",
+              "variable": "motion/duration/560"
+            }
+          }
+        }
+      },
+      "800": {
+        "$value": {
+          "value": 800,
+          "unit": "ms"
+        },
+        "$description": "800ms. One Spinner turn (linear). Added 2026-12-10 (Karl, For You).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Motion",
+              "variable": "motion/duration/800"
+            }
+          }
+        }
+      },
+      "2000": {
+        "$value": {
+          "value": 2000,
+          "unit": "ms"
+        },
+        "$description": "2000ms. Loading dots: one cycle of the three dots after a loading message; also one Spinner turn with reduced motion. Added 2026-12-10 (Karl, For You).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Motion",
+              "variable": "motion/duration/2000"
+            }
+          }
+        }
+      },
+      "3000": {
+        "$value": {
+          "value": 3000,
+          "unit": "ms"
+        },
+        "$description": "3000ms. Newspaper pulse: one cycle (ease-in-out). Added 2026-12-10 (Karl, For You).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Motion",
+              "variable": "motion/duration/3000"
+            }
+          }
+        }
+      }
+    },
+    "easing": {
+      "$type": "cubicBezier",
+      "ease": {
+        "$value": [
+          0.25,
+          0.1,
+          0.25,
+          1
+        ],
+        "$description": "Cubic Bézier control points x1, y1, x2, y2. CSS ease. Card hover (Blocks cards). Added 2026-12-10 (Karl, For You).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Motion",
+              "variable": "motion/easing/ease"
+            }
+          }
+        }
+      },
+      "ease-in-out": {
+        "$value": [
+          0.42,
+          0,
+          0.58,
+          1
+        ],
+        "$description": "Cubic Bézier control points x1, y1, x2, y2. CSS ease-in-out. Push navigation, account menu slide, newspaper pulse. Added 2026-12-10 (Karl, For You).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Motion",
+              "variable": "motion/easing/ease-in-out"
+            }
+          }
+        }
+      },
+      "linear": {
+        "$value": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "$description": "Cubic Bézier control points x1, y1, x2, y2. CSS linear. Spinner turn. Added 2026-12-10 (Karl, For You).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Motion",
+              "variable": "motion/easing/linear"
+            }
+          }
+        }
+      },
+      "panel": {
+        "$value": [
+          0.2,
+          0.7,
+          0.2,
+          1
+        ],
+        "$description": "Cubic Bézier control points x1, y1, x2, y2. cubic-bezier(.2, .7, .2, 1): the BestReviews nav dropdown panel pull-down (fast start, soft stop). Added 2026-12-10 (Karl, For You).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Motion",
+              "variable": "motion/easing/panel"
+            }
+          }
+        }
+      }
+    }
+  }
+}

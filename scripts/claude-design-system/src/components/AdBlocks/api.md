@@ -15,6 +15,6 @@ h(AdBlocks, { name: 'Mobile Adhesion 320x50', fixed: true })   // sticky at the 
 | `children` | the real ad; replaces the placeholder art | |
 | `device` | Figma Device, documentation only | |
 
-The box is exactly the unit's size and never scales (`max-width: 100%` only stops it overflowing a narrower column). The placeholder is `role="img"` with an "Ad placeholder: <name>" label.
+The box is exactly the unit's size and never scales (`max-width: 100%` only stops it overflowing a narrower column). The placeholder art inside the box is `role="img"` with an "Ad placeholder: <name>" label (`aria-label` overrides it); the Mobile Adhesion close button sits beside it, not inside it.
 
 **Which unit where:** full-width slots use 970x250 at 800px and up, 728x90 at 640–799px and 320x50 (360) or 320x100 (340) below; right-rail cubes are 300x600 / 300x1050 at 800px and up and 300x250 below; Mobile Adhesion is 728x90 at 640–799px and 320x50 below 640px. Readers with an ad-free subscription get no ad slots.

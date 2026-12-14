@@ -1,4 +1,4 @@
-<!-- @dsCard group="WordPress Elements" height=2045 subtitle="Figma: Blocks Article Row · 9 variants (State × Device) + Show Gallery Icon" -->
+<!-- @dsCard group="WordPress Elements" height=2500 subtitle="Figma: Blocks Article Row · 9 variants (State × Device) + Show Gallery Icon" -->
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><title>BlocksArticleRow</title>
@@ -11,13 +11,14 @@
   var notes = {
     Mobile: 'Below 640px: 90×54 image pinned top-left (white space below it), Small badge, 12px body padding. Built at 340px.',
     Tablet: '640px and up (768 template): 220px image filling the row height (min 132), Large badge, 16px body padding. Built at 720px.',
-    Desktop: '640px and up (1280 template): same as Tablet. Built at 848px.'
+    Desktop: '640px and up (1280 template): same as Tablet. Built at 848px. Hover (every Device): border + 1px ring and headline in color/theme/primary, plus shadow/md; border and shadow ease 150ms (none with reduced motion).'
   };
   function section(dev) {
     var items = ['Default', 'Hover', 'Focus'].map(function (st) {
       return { label: st + ' / ' + dev, width: widths[dev] + 32, node: h(NS.BlocksArticleRow, { device: dev, state: st }) };
     });
     if (dev === 'Mobile') items.push({ label: 'Default / Mobile, Show Gallery Icon = false', width: widths[dev] + 32, node: h(NS.BlocksArticleRow, { device: dev, showGalleryIcon: false }) });
+    items.push({ label: 'Default / ' + dev + ', Show Subscriber Badge (badge)', width: widths[dev] + 32, node: h(NS.BlocksArticleRow, { device: dev, badge: 'Subscriber' }) });
     return h(I.SpecimenSection, { key: dev, title: 'Device=' + dev, note: notes[dev] }, h(I.Specimen, { items: items }));
   }
   ReactDOM.createRoot(document.getElementById('root')).render(h('div', null, section('Mobile'), section('Tablet'), section('Desktop')));

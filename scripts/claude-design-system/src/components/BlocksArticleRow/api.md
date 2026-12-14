@@ -19,6 +19,8 @@ h('div', { style: { display: 'flex', flexDirection: 'column', gap: 'var(--mng-sp
 | `time`, `dateTime` | relative time text; ISO time | `'3 days ago'` |
 | `image`, `imageAlt` | URL (cover); alt text | placeholder |
 | `href`, `target` | renders the row as one `<a>` | |
+| `badge` | `'Subscriber'` (or `true`), `'Sponsored'`: Article Status Badge above the kicker, 8px (`spacing/100`) apart (Figma Show Subscriber Badge) | off |
+| `badgeLabel` | badge text | the badge's own |
 | `headingLevel` | 1–6 | `3` |
 | `galleryLabel` | badge's accessible name; `null` = decorative | `'Photo gallery'` |
 

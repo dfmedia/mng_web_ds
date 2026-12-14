@@ -18,13 +18,13 @@
     { label: 'Underline / Show Subhead, Show Info off', white: true, node: h(S, { style: 'Underline', chevron: false, showSubhead: true, showInfo: false, title: 'While You Were Away' }) }
   ];
   var themes = [['bold-coastal', 'Bold Coastal: Noto Sans 20 / 400'], ['measured-vibrant', 'Measured Vibrant: Noto Sans 17 / 700'], ['modern-earthy', 'Modern Earthy: Noto Serif 21 / 400']].map(function (t) {
-    return { label: t[1], white: true, node: h('div', { 'data-theme': t[0] }, h(S, { style: 'Underline', chevron: false, showSubhead: true, title: 'While You Were Away' })) };
+    return { label: t[1] + ' · look from the theme', white: true, node: h('div', { 'data-theme': t[0] }, h(S, { chevron: false, showSubhead: true, title: 'While You Were Away' })) };
   });
   ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
     h(I.SpecimenSection, { title: 'Style', note: 'Defaults: Chevron on, Show Subhead off. Underline: color/gray/100 title, 22px line height, 2px color/theme/primary underline as wide as the title. Bold: color/theme/primary title, no underline.' },
       h(I.Specimen, { items: variants })),
     h(I.SpecimenSection, { title: 'Boolean and text properties' }, h(I.Specimen, { items: options })),
-    h(I.SpecimenSection, { title: 'Theme eyebrow type (font/theme/eyebrow-family, -size, -weight)', note: 'Each sample is forced to its theme with data-theme.' },
+    h(I.SpecimenSection, { title: 'Theme eyebrow type and look (no style passed)', note: 'Each sample is forced to its theme with data-theme. The look (Underline or Bold) comes from the theme too: src/theme-looks.json, Underline in all three today (Figma WordPress Elements 3634:49477).' },
       h(I.Specimen, { items: themes }))));
 </script>
 </body>

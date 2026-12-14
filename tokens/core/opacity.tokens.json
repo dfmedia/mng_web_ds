@@ -1,0 +1,32 @@
+{
+  "$description": "MNG Web Design System opacity. Generated from the Figma \"Opacity\" collection; never edit by hand. Numbers from 0 to 1; use them with a color (overlays: color/gray/black at opacity.50).",
+  "opacity": {
+    "$type": "number",
+    "33": {
+      "$value": 0.33,
+      "$description": "33%: the newspaper pulse's low point (Loading Animation page, Newspaper pulse: \"fades to about a third\"). Added 2026-12-10 (Karl, For You).",
+      "$extensions": {
+        "com.mng": {
+          "figma": {
+            "file": "MNG Web Design System",
+            "collection": "Opacity",
+            "variable": "opacity/33"
+          }
+        }
+      }
+    },
+    "50": {
+      "$value": 0.5,
+      "$description": "50%: black overlays behind modals and the push navigation drawer (production body::before and the modal overlay, black 50%). Use with color/gray/black. Added 2026-12-10 (Karl, For You).",
+      "$extensions": {
+        "com.mng": {
+          "figma": {
+            "file": "MNG Web Design System",
+            "collection": "Opacity",
+            "variable": "opacity/50"
+          }
+        }
+      }
+    }
+  }
+}

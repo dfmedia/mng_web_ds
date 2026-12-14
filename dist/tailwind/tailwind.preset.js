@@ -24,7 +24,8 @@ const preset = {
           "panel": "#f1f1f1"
         },
         "surface": {
-          "nav-panel": "#fbfbfb"
+          "nav-panel": "#fbfbfb",
+          "overlay": "rgba(0, 0, 0, 0.33)"
         },
         "tributes": {
           "primary-lighter": "#f15f87",
@@ -33,7 +34,7 @@ const preset = {
           "primary-dark": "#770000",
           "primary-darker": "#4d0000",
           "secondary": "#b3bc9c",
-          "tertiary": "#3a252b",
+          "tertiary": "#2d84bb",
           "tan": "#a39c8a",
           "tan-light": "#e8e6e2"
         },
@@ -104,7 +105,8 @@ const preset = {
         "regular": "400",
         "bold": "700",
         "medium": "500",
-        "semibold": "600"
+        "semibold": "600",
+        "extrabold": "800"
       },
       "spacing": {
         "mng-050": "4px",
@@ -114,17 +116,40 @@ const preset = {
         "mng-250": "20px",
         "mng-300": "24px",
         "mng-400": "32px",
-        "mng-500": "40px"
+        "mng-450": "36px",
+        "mng-500": "40px",
+        "mng-600": "48px"
       },
       "borderRadius": {
         "sm": "4px",
         "utility": "5px",
-        "lg": "8px"
+        "lg": "8px",
+        "field": "3px"
       },
       "boxShadow": {
         "mng-sm": "0px 4px 4px 0px rgba(0, 0, 0, 0.25)",
         "mng-md": "0px 4px 8px 0px rgba(0, 0, 0, 0.2)",
-        "mng-lg": "0px 8px 16px 0px rgba(0, 0, 0, 0.2)"
+        "mng-lg": "0px 8px 16px 0px rgba(0, 0, 0, 0.2)",
+        "mng-sticky": "0px 0px 8px 0px rgba(0, 0, 0, 0.25)",
+        "mng-masthead": "0px 3px 3px 0px rgba(0, 0, 0, 0.25)"
+      },
+      "opacity": {
+        "mng-33": "0.33",
+        "mng-50": "0.5"
+      },
+      "transitionDuration": {
+        "mng-150": "150ms",
+        "mng-250": "250ms",
+        "mng-560": "560ms",
+        "mng-800": "800ms",
+        "mng-2000": "2000ms",
+        "mng-3000": "3000ms"
+      },
+      "transitionTimingFunction": {
+        "mng-ease": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+        "mng-ease-in-out": "cubic-bezier(0.42, 0, 0.58, 1)",
+        "mng-linear": "cubic-bezier(0, 0, 1, 1)",
+        "mng-panel": "cubic-bezier(0.2, 0.7, 0.2, 1)"
       },
       "screens": {
         "fold": "340px",

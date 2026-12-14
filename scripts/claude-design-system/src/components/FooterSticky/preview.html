@@ -1,0 +1,22 @@
+<!-- @dsCard group="Core" height=620 subtitle="Figma: Footer STICKY · 1 component" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>FooterSticky</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}
+.demo-col{width:324px;}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  function col(x) { return h('div', { className: 'demo-col' }, x); }
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h(I.SpecimenSection, { title: 'Footer STICKY', note: 'Main button (Button Tertiary while every field is empty, Primary once one has a value), "Need an account?" + Button Linkstyle, and the Terms row (color/gray/200, links color/gray/max, 6.5:1). Compact mode: the main button only.' },
+      h(I.Specimen, { items: [
+        { label: 'Every field empty (Tertiary)', node: col(h(NS.FooterSticky, {})) },
+        { label: 'A field has a value (Primary)', node: col(h(NS.FooterSticky, { hasInput: true })) },
+        { label: 'Waiting for a response', node: col(h(NS.FooterSticky, { hasInput: true, loading: true, loadingLabel: 'Logging In…' })) },
+        { label: 'Password reset (no link row)', node: col(h(NS.FooterSticky, { mainLabel: 'Send Link', showLink: false })) },
+        { label: 'Compact mode', node: col(h(NS.FooterSticky, { compact: true, hasInput: true })) } ] })));
+</script>
+</body>
+</html>

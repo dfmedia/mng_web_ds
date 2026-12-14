@@ -15,9 +15,14 @@
 // Dashboard Typography is skipped until Reader Dashboard tokens are added to core.
 // Effect styles named shadow/* (2026-10-26) are returned as effectStyles: one drop shadow per style, raw values plus
 // the variables bound to them (e.g. offsetY -> spacing/050).
-// shadow/masthead lives in WordPress Elements, not this file, so it isn't read here.
+// shadow/masthead lives in WordPress Elements (2026-12-10): run this same script there too. In WordPress Elements it
+// returns only that file's shadow/* effect styles, with their own summary; pass the result to save-snapshot.py with
+// --wordpress <file>.
+// STRING variables (Motion's easing curves, 2026-12-10) are returned as they are.
 const SEND = 'summary';
-const cols = await figma.variables.getLocalVariableCollectionsAsync();
+const WORDPRESS_FILE = 'b1iZxkFwtAYq9rElmnCAzd';
+const wordpress = figma.fileKey === WORDPRESS_FILE;
+const cols = wordpress ? [] : await figma.variables.getLocalVariableCollectionsAsync();
 const hex = c => '#' + [c.r, c.g, c.b].map(x => Math.round(x * 255).toString(16).padStart(2, '0')).join('') +
   (c.a !== undefined && c.a < 1 ? '@' + Math.round(c.a * 1000) / 1000 : '');
 const out = {};
@@ -69,6 +74,7 @@ const cyrb53 = (str) => {
   h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507); h2 ^= Math.imul(h1 ^ (h1 >>> 13), 3266489909);
   return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(16).padStart(14, '0');
 };
+if (wordpress) return { summary: { file: figma.fileKey, effectStyles: { count: Object.keys(effectStyles).length, hash: cyrb53(canon(effectStyles)) } }, effectStyles };
 const summary = { file: figma.fileKey, collections: {}, effectStyles: null };
 for (const [name, arr] of Object.entries(out)) summary.collections[name] = { count: arr.length, hash: cyrb53(canon(arr)) };
 summary.effectStyles = { count: Object.keys(effectStyles).length, hash: cyrb53(canon(effectStyles)) };

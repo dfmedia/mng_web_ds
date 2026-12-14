@@ -19,7 +19,7 @@
   font-weight: var(--mng-blueconic-list-item-base-bullet-number-number-font-weight);
   line-height: var(--mng-blueconic-list-item-base-bullet-number-number-line-height);
 }
-/* Headline: theme heading family Bold 16, color/gray/black (21:1), 5px below (Bold Coastal's span padding). */
+/* Headline: theme heading family SemiBold 16 (Karl, 2026-12-03), color/gray/black (21:1), 5px below (Bold Coastal's span padding). */
 .mngds-blueconic-list-item__headline {
   flex: 1 1 0; min-width: 0;
   padding-bottom: var(--mng-blueconic-list-item-base-headline-container-padding-bottom);

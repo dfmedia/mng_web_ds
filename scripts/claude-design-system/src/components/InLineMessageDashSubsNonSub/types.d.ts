@@ -10,6 +10,12 @@ export interface InLineMessageDashSubsNonSubProps extends React.HTMLAttributes<H
   onButtonClick?: (e: React.MouseEvent) => void;
   /** Makes the button a link. */
   buttonHref?: string;
+  /** Second action (2026-12-10): a Button Linkstyle 8px under the button, both centered, e.g. 'Log In'. Hidden when not given.
+   *  Label color/theme/primary-dark on gray/600. Same layout as MessageBox `link` (Figma: Message box, Show link). */
+  linkLabel?: string;
+  /** Makes the second action a link. */
+  linkHref?: string;
+  onLinkClick?: (e: React.MouseEvent) => void;
   /** Renders the title as a heading of this level (h2–h6); default a paragraph. */
   headingLevel?: 2 | 3 | 4 | 5 | 6;
 }
