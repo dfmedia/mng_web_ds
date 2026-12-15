@@ -109,9 +109,9 @@
         "set": "Button Primary"
       },
       "variants": 36,
-      "instances": 135,
+      "instances": 402,
       "knownIssues": 0,
-      "exported": "2026-12-04"
+      "exported": "2026-12-15"
     },
     {
       "slug": "button-secondary",

@@ -3,8 +3,7 @@
   position: relative; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; margin: 0;
   min-height: var(--mng-button-primary-base-button-min-height);
   padding: var(--mng-button-primary-base-button-padding-top) var(--mng-button-primary-base-button-padding-right) var(--mng-button-primary-base-button-padding-bottom) var(--mng-button-primary-base-button-padding-left);
-  border: 0; /* Figma's 1px stroke is inside the button: drawn as an inset shadow so sizes match Figma */
-  box-shadow: inset 0 0 0 var(--mng-button-primary-base-button-border-width) var(--mng-button-primary-state-default-button-border-color);
+  border: 0; box-shadow: none; /* no border in any state but Disabled (Karl, 2026-12-15; production has none) */
   border-radius: var(--mng-button-primary-base-button-border-radius);
   background: var(--mng-button-primary-state-default-button-background);
   text-decoration: none; cursor: pointer; font: inherit; outline: none;
@@ -30,7 +29,6 @@
 /* Loading (Karl, 2026-11-24): 20px Spinner 8px before the waiting label; no hover / pressed change. */
 .mngds-button-primary__button.is-loading, .mngds-button-primary__button.is-loading:hover, .mngds-button-primary__button.is-loading:active {
   background: var(--mng-button-primary-state-loading-button-background); cursor: progress;
-  box-shadow: inset 0 0 0 var(--mng-button-primary-base-button-border-width) var(--mng-button-primary-state-loading-button-border-color);
 }
 .mngds-button-primary__button.is-loading .mngds-button-primary__content { gap: var(--mng-button-primary-state-loading-button-content-gap); }
 .mngds-button-primary__button.is-loading .mngds-button-primary__label { color: var(--mng-button-primary-state-loading-button-content-label-color); }
@@ -39,7 +37,8 @@
 .mngds-button-primary__button:disabled, .mngds-button-primary__button.is-disabled,
 .mngds-button-primary__button.is-disabled:hover, .mngds-button-primary__button.is-disabled:active {
   background: var(--mng-button-primary-state-disabled-button-background); cursor: not-allowed; outline: none;
-  box-shadow: inset 0 0 0 var(--mng-button-primary-base-button-border-width) var(--mng-button-primary-state-disabled-button-border-color);
+  /* Figma's 1px stroke is inside the button: drawn as an inset shadow so sizes match Figma */
+  box-shadow: inset 0 0 0 var(--mng-button-primary-state-disabled-button-border-width) var(--mng-button-primary-state-disabled-button-border-color);
 }
 .mngds-button-primary__button.is-disabled .mngds-button-primary__label { color: var(--mng-button-primary-state-disabled-button-content-label-color); }
 .mngds-button-primary__button.is-disabled .mngds-button-primary__icon { color: var(--mng-button-primary-state-disabled-button-content-icon-left-icon-color); }

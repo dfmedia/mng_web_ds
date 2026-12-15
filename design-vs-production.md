@@ -1591,7 +1591,7 @@ A device-signal CSS class is added client-side (confirmed not server-side) sligh
 
 **Weather row (below 1040px):** not drift. It's the AccuWeather widget, which we don't control, so the design matches production exactly with raw values (Karl, 2026-11-09): padding 0 15px 5px; temperature Helvetica Bold 16 / 16px with a 26.41px icon, top-aligned, the pair centered on the date column; date Noto Sans SemiBold 15 / 16px, 12px to the right; e-Edition link Noto Sans Medium 12 / 12.8px, 10.87px below the date (production: `margin-top: 5.5%` of the 197.6px column); 60.7px tall. Measured on Denver Post and Morning Call. Several markets show two links (a second, evening edition); the design has both (Weather Bug `Evening e-Edition` = Off / On), and the masthead's weather block matches production exactly too.
 
-**Action needed:** `#pushnav > li` 36px tall with the text vertically centered; 16px left padding on rows and the Home link, 32px on sub-items; the toggle as in the design, a deliberate design choice (XL-Desktop: 8px padding, 40px icon target, label 20px after the icon, 16px SemiBold; below desktop: icon centered in a 64px box); Subscribe Now and Sign Up as Button Primary (40px tall) with their edges 44px from the drawer edge (212px wide); newsletter 16px above the prompt at desktop and 32px below 1040px, 16px below the button; `text-transform: capitalize` on row and sub-item labels.
+**Action needed:** `#pushnav > li` 36px tall with the text vertically centered; 16px left padding on rows and the Home link, 32px on sub-items; the toggle as in the design, a deliberate design choice (XL-Desktop: 8px padding, 40px icon target, label 20px after the icon, 16px SemiBold; below desktop: icon centered in a 64px box); Subscribe Now and Sign Up as Button Primary (40px tall, no border: `.sign-up-button` has a 1px or 2px border today, see 16.6) with their edges 44px from the drawer edge (212px wide); newsletter 16px above the prompt at desktop and 32px below 1040px, 16px below the button; `text-transform: capitalize` on row and sub-item labels.
 
 **Status:** Open. Added 2026-11-06; rewritten 2026-11-09 after the five-width check; toggle, label and weather row updated later on 2026-11-09 (Karl). Team: CMS.
 
@@ -1971,16 +1971,17 @@ Everything else matches: one column at every width (capped at 540px below 640px,
 **Design:** built to match production (Karl, 2026-10-30; values rounded to the nearest multiple of 4 / 8 and its token): 32px above the prompt, 12px to the button, 16px below, the same at every width; prompt Bold 15 / 16px in `font/theme/small-headline-family`, `color/gray/min`; block `color/gray/600`; the button is Button Primary on every theme (Karl).
 
 **Production (still different):**
-- **Button:** an uppercase "SIGN UP" link, Noto Sans 600, 15px with 12.19 / 15.94px padding (41px tall) and a 1px rgba(0,0,0,.15) border on Bold Coastal; 13px with 10.56 / 13.81px padding (38px tall) on Measured Vibrant; outlined on Modern Earthy (transparent, 2px primary border, primary text, 43px tall). The design is Button Primary: filled `color/theme/primary`, white Noto Sans Bold 16px Title Case "Sign Up", 40px.
+- **Button:** an uppercase "SIGN UP" link, Noto Sans 600, 15px with 12.19 / 15.94px padding (41px tall) and a 1px rgba(0,0,0,.15) border on Bold Coastal; 13px with 10.56 / 13.81px padding (38px tall) on Measured Vibrant; outlined on Modern Earthy (transparent, 2px primary border, primary text, 43px tall). The design is Button Primary: filled `color/theme/primary`, no border, white Noto Sans SemiBold 16px Title Case "Sign Up", 40px.
+- **Border** (checked again 2026-12-15 on all 6 review sites, `.sign-up-button` in the section menu drawer and the Latest Headlines "SIGN UP"): 1px rgba(0,0,0,.15) on ocregister and denverpost, 1px `--primary-dark` on chicagotribune and orlandosentinel, 2px `--primary` on canoncitydailyrecord and mcall. Button Primary has no border in any state but Disabled (Karl, 2026-12-15; its old 1px `color/theme/primary-dark` stroke was removed because the main CTA, Subscribe Now, has none on every site).
 - **Block color:** #F1EFEB on Bold Coastal (matches `color/gray/600`), #F5F3F0 on Measured Vibrant, #ECEDE7 on Modern Earthy.
 - **Prompt color:** #0A0908 (Bold Coastal), #1F1E1C (Measured Vibrant), #141414 (Modern Earthy, matches). The design is `color/gray/min` (#141414).
 - The prompt text is set per site ("Get the latest news delivered daily!" on ocregister, "Sign up for Newsletters and Alerts" on denverpost, "Sign up for email newsletters" on the other four). Content, not a fix.
 
 Everything else matches: spacing (16px `li` padding + 16px block padding, 12px prompt margin), the prompt's family, size, weight and 16px line height, centered text. The theme rule `.newsletter-simple .newsletter-item { padding: 1em 0 }` below 1040px is overridden inside Latest Headlines (0 at 900 and 700px), so the block has no breakpoint there.
 
-**Fix:** make the Sign Up link the Button Primary style on every theme (Title Case, 16px SemiBold, 8px / 16px padding, 40px tall, `color/theme/primary` fill); set the block to `color/gray/600` and the prompt to `color/gray/min` on every theme.
+**Fix:** make the Sign Up link the Button Primary style on every theme (Title Case, 16px SemiBold, 8px / 16px padding, 40px tall, `color/theme/primary` fill, `border: 0`); set the block to `color/gray/600` and the prompt to `color/gray/min` on every theme.
 
-**Status:** Open. Added 2026-11-02.
+**Status:** Open. Added 2026-11-02; border added 2026-12-15 (Button Primary has none).
 
 ### 16.7 Section rails (Section Rail Card Narrow / Wide, Horizontal Feature Card, Headline List Item) — per-theme grays and raw values
 
