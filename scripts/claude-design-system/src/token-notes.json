@@ -25,7 +25,7 @@
   "color.theme.primary-lighter": "Theme primary ramp, lighter step.",
   "color.theme.primary-light": "Theme primary ramp, light step: Button Primary hover and pressed fill.",
   "color.theme.primary": "The theme's brand color: Button Primary fill, links, kickers, active tab, card hover border and headline, eyebrow underline.",
-  "color.theme.primary-dark": "Theme primary ramp, dark step: Button Primary border.",
+  "color.theme.primary-dark": "Theme primary ramp, dark step: links on gray/600 containers, the Bold Coastal share buttons' bottom border. (Button Primary's border until 2026-12-15; it has none now.)",
   "color.theme.primary-darker": "Theme primary ramp, darker step.",
   "color.theme.secondary": "Theme secondary accent. Fills only, never text on white.",
   "color.theme.tertiary": "Theme tertiary accent. Fills only, never text on white.",

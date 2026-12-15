@@ -11,7 +11,7 @@
       },
       "production": null,
       "layer": "core",
-      "exported": "2026-12-04"
+      "exported": "2026-12-15"
     }
   },
   "button-primary": {
@@ -24,17 +24,6 @@
             "com.mng": {
               "figma": {
                 "variable": "Colors/color/theme/primary"
-              }
-            }
-          }
-        },
-        "border-color": {
-          "$type": "color",
-          "$value": "{color.theme.primary-dark}",
-          "$extensions": {
-            "com.mng": {
-              "figma": {
-                "variable": "Colors/color/theme/primary-dark"
               }
             }
           }
@@ -106,17 +95,6 @@
             }
           }
         },
-        "border-color": {
-          "$type": "color",
-          "$value": "{color.theme.primary-dark}",
-          "$extensions": {
-            "com.mng": {
-              "figma": {
-                "variable": "Colors/color/theme/primary-dark"
-              }
-            }
-          }
-        },
         "content": {
           "gap": {
             "$type": "dimension",
@@ -184,17 +162,6 @@
             }
           }
         },
-        "border-color": {
-          "$type": "color",
-          "$value": "{color.theme.primary-dark}",
-          "$extensions": {
-            "com.mng": {
-              "figma": {
-                "variable": "Colors/color/theme/primary-dark"
-              }
-            }
-          }
-        },
         "content": {
           "gap": {
             "$type": "dimension",
@@ -258,17 +225,6 @@
             "com.mng": {
               "figma": {
                 "variable": "Colors/color/theme/primary"
-              }
-            }
-          }
-        },
-        "border-color": {
-          "$type": "color",
-          "$value": "{color.theme.primary-dark}",
-          "$extensions": {
-            "com.mng": {
-              "figma": {
-                "variable": "Colors/color/theme/primary-dark"
               }
             }
           }
@@ -375,17 +331,6 @@
             }
           }
         },
-        "border-color": {
-          "$type": "color",
-          "$value": "{color.theme.primary-dark}",
-          "$extensions": {
-            "com.mng": {
-              "figma": {
-                "variable": "Colors/color/theme/primary-dark"
-              }
-            }
-          }
-        },
         "content": {
           "gap": {
             "$type": "dimension",
@@ -465,6 +410,17 @@
             }
           }
         },
+        "border-style": {
+          "$type": "strokeStyle",
+          "$value": "solid"
+        },
+        "border-width": {
+          "$type": "dimension",
+          "$value": {
+            "value": 1,
+            "unit": "px"
+          }
+        },
         "content": {
           "gap": {
             "$type": "dimension",
@@ -530,17 +486,6 @@
                 "variable": "Spacing & Radius/radius/sm"
               }
             }
-          }
-        },
-        "border-style": {
-          "$type": "strokeStyle",
-          "$value": "solid"
-        },
-        "border-width": {
-          "$type": "dimension",
-          "$value": {
-            "value": 1,
-            "unit": "px"
           }
         },
         "min-height": {

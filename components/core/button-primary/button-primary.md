@@ -9,7 +9,7 @@ component_key: 6bd2bc0fe1532df6beb4cd56593b624012dbe8c4
 variants: 36
 tokens: button-primary.tokens.json
 skeleton: button-primary.html
-exported: 2026-12-04
+exported: 2026-12-15
 ---
 
 # Button Primary
@@ -34,9 +34,9 @@ exported: 2026-12-04
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `Desktop / None / Default` | 323.75×40 | [5328:15927](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5328-15927) | 118 | ![](previews/button-primary--desktop-none-default.png) |
-| `Desktop / None / Hover` | 323.75×40 | [5401:5129](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5401-5129) | 1 | ![](previews/button-primary--desktop-none-hover.png) |
-| `Desktop / None / Pressed` | 323.75×40 | [6942:1550](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6942-1550) | 1 | ![](previews/button-primary--desktop-none-pressed.png) |
+| `Desktop / None / Default` | 323.75×40 | [5328:15927](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5328-15927) | 345 | ![](previews/button-primary--desktop-none-default.png) |
+| `Desktop / None / Hover` | 323.75×40 | [5401:5129](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5401-5129) | 21 | ![](previews/button-primary--desktop-none-hover.png) |
+| `Desktop / None / Pressed` | 323.75×40 | [6942:1550](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6942-1550) | 21 | ![](previews/button-primary--desktop-none-pressed.png) |
 | `Desktop / None / InFocus` | 323.75×40 | [6942:6604](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=6942-6604) | 1 | ![](previews/button-primary--desktop-none-infocus.png) |
 | `Desktop / None / Loading` | 323.75×40 | [7673:28561](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7673-28561) | 0 | ![](previews/button-primary--desktop-none-loading.png) |
 | `Desktop / None / Disabled` | 323.75×40 | [7673:28570](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7673-28570) | 0 | ![](previews/button-primary--desktop-none-disabled.png) |
@@ -99,25 +99,21 @@ From `button-primary.tokens.json`. References point at system tokens (`tokens/co
 | Token | Value |
 |---|---|
 | `button-primary.state-default.button.background` | `{color.theme.primary}` |
-| `button-primary.state-default.button.border-color` | `{color.theme.primary-dark}` |
 | `button-primary.state-default.button.content.gap` | `{spacing.200}` |
 | `button-primary.state-default.button.content.icon-left.icon-color` | `{color.gray.max}` |
 | `button-primary.state-default.button.content.icon-right.icon-color` | `{color.gray.max}` |
 | `button-primary.state-default.button.content.label.color` | `{color.gray.max}` |
 | `button-primary.state-hover.button.background` | `{color.theme.primary-light}` |
-| `button-primary.state-hover.button.border-color` | `{color.theme.primary-dark}` |
 | `button-primary.state-hover.button.content.gap` | `{spacing.200}` |
 | `button-primary.state-hover.button.content.icon-left.icon-color` | `{color.gray.max}` |
 | `button-primary.state-hover.button.content.icon-right.icon-color` | `{color.gray.max}` |
 | `button-primary.state-hover.button.content.label.color` | `{color.gray.max}` |
 | `button-primary.state-pressed.button.background` | `{color.theme.primary-light}` |
-| `button-primary.state-pressed.button.border-color` | `{color.theme.primary-dark}` |
 | `button-primary.state-pressed.button.content.gap` | `{spacing.200}` |
 | `button-primary.state-pressed.button.content.icon-left.icon-color` | `{color.gray.max}` |
 | `button-primary.state-pressed.button.content.icon-right.icon-color` | `{color.gray.max}` |
 | `button-primary.state-pressed.button.content.label.color` | `{color.gray.max}` |
 | `button-primary.state-infocus.button.background` | `{color.theme.primary}` |
-| `button-primary.state-infocus.button.border-color` | `{color.theme.primary-dark}` |
 | `button-primary.state-infocus.button.content.gap` | `{spacing.200}` |
 | `button-primary.state-infocus.button.content.icon-left.icon-color` | `{color.gray.max}` |
 | `button-primary.state-infocus.button.content.icon-right.icon-color` | `{color.gray.max}` |
@@ -127,7 +123,6 @@ From `button-primary.tokens.json`. References point at system tokens (`tokens/co
 | `button-primary.state-infocus.button.focus-ring.border-style` | solid |
 | `button-primary.state-infocus.button.focus-ring.border-width` | 2px |
 | `button-primary.state-loading.button.background` | `{color.theme.primary}` |
-| `button-primary.state-loading.button.border-color` | `{color.theme.primary-dark}` |
 | `button-primary.state-loading.button.content.gap` | `{spacing.100}` |
 | `button-primary.state-loading.button.content.label.color` | `{color.gray.max}` |
 | `button-primary.state-loading.button.content.spinner.height` | 20px |
@@ -135,13 +130,13 @@ From `button-primary.tokens.json`. References point at system tokens (`tokens/co
 | `button-primary.state-loading.button.content.spinner.width` | 20px |
 | `button-primary.state-disabled.button.background` | `{color.gray.600}` |
 | `button-primary.state-disabled.button.border-color` | `{color.gray.500}` |
+| `button-primary.state-disabled.button.border-style` | solid |
+| `button-primary.state-disabled.button.border-width` | 1px |
 | `button-primary.state-disabled.button.content.gap` | `{spacing.200}` |
 | `button-primary.state-disabled.button.content.icon-left.icon-color` | `{color.gray.300}` |
 | `button-primary.state-disabled.button.content.icon-right.icon-color` | `{color.gray.300}` |
 | `button-primary.state-disabled.button.content.label.color` | `{color.gray.300}` |
 | `button-primary.base.button.border-radius` | `{radius.sm}` |
-| `button-primary.base.button.border-style` | solid |
-| `button-primary.base.button.border-width` | 1px |
 | `button-primary.base.button.min-height` | 40px |
 | `button-primary.base.button.padding-bottom` | `{spacing.100}` |
 | `button-primary.base.button.padding-left` | `{spacing.200}` |
@@ -170,6 +165,7 @@ From `button-primary.tokens.json`. References point at system tokens (`tokens/co
 - **Mobile** (`Breakpoint=Mobile`): the `Button` frame fills the container width (FILL) inside the same 8px margin. Stacked buttons use an 8px gap.
 - **Height:** 40px in every state (8px top/bottom padding with a 40px min-height). It grows only when the label wraps to a second line.
 - The breakpoint split is Desktop vs Mobile only; there are no per-template variants (340/768/1024/1100/1280). Use Mobile below 640px and Desktop from 640px up unless a layout says otherwise.
+- **No border** (Karl, 2026-12-15): the `Button` frame has no stroke in Default, Hover, Pressed, InFocus or Loading. The 1px `color/theme/primary-dark` inside stroke it had before is gone, because production draws no border on its primary buttons (Subscribe Now, all 6 review sites). Only Disabled keeps a border (1px `color/gray/500`).
 - **Focus ring:** InFocus adds one `Focus Ring` frame, absolutely positioned 1px outside the element, with a 2px OUTSIDE stroke bound to `color/gray/black`. It draws outside the component and never changes its size or moves anything inside or around it (a 40px button reads as 46px with the ring). In CSS: `outline: 2px solid var(--mng-color-gray-black); outline-offset: 1px;` or an absolutely positioned pseudo-element; never a border or padding change.
 - **Loading** (Karl, 2026-11-24, option M2): a 20px Spinner (`Color=On dark`, `color/gray/max`) 8px before a waiting label ("Loading…" by default; say what is happening, e.g. "Signing in…"), on the Default fill; the icons are hidden. The button keeps its place and can't be pressed again (`aria-disabled="true"`, `aria-busy="true"`). The design prefers a 48px Spinner in the content area wherever possible; this state is for when the wait belongs to the button.
 - **Disabled** (Karl, 2026-11-24, option D3): `color/gray/600` fill, 1px `color/gray/500` border, `color/gray/300` label and icons (3.3:1 on the fill; WCAG 1.4.3 exempts disabled controls, so it's below 4.5:1 on purpose, CLAUDE.md). Not focusable, no hover or pressed change (`disabled`, or `aria-disabled="true"` on a link).
@@ -182,10 +178,10 @@ From `button-primary.tokens.json`. References point at system tokens (`tokens/co
 
 ## Where it is used
 
-Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **135**.
+Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **402**.
 
-Inside components: InLineMessage ×61, Modals ×6, ModalsCenter ×6, Regiwall ×5, ReaderDash Tempates ×5, UserStatus ×3, Page Body Templates ×1.
-Placed on pages: In-Line Content Containers | 2026.01.02 ×17, Modal Panels | 2026.11.10 ×15, Alerts and Icons ×6, Embedded Login | 2026.11.20 ×3, Buttons | 2026.09.30 ×2, User Avatars and Status | 2026.11.13 ×1.
+Inside components: InLineMessage ×61, Message box ×42, Modal ×32, Error banner ×16, Login Panel ×12, ModalsCenter (OLD, don’t use) ×6, Modals ×6, ModalsCenter ×6, Regiwall ×5, ReaderDash Tempates ×5, Body ×5, UserStatus ×3, Page Body Templates ×1.
+Placed on pages: Buttons | 2026.09.30 ×82, Modal Panels | 2026.11.10 ×40, In-Line Content Containers | 2026.01.02 ×35, Embedded Login | 2026.11.20 ×34, Alerts and Icons ×6, User Avatars and Status | 2026.11.13 ×1.
 
 **Built from:** Icons ×20, Spinner ×6
 Icon variants: `new-tab` ×20.
@@ -204,4 +200,4 @@ None open.
 - `button-primary.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-04 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-15 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
