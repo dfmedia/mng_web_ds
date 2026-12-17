@@ -505,7 +505,7 @@ The component specs in `components/` (modal, disclosure, empty-state-status-badg
    - [ ] (2) Checkout Header: proposal built 2026-12-17 (photo placed by Karl). Waiting on: Karl's OK and publish; whether the logo links home. Then swap the POC v4 headers (their fixed 178px heights go with them).
    - [ ] (3) Offer summary card (trial price pill, What's Included link); card shadow shadow/md (Karl, 2026-12-17). Next.
    - [ ] (4)–(15) Order summary and total; checkout footer; secure checkout badge; card brand marks (the POC's 34px marks: 32 or 36 is a tie, ask Karl); payment-method button; divider with label; inline error and info messages; modal scrim; human-check container; processing state; auto-renewal terms; CC details at desktop width.
-   - [ ] POC v4 page: the hand-drawn 6/8/16 · 25% shadows (offer cards, page panels, header shapes; 105 layers) switch to shadow/md once the style is in the Custom Checkout file (importing it from the plugin hangs; Karl can apply shadow/md to one card, then Claude does the rest). Sizes rounded 2026-12-17: 410 → 408 (benefit rows), 570 / 581 → 576 (desktop header area and card); padding and gaps were already on the 4 / 8 grid.
+   - [ ] POC v4 page: the hand-drawn 6/8/16 · 25% shadows (offer cards, page panels, header shapes; 130 layers) switch to shadow/md once the style is in the Custom Checkout file (importing it from the plugin hangs; Karl can apply shadow/md to one card, then Claude does the rest). Sizes rounded 2026-12-17: 410 → 408 (benefit rows), 570 / 581 → 576 (desktop header area and card); padding and gaps were already on the 4 / 8 grid.
 
 ### Recently done
 
