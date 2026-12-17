@@ -610,8 +610,9 @@
      "name": "Tab Nav",
      "where": "Menus and Parts, 3629:44974",
      "status": "In system",
-     "updated": "2026-11-24",
-     "component": "TabNav"
+     "updated": "2026-12-17",
+     "component": "TabNav",
+     "note": "The tab bar (For You). 2026-12-17: a DRAFT variant, 'BlocksDS With Breadcrumbs' (Karl's new nav: breadcrumbs, then links to the pages next to this one), marked with a DRAFT COMPONENT label; today's look stays the default."
     },
     {
      "name": "Tab Nav Item",
@@ -888,24 +889,24 @@
      "name": "Masthead",
      "where": "Menus and Parts, 456:2572 (110 variants)",
      "status": "In system",
-     "note": "The site header, on every page type (Home, Section Front, BestReviews, Article, Obituaries, Dashboard), at every screen width, at the top of the page and as the slim bar that stays at the top once the reader scrolls (from 55px of scrolling on desktop, as the live sites). Subscribers see no ads. Its parts are their own components: the section menu, account menu, weather, Top Nav and share buttons. \"Skip to content\" is the first thing keyboard users reach (since 2026-12-01). 2026-12-03: the Top Nav is its own component, its links in SemiBold. 2026-12-04: the Trending row lines up with the page content at every desktop width. 2026-12-07: a page can name the account button and add rows to the account menu. Not built here: the search field.",
-     "updated": "2026-12-10",
+     "note": "The site header, on every page type (Home, Section Front, BestReviews, Article, Obituaries, Dashboard), at every screen width, at the top of the page and as the slim bar that stays at the top once the reader scrolls (from 55px of scrolling on desktop, as the live sites). Subscribers see no ads. Its parts are their own components: the section menu, account menu, weather, Top Nav and share buttons. \"Skip to content\" is the first thing keyboard users reach (since 2026-12-01). 2026-12-03: the Top Nav is its own component, its links in SemiBold. 2026-12-04: the Trending row lines up with the page content at every desktop width. 2026-12-07: a page can name the account button and add rows to the account menu. Not built here: the search field. 2026-12-17: a page can pick the Top Nav's draft variant with drop-down menus.",
+     "updated": "2026-12-17",
      "component": "Masthead"
     },
     {
      "name": "Skip Link",
      "where": "Menus and Parts, 3921:53243",
      "status": "In system",
-     "note": "\"Skip to content\": the first thing keyboard users reach on every page, hidden until they reach it (2026-12-01). Shown inside the Masthead.",
+     "note": "\"Skip to content\": the first thing keyboard users reach on every page, hidden until they reach it (2026-12-01). Shown inside the Masthead. 2026-12-17: a page can pick the Top Nav's draft variant with drop-down menus.",
      "component": "Masthead",
-     "updated": "2026-12-10"
+     "updated": "2026-12-17"
     },
     {
      "name": "Top Nav",
      "where": "Menus and Parts, 3949:47041",
      "status": "In system",
-     "note": "New 2026-12-03 (Karl): the row of section links in the desktop masthead (1040px and wider), now its own component; up to 11 links. Coming next: arrows, a mark on the current page and drop-down menus.",
-     "updated": "2026-12-03",
+     "note": "New 2026-12-03 (Karl): the row of section links in the desktop masthead (1040px and wider), now its own component; up to 11 links. 2026-12-17: a DRAFT variant, 'BlocksDS Dropdowns' (Karl's new nav: drop-down menus, a mark on the current section, arrows to scroll), marked with a DRAFT COMPONENT label; today's look stays the default.",
+     "updated": "2026-12-17",
      "component": "TopNav"
     },
     {

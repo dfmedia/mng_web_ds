@@ -29,6 +29,10 @@ export interface MastheadProps extends React.HTMLAttributes<HTMLElement> {
   scrollThreshold?: number;
   navItems?: Array<string | MastheadLink>;
   navLabel?: string;
+  /** Top Nav variant (2026-12-17). Unset or 'Default': today's Top Nav. 'BlocksDS Dropdowns': the DRAFT Top Nav with dropdowns (it carries the DRAFT COMPONENT label). */
+  navVariant?: 'Default' | 'BlocksDS Dropdowns';
+  /** Extra TopNav props for the draft variant: currentIndex, panelWidth, fullWidth, panelInset, onOpenChange, onNavigate. navItems may then carry rows, cols, footer and bestReviews. */
+  navProps?: Record<string, unknown>;
   trending?: Array<string | MastheadLink>;
   trendingLabel?: string;
   date?: string;

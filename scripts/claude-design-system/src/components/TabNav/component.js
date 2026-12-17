@@ -1,4 +1,6 @@
 /* Tab Nav (WordPress Elements, Menus and Parts, 3629:44974).
+   variant 'Default' (today's look, the default) is described here; variant 'BlocksDS With Breadcrumbs' (DRAFT, Karl,
+   2026-12-17) is at the end of this file.
    Full-width color/gray/max bar with a 1px color/gray/300 bottom rule; Nav (1280 max, centered, 8px sides) holding a
    ul[role=tablist] of TabNavItem (8px apart, sideways scroll with the scrollbar hidden).
    Controlled with `selectedIndex` + `onChange`, or uncontrolled from `defaultSelectedIndex`.
@@ -29,7 +31,8 @@ function tabNavEase(p) {
   t = Math.min(1, Math.max(0, t));
   return 3 * t * t * (1 - t) + t * t * t;
 }
-function TabNav(props) {
+/* variant 'Default' (today's look): the tablist above. */
+function TabNavTabs(props) {
   var bp = props.breakpoint || 'Desktop';
   var tabs = props.tabs || [{ label: "Editor's Picks" }, { label: 'For You' }];
   var inner = React.useState(props.defaultSelectedIndex || 0);
@@ -115,7 +118,7 @@ function TabNav(props) {
         onClick: function () { page(dir); } },
       h(Icon, { name: dir < 0 ? 'arrow-left' : 'arrow-right', size: 16 }));
   }
-  return h('div', Object.assign(rest(props, ['breakpoint', 'tabs', 'selectedIndex', 'defaultSelectedIndex', 'onChange', 'aria-label', 'className']), {
+  return h('div', Object.assign(rest(props, ['variant', 'breakpoint', 'tabs', 'selectedIndex', 'defaultSelectedIndex', 'onChange', 'aria-label', 'className']), {
       className: cx('mngds-tab-nav', 'mngds-tab-nav--' + slug(bp), props.className)
     }),
     h('div', { className: 'mngds-tab-nav__nav' },
@@ -132,4 +135,74 @@ function TabNav(props) {
       moreL ? chevron(-1) : null,
       moreR ? chevron(1) : null),
     h('span', { className: 'mngds-tab-nav__bottom-border', 'aria-hidden': 'true' }));
+}
+
+/* ---------- variant 'BlocksDS With Breadcrumbs' (DRAFT, Karl, 2026-12-17) ----------
+   Tab Nav With Breadcrumbs from Karl's nav explorations (best_reviews_ui explorations/nav, the 2026-12-16 version; Figma
+   WordPress Elements › Homepage › Blocks › Blocks Tab Nav With Breadcrumbs Container 3924:46401). A nav of links with
+   aria-current="page" on the current one, not ARIA tabs. crumbs: [{ label, href }] (the last is the current page; fewer
+   than 2 = a section front: no breadcrumbs, only the tabs, 8px in from each edge); tabs: [{ label, href, onClick, id }];
+   currentIndex: the current tab, or null for none (a category's own page). 768px and up: one row (breadcrumbs, divider,
+   tabs; only the tabs scroll). Below 768px: Stacked, the breadcrumbs on their own 40px row, dropping their highest levels
+   when they don't fit. Circled arrows at 1280px and up, the 48px fade below. Uses the BlocksDS nav pieces in TopNav. It
+   carries the DRAFT COMPONENT label. */
+var BDS_BKT_SUBCATEGORIES = ['Baby Carriers', 'Baby Monitors', 'Bath & Potty', 'Car Seats', 'Cribs & Bassinets', 'Diapering', 'Feeding',
+  'High Chairs', "Kids' Furniture", 'Learning Toys', 'Nursery Decor', 'Outdoor Play', 'Strollers', 'Swings & Bouncers', 'Toys & Games'];
+var BDS_TAB_NAV_CRUMBS = [{ label: 'BestReviews', href: '#' }, { label: 'Baby, Kids, & Toys' }];
+/* Phones (Stacked): when the trail is wider than its row, the highest levels drop one at a time until the rest fit; the
+   current page always stays (Karl, 2026-12-03). It never wraps or scrolls. */
+function TabNavBdsCrumbs(p) {
+  var c = p.crumbs || [], olRef = React.useRef(null), st = React.useState(0), drop = st[0], setDrop = st[1];
+  React.useLayoutEffect(function () { setDrop(0); }, [p.fit, p.width, c.length]);
+  React.useLayoutEffect(function () {
+    var el = olRef.current;
+    if (p.fit && el && el.scrollWidth > el.clientWidth + 1 && drop < c.length - 1) setDrop(drop + 1);
+  });
+  var shown = p.fit ? c.slice(drop) : c;
+  return h('nav', { 'aria-label': 'Breadcrumb', className: 'mngds-tab-nav__crumbs-nav' },
+    h('ol', { className: cx('mngds-tab-nav__crumbs-list', p.fit && 'mngds-tab-nav__crumbs-list--fit'), ref: olRef }, shown.map(function (k, i) {
+      var last = i === shown.length - 1;
+      return h('li', { key: i + drop },
+        last ? h('span', { className: 'mngds-tab-nav__crumb', 'aria-current': 'page' }, k.label)
+          : h('a', { className: 'mngds-tab-nav__crumb', href: k.href || '#', onClick: k.onClick }, k.label),
+        last ? null : h('span', { className: 'mngds-tab-nav__crumb-sep', 'aria-hidden': 'true' }, bdsNavChevron({ dir: 'right', size: 14, stroke: 2 })));
+    })));
+}
+function TabNavBlocksDs(props) {
+  var crumbs = props.crumbs || BDS_TAB_NAV_CRUMBS;
+  var tabs = (props.tabs || bdsNavRows(BDS_BKT_SUBCATEGORIES)).map(function (t) { return typeof t === 'string' ? { label: t } : t; });
+  var current = props.currentIndex != null ? props.currentIndex : -1;
+  var rootRef = React.useRef(null), scRef = React.useRef(null), tabRefs = React.useRef([]);
+  var noCrumbs = crumbs.length < 2; // a section front: no child level, so no breadcrumbs, only the tabs (Karl, 2026-12-02)
+  var w = useBdsNavWidth(rootRef), desktop = w >= BDS_NAV_DESKTOP, stacked = !noCrumbs && w > 0 && w < BDS_NAV_LIST_MAX;
+  var sc = useBdsNavScroller(scRef, [tabs.length, stacked, noCrumbs]);
+  React.useLayoutEffect(function () { if (current >= 0) bdsNavReveal(scRef.current, tabRefs.current[current], true); sc.measure(); }, [w > 0, stacked]);
+  var parent = props.label || (crumbs.length > 1 ? crumbs[crumbs.length > 2 ? crumbs.length - 2 : 1].label : (crumbs[0] ? crumbs[0].label : 'Pages'));
+  var tabsEl = h('div', { className: 'mngds-tab-nav__bds-tabs' },
+    h('nav', { 'aria-label': typeof parent === 'string' ? parent : 'Pages' },
+      h('div', { className: 'mngds-blocksds-nav__scroller', ref: scRef },
+        h('ul', { className: 'mngds-blocksds-nav__list' }, tabs.map(function (t, i) {
+          return h('li', { key: t.id || i }, bdsNavItem({ type: 'tab', label: t.label, href: t.href, id: t.id, current: i === current,
+            innerRef: function (el) { tabRefs.current[i] = el; },
+            onFocus: function (e) { bdsNavReveal(scRef.current, e.currentTarget); },
+            onClick: function (e) { if (t.onClick) t.onClick(e); if (props.onNavigate) { e.preventDefault(); props.onNavigate(t, i); } } }));
+        })))),
+    bdsNavEdge({ side: 'left', show: sc.left, desktop: desktop, onArrow: function () { sc.slide(-1); } }),
+    bdsNavEdge({ side: 'right', show: sc.right, desktop: desktop, onArrow: function () { sc.slide(1); } }));
+  return h('div', Object.assign(rest(props, ['variant', 'crumbs', 'tabs', 'currentIndex', 'label', 'onNavigate', 'className', 'breakpoint']), {
+      ref: rootRef,
+      className: cx('mngds-tab-nav--blocksds-with-breadcrumbs', 'mngds-blocksds-nav', stacked && 'mngds-tab-nav--stacked', noCrumbs && 'mngds-tab-nav--no-crumbs', props.className)
+    }),
+    noCrumbs ? h('div', { className: 'mngds-tab-nav__bds-row' }, tabsEl)
+    : stacked
+      ? [h('div', { key: 'c', className: 'mngds-tab-nav__crumbs' }, h(TabNavBdsCrumbs, { crumbs: crumbs, fit: true, width: w })),
+         h('div', { key: 't', className: 'mngds-tab-nav__bds-row' }, tabsEl)]
+      : h('div', { className: 'mngds-tab-nav__bds-row' },
+          h('div', { className: 'mngds-tab-nav__crumbs' }, h(TabNavBdsCrumbs, { crumbs: crumbs })),
+          h('span', { className: 'mngds-tab-nav__divider', 'aria-hidden': 'true' }), tabsEl),
+    h(DraftLabel, null));
+}
+
+function TabNav(props) {
+  return props.variant === 'BlocksDS With Breadcrumbs' ? h(TabNavBlocksDs, props) : h(TabNavTabs, props);
 }

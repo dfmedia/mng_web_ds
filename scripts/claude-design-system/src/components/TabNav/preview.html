@@ -1,4 +1,4 @@
-<!-- @dsCard group="WordPress Elements" height=600 subtitle="Figma: Tab Nav · 2 variants" -->
+<!-- @dsCard group="WordPress Elements" height=1500 subtitle="Figma: Tab Nav · 2 variants · draft variant BlocksDS With Breadcrumbs (code only)" -->
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><title>TabNav</title>
@@ -13,15 +13,34 @@
       h(I.Specimen, { items: [{ label: bp + ' (' + (bp === 'Desktop' ? '1280px bar, shown at the card width' : '360px') + ')', width: w + 32,
         node: h(NS.TabNav, { breakpoint: bp, tabs: tabs.map(function (t) { return { label: t.label, id: t.id + '-' + bp }; }), 'aria-label': 'Homepage feeds' }) }] }));
   }
+  /* The draft variant: BestReviews samples (Karl's and Kristen's menus). */
+  var BKT = ['Baby Carriers', 'Baby Monitors', 'Bath & Potty', 'Car Seats', 'Cribs & Bassinets', 'Diapering', 'Feeding', 'High Chairs', "Kids' Furniture",
+    'Learning Toys', 'Nursery Decor', 'Outdoor Play', 'Strollers', 'Swings & Bouncers', 'Toys & Games'].map(function (l) { return { label: l, href: '#' }; });
+  var CATS = ['All Reviews', 'Baby, Kids, & Toys', 'Beauty & Personal Care', 'Capes & Cauldrons', 'Electronics', 'Fashion & Apparel', 'Gnomes & Goblins',
+    'Health & Wellness', 'Home & Office', 'Kitchen & Dining', 'Llamas & Alpacas', 'Patio, Lawn, & Garden', 'Pets', 'Sports, Outdoors, & Travel', 'Miscellaneous', 'Deals']
+    .map(function (l) { return { label: l, href: '#' }; });
+  var crumbs2 = [{ label: 'BestReviews', href: '#' }, { label: 'Baby, Kids, & Toys' }];
+  var crumbs3 = [{ label: 'BestReviews', href: '#' }, { label: 'Baby, Kids, & Toys', href: '#' }, { label: 'Car Seats' }];
+  function d(w, label, p) {
+    return { label: label, width: w + 32, node: h(NS.TabNav, Object.assign({ variant: 'BlocksDS With Breadcrumbs' }, p)) };
+  }
   ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
-    sec('Desktop', 1280, '640px and up: full-width color/gray/max bar; nav 1280px max, centered, 8px (spacing/100) side padding. Click a tab to select it.'),
-    sec('Mobile', 360, 'Below 640px: 8px (spacing/100) nav side padding. Tabs are 8px apart.'),
-    h(I.SpecimenSection, { key: 'overflow', title: 'More tabs than fit (option C1)', note: 'The tab at the edge shows partly, the side with more tabs fades, and a chevron on that side slides about one screen of tabs in 250ms, ease-in-out. Swipe, scroll or use the arrow keys too.' },
+    sec('Desktop', 1280, 'Default (today’s look). 640px and up: full-width color/gray/max bar; nav 1280px max, centered, 8px (spacing/100) side padding. Click a tab to select it.'),
+    sec('Mobile', 360, 'Default. Below 640px: 8px (spacing/100) nav side padding. Tabs are 8px apart.'),
+    h(I.SpecimenSection, { key: 'overflow', title: 'Default: more tabs than fit (option C1)', note: 'The tab at the edge shows partly, the side with more tabs fades, and a chevron on that side slides about one screen of tabs in 250ms, ease-in-out. Swipe, scroll or use the arrow keys too.' },
       h(I.Specimen, { items: [
         { label: 'Mobile, 360px', width: 360 + 32, node: h(NS.TabNav, { breakpoint: 'Mobile', 'aria-label': 'Homepage feeds (overflow sample, mobile)',
           tabs: ["Editor's Picks", 'For You', 'News', 'Sports', 'Entertainment', 'Opinion', 'Business'].map(function (l, i) { return { label: l, id: 'pv-ovf-m-' + i }; }) }) },
         { label: 'Desktop, 1280px bar (shown at the card width)', width: 1280 + 32, node: h(NS.TabNav, { breakpoint: 'Desktop', 'aria-label': 'Homepage feeds (overflow sample, desktop)',
-          tabs: ["Editor's Picks", 'For You', 'News', 'Sports', 'Entertainment', 'Opinion', 'Business', 'Lifestyle', 'Things To Do', 'Real Estate', 'Food', 'Travel', 'Weather', 'Politics', 'Crime and Public Safety', 'Education', 'Health', 'Obituaries', 'Puzzles and Games', 'Video'].map(function (l, i) { return { label: l, id: 'pv-ovf-d-' + i }; }) }) }] }))));
+          tabs: ["Editor's Picks", 'For You', 'News', 'Sports', 'Entertainment', 'Opinion', 'Business', 'Lifestyle', 'Things To Do', 'Real Estate', 'Food', 'Travel', 'Weather', 'Politics', 'Crime and Public Safety', 'Education', 'Health', 'Obituaries', 'Puzzles and Games', 'Video'].map(function (l, i) { return { label: l, id: 'pv-ovf-d-' + i }; }) }) }] })),
+    h(I.SpecimenSection, { key: 'bds', title: 'variant: \u2018BlocksDS With Breadcrumbs\u2019 (DRAFT)', note: 'Draft variant (Karl, 2026-12-17), from the nav explorations: breadcrumbs, then links to the category’s subcategories (a nav of links with aria-current="page", not ARIA tabs). 768px and up one row; below 768px Stacked, the breadcrumbs dropping their highest levels when they don’t fit. Circled arrows at 1280px and up, the 48px fade below.' },
+      h(I.Specimen, { items: [
+        d(1280, 'Desktop · 1280 · a subcategory page (Car Seats current)', { crumbs: crumbs3, tabs: BKT, currentIndex: 3 }),
+        d(1040, 'Desktop · 1040 · Chicago Tribune view · a category page (no tab current)', { crumbs: crumbs2, tabs: BKT }),
+        d(1024, 'Tablet landscape · 1024 · the section front (no breadcrumbs, All Reviews current)', { crumbs: [{ label: 'BestReviews' }], tabs: CATS, currentIndex: 0 }),
+        d(768, 'Tablet · 768 · Car Seats', { crumbs: crumbs3, tabs: BKT, currentIndex: 3 }),
+        d(360, 'Mobile · 360 · Stacked, Car Seats', { crumbs: crumbs3, tabs: BKT, currentIndex: 3 }),
+        d(340, 'Fold · 340 · Stacked, a category page', { crumbs: crumbs2, tabs: BKT })] }))));
 </script>
 </body>
 </html>

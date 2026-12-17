@@ -101,7 +101,7 @@ From `top-nav.tokens.json`. References point at system tokens (`tokens/core/`, `
 - **Layout:** a horizontal row, 48px tall (fixed), the items centered in it; 32px (`spacing/400`) between items; no padding; `color/gray/max` fill. It hugs its items and sits centered in the Masthead, which clips it at its edges when the items don't fit (design-vs-production 9.1).
 - **Items:** up to 11 Top Nav Items (Label property); hide the ones a site doesn't use (the Masthead's AdFree variants show 7).
 - **Accessibility:** a `nav` (aria-label "Main") holding a list of links; every link in the Tab order.
-- **Coming:** arrows, a current-page underline and a dropdown on each item (status open item 24b); the Tab Nav link mode (24a) and the Tab Nav with breadcrumbs (24c) are separate.
+- **Draft variant (code only):** `'BlocksDS Dropdowns'` (Karl, 2026-12-17), the Top Nav with click-to-open dropdowns, the current-section underline, the BestReviews block and scrolling with the circled arrows, from Karl's nav explorations; it carries the DRAFT COMPONENT label and isn't in this Figma set yet. Today's Top Nav stays the default. Spec: `drafts/top-nav--blocksds-dropdowns.md` (status open item 24b).
 
 ## Accessibility
 
@@ -133,5 +133,6 @@ Placed on pages: Menus and Parts ×8, Homepage ×2, Article Page ×2, Section Fr
 - `top-nav.tokens.json`: component tokens (DTCG 2025.10).
 - `top-nav.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x.
+- `drafts/top-nav--blocksds-dropdowns.md`: a DRAFT variant, in code only (hand-written; kept across exports).
 
 *Generated 2026-12-03 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

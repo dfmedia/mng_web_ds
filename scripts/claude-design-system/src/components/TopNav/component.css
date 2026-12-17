@@ -5,3 +5,136 @@
   gap: var(--mng-top-nav-base-root-gap); margin: 0; padding: 0; list-style: none; white-space: nowrap;
 }
 .mngds-top-nav__item { margin: 0; padding: 0; }
+
+/* ======== BlocksDS nav: the pieces both DRAFT variants share (Top Nav 'BlocksDS Dropdowns', Tab Nav 'BlocksDS With
+   Breadcrumbs'; Karl, 2026-12-17), from the nav explorations (best_reviews_ui explorations/nav, 2026-12-16). The raw sizes
+   (48px bar and items, 26px line, 3px underlines, 36px slot, 48px fade, 24px arrow target, 220px columns, 36px rows, the
+   panel shadow) are the exploration's spec values; none has a token yet. ======== */
+.mngds-blocksds-nav { position: relative; box-sizing: border-box; width: 100%; font-family: var(--mng-font-family-noto-sans); color: var(--mng-color-gray-min); }
+.mngds-blocksds-nav *, .mngds-blocksds-nav *::before, .mngds-blocksds-nav *::after { box-sizing: border-box; }
+/* Overrides the Default variant's flex and clipping on the shared .mngds-top-nav root. */
+.mngds-top-nav.mngds-blocksds-nav { display: block; overflow: visible; background: transparent; }
+
+/* Bar: 48px, white, 1px gray/400 rule at the bottom. */
+.mngds-blocksds-nav__bar { position: relative; height: 48px; background: var(--mng-color-gray-max); }
+.mngds-blocksds-nav__bar::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--mng-color-gray-400); pointer-events: none; }
+.mngds-blocksds-nav__scroller { position: relative; z-index: 1; height: 48px; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -ms-overflow-style: none; }
+.mngds-blocksds-nav__scroller::-webkit-scrollbar { display: none; }
+/* 8px at each end; items 8px apart (labels 32px apart, as production); centered when they fit. */
+.mngds-blocksds-nav__list { display: flex; gap: var(--mng-spacing-100); width: max-content; min-width: 100%; height: 48px; margin: 0; padding: 0 var(--mng-spacing-100); list-style: none; }
+.mngds-blocksds-nav__list--center { justify-content: center; }
+.mngds-blocksds-nav__list > li { display: flex; flex: 0 0 auto; margin: 0; padding: 0; }
+
+/* Item: 48px tall, 12px sides; label Noto Sans SemiBold 14 / 26px (tabs Regular, the current tab SemiBold); the 3px
+   underline sits at the very bottom, over the bar's rule, and the label never moves. Hover and Pressed (as production):
+   the label in primary with a text underline, the arrow staying gray/min. Focus: 2px black ring, 3px in. */
+.mngds-blocksds-nav__item {
+  position: relative; display: inline-flex; align-items: center; gap: var(--mng-spacing-050); height: 48px; margin: 0;
+  padding: 0 var(--mng-spacing-150) 2px; border: 0; background: transparent; color: var(--mng-color-gray-min);
+  font-family: var(--mng-font-family-noto-sans); font-size: var(--mng-font-size-14); font-weight: var(--mng-font-weight-semibold); line-height: 26px;
+  letter-spacing: 0; text-transform: none; text-decoration: none; white-space: nowrap; cursor: pointer;
+}
+.mngds-blocksds-nav__item--tab { font-weight: var(--mng-font-weight-regular); }
+.mngds-blocksds-nav__item--tab.is-current { font-weight: var(--mng-font-weight-semibold); }
+.mngds-blocksds-nav__item:hover, .mngds-blocksds-nav__item:active, .mngds-blocksds-nav__item.is-hover, .mngds-blocksds-nav__item.is-pressed { color: var(--mng-color-theme-primary); }
+.mngds-blocksds-nav__item:hover .mngds-blocksds-nav__label, .mngds-blocksds-nav__item:active .mngds-blocksds-nav__label,
+.mngds-blocksds-nav__item.is-hover .mngds-blocksds-nav__label, .mngds-blocksds-nav__item.is-pressed .mngds-blocksds-nav__label { text-decoration: underline; }
+.mngds-blocksds-nav__item:hover .mngds-blocksds-nav__chev, .mngds-blocksds-nav__item:active .mngds-blocksds-nav__chev { color: var(--mng-color-gray-min); }
+.mngds-blocksds-nav__item:focus { outline: none; }
+.mngds-blocksds-nav__item:focus-visible::after, .mngds-blocksds-nav__item.is-focus::after { content: ""; position: absolute; inset: 3px; border: 2px solid var(--mng-color-gray-black); pointer-events: none; }
+.mngds-blocksds-nav__underline { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: transparent; pointer-events: none; }
+.mngds-blocksds-nav__item.is-current .mngds-blocksds-nav__underline { background: var(--mng-color-theme-primary); }
+.mngds-blocksds-nav__item.is-open .mngds-blocksds-nav__underline { background: var(--mng-color-gray-400); }
+/* BestReviews, the one exception (Karl, 2026-12-02), to call attention to a section that's new to readers until it's
+   established: a tertiary block 32px tall, 7px from the top, 4px corners, clear of the bar's rule. Hover, Pressed, Focus and
+   Open as every item; the block keeps its fill and the label stays gray/min (passes 4.5:1 on 7 of the 13 site tertiaries;
+   set --mngds-blocksds-nav-br-label to var(--mng-color-gray-max) on the other 6). */
+.mngds-blocksds-nav__item.is-bestreviews { isolation: isolate; color: var(--mngds-blocksds-nav-br-label, var(--mng-color-gray-min)); }
+.mngds-blocksds-nav__item.is-bestreviews .mngds-blocksds-nav__chev { color: inherit; }
+.mngds-blocksds-nav__item.is-bestreviews:hover, .mngds-blocksds-nav__item.is-bestreviews:active { color: var(--mngds-blocksds-nav-br-label, var(--mng-color-gray-min)); }
+.mngds-blocksds-nav__br-fill { position: absolute; left: 0; right: 0; top: 7px; height: 32px; z-index: -1; border-radius: var(--mng-radius-sm); background: var(--mng-color-theme-tertiary); pointer-events: none; }
+.mngds-blocksds-nav__chev { display: inline-flex; flex: 0 0 auto; color: var(--mng-color-gray-min); }
+.mngds-blocksds-nav__chev svg { display: block; transition: transform .18s ease; }
+/* The arrow turns up when its dropdown opens (0.18s, the Masthead's BestReviews arrow); no turn with reduced motion. */
+.mngds-blocksds-nav__item.is-open .mngds-blocksds-nav__chev svg { transform: rotate(180deg); }
+/* Hover nudge on the BestReviews item (Karl, 11/9): the arrow dips 3px and back while the pointer is on it and it's closed. */
+@keyframes mngds-blocksds-nav-nudge { 0%, 55%, 100% { transform: translateY(0); } 25% { transform: translateY(3px); } }
+@media (hover: hover) { .mngds-blocksds-nav__item.is-bestreviews[aria-expanded="false"]:hover .mngds-blocksds-nav__chev { animation: mngds-blocksds-nav-nudge .9s ease-in-out infinite; } }
+@media (prefers-reduced-motion: reduce) { .mngds-blocksds-nav__chev svg { transition: none; } }
+
+/* Overflow: a 48px fade on each side with hidden items; at 1280px and up also the 8px strip and the 36px slot with the
+   Nav Scroll Arrow. Touch-screen widths (below 1280px) get the fade only. */
+.mngds-blocksds-nav__edge { position: absolute; top: 0; bottom: 1px; z-index: 2; display: flex; pointer-events: none; }
+.mngds-blocksds-nav__edge--left { left: 0; flex-direction: row; }
+.mngds-blocksds-nav__edge--right { right: 0; flex-direction: row-reverse; }
+.mngds-blocksds-nav__edge-strip { width: 8px; background: var(--mng-color-gray-max); }
+.mngds-blocksds-nav__edge-slot { width: 36px; display: flex; align-items: center; justify-content: center; background: var(--mng-color-gray-max); pointer-events: auto; }
+.mngds-blocksds-nav__edge-fade { width: 48px; }
+.mngds-blocksds-nav__edge--left .mngds-blocksds-nav__edge-fade { background: linear-gradient(to right, var(--mng-color-gray-max), transparent); }
+.mngds-blocksds-nav__edge--right .mngds-blocksds-nav__edge-fade { background: linear-gradient(to left, var(--mng-color-gray-max), transparent); }
+/* Nav Scroll Arrow (part of both variants): a 24px target holding circle-left2 / circle-right2 at 20px in gray/min over a
+   white disc; hover turns the disc gray/600. aria-hidden, tabindex -1, so no focus state. */
+.mngds-blocksds-nav__arrow { position: relative; width: 24px; height: 24px; flex: 0 0 24px; display: inline-flex; align-items: center; justify-content: center; margin: 0; padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--mng-color-gray-min); cursor: pointer; }
+.mngds-blocksds-nav__arrow::before { content: ""; position: absolute; inset: 2px; border-radius: 50%; background: var(--mng-color-gray-max); }
+.mngds-blocksds-nav__arrow:hover::before { background: var(--mng-color-gray-600); }
+.mngds-blocksds-nav__arrow .mngds-icon { position: relative; display: block; line-height: 0; }
+
+/* ======== Top Nav 'BlocksDS Dropdowns': the Nav Dropdown Panel ========
+   2px gray/400 top border across the full width, 1px gray/600 sides and bottom, the nav-panel fill, the BestReviews
+   dropdown's shadow (no token yet). Columns of up to 4 rows, 220px; 16px more beside the columns (Karl, 2026-12-16), 16px
+   above the first row and 24px under the last (not on the list). Pulls down over 0.56s on the panel curve; a 0.16s fade
+   with reduced motion. */
+.mngds-top-nav__panel {
+  position: absolute; top: 48px; z-index: 5; border-top: 2px solid var(--mng-color-gray-400); background: var(--mng-color-surface-nav-panel);
+  box-shadow: 0 14px 22px -12px rgba(0, 0, 0, .28); transform-origin: top;
+  animation: mngds-top-nav-pull var(--mng-motion-duration-560) var(--mng-motion-easing-panel);
+}
+.mngds-top-nav__cols { display: flex; padding: var(--mng-spacing-100) 0; border: 1px solid var(--mng-color-gray-600); border-top: 0; }
+.mngds-top-nav__panel--band .mngds-top-nav__cols, .mngds-top-nav__panel--band .mngds-top-nav__foot { display: flex; justify-content: center; }
+.mngds-top-nav__col { display: flex; flex-direction: column; width: 220px; margin: 0; padding: 0; list-style: none; }
+.mngds-top-nav__col > li, .mngds-top-nav__sub-list > li { margin: 0; padding: 0; }
+.mngds-top-nav__panel--list .mngds-top-nav__col { width: 100%; }
+/* Rows: the look of SectionMenuItem (main): 36px, Noto Sans SemiBold 14, Title Case as typed; an ellipsis when clipped. */
+.mngds-top-nav__row {
+  display: flex; align-items: center; height: 36px; padding: 0 var(--mng-spacing-200); color: var(--mng-color-gray-min);
+  font-family: var(--mng-font-family-noto-sans); font-size: var(--mng-font-size-14); font-weight: var(--mng-font-weight-semibold); line-height: 19px;
+  text-decoration: none; text-transform: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.mngds-top-nav__row:hover { text-decoration: underline; }
+.mngds-top-nav__row:focus { outline: none; }
+.mngds-top-nav__row:focus-visible { box-shadow: inset 0 0 0 2px var(--mng-color-gray-black); }
+/* BestReviews' Deals (emphasis): primary, Bold 700 (4.75:1 or more on the nav panel on every site). */
+.mngds-top-nav__row--emphasis { color: var(--mng-color-theme-primary); font-weight: var(--mng-font-weight-bold); }
+.mngds-top-nav__panel--has-foot .mngds-top-nav__cols { border-bottom: 0; padding-bottom: 0; }
+.mngds-top-nav__foot { padding: var(--mng-spacing-100) 0; border: 1px solid var(--mng-color-gray-600); border-top: 0; }
+.mngds-top-nav__foot .mngds-top-nav__row { width: 220px; }
+.mngds-top-nav__panel--anchored .mngds-top-nav__cols, .mngds-top-nav__panel--anchored .mngds-top-nav__foot,
+.mngds-top-nav__panel--band .mngds-top-nav__cols, .mngds-top-nav__panel--band .mngds-top-nav__foot { padding-left: var(--mng-spacing-200); padding-right: var(--mng-spacing-200); }
+.mngds-top-nav__panel--anchored:not(.mngds-top-nav__panel--has-foot) .mngds-top-nav__cols, .mngds-top-nav__panel--band:not(.mngds-top-nav__panel--has-foot) .mngds-top-nav__cols,
+.mngds-top-nav__panel--anchored .mngds-top-nav__foot, .mngds-top-nav__panel--band .mngds-top-nav__foot { padding-bottom: var(--mng-spacing-300); }
+.mngds-top-nav__panel--anchored .mngds-top-nav__cols, .mngds-top-nav__panel--band .mngds-top-nav__cols { padding-top: var(--mng-spacing-200); }
+/* "See all reviews": the 12px arrow-right8 4px after the label. */
+.mngds-top-nav__more { display: inline-flex; align-items: center; gap: var(--mng-spacing-050); }
+.mngds-top-nav__more-arrow { flex: none; display: inline-block; line-height: 0; }
+/* Third level (Karl, 2026-12-16): a category header (button row, 12px arrow at its right, turning up when open) opens in
+   place to the category page and its subcategories: Regular 14px rows, 5px above and below, 16px further in; 4px above and
+   8px below the list; the list grows on the panel curve. */
+.mngds-top-nav__row--toggle { width: 100%; border: 0; background: transparent; justify-content: space-between; gap: var(--mng-spacing-100); text-align: left; cursor: pointer; }
+.mngds-top-nav__row-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mngds-top-nav__row-chev { flex: 0 0 auto; display: inline-flex; }
+.mngds-top-nav__row-chev svg { display: block; transition: transform .18s ease; }
+.mngds-top-nav__row--toggle[aria-expanded="true"] .mngds-top-nav__row-chev svg { transform: rotate(180deg); }
+.mngds-top-nav__sub {
+  display: grid; grid-template-rows: 0fr; visibility: hidden;
+  transition: grid-template-rows var(--mng-motion-duration-560) var(--mng-motion-easing-panel), visibility 0s linear var(--mng-motion-duration-560);
+}
+.mngds-top-nav__sub[data-open="true"] { grid-template-rows: 1fr; visibility: visible; transition: grid-template-rows var(--mng-motion-duration-560) var(--mng-motion-easing-panel), visibility 0s; }
+.mngds-top-nav__sub-in { min-height: 0; overflow: hidden; }
+.mngds-top-nav__sub-list { margin: 0; padding: var(--mng-spacing-050) 0 var(--mng-spacing-100); list-style: none; }
+.mngds-top-nav__row--sub { height: auto; padding: 5px var(--mng-spacing-200) 5px var(--mng-spacing-400); font-weight: var(--mng-font-weight-regular); }
+@keyframes mngds-top-nav-pull { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 -40px 0); } }
+@keyframes mngds-top-nav-fade { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .mngds-top-nav__panel { animation: mngds-top-nav-fade .16s linear; }
+  .mngds-top-nav__sub, .mngds-top-nav__sub[data-open="true"], .mngds-top-nav__row-chev svg { transition: none; }
+}

@@ -5,6 +5,13 @@
 - **Keyboard** (Karl, 2026-11-04): WAI-ARIA Tabs pattern with **manual activation**. Roving `tabindex` (selected tab 0, others -1, reset on every render so Tab always lands on the selected tab); Left / Right (wrapping), Home / End move focus; Enter / Space select (native `button`). Manual rather than automatic activation because selecting For You can open the Welcome modal. Figma has no keyboard states beyond Focus; this is documented in the spec and in `components/for-you-interaction-and-accessibility.md`.
 - 2026-12-10: the scripted slide stays a 250ms constant in JS (`TAB_NAV_SLIDE_MS`), the same value as `motion/duration/250`; the script's ease-in-out curve matches `motion/easing/ease-in-out`.
 
+- **Draft variant `'BlocksDS With Breadcrumbs'`** (Karl, 2026-12-17: "add the design system's new navigation into the design system", marked as a draft; named "BlocksDS…" by Karl the same day). A variant of this component, not a new one; the Default stays today's look (the For You tabs), so every canvas looks the same until a page picks it. Source: `dfmedia/best_reviews_ui` `explorations/nav/` (`nav-explorations.js` / `.css`, `specs/blocks-tab-nav-with-breadcrumbs.md`), the 2026-12-16 version (`0915519`); Figma: WordPress Elements › Homepage › Blocks › Blocks Tab Nav With Breadcrumbs Container (`3924:46401`), Blocks Tab Nav Item `3924:49502`, Blocks Tab Nav With Breadcrumbs `3924:56886`. Figma's Tab Nav (`3629:44974`) has Breakpoint and Overflow, no property this fits, so `variant` is code only. Spec: `components/wordpress/tab-nav/drafts/tab-nav--blocksds-with-breadcrumbs.md` in the repo.
+- **Links, not ARIA tabs** (Karl, 2026-12-02): a `nav` of links with `aria-current="page"`, every link in the Tab order. This is the navigation mode open item 24a asked for (there called `variant="nav"`), in the new look.
+- **Shared pieces:** the item, the Nav Scroll Arrow (part of the variant, not a component of its own; Karl, 2026-12-17), the fades and the width / scroll hooks are Top Nav's draft's (`mngds-blocksds-nav__*`, `bdsNav*` in TopNav's code). The breadcrumbs are drawn here: the design system has no Breadcrumbs component yet (Article Page `1110:19469` in Figma).
+- **The DRAFT COMPONENT label** is the runtime's `DraftLabel` (see TopNav's notes): centered over the whole component, Noto Sans ExtraBold 800, 32px or as large as fits, `#ff00ff` **hard-coded for now: swap in the new token Karl mentioned when it's in the repo**, the heavy drop shadow, `pointer-events: none` and `aria-hidden` (suggested, for Karl to confirm).
+- **Raw values** (no token yet; the exploration's spec): 48px rows, the 40px breadcrumb row, 1px × 24px divider, 22px breadcrumb line, 5px around the separator, plus Top Nav draft's.
+- **Contrast:** tabs and breadcrumbs `color/gray/min` on white 18.4:1; the current tab's primary underline 4.75:1 or more on every site (SemiBold and `aria-current` mark it too); the `color/gray/500` separator is decorative (`aria-hidden`).
+
 ### Behavior (Gherkin)
 
 The same Gherkin as the Figma spec (2026-11-24). Behavior only; sizes, colors and tokens are in the spec above.
@@ -79,4 +86,95 @@ Feature: Tab Nav
       Given the reader's device asks for reduced motion
       When the reader selects a chevron
       Then the tabs jump instead of sliding
+```
+
+For the draft variant, the exploration's Gherkin (`specs/blocks-tab-nav-with-breadcrumbs.md`; its repeated phone scenario kept once, with the 14px type):
+
+```gherkin
+Feature: Tab Nav, variant "BlocksDS With Breadcrumbs" (draft)
+  # A nav (aria-label "Breadcrumb") with the breadcrumb links, then a nav
+  # (aria-label = the category's name) with the tab links. Every tab is an <a>
+  # in the Tab order; the current page's tab has aria-current="page".
+  # The arrows are pointer aids: aria-hidden and out of the Tab order.
+  # The DRAFT COMPONENT label is aria-hidden with pointer-events: none.
+
+  Rule: The breadcrumbs show where the page sits
+
+    Scenario Outline: A page <levels> deep
+      Given the reader is on <page>
+      When the bar shows
+      Then the breadcrumbs read <crumbs>
+
+      Examples:
+        | levels       | page                 | crumbs                                         |
+        | two levels   | "Baby, Kids, & Toys" | "BestReviews › Baby, Kids, & Toys"             |
+        | three levels | "Car Seats"          | "BestReviews › Baby, Kids, & Toys › Car Seats" |
+
+    Scenario: The current page's tab
+      Given the reader is on "Car Seats"
+      When the bar shows
+      Then the "Car Seats" tab is SemiBold with the 3px color/theme/primary underline
+      And the other tabs are Regular
+
+    Scenario: A category's tabs
+      Given the reader is on a category or one of its subcategories
+      When the bar shows
+      Then the tabs are the category's subcategories, A to Z
+      And on the category page itself no tab is current
+
+    Scenario: A section front
+      Given the reader is on the BestReviews section front
+      When the bar shows
+      Then no breadcrumbs show, only the tabs, 8px in from each edge
+      And "All Reviews" is the current tab
+
+  Rule: Arrows show only on desktop, where more tabs are hidden
+
+    Scenario Outline: The tabs are scrolled <where> on desktop
+      Given the bar is 1280px or wider
+      And the tabs are wider than the space after the breadcrumbs
+      When they are scrolled <where>
+      Then <arrows> over a 48px fade
+      # The breadcrumbs stay put.
+
+      Examples:
+        | where            | arrows                                    |
+        | to the start     | the right arrow shows                     |
+        | between the ends | the left and right arrows show            |
+        | to the end       | the left arrow shows, next to the divider |
+
+    Scenario: The tabs overflow on a touch screen
+      Given the bar is narrower than 1280px
+      When the tabs are wider than the space they have
+      Then a 48px fade shows on each side with hidden tabs
+      And no arrows show
+
+    Scenario: The reader tabs to a tab that is cut off
+      Given a tab is cut off at the edge
+      When it gets keyboard focus
+      Then the tabs scroll it fully into view
+
+  Rule: Below 768px the breadcrumbs get their own row
+
+    Scenario: A phone
+      Given the bar is narrower than 768px
+      When the bar shows
+      Then the breadcrumbs sit on their own 40px row above the tabs
+      And only the tabs scroll
+      # Layout = Stacked, 88px in all.
+
+    Scenario: The breadcrumbs don't fit on a phone
+      Given the bar is narrower than 768px
+      And the breadcrumbs are wider than their row
+      When the bar shows
+      Then the highest levels drop, one at a time, until the rest fit
+      And the current page always stays
+      # "Baby, Kids, & Toys › Car Seats" at 360 and 340. Never wraps or scrolls. Bold 14, uppercase.
+
+  Rule: Hover and press underline the label, as the Top Nav
+
+    Scenario: The pointer rests on a tab
+      Given the pointer is over a tab
+      When it rests there
+      Then the label turns the site's primary color and is underlined
 ```

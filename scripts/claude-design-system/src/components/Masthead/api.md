@@ -39,6 +39,7 @@ h(Masthead, { state: 'Scrolled', device: 'XL-Desktop' })                        
 | `scrollRoot` | scroll container element, when it isn't the page | viewport |
 | `ads`, `renderAd(name)` | show or replace the Sponsorship 1 / Top Leaderboard placeholders | `true` |
 | `navItems`, `trending` | strings or `{ label, href, onClick }`. On Section Front and BestReviews, `navItems` are the sub-section list items | the Figma sample (Section Front: its sub-sections; BestReviews: its categories, then Deals) |
+| `navVariant`, `navProps` | 1040px and up: `'BlocksDS Dropdowns'` picks Top Nav's DRAFT variant with dropdowns (it shows the DRAFT COMPONENT label; `navItems` can then carry `rows`, `cols`, `footer`, `bestReviews`); `navProps` passes its other props (`currentIndex`, `panelWidth`, `onOpenChange`…). See `TopNav` | today's Top Nav |
 | `date`, `temperature`, `eEditionLabel`, `eEditionHref` | weather bug text (1040px and up; `WeatherBug`, Location = Masthead) | the Figma sample |
 | `eveningEdition`, `eveningLabel`, `eveningHref` | the second e-Edition link (several markets) | off |
 | `user` | `{ name, initials, imageSrc, status, alert }`: the subscriber's avatar (UserPic Small, 30px); `status: 'Active'` and `alert` show its dots. The picture or initials come from the reader's login email, outside our platform (when nothing is found, the head-and-shoulders outline); the avatar is decorative to the account button's name | initials of "Reader" |

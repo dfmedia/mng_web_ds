@@ -75,3 +75,18 @@
 
 /* Documentation text (labels, notes, captions): at most 70 characters a line, never hyphenated (Karl, 2026-12-04). */
 .mngds-specimen__label, .mngds-specimen-section__title, .mngds-specimen-section__note { hyphens: manual; overflow-wrap: normal; }
+
+/* ---- DRAFT COMPONENT label (runtime DraftLabel; Karl, 2026-12-17): centered over a draft variant, Noto Sans ExtraBold,
+   one line, 32px or as large as fits (the script sets the size), #ff00ff hard-coded until the token Karl mentioned is in the
+   repo, a heavy drop shadow. Doesn't block the component (pointer-events: none) and isn't read out (aria-hidden). */
+.mngds-draft-label {
+  position: absolute; inset: 0; z-index: 20; display: flex; align-items: center; justify-content: center;
+  overflow: visible; pointer-events: none;
+}
+.mngds-draft-label__text {
+  display: block; flex: none; margin: 0; padding: 0; white-space: nowrap; line-height: 1;
+  font-family: var(--mng-font-family-noto-sans); font-weight: var(--mng-font-weight-extrabold); font-style: normal;
+  letter-spacing: 0; text-transform: uppercase; text-decoration: none;
+  color: #ff00ff; /* hard-coded for now (Karl, 2026-12-17); swap in the new token when it's in the repo */
+  text-shadow: 3px 3px 0 rgba(0, 0, 0, .85), 4px 6px 12px rgba(0, 0, 0, .6);
+}

@@ -159,7 +159,7 @@ function MastheadBar(p) {
     h('div', { className: 'mngds-masthead__bar-end' }, h(MastheadAccount, p.account)));
 }
 
-var MASTHEAD_PROPS = ['page', 'device', 'state', 'adFree', 'loggedIn', 'ads', 'sticky', 'scrollRoot', 'scrollThreshold', 'navItems', 'navLabel', 'trending', 'trendingLabel',
+var MASTHEAD_PROPS = ['page', 'device', 'state', 'adFree', 'loggedIn', 'ads', 'sticky', 'scrollRoot', 'scrollThreshold', 'navItems', 'navLabel', 'navVariant', 'navProps', 'trending', 'trendingLabel',
   'date', 'temperature', 'eEditionLabel', 'eEditionHref', 'sectionsLabel', 'onMenuClick', 'menuOpen', 'menuId', 'onSearchClick', 'onSubscribe', 'onLogIn',
   'subscribeHref', 'logInHref', 'onAccountClick', 'accountLabel', 'panelLabel', 'accountItems', 'user', 'logo', 'siteName', 'homeHref', 'renderAd', 'className', 'sectionName', 'articleTitle',
   'onShare', 'onSave', 'saved', 'shareTheme', 'shareNetworks', 'pageTitle', 'showSearch', 'obitsSearchPlaceholder', 'onObitsSearch', 'onObitsFilter', 'submitObituaryHref', 'onSubmitObituary',
@@ -285,8 +285,11 @@ function Masthead(props) {
         weather(),
         page === 'Home' ? logoLarge() : h('p', { className: 'mngds-masthead__section-name' }, mastheadSectionName(sectionName, props.sectionHref, props.onSectionClick)),
         mastheadSponsorship(props, showAds, 'Sponsorship 1 320x50')),
-      h(TopNav, { className: 'mngds-masthead__nav', items: nav, label: props.navLabel || (sectionFront ? sectionName : 'Main') }),
-      h('div', { className: 'mngds-masthead__rule' }),
+      /* navVariant (2026-12-17): a page can pick Top Nav's draft 'BlocksDS Dropdowns' variant (with navProps for it); it
+         draws its own 1px gray/400 rule, so the Masthead's rule is left out then. Default: today's Top Nav. */
+      h(TopNav, Object.assign({ className: 'mngds-masthead__nav', items: nav, label: props.navLabel || (sectionFront ? sectionName : 'Main') },
+        props.navVariant ? { variant: props.navVariant } : null, props.navVariant ? props.navProps : null)),
+      props.navVariant === 'BlocksDS Dropdowns' ? null : h('div', { className: 'mngds-masthead__rule' }),
       h(TrendingBar, { className: 'mngds-masthead__trending', items: trending, label: props.trendingLabel, labelId: props.id ? props.id + '-trending' : undefined }));
   } else {
     top = h(React.Fragment, null, h(MastheadBar, common), h('div', { className: 'mngds-masthead__rule' }));

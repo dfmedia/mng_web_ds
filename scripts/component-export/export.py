@@ -467,9 +467,17 @@ def main():
             v['_label'] = ' / '.join(v['variantProperties'][k] for k in keys) or s['name']
             v['_slug'] = '-'.join(slug(v['variantProperties'][k]) for k in keys) or 'default'
         out = os.path.join(ROOT, 'components', layer, cs)
+        # drafts/ holds hand-written specs of draft variants that are in code only, not in this Figma set yet
+        # (2026-12-17: Top Nav 'BlocksDS Dropdowns', Tab Nav 'BlocksDS With Breadcrumbs'); kept across exports.
+        keep = os.path.join(ROOT, 'components', layer, '.%s-drafts-keep' % cs)
+        if os.path.isdir(os.path.join(out, 'drafts')):
+            shutil.move(os.path.join(out, 'drafts'), keep)
         if os.path.isdir(out):
             shutil.rmtree(out)
         os.makedirs(os.path.join(out, 'previews'))
+        if os.path.isdir(keep):
+            shutil.move(keep, os.path.join(out, 'drafts'))
+        drafts = sorted(f for f in os.listdir(os.path.join(out, 'drafts')) if f.endswith('.md')) if os.path.isdir(os.path.join(out, 'drafts')) else []
         issues = list(comp.get('knownIssues') or [])
         auto_issues = []
 
@@ -624,6 +632,7 @@ def main():
                '- `%s.tokens.json`: component tokens (DTCG 2025.10).' % cs,
                '- `%s.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).' % cs,
                '- `previews/`: PNG of every variant @2x%s.' % (' and the documentation frame' if docfn else ''),
+              ] + ['- `drafts/%s`: a DRAFT variant, in code only (hand-written; kept across exports).' % f for f in drafts] + [
                '', '*Generated %s by `scripts/component-export/export.py` (%s section 7). Edit the text in `scripts/component-export/registry.json`, not here.*' % (DATE, STANDARD)]
         with open(os.path.join(out, cs + '.md'), 'w', encoding='utf-8') as f:
             f.write('\n'.join(md) + '\n')

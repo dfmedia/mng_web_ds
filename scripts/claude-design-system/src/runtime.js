@@ -113,6 +113,40 @@ function useDevice(forced) {
   return [forced || st[0], ref];
 }
 
+/* DRAFT COMPONENT label (Karl, 2026-12-17): every draft variant draws it, right in the center of the component and over it,
+   wherever it renders (previews, canvases, the Masthead). Noto Sans ExtraBold 800, one line, 32px or as large as fits the
+   component's box (shrinks until it fits the width and the height), #ff00ff hard-coded for now (the token Karl mentioned
+   isn't in the repo yet; swap it in when it is), a heavy drop shadow. pointer-events: none and aria-hidden (suggested, for
+   Karl to confirm), so the component under it can still be tried and screen readers don't read it. The parent must be
+   positioned (position: relative); the label covers its padding box. */
+var DRAFT_LABEL_MAX = 32;
+function DraftLabel(props) {
+  var ref = React.useRef(null), st = React.useState(DRAFT_LABEL_MAX), size = st[0], setSize = st[1];
+  var useIso = typeof window !== 'undefined' ? React.useLayoutEffect : React.useEffect;
+  useIso(function () {
+    var el = ref.current; if (!el) return undefined;
+    var text = el.firstChild;
+    function fit() {
+      var w = el.clientWidth, ht = el.clientHeight;
+      if (!w || !ht) return;
+      var was = text.style.fontSize;
+      text.style.fontSize = DRAFT_LABEL_MAX + 'px';
+      var tw = text.getBoundingClientRect().width;
+      text.style.fontSize = was;
+      var s = Math.min(DRAFT_LABEL_MAX, tw ? DRAFT_LABEL_MAX * w / tw : DRAFT_LABEL_MAX, ht);
+      s = Math.max(1, Math.floor(s * 2) / 2);
+      setSize(function (p) { return p === s ? p : s; });
+    }
+    fit();
+    var ro = window.ResizeObserver ? new ResizeObserver(fit) : null;
+    if (ro) ro.observe(el); else window.addEventListener('resize', fit);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    return function () { if (ro) ro.disconnect(); else window.removeEventListener('resize', fit); };
+  }, []);
+  return h('div', { ref: ref, className: cx('mngds-draft-label', props && props.className), 'aria-hidden': 'true' },
+    h('span', { className: 'mngds-draft-label__text', style: { fontSize: size + 'px' } }, 'DRAFT COMPONENT'));
+}
+
 /* Documentation helper for previews: labeled samples on the color/gray/500 stage with 16px padding,
    the convention of the Figma documentation containers (CLAUDE.md). Not a component. */
 function Specimen(props) {
@@ -131,4 +165,4 @@ function SpecimenSection(props) {
     props.children);
 }
 
-var internal = { h: h, cx: cx, slug: slug, stateClass: stateClass, rest: rest, ArticleImage: ArticleImage, PlaceholderLogo: PlaceholderLogo, deviceFor: deviceFor, useDevice: useDevice, Specimen: Specimen, SpecimenSection: SpecimenSection };
+var internal = { h: h, cx: cx, slug: slug, stateClass: stateClass, rest: rest, ArticleImage: ArticleImage, PlaceholderLogo: PlaceholderLogo, deviceFor: deviceFor, useDevice: useDevice, Specimen: Specimen, SpecimenSection: SpecimenSection, DraftLabel: DraftLabel };

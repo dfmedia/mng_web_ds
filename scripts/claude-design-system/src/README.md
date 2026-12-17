@@ -17,6 +17,7 @@ The MNG Web Design System is the shared set of colors, fonts, spacing and buildi
 ## A few words used here
 
 - **Component:** a reusable building block, such as a button, a card or the masthead. **Variant:** one version of a component (a size, a state, a page type).
+- **Draft variant:** a version of a component that's still being designed, here so it can be tried in context (since 2026-12-17: Top Nav `'BlocksDS Dropdowns'` and Tab Nav `'BlocksDS With Breadcrumbs'`, Karl's new navigation). It shows a magenta **DRAFT COMPONENT** label over its center wherever it appears, and it's never the default: a component looks as it does today until a page picks the draft.
 - **Token:** a named value you pick from a list instead of typing a number or color yourself, such as `mng-color-theme-primary` (the site's brand color) or `mng-spacing-200` (16px). The names you see on the Colors, Typography and Spacing pages are token names.
 - **Theme:** one of the three shared looks. A theme changes the fonts and colors; sizes and spacing stay the same.
 - **Breakpoint:** the screen width at which a layout changes, for example from the phone layout to the tablet one.

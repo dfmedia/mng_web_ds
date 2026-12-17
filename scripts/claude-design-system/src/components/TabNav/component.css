@@ -26,3 +26,31 @@
 .mngds-tab-nav__chevron--left { left: var(--mng-tab-nav-base-nav-padding-left); }
 .mngds-tab-nav__chevron--right { right: var(--mng-tab-nav-base-nav-padding-right); }
 @media (prefers-reduced-motion: reduce) { .mngds-tab-nav__tab-list { scroll-behavior: auto; } }
+
+/* ======== variant 'BlocksDS With Breadcrumbs' (DRAFT, Karl, 2026-12-17) ========
+   Uses the BlocksDS nav pieces (item, scroll arrow, fades) in TopNav's CSS. 768px and up, one 48px row: breadcrumbs 16px
+   in, 16px, a 1px x 24px gray/400 divider, then the tabs (the first label 16px after the divider). Below 768px (Stacked):
+   the breadcrumbs on a 40px row (8px from the top), then the 48px tab row: 88px. */
+.mngds-tab-nav--blocksds-with-breadcrumbs { background: var(--mng-color-gray-max); }
+.mngds-tab-nav__bds-row { position: relative; display: flex; align-items: stretch; height: 48px; background: var(--mng-color-gray-max); }
+.mngds-tab-nav__bds-row::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--mng-color-gray-400); pointer-events: none; }
+.mngds-tab-nav__crumbs { display: flex; align-items: center; flex: 0 0 auto; padding-left: var(--mng-spacing-200); }
+.mngds-tab-nav--stacked .mngds-tab-nav__crumbs { height: 40px; padding-top: var(--mng-spacing-100); padding-right: var(--mng-spacing-200); align-items: flex-start; min-width: 0; max-width: 100%; }
+.mngds-tab-nav--stacked .mngds-tab-nav__crumbs-nav { min-width: 0; max-width: 100%; }
+.mngds-tab-nav__divider { flex: 0 0 auto; align-self: center; width: 1px; height: 24px; margin: 0 var(--mng-spacing-050) 0 var(--mng-spacing-200); background: var(--mng-color-gray-400); }
+.mngds-tab-nav__bds-tabs { position: relative; flex: 1 1 auto; min-width: 0; }
+.mngds-tab-nav__bds-tabs .mngds-blocksds-nav__list { padding: 0; }
+.mngds-tab-nav--stacked .mngds-tab-nav__bds-tabs .mngds-blocksds-nav__list { padding: 0 var(--mng-spacing-050); }
+.mngds-tab-nav--no-crumbs .mngds-tab-nav__bds-tabs .mngds-blocksds-nav__list { padding: 0 var(--mng-spacing-100); }
+/* Breadcrumbs: the existing Breadcrumbs component's look (Article Page 1110:19469: Noto Sans Bold, uppercase) at 14 / 22px
+   (Karl, 2026-12-03; production is 16), a 14px arrow in gray/500 with 5px each side. The last crumb is the current page. */
+.mngds-tab-nav__crumbs-list { display: flex; align-items: center; margin: 0; padding: 0; list-style: none; white-space: nowrap; }
+.mngds-tab-nav__crumbs-list > li { display: flex; align-items: center; margin: 0; padding: 0; }
+.mngds-tab-nav__crumbs-list--fit { overflow: hidden; max-width: 100%; }
+.mngds-tab-nav__crumb {
+  color: var(--mng-color-gray-min); font-family: var(--mng-font-family-noto-sans); font-size: var(--mng-font-size-14);
+  font-weight: var(--mng-font-weight-bold); line-height: 22px; letter-spacing: 0; text-transform: uppercase; text-decoration: none;
+}
+a.mngds-tab-nav__crumb:hover { text-decoration: underline; }
+a.mngds-tab-nav__crumb:focus-visible { outline: 2px solid var(--mng-color-gray-black); outline-offset: 2px; }
+.mngds-tab-nav__crumb-sep { display: inline-flex; margin: 0 5px; color: var(--mng-color-gray-500); }
