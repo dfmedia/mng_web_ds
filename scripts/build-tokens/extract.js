@@ -13,6 +13,7 @@
 //   SEND = 'all'            returns everything (about 100 KB; may be too large for one call).
 // Colors are returned as 6-digit hex (alpha as "#rrggbb@0.6" when below 1); aliases as "{figma/variable/name}".
 // Dashboard Typography is skipped until Reader Dashboard tokens are added to core.
+// Notes (note/yellow, note/fullMagenta) are documentation colors, not tokens (Karl, 2026-12-17).
 // Effect styles named shadow/* (2026-10-26) are returned as effectStyles: one drop shadow per style, raw values plus
 // the variables bound to them (e.g. offsetY -> spacing/050).
 // shadow/masthead lives in WordPress Elements (2026-12-10): run this same script there too. In WordPress Elements it
@@ -28,6 +29,7 @@ const hex = c => '#' + [c.r, c.g, c.b].map(x => Math.round(x * 255).toString(16)
 const out = {};
 for (const c of cols) {
   if (c.name === 'Dashboard Typography') continue;
+  if (c.name === 'Notes') continue;
   const modeName = Object.fromEntries(c.modes.map(m => [m.modeId, m.name]));
   const arr = [];
   for (const id of c.variableIds) {
