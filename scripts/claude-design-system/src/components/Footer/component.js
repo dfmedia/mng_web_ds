@@ -4,16 +4,18 @@
    gutter below 640px and the 15px link spacing (design-vs-production 6). */
 function footerGroups(pub) {
   return [
-    { id: 'subscribe', title: 'Subscribe', links: ['Member Services', 'Manage Subscriptions', 'Store', 'Archive Search', 'Reprints'] },
-    { id: 'marketplace', title: 'Marketplace', links: ['Place An Obituary', 'Place a Real Estate Ad', 'Lottery'] },
-    { id: 'about', title: 'About ' + pub, links: ['About Southern California News Group', 'MediaNews Group', 'Work With Us', 'Privacy Policy', 'Accessibility', 'News Archive'] },
-    { id: 'advertising', title: 'Advertising Solutions', links: ['Get In Touch With A Marketing Strategist', 'Request Media Kit', 'Creative Services', 'Content Marketing'] },
+    { id: 'subscribe', title: 'Subscribe', links: ['Sign Up For Newsletters', 'e-Edition', 'Breaking News'] },
+    { id: 'marketplace', title: 'Marketplace', links: ['Classified', 'Obituary', 'Legals', 'Local Job Board', 'Public Notices'] },
+    { id: 'about', title: 'About Us', links: ['Digital Subscription FAQ', 'About Southern California News Group', 'MediaNews Group', 'Work With Us', 'Privacy Policy', 'Accessibility', 'News Archive'] },
+    { id: 'advertising', title: 'Advertising Solutions', links: ['Get in Touch with a Marketing Strategist', 'Request Media Kit', 'Creative Services', 'Content Marketing'] },
     { id: 'contact', title: 'Contact Us', links: ['Corrections', pub + ' Store', 'Reader Rewards', 'Photo Reprints', 'Sponsored Access'] },
-    { id: 'partners', title: 'Partners', links: ['Live Traffic Map', 'Newspapers In Education', 'Sponsor A Student'] }
+    { id: 'partners', title: 'Partners', links: ['Live Traffic Map', 'Newspapers in Education', 'Sponsor a Student'] }
   ];
 }
-var FOOTER_LEGAL = ['Copyright © 2022 MediaNews Group', 'Privacy Policy', 'Terms Of Use', 'Accessibility', 'Cookie Policy',
-  'Arbitration', 'Powered By WordPress.Com VIP', 'Do Not Sell My Info'];
+var FOOTER_LEGAL = ['Terms of Use', 'Cookie Policy', 'Cookie Preferences', 'California Notice at Collection',
+  'Notice of Financial Incentive', 'Do Not Sell/Share My Personal Information', 'Arbitration', 'Powered by WordPress.com VIP'];
+/* Production's notice after the legal links (ocregister, 2026-12-16; Karl: match production). */
+var FOOTER_COPYRIGHT = 'Copyright 2026 Orange County Register. All rights reserved. The use of any content on this website for the purpose of training artificial intelligence systems, algorithms, machine learning models, text and data mining, or similar use is strictly prohibited without explicit written consent.';
 /* Which groups go in which column (Figma variant descriptions); 'cta' is Subscribe Now. */
 var FOOTER_COLUMNS = {
   'XL-Desktop': [['subscribe', 'marketplace'], ['about'], ['advertising'], ['contact', 'partners'], ['cta']],
@@ -75,14 +77,15 @@ function footerView(props, opts) {
     if (extra.length) body = h(React.Fragment, null, body, h('div', { className: 'mngds-footer__columns' }, h('div', { className: 'mngds-footer__column' }, extra.map(group))));
   }
 
-  return h('footer', Object.assign(rest(props, ['device', 'publication', 'groups', 'legalLinks', 'subscribeLabel', 'subscribeHref', 'onSubscribe', 'logo', 'siteName', 'homeHref', 'className'].concat(opts.used || [])), {
+  return h('footer', Object.assign(rest(props, ['device', 'publication', 'groups', 'legalLinks', 'copyright', 'subscribeLabel', 'subscribeHref', 'onSubscribe', 'logo', 'siteName', 'homeHref', 'className'].concat(opts.used || [])), {
       ref: dv[1], className: cx('mngds-footer', 'mngds-footer--' + slug(device), opts.className, props.className) }),
     h('div', { className: 'mngds-footer__content' },
       h('a', { className: 'mngds-footer__logo-link', href: props.homeHref || '/', 'aria-label': props.siteName || 'Fakeville Daily News' },
         props.logo || h(PlaceholderLogo, { className: 'mngds-footer__logo', decorative: true })),
       body),
     h('div', { className: 'mngds-footer__bottom' },
-      h('ul', { className: 'mngds-footer__legal' }, legal.map(function (l, j) { return footerLink(l, j, 'mngds-footer__legal-link'); }))));
+      h('ul', { className: 'mngds-footer__legal' }, legal.map(function (l, j) { return footerLink(l, j, 'mngds-footer__legal-link'); })),
+      props.copyright === false ? null : h('p', { className: 'mngds-footer__copyright' }, props.copyright || FOOTER_COPYRIGHT)));
 }
 
 function Footer(props) { return footerView(props, {}); }

@@ -5,3 +5,4 @@
 - Rendered as an `inline-flex` box (hugs its text, as in Figma) so the InFocus nesting works; a long link wraps inside its own box, not across the paragraph's lines.
 - Contrast: `color/theme/primary` text on white 5.45 / 6.87 / 5.20 (Bold Coastal / Measured Vibrant / Modern Earthy), pass.
 - **Visited links: note for later** (Karl, 2026-12-10): production has no visited color on story links (its only `:visited` rule is on the footer links, with no color; checked 2026-12-07), and the system has no visited token. When the future Gutenberg blocks' atomic design elements are specified, they should include a visited state for story links. No token or component change now; the For You prototype's `color/gray/200` is its own.
+- **Every link inside a sentence is a Hyperlink**, never Button Linkstyle, and keeps sentence case ("Log in for more options"; Karl, 2026-12-17).

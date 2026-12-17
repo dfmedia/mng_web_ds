@@ -135,7 +135,7 @@ function AccountMenu(props) {
       { label: 'Subscription', sub: subType, href: props.subscriptionHref || '#' },
       { label: 'Gifted Articles', sub: nonSub ? (props.giftedPrompt || 'Subscribe for access') : props.giftedNote, subLink: nonSub, href: props.giftedHref || '#' },
       { label: 'Saved Articles', sub: nonSub ? (props.savedPrompt || 'Subscribe to Premium for access') : props.savedNote, subLink: nonSub, href: props.savedHref || '#' },
-      { label: 'Contact us', href: props.contactHref || '#' },
+      { label: 'Contact Us', href: props.contactHref || '#' },
       { label: 'Log Out', chevron: false, href: props.logOutHref, onClick: props.onLogOut }
     ]);
     panel = h('div', { id: panelId, ref: panelRef, className: 'mngds-account-menu__panel mngds-account-menu__panel--dropdown', onKeyDown: onPanelKey },

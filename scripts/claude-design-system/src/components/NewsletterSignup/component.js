@@ -12,6 +12,6 @@ function NewsletterSignup(props) {
   return h('div', root,
     h('div', { className: 'mngds-newsletter-signup__newsletter' },
       h('div', { className: 'mngds-newsletter-signup__item' },
-        h('p', { className: 'mngds-newsletter-signup__prompt' }, props.prompt != null ? props.prompt : 'Sign up for Newsletters and Alerts'),
+        h('p', { className: 'mngds-newsletter-signup__prompt' }, props.prompt != null ? props.prompt : 'Sign up for newsletters and alerts'),
         h(ButtonPrimary, { breakpoint: 'Desktop', label: props.label != null ? props.label : 'Sign Up', href: props.href, target: props.target, onClick: props.onClick }))));
 }

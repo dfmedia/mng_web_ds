@@ -60,7 +60,7 @@ function Body(props) {
   var heading = props.heading != null ? props.heading : BODY_HEADINGS[content];
   var banner = props.showErrorBanner ? h(ErrorBanner, { key: 'banner', message: props.errorMessage || (content === 'Social One Tap' ? 'Social sign-in failed · One Tap · Google' : content === 'Register' ? 'Account already exists' : content.indexOf('Reset') === 0 ? 'Link expired' : 'Wrong email or password'), links: props.errorLinks }) : null;
   var emailField = function (key) {
-    return h(FormField, Object.assign({ key: key, size: 'Mobile', label: 'email address', placeholder: 'email@address.com', icon: 'email', type: 'email',
+    return h(FormField, Object.assign({ key: key, size: 'Mobile', label: 'Email Address', placeholder: 'email@address.com', icon: 'email', type: 'email',
       autoComplete: 'email', inputMode: 'email', state: 'Blank', disabled: waiting }, props.emailField));
   };
   var social = function (providers) {

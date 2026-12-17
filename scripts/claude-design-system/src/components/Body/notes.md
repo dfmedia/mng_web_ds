@@ -1,7 +1,7 @@
 - From Figma (2026-12-08). 324px wide; 16px padding (`spacing/200`) and 16px between parts; the column is 292px. Heights in Figma: Log In 500 (fixed in the panel), Register 586, Social One Tap 171, Reset 1 240, Reset 2 331, Reset 3 344, Reset 4 179, Reset Alt 514, Loading 324.
 - Headings, the OR divider and the copy are Noto Sans Regular 14 (`font/size/14`; no 12px text on mobile, 2026-12-07), auto line height for the headings, 140% for the copy, `color/gray/min` (18.4:1). "Register With" is uppercase (text case). The rows are a line, the text, a line: 1px `color/gray/500`, 8px apart and 8px above and below.
 - The heading is an `h2` and the panel title: `LoginPanel` points the dialog's `aria-labelledby` at it. The Social One Tap heading is placeholder copy ("Test this language.").
-- Fields: email (`type="email"`, `autocomplete="email"`, label "email address", placeholder "email@address.com", `email` icon); Log In password (`autocomplete="current-password"`, `padlock` icon, `eye-blocked` right icon, placeholder dots) with "Reset Password" (Button Linkstyle) under it; Register and Reset 3 use Password (Form Field Assembly / Password, Mobile), Reset Alt uses VerificationCode (Size Desktop, as in Figma), then Verify Code (Button Tertiary, Mobile) and "Resend Code (0:59)".
+- Fields: email (`type="email"`, `autocomplete="email"`, label "Email Address", placeholder "email@address.com", `email` icon); Log In password (`autocomplete="current-password"`, `padlock` icon, `eye-blocked` right icon, placeholder dots) with "Reset Password" (Button Linkstyle) under it; Register and Reset 3 use Password (Form Field Assembly / Password, Mobile), Reset Alt uses VerificationCode (Size Desktop, as in Figma), then Verify Code (Button Tertiary, Mobile) and "Resend Code (0:59)".
 - Error banner: one slot; Log In and Register below the OR divider (above the fields), Social One Tap between the heading and the sign-in buttons, the reset steps above the field. Defaults per content: Wrong email or password, Account already exists, Social sign-in failed · One Tap · Google, Link expired.
 - Scroll indicator: shown whenever the content is taller than the body (thumb sized to the visible share, at least 24px, moving with the scroll), as Modal. A scrolling body with nothing focusable gets `tabindex="0"` and the heading as its name. Focusing a field scrolls the body (never the page) so its label is at least 24px below the top and its error stays visible.
 - Loading (Karl, 2026-11-24, A2b): the icon font's `newspaper` glyph, 96px, `color/gray/300` (3.8:1, decorative), pulsing (fades to a third and shrinks slightly, 3s cycle); the message (Noto Sans Regular 18 / 140%) and three bold dots that fade in turn (2s cycle, 0.33s apart), kept on the last word's line. The message is `role="status"`; the graphic and dots are `aria-hidden`. Reduced motion (Karl, 2026-12-07): the newspaper stays still; the dots keep fading. The 0.5s delay before showing the loading screen is the panel's job (not drawn here).
@@ -126,12 +126,12 @@ Feature: Panel · Screen readers and keyboard
     And the field is marked invalid with the error text as its description
 
 Feature: Body · Social sign-in failed
-  # Log In and Register: "Unable to sign in with <provider>" / "Try again, or log in with your email and password." (approved, Karl, 2026-12-14)
+  # Log In and Register: "Unable to sign in with <provider>" / "Try again, or log in with a different method." (approved, Karl, 2026-12-14; wording 2026-12-16)
   # Social One Tap: "Please try again or log in with a different method."
 
   Scenario: The reader selects the link in the error
     Given the error banner says "Unable to sign in with <provider>"
-    When the reader selects "log in with your email and password"
+    When the reader selects "log in with a different method"
     Then the Log In view shows with focus on the email field
     # On the Log In view the panel stays; on Register it switches to Log In.
 ```

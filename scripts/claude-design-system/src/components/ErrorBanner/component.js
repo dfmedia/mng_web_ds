@@ -3,16 +3,16 @@
    Message = one of the 16 messages; title in color/feedback/high-error after yield-filled, message Noto Sans
    Regular 14 with inline Hyperlinks (primary-dark on gray). No close. role="alert": announced when it shows. */
 var EB_MESSAGES = {
-  'Wrong email or password': ['We cannot find that email or password', ['Please try again, use social login above, ', ['resetPassword', 'reset your password'], ', or ', ['createSubscription', 'create a new subscription'], '.']],
+  'Wrong email or password': ['We cannot find that email or password', ['Try again, use a sign-in button above, ', ['resetPassword', 'reset your password'], ', or ', ['createAccount', 'create an account'], '.']],
   'Account already exists': ["We couldn't create your account", ['If you already have one, ', ['logIn', 'log in'], ' or ', ['resetPassword', 'reset your password'], '.']],
   'Too many attempts': ['Too many attempts', ['For your security, sign-in is paused. Reset your password or try again later.']],
   'Password needs resetting': ['Please reset your password', ['For your security, choose a new password before signing in.']],
   "Can't sign you in": ["We couldn't sign you in", ['Please try again in a moment.']],
   "Can't create account": ['Account not created', ['Please try again in a moment.']],
   "Can't connect": ["Can't connect", ['Check your internet connection and try again.']],
-  'Social sign-in failed · Apple': ["Unable to sign in with Apple", ['Try again, or ', ['logIn', 'log in with your email and password'], '.']],
-  'Social sign-in failed · Facebook': ["Unable to sign in with Facebook", ['Try again, or ', ['logIn', 'log in with your email and password'], '.']],
-  'Social sign-in failed · Google': ["Unable to sign in with Google", ['Try again, or ', ['logIn', 'log in with your email and password'], '.']],
+  'Social sign-in failed · Apple': ["Unable to sign in with Apple", ['Try again, or ', ['logIn', 'log in with a different method'], '.']],
+  'Social sign-in failed · Facebook': ["Unable to sign in with Facebook", ['Try again, or ', ['logIn', 'log in with a different method'], '.']],
+  'Social sign-in failed · Google': ["Unable to sign in with Google", ['Try again, or ', ['logIn', 'log in with a different method'], '.']],
   'Social sign-in failed · One Tap · Apple': ["Unable to sign in with Apple", ['Please try again or ', ['differentMethod', 'log in with a different method'], '.']],
   'Social sign-in failed · One Tap · Facebook': ["Unable to sign in with Facebook", ['Please try again or ', ['differentMethod', 'log in with a different method'], '.']],
   'Social sign-in failed · One Tap · Google': ["Unable to sign in with Google", ['Please try again or ', ['differentMethod', 'log in with a different method'], '.']],

@@ -38,3 +38,7 @@
 .mngds-footer--sm-mobile .mngds-footer__legal, .mngds-footer--xs-fold .mngds-footer__legal { flex-direction: column; align-items: flex-start; }
 .mngds-footer__legal-link { font-size: var(--mng-font-size-16); font-weight: var(--mng-font-weight-regular); line-height: normal; color: var(--mng-color-gray-200); text-decoration: none; }
 .mngds-footer a:focus-visible, .mngds-footer__toggle:focus-visible { outline: 2px solid var(--mng-color-gray-black); outline-offset: 2px; }
+
+/* Production's copyright notice: its own line after the legal links, centered (left on phones). */
+.mngds-footer__copyright { margin: var(--mng-spacing-100) 0 0; font-size: var(--mng-font-size-16); font-weight: var(--mng-font-weight-regular); line-height: normal; color: var(--mng-color-gray-200); text-align: center; }
+.mngds-footer--sm-mobile .mngds-footer__copyright, .mngds-footer--xs-fold .mngds-footer__copyright { text-align: left; }

@@ -34,7 +34,7 @@ function Regiwall(props) {
       h('div', { className: 'mngds-regiwall__text' },
         h('h2', { id: titleId, className: 'mngds-regiwall__title' }, props.title != null ? props.title : 'Thanks for reading!'),
         h('p', { className: 'mngds-regiwall__subtext' }, props.subtext != null ? props.subtext : 'Unlock this story by subscribing to our newsletter.')),
-      h(FormField, Object.assign({ size: 'Mobile', label: 'email address', placeholder: 'email@address.com', icon: 'email', type: 'email', autoComplete: 'email',
+      h(FormField, Object.assign({ size: 'Mobile', label: 'Email Address', placeholder: 'email@address.com', icon: 'email', type: 'email', autoComplete: 'email',
         inputMode: 'email', enterKeyHint: 'go', state: 'Blank', className: 'mngds-regiwall__field' }, props.emailField)),
       h('div', { className: 'mngds-regiwall__or' },
         h('span', { className: 'mngds-regiwall__line', 'aria-hidden': 'true' }),

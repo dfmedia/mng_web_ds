@@ -8,8 +8,8 @@ export interface ErrorBannerProps extends React.HTMLAttributes<HTMLDivElement> {
   /** Replace the title or the message text (children work too). */
   title?: React.ReactNode;
   text?: React.ReactNode;
-  /** The inline links: resetPassword, createSubscription, logIn, differentMethod (opens the Log In panel in the Standard view). */
-  links?: { [key in 'resetPassword' | 'createSubscription' | 'logIn' | 'differentMethod']?: { href?: string; onClick?: (e: React.MouseEvent) => void } };
+  /** The inline links: resetPassword, createAccount, logIn, differentMethod (opens the Log In panel in the Standard view). */
+  links?: { [key in 'resetPassword' | 'createAccount' | 'logIn' | 'differentMethod']?: { href?: string; onClick?: (e: React.MouseEvent) => void } };
 }
 /** The Embedded Login panel's error slot (MessageBox High, Modal, Mobile). role="alert". */
 export declare function ErrorBanner(props: ErrorBannerProps): React.ReactElement;

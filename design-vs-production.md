@@ -25,7 +25,7 @@
   - [11. Account menu — shadow, keyboard, width, position and missing parts](#11-account-menu--shadow-keyboard-width-position-and-missing-parts)
   - [12. Tab Nav (World Cup tabs) — font, colors, spacing and breakpoint off the design system](#12-tab-nav-world-cup-tabs--font-colors-spacing-and-breakpoint-off-the-design-system)
   - [13. Breaking News bar — red overrides on 8 sites (ADA issues), sizes and date](#13-breaking-news-bar--red-overrides-on-8-sites-ada-issues-sizes-and-date)
-  - [36. Footer — legal links fail WCAG AA contrast in the design (URGENT)](#36-footer--legal-links-fail-wcag-aa-contrast-in-the-design-urgent)
+  - [36. Footer — legal links fail WCAG AA contrast in the design (URGENT)](#36-footer--legal-links-fail-wcag-aa-contrast-in-the-design-urgent) (36.1 Subscribe Now button, 36.2 link text case)
 - **Homepage blocks**
   - [14. Section title (eyebrow) — color, underline and spacing don't match the design](#14-section-title-eyebrow--color-underline-and-spacing-dont-match-the-design)
   - [15. Section Highlight block — Denver Post shows 4 headline items instead of 3](#15-section-highlight-block--denver-post-shows-4-headline-items-instead-of-3)
@@ -1975,7 +1975,7 @@ Everything else matches: one column at every width (capped at 540px below 640px,
 - **Border** (checked again 2026-12-15 on all 6 review sites, `.sign-up-button` in the section menu drawer and the Latest Headlines "SIGN UP"): 1px rgba(0,0,0,.15) on ocregister and denverpost, 1px `--primary-dark` on chicagotribune and orlandosentinel, 2px `--primary` on canoncitydailyrecord and mcall. Button Primary has no border in any state but Disabled (Karl, 2026-12-15; its old 1px `color/theme/primary-dark` stroke was removed because the main CTA, Subscribe Now, has none on every site).
 - **Block color:** #F1EFEB on Bold Coastal (matches `color/gray/600`), #F5F3F0 on Measured Vibrant, #ECEDE7 on Modern Earthy.
 - **Prompt color:** #0A0908 (Bold Coastal), #1F1E1C (Measured Vibrant), #141414 (Modern Earthy, matches). The design is `color/gray/min` (#141414).
-- The prompt text is set per site ("Get the latest news delivered daily!" on ocregister, "Sign up for Newsletters and Alerts" on denverpost, "Sign up for email newsletters" on the other four). Content, not a fix.
+- The prompt text is set per site ("Get the latest news delivered daily!" on ocregister, "Sign up for Newsletters and Alerts" on denverpost, "Sign up for email newsletters" on the other four). **Copy fix (2026-12-17, Karl):** Denver Post's prompt is Title Case mid-sentence; make it "Sign up for newsletters and alerts" (sentence case, as Chicago Tribune, Orlando Sentinel and The Morning Call write it in their `aria-label`). The design's default prompt is now sentence case too.
 
 Everything else matches: spacing (16px `li` padding + 16px block padding, 12px prompt margin), the prompt's family, size, weight and 16px line height, centered text. The theme rule `.newsletter-simple .newsletter-item { padding: 1em 0 }` below 1040px is overridden inside Latest Headlines (0 at 900 and 700px), so the block has no breakpoint there.
 
@@ -2566,6 +2566,23 @@ Only one instance of the disclosure pattern (Login Methods on Profile) was found
 **Fix:** make the footer's Subscribe Now a Button Primary on every theme: 16px, Title Case with no `text-transform`, 8px / 16px padding, 40px tall, `color/theme/primary` fill (mcall and chicagotribune included). The 300px width can stay if the footer column needs it.
 
 **Status:** Open. Added 2026-12-04.
+
+### 36.2 Link text — typed by hand, inconsistent case; CSS can't fix it
+
+**Found:** 2026-12-16, footer link text and computed `text-transform` on all 6 review sites. **Team:** CMS / site editors (menu labels). Figma: WordPress Elements ▸ Menus and Parts ▸ Footer (`354:1282`).
+
+**Production:** column headings are capitals from CSS (`text-transform: uppercase`); every link has **no** `text-transform`, so each label shows exactly as someone typed it in each site's menu. The typing isn't consistent:
+- Small words capitalized on some links and not others, on the same site: "Sign Up For Newsletters" but "Get in Touch with a Marketing Strategist" and "Newspapers in Education" (ocregister); "Advertise With Us" (denverpost, canoncitydailyrecord) vs "Advertise with Us" (orlandosentinel).
+- Labels that aren't link names: "Contact Us at the Orlando Sentinel", "Photo requests, reprints" (orlandosentinel).
+- The legal row differs by company: MNG sites "Terms of Use … Arbitration · Powered by WordPress.com VIP"; Tribune sites "Subscriber Terms and Conditions · Terms of Service · Privacy Policy … CA Notice at Collection".
+
+**Why CSS can't fix it:** `text-transform: capitalize` uppercases the first letter of every word ("Terms Of Use", "Powered By WordPress.Com VIP"); no CSS value keeps "of", "to", "the" or "in" lowercase. Proper Title Case has to be typed (or set by script).
+
+**Design (2026-12-16, Karl: match production):** the Footer's columns, links and legal row now use ocregister's production words, shown as typed (Figma's forced Title Case removed from the links), plus production's legal row (Cookie Preferences, California Notice at Collection, Notice of Financial Incentive, Do Not Sell/Share My Personal Information) and its 2026 copyright notice. Headings stay capitals.
+
+**Fix:** a copy rule for menu and footer link labels (Title Case with small words lowercase, as in "Terms of Use"), applied by the people who type the menus on every site; correct the labels above. Part of the UI copy guidance being drafted with Kristen.
+
+**Status:** Open. Added 2026-12-16.
 ---
 
 ## 37. Check box — white checkmark on primary-lighter fails 3:1 (The Mercury News + East Bay Times)

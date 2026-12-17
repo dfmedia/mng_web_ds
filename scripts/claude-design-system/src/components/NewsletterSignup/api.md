@@ -8,7 +8,7 @@ h(NewsletterSignup, { device: '(≥800px)', prompt: 'Get the latest news deliver
 | Prop | Values | Default |
 |---|---|---|
 | `device` | `'(≤799px)'` (full width) or `'(≥800px)'` (side column); the layout is the same, only the width you put it in changes. `'Mobile'` / `'Desktop'` also work | `'(≤799px)'` |
-| `prompt` | the prompt text (each site sets its own) | `'Sign up for Newsletters and Alerts'` |
+| `prompt` | the prompt text (each site sets its own) | `'Sign up for newsletters and alerts'` |
 | `label` | button text | `'Sign Up'` |
 | `href`, `target`, `onClick` | the button becomes a link with `href`; otherwise a `button` | |
 
