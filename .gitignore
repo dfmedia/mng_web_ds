@@ -13,3 +13,6 @@ __pycache__/
 
 # Raw Figma dumps from the component exporter (temporary, never committed)
 .tmp-raw*/
+
+# Pictures the Claude app saves on Karl's Mac (never committed; README: no catch-all folders)
+Claude outputs/

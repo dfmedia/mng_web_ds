@@ -78,7 +78,8 @@
 
 /* ---- DRAFT COMPONENT label (runtime DraftLabel; Karl, 2026-12-17): centered over a draft variant, Noto Sans ExtraBold,
    one line, 32px or as large as fits (the script sets the size), #ff00ff hard-coded until the token Karl mentioned is in the
-   repo, a heavy drop shadow. Doesn't block the component (pointer-events: none) and isn't read out (aria-hidden). */
+   repo, a heavy drop shadow. Hidden from screen readers (aria-hidden) and never in the way: everything in the component under it
+   works (pointer-events: none). Karl, 2026-12-17: the label only tells anyone seeing it that the design is incomplete. */
 .mngds-draft-label {
   position: absolute; inset: 0; z-index: 20; display: flex; align-items: center; justify-content: center;
   overflow: visible; pointer-events: none;
