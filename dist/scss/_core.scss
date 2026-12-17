@@ -73,7 +73,9 @@ $mng-shadow-sm: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
 $mng-shadow-md: 0px 4px 8px 0px rgba(0, 0, 0, 0.2);
 $mng-shadow-lg: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
 $mng-shadow-sticky: 0px 0px 8px 0px rgba(0, 0, 0, 0.25);
+$mng-opacity-20: 0.2;
 $mng-opacity-33: 0.33;
+$mng-opacity-80: 0.8;
 $mng-motion-duration-150: 150ms;
 $mng-motion-duration-250: 250ms;
 $mng-motion-duration-560: 560ms;
@@ -165,7 +167,9 @@ $mng-core: (
   "shadow-md": $mng-shadow-md,
   "shadow-lg": $mng-shadow-lg,
   "shadow-sticky": $mng-shadow-sticky,
+  "opacity-20": $mng-opacity-20,
   "opacity-33": $mng-opacity-33,
+  "opacity-80": $mng-opacity-80,
   "motion-duration-150": $mng-motion-duration-150,
   "motion-duration-250": $mng-motion-duration-250,
   "motion-duration-560": $mng-motion-duration-560,
