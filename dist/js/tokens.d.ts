@@ -113,7 +113,9 @@ export declare const core: {
     sticky: string;
   };
   opacity: {
+    "20": string;
     "33": string;
+    "80": string;
   };
   motion: {
     duration: {

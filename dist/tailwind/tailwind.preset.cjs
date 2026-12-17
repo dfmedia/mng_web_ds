@@ -134,7 +134,9 @@ module.exports = {
         "mng-masthead": "0px 3px 3px 0px rgba(0, 0, 0, 0.25)"
       },
       "opacity": {
-        "mng-33": "0.33"
+        "mng-20": "0.2",
+        "mng-33": "0.33",
+        "mng-80": "0.8"
       },
       "transitionDuration": {
         "mng-150": "150ms",

@@ -114,7 +114,9 @@ export const core = {
     "sticky": "0px 0px 8px 0px rgba(0, 0, 0, 0.25)"
   },
   "opacity": {
-    "33": "0.33"
+    "20": "0.2",
+    "33": "0.33",
+    "80": "0.8"
   },
   "motion": {
     "duration": {
@@ -2037,7 +2039,9 @@ export const cssVars = {
   "shadow.md": "var(--mng-shadow-md)",
   "shadow.lg": "var(--mng-shadow-lg)",
   "shadow.sticky": "var(--mng-shadow-sticky)",
+  "opacity.20": "var(--mng-opacity-20)",
   "opacity.33": "var(--mng-opacity-33)",
+  "opacity.80": "var(--mng-opacity-80)",
   "motion.duration.150": "var(--mng-motion-duration-150)",
   "motion.duration.250": "var(--mng-motion-duration-250)",
   "motion.duration.560": "var(--mng-motion-duration-560)",

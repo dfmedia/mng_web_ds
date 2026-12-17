@@ -1,7 +1,7 @@
 {
  "$description": "Snapshot of the MNG Web Design System Figma variables and shadow/* effect styles (file jFHYqhZbJjvWQmDI4myCsd), from one full read with scripts/build-tokens/extract.js through the Desktop Bridge plugin, saved by scripts/build-tokens/save-snapshot.py; never edit by hand. \"read\" is the date of that read; \"counts\" and \"hashes\" are what the read reported, and the saved data matches them. wordpressEffectStyles: the WordPress Elements shadow/* effect styles (shadow/masthead), read the same way in that file. Input for make-tokens.py. Dashboard Typography is not included yet (Reader Dashboard tokens are added to core when ready).",
  "file": "jFHYqhZbJjvWQmDI4myCsd",
- "read": "2026-12-14",
+ "read": "2026-12-17",
  "counts": {
   "collections": {
    "Colors": 34,
@@ -9,7 +9,7 @@
    "Typeography Tokens": 110,
    "Typography Theme": 7,
    "Spacing & Radius": 14,
-   "Opacity": 1,
+   "Opacity": 3,
    "Motion": 10
   },
   "effectStyles": 4,
@@ -22,7 +22,7 @@
    "Typeography Tokens": "0b5b4326362dd5",
    "Typography Theme": "003945fc31d96f",
    "Spacing & Radius": "1ee232b556ebf5",
-   "Opacity": "04a0f4210fe681",
+   "Opacity": "1057b2c72e8f70",
    "Motion": "1a3bdf60bf46b6"
   },
   "effectStyles": "0fe95fab3186ba",
@@ -2885,6 +2885,28 @@
      "Value": 33
     },
     "description": "33%: the newspaper pulse's low point (Loading Animation page, Newspaper pulse: \"fades to about a third\"). Added 2026-12-10 (Karl, For You).",
+    "scopes": [
+     "OPACITY"
+    ]
+   },
+   {
+    "name": "opacity/80",
+    "type": "FLOAT",
+    "values": {
+     "Value": 80
+    },
+    "description": "Photo overlay in the Checkout Header (color/theme/primary-darker at 80%). Karl, 2026-12-17.",
+    "scopes": [
+     "OPACITY"
+    ]
+   },
+   {
+    "name": "opacity/20",
+    "type": "FLOAT",
+    "values": {
+     "Value": 20
+    },
+    "description": "Black shade over the Checkout Header photo (color/gray/black at 20%). Karl, 2026-12-17.",
     "scopes": [
      "OPACITY"
     ]
