@@ -6,10 +6,10 @@ figma_file: b1iZxkFwtAYq9rElmnCAzd
 figma_set: "AccountMenu"
 figma_node: "910:16425"
 component_key: 21db80b6ccdb88eb2a61326e46bce299f7aa1693
-variants: 7
+variants: 8
 tokens: account-menu.tokens.json
 skeleton: account-menu.html
-exported: 2026-11-25
+exported: 2026-12-18
 ---
 
 # AccountMenu
@@ -44,12 +44,13 @@ exported: 2026-11-25
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `(up to 1039px) / loggedOut / loggedOut / Open` | 300×650 | [910:16443](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=910-16443) | 4 | ![](previews/account-menu--up-to-1039px-loggedout-loggedout-open.png) |
-| `(up to 1039px) / loggedOut / loggedOut / Closed` | 112×64 | [910:16436](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=910-16436) | 66 | ![](previews/account-menu--up-to-1039px-loggedout-loggedout-closed.png) |
-| `(1040px and up) / loggedOut / loggedOut / Closed` | 294×64 | [910:16426](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=910-16426) | 25 | ![](previews/account-menu--1040px-and-up-loggedout-loggedout-closed.png) |
+| `(up to 1039px) / loggedOut / loggedOut / Open` | 300×650 | [910:16443](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=910-16443) | 5 | ![](previews/account-menu--up-to-1039px-loggedout-loggedout-open.png) |
+| `(up to 1039px) / loggedOut / loggedOut / Closed` | 112×64 | [910:16436](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=910-16436) | 68 | ![](previews/account-menu--up-to-1039px-loggedout-loggedout-closed.png) |
+| `(1040px and up) / loggedOut / loggedOut / Closed` | 291×64 | [910:16426](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=910-16426) | 26 | ![](previews/account-menu--1040px-and-up-loggedout-loggedout-closed.png) |
 | `(all widths) / loggedIn / loggedIn / Closed` | 112×64 | [910:16508](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=910-16508) | 121 | ![](previews/account-menu--all-widths-loggedin-loggedin-closed.png) |
-| `(all widths) / loggedIn / nonSub / Open` | 300×954 | [910:16526](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=910-16526) | 7 | ![](previews/account-menu--all-widths-loggedin-nonsub-open.png) |
+| `(all widths) / loggedIn / nonSub / Open` | 300×954 | [910:16526](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=910-16526) | 8 | ![](previews/account-menu--all-widths-loggedin-nonsub-open.png) |
 | `(all widths) / loggedIn / subscriber / Open` | 300×840 | [910:16763](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=910-16763) | 26 | ![](previews/account-menu--all-widths-loggedin-subscriber-open.png) |
+| `(all widths) / loggedOut / loggedOut / Open` | 300×598 | [4014:52303](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4014-52303) | 1 | ![](previews/account-menu--all-widths-loggedout-loggedout-open.png) |
 | `(all widths) / alert / subscriber / Open` | 300×1098 | [910:17087](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=910-17087) | 4 | ![](previews/account-menu--all-widths-alert-subscriber-open.png) |
 
 ## Anatomy
@@ -151,6 +152,10 @@ From `account-menu.tokens.json`. References point at system tokens (`tokens/core
 | `account-menu.base.item.container.newsletter-prompt.font-family` | `{font.family.noto-sans}` |
 | `account-menu.base.item.container.newsletter-prompt.font-size` | `{font.size.14}` |
 | `account-menu.base.item.container.newsletter-prompt.font-weight` | `{font.weight.bold}` |
+| `account-menu.base.item.container.section-title.color` | `{color.gray.min}` |
+| `account-menu.base.item.container.section-title.font-family` | `{font.family.noto-sans}` |
+| `account-menu.base.item.container.section-title.font-size` | `{font.size.14}` |
+| `account-menu.base.item.container.section-title.font-weight` | `{font.weight.bold}` |
 | `account-menu.base.menu-main.background` | `{color.gray.max}` |
 | `account-menu.base.menu-main.body.border-color` | `{color.gray.min}` |
 | `account-menu.base.menu-main.body.border-style` | solid |
@@ -189,13 +194,39 @@ From `account-menu.tokens.json`. References point at system tokens (`tokens/core
 | `account-menu.base.menu-main.menu-footer.item.signup-container.button-primary.width` | 244px |
 | `account-menu.base.root.background` | `{color.gray.max}` |
 | `account-menu.base.section-item.background` | `{color.gray.max}` |
+| `account-menu.base.section-item.container.background` | `{color.gray.max}` |
 | `account-menu.base.section-item.container.gap` | `{spacing.200}` |
 | `account-menu.base.section-item.container.padding-bottom` | `{spacing.200}` |
 | `account-menu.base.section-item.container.padding-left` | `{spacing.200}` |
 | `account-menu.base.section-item.container.padding-right` | `{spacing.200}` |
 | `account-menu.base.section-item.container.padding-top` | `{spacing.200}` |
+| `account-menu.base.section-item.container.container.padding-bottom` | `{spacing.200}` |
 | `account-menu.base.section-item.container.container.padding-left` | `{spacing.200}` |
 | `account-menu.base.section-item.container.container.padding-right` | `{spacing.200}` |
+| `account-menu.base.section-item.container.container.container.ad-sample-1.height` | 196px |
+| `account-menu.base.section-item.container.container.container.ad-sample-1.width` | 285px |
+| `account-menu.base.section-item.container.container.container.container.background` | #ffcc00 |
+| `account-menu.base.section-item.container.container.container.container.border-color` | `{color.gray.black}` |
+| `account-menu.base.section-item.container.container.container.container.border-radius` | `{radius.lg}` |
+| `account-menu.base.section-item.container.container.container.container.border-style` | solid |
+| `account-menu.base.section-item.container.container.container.container.border-width` | 16px |
+| `account-menu.base.section-item.container.container.container.container.opacity` | 0.9 |
+| `account-menu.base.section-item.container.container.container.container.padding-bottom` | `{spacing.100}` |
+| `account-menu.base.section-item.container.container.container.container.padding-left` | `{spacing.100}` |
+| `account-menu.base.section-item.container.container.container.container.padding-right` | `{spacing.100}` |
+| `account-menu.base.section-item.container.container.container.container.padding-top` | `{spacing.100}` |
+| `account-menu.base.section-item.container.container.container.container.ad-text.color` | `{color.gray.black}` |
+| `account-menu.base.section-item.container.container.container.container.ad-text.font-family` | `{font.family.noto-sans}` |
+| `account-menu.base.section-item.container.container.container.container.ad-text.font-size` | `{font.size.16}` |
+| `account-menu.base.section-item.container.container.container.container.ad-text.font-weight` | `{font.weight.bold}` |
+| `account-menu.base.section-item.container.container.section-title.color` | `{color.gray.min}` |
+| `account-menu.base.section-item.container.container.section-title.font-family` | `{font.family.noto-sans}` |
+| `account-menu.base.section-item.container.container.section-title.font-size` | `{font.size.16}` |
+| `account-menu.base.section-item.container.container.section-title.font-weight` | `{font.weight.bold}` |
+| `account-menu.base.section-item.container.divider.border-color` | `{color.gray.500}` |
+| `account-menu.base.section-item.container.divider.border-style` | solid |
+| `account-menu.base.section-item.container.divider.border-width` | 1px |
+| `account-menu.base.section-item.container.divider.height` | 0px |
 | `account-menu.base.section-item.container.icons.height` | 16px |
 | `account-menu.base.section-item.container.icons.icon-color` | `{color.gray.min}` |
 | `account-menu.base.section-item.container.icons.width` | 16px |
@@ -207,6 +238,9 @@ From `account-menu.tokens.json`. References point at system tokens (`tokens/core
 | `account-menu.base.section-item.section-item.container.padding-left` | `{spacing.200}` |
 | `account-menu.base.section-item.section-item.container.padding-right` | `{spacing.200}` |
 | `account-menu.base.section-item.section-item.container.padding-top` | `{spacing.100}` |
+| `account-menu.base.section-item.section-item.container.button.padding-top` | `{spacing.100}` |
+| `account-menu.base.section-item.section-item.container.button.button-primary.height` | 40px |
+| `account-menu.base.section-item.section-item.container.button.button-primary.width` | 268px |
 | `account-menu.base.section-item.section-item.container.container.gap` | `{spacing.200}` |
 | `account-menu.base.section-item.section-item.container.container.height` | 48px |
 | `account-menu.base.section-item.section-item.container.container.padding-right` | `{spacing.100}` |
@@ -217,6 +251,7 @@ From `account-menu.tokens.json`. References point at system tokens (`tokens/core
 | `account-menu.base.section-item.section-item.container.container.accountmenu-desktop.icons.icon-color` | `{color.gray.min}` |
 | `account-menu.base.section-item.section-item.container.container.accountmenu-desktop.icons.width` | 16px |
 | `account-menu.base.section-item.section-item.container.container.accountmenu-desktop.userstatus.height` | 30px |
+| `account-menu.base.section-item.section-item.container.container.accountmenu-desktop.userstatus.icon-color` | `{color.gray.max}` |
 | `account-menu.base.section-item.section-item.container.container.accountmenu-desktop.userstatus.width` | 30px |
 | `account-menu.base.section-item.section-item.container.container.searchbar.height` | 48px |
 | `account-menu.base.section-item.section-item.container.container.searchbar.width` | 30px |
@@ -264,62 +299,10 @@ From `account-menu.tokens.json`. References point at system tokens (`tokens/core
 | `account-menu.status-alert.section-item.container.container.name.font-family` | `{font.family.noto-sans}` |
 | `account-menu.status-alert.section-item.container.container.name.font-size` | `{font.size.20}` |
 | `account-menu.status-alert.section-item.container.container.name.font-weight` | `{font.weight.bold}` |
-| `account-menu.usertype-nonsub.item.container.section-title.color` | `{color.gray.min}` |
-| `account-menu.usertype-nonsub.item.container.section-title.font-family` | `{font.family.noto-sans}` |
-| `account-menu.usertype-nonsub.item.container.section-title.font-size` | `{font.size.14}` |
-| `account-menu.usertype-nonsub.item.container.section-title.font-weight` | `{font.weight.bold}` |
-| `account-menu.usertype-nonsub.section-item.container.background` | `{color.gray.max}` |
-| `account-menu.usertype-nonsub.section-item.container.container.padding-bottom` | `{spacing.200}` |
-| `account-menu.usertype-nonsub.section-item.container.container.container.ad-sample-1.height` | 196px |
-| `account-menu.usertype-nonsub.section-item.container.container.container.ad-sample-1.width` | 285px |
-| `account-menu.usertype-nonsub.section-item.container.container.container.container.background` | #ffcc00 |
-| `account-menu.usertype-nonsub.section-item.container.container.container.container.border-color` | `{color.gray.black}` |
-| `account-menu.usertype-nonsub.section-item.container.container.container.container.border-radius` | `{radius.lg}` |
-| `account-menu.usertype-nonsub.section-item.container.container.container.container.border-style` | solid |
-| `account-menu.usertype-nonsub.section-item.container.container.container.container.border-width` | 16px |
-| `account-menu.usertype-nonsub.section-item.container.container.container.container.opacity` | 0.9 |
-| `account-menu.usertype-nonsub.section-item.container.container.container.container.padding-bottom` | `{spacing.100}` |
-| `account-menu.usertype-nonsub.section-item.container.container.container.container.padding-left` | `{spacing.100}` |
-| `account-menu.usertype-nonsub.section-item.container.container.container.container.padding-right` | `{spacing.100}` |
-| `account-menu.usertype-nonsub.section-item.container.container.container.container.padding-top` | `{spacing.100}` |
-| `account-menu.usertype-nonsub.section-item.container.container.container.container.ad-text.color` | `{color.gray.black}` |
-| `account-menu.usertype-nonsub.section-item.container.container.container.container.ad-text.font-family` | `{font.family.noto-sans}` |
-| `account-menu.usertype-nonsub.section-item.container.container.container.container.ad-text.font-size` | `{font.size.16}` |
-| `account-menu.usertype-nonsub.section-item.container.container.container.container.ad-text.font-weight` | `{font.weight.bold}` |
-| `account-menu.usertype-nonsub.section-item.container.container.container.section-subtitle.color` | `{color.gray.min}` |
-| `account-menu.usertype-nonsub.section-item.container.container.container.section-subtitle.font-family` | `{font.family.noto-sans}` |
-| `account-menu.usertype-nonsub.section-item.container.container.container.section-subtitle.font-size` | `{font.size.16}` |
-| `account-menu.usertype-nonsub.section-item.container.container.container.section-subtitle.font-weight` | `{font.weight.regular}` |
-| `account-menu.usertype-nonsub.section-item.container.container.section-subtitle.color` | `{color.theme.primary}` |
-| `account-menu.usertype-nonsub.section-item.container.container.section-subtitle.font-family` | `{font.family.noto-sans}` |
-| `account-menu.usertype-nonsub.section-item.container.container.section-subtitle.font-size` | `{font.size.16}` |
-| `account-menu.usertype-nonsub.section-item.container.container.section-subtitle.font-weight` | `{font.weight.regular}` |
-| `account-menu.usertype-nonsub.section-item.container.container.section-title.color` | `{color.gray.min}` |
-| `account-menu.usertype-nonsub.section-item.container.container.section-title.font-family` | `{font.family.noto-sans}` |
-| `account-menu.usertype-nonsub.section-item.container.container.section-title.font-size` | `{font.size.16}` |
-| `account-menu.usertype-nonsub.section-item.container.container.section-title.font-weight` | `{font.weight.bold}` |
-| `account-menu.usertype-nonsub.section-item.container.divider.border-color` | `{color.gray.500}` |
-| `account-menu.usertype-nonsub.section-item.container.divider.border-style` | solid |
-| `account-menu.usertype-nonsub.section-item.container.divider.border-width` | 1px |
-| `account-menu.usertype-nonsub.section-item.container.divider.height` | 0px |
-| `account-menu.usertype-nonsub.section-item.section-item.gap` | `{spacing.200}` |
-| `account-menu.usertype-nonsub.section-item.section-item.padding-left` | `{spacing.200}` |
-| `account-menu.usertype-nonsub.section-item.section-item.padding-right` | `{spacing.200}` |
-| `account-menu.usertype-nonsub.section-item.section-item.padding-top` | `{spacing.200}` |
-| `account-menu.usertype-nonsub.section-item.section-item.container.button.padding-top` | `{spacing.100}` |
-| `account-menu.usertype-nonsub.section-item.section-item.container.button.button-primary.height` | 40px |
-| `account-menu.usertype-nonsub.section-item.section-item.container.button.button-primary.width` | 268px |
-| `account-menu.usertype-nonsub.section-item.section-item.container.section-title.color` | `{color.gray.min}` |
-| `account-menu.usertype-nonsub.section-item.section-item.container.section-title.font-family` | `{font.family.noto-sans}` |
-| `account-menu.usertype-nonsub.section-item.section-item.container.section-title.font-size` | `{font.size.16}` |
-| `account-menu.usertype-nonsub.section-item.section-item.container.section-title.font-weight` | `{font.weight.bold}` |
-| `account-menu.usertype-nonsub.section-item.section-item.icons.height` | 16px |
-| `account-menu.usertype-nonsub.section-item.section-item.icons.icon-color` | `{color.gray.min}` |
-| `account-menu.usertype-nonsub.section-item.section-item.icons.width` | 16px |
 | `account-menu.device-up-to-1039px.root.gap` | `{spacing.200}` |
 | `account-menu.device-1040px-and-up.root.gap` | `{spacing.100}` |
 | `account-menu.device-1040px-and-up.userstatus.height` | 40px |
-| `account-menu.device-1040px-and-up.userstatus.width` | 240px |
+| `account-menu.device-1040px-and-up.userstatus.width` | 237px |
 | `account-menu.device-all-widths.root.gap` | `{spacing.200}` |
 | `account-menu.view-closed.root.height` | 64px |
 | `account-menu.view-closed.root.padding-left` | `{spacing.100}` |
@@ -331,6 +314,27 @@ From `account-menu.tokens.json`. References point at system tokens (`tokens/core
 | `account-menu.view-open.root.width` | 300px |
 | `account-menu.status-loggedin.section-item.container.container.padding-top` | `{spacing.200}` |
 | `account-menu.status-loggedin.section-item.container.container.container.height` | 190px |
+| `account-menu.status-loggedout.section-item.container.container.padding-top` | `{spacing.200}` |
+| `account-menu.status-loggedout.section-item.container.container.container.height` | 190px |
+| `account-menu.usertype-nonsub.section-item.container.container.container.section-subtitle.color` | `{color.gray.min}` |
+| `account-menu.usertype-nonsub.section-item.container.container.container.section-subtitle.font-family` | `{font.family.noto-sans}` |
+| `account-menu.usertype-nonsub.section-item.container.container.container.section-subtitle.font-size` | `{font.size.16}` |
+| `account-menu.usertype-nonsub.section-item.container.container.container.section-subtitle.font-weight` | `{font.weight.regular}` |
+| `account-menu.usertype-nonsub.section-item.container.container.section-subtitle.color` | `{color.theme.primary}` |
+| `account-menu.usertype-nonsub.section-item.container.container.section-subtitle.font-family` | `{font.family.noto-sans}` |
+| `account-menu.usertype-nonsub.section-item.container.container.section-subtitle.font-size` | `{font.size.16}` |
+| `account-menu.usertype-nonsub.section-item.container.container.section-subtitle.font-weight` | `{font.weight.regular}` |
+| `account-menu.usertype-nonsub.section-item.section-item.gap` | `{spacing.200}` |
+| `account-menu.usertype-nonsub.section-item.section-item.padding-left` | `{spacing.200}` |
+| `account-menu.usertype-nonsub.section-item.section-item.padding-right` | `{spacing.200}` |
+| `account-menu.usertype-nonsub.section-item.section-item.padding-top` | `{spacing.200}` |
+| `account-menu.usertype-nonsub.section-item.section-item.container.section-title.color` | `{color.gray.min}` |
+| `account-menu.usertype-nonsub.section-item.section-item.container.section-title.font-family` | `{font.family.noto-sans}` |
+| `account-menu.usertype-nonsub.section-item.section-item.container.section-title.font-size` | `{font.size.16}` |
+| `account-menu.usertype-nonsub.section-item.section-item.container.section-title.font-weight` | `{font.weight.bold}` |
+| `account-menu.usertype-nonsub.section-item.section-item.icons.height` | 16px |
+| `account-menu.usertype-nonsub.section-item.section-item.icons.icon-color` | `{color.gray.min}` |
+| `account-menu.usertype-nonsub.section-item.section-item.icons.width` | 16px |
 
 ## Behavior and breakpoints
 
@@ -368,13 +372,13 @@ Production's logged-out switch is 1040px (`max-width: 64.9375em`); the logged-in
 
 ## Where it is used
 
-Scope: instances in the Figma file **WordPress Elements** only (other files that use the library are not counted). Total: **253**.
+Scope: instances in the Figma file **WordPress Elements** only (other files that use the library are not counted). Total: **259**.
 
 Inside components: Masthead ×110, ObitMastHead ×28, AccountMenu ×1.
-Placed on pages: Menus and Parts ×95, Homepage ×6, Article Page ×4, Section Front ×2.
+Placed on pages: Menus and Parts ×101, Homepage ×6, Article Page ×4, Section Front ×2.
 
-**Built from:** Icons ×20, Button Primary ×7, UserStatus ×6, SearchBar ×6, AccountMenu ×1, InLineMessage ×1
-Icon variants: `arrow-rightSMALL` ×15, `arrow-upSmall` ×3, `arrow-downSMALL` ×2.
+**Built from:** Icons ×22, Button Primary ×10, UserStatus ×7, SearchBar ×7, AccountMenu ×1, InLineMessage ×1
+Icon variants: `arrow-rightSMALL` ×16, `arrow-upSmall` ×4, `arrow-downSMALL` ×2.
 
 ## Production
 
@@ -385,7 +389,7 @@ digisubs plugin: `#anchorProfileDropDown` and `#account-content` (logged in), `#
 1. Production differs in 11 places (design-vs-production 11.1–11.11): shadow spread, Esc and focus handling, Log Out without href, clicks through the scrim, the 340px full-width rule, the menu's position, no newsletter when logged in, the Subscribe Now button, the logged-out panel's buttons and spacing, Saved Articles on 3 of 6 sites, the caret's 5px padding.
 2. Not checked in production: the payment alert (no test account had one), group and anonymous accounts, the logged-out panel at widths other than 1024px.
 3. The marketing slot's sample art and its yellow (#ffcc00) label are placeholder content, not tokens.
-4. **Values not bound to a token** (literal in the component tokens): `usertype-subscriber` container.container.container.container background = #ffcc00; `usertype-nonsub` section-item.container.container.container.container background = #ffcc00.
+4. **Values not bound to a token** (literal in the component tokens): `usertype-subscriber` container.container.container.container background = #ffcc00; `base` section-item.container.container.container.container background = #ffcc00.
 
 ## Files
 
@@ -393,4 +397,4 @@ digisubs plugin: `#anchorProfileDropDown` and `#account-content` (logged in), `#
 - `account-menu.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-18 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

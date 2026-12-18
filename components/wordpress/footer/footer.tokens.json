@@ -11,7 +11,7 @@
       },
       "production": "Production footer (`ul.footer-menus`, `div.colophon`), breakpoints audited on ocregister.com 2026-09-18.",
       "layer": "wordpress",
-      "exported": "2026-11-25"
+      "exported": "2026-12-18"
     }
   },
   "footer": {
@@ -75,7 +75,7 @@
                 }
               }
             },
-            "accessibility": {
+            "arbitration": {
               "color": {
                 "$type": "color",
                 "$value": "{color.gray.200}",
@@ -121,7 +121,7 @@
                 }
               }
             },
-            "arbitration": {
+            "california-notice-at-collection": {
               "color": {
                 "$type": "color",
                 "$value": "{color.gray.200}",
@@ -213,7 +213,7 @@
                 }
               }
             },
-            "copyright-2022-medianews-group": {
+            "cookie-preferences": {
               "color": {
                 "$type": "color",
                 "$value": "{color.gray.200}",
@@ -259,7 +259,99 @@
                 }
               }
             },
-            "do-not-sell-my-info": {
+            "copyright": {
+              "color": {
+                "$type": "color",
+                "$value": "{color.gray.200}",
+                "$extensions": {
+                  "com.mng": {
+                    "figma": {
+                      "variable": "Colors/color/gray/200"
+                    }
+                  }
+                }
+              },
+              "font-family": {
+                "$type": "fontFamily",
+                "$value": "{font.family.noto-sans}",
+                "$extensions": {
+                  "com.mng": {
+                    "figma": {
+                      "variable": "Type Primitives/font/family/noto-sans"
+                    }
+                  }
+                }
+              },
+              "font-size": {
+                "$type": "dimension",
+                "$value": "{font.size.16}",
+                "$extensions": {
+                  "com.mng": {
+                    "figma": {
+                      "variable": "Type Primitives/font/size/16"
+                    }
+                  }
+                }
+              },
+              "font-weight": {
+                "$type": "fontWeight",
+                "$value": "{font.weight.regular}",
+                "$extensions": {
+                  "com.mng": {
+                    "figma": {
+                      "variable": "Type Primitives/font/style/regular"
+                    }
+                  }
+                }
+              }
+            },
+            "do-not-sell-share-my-personal-information": {
+              "color": {
+                "$type": "color",
+                "$value": "{color.gray.200}",
+                "$extensions": {
+                  "com.mng": {
+                    "figma": {
+                      "variable": "Colors/color/gray/200"
+                    }
+                  }
+                }
+              },
+              "font-family": {
+                "$type": "fontFamily",
+                "$value": "{font.family.noto-sans}",
+                "$extensions": {
+                  "com.mng": {
+                    "figma": {
+                      "variable": "Type Primitives/font/family/noto-sans"
+                    }
+                  }
+                }
+              },
+              "font-size": {
+                "$type": "dimension",
+                "$value": "{font.size.16}",
+                "$extensions": {
+                  "com.mng": {
+                    "figma": {
+                      "variable": "Type Primitives/font/size/16"
+                    }
+                  }
+                }
+              },
+              "font-weight": {
+                "$type": "fontWeight",
+                "$value": "{font.weight.regular}",
+                "$extensions": {
+                  "com.mng": {
+                    "figma": {
+                      "variable": "Type Primitives/font/style/regular"
+                    }
+                  }
+                }
+              }
+            },
+            "notice-of-financial-incentive": {
               "color": {
                 "$type": "color",
                 "$value": "{color.gray.200}",
@@ -306,52 +398,6 @@
               }
             },
             "powered-by-wordpress-com-vip": {
-              "color": {
-                "$type": "color",
-                "$value": "{color.gray.200}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Colors/color/gray/200"
-                    }
-                  }
-                }
-              },
-              "font-family": {
-                "$type": "fontFamily",
-                "$value": "{font.family.noto-sans}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/family/noto-sans"
-                    }
-                  }
-                }
-              },
-              "font-size": {
-                "$type": "dimension",
-                "$value": "{font.size.16}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/size/16"
-                    }
-                  }
-                }
-              },
-              "font-weight": {
-                "$type": "fontWeight",
-                "$value": "{font.weight.regular}",
-                "$extensions": {
-                  "com.mng": {
-                    "figma": {
-                      "variable": "Type Primitives/font/style/regular"
-                    }
-                  }
-                }
-              }
-            },
-            "privacy-policy": {
               "color": {
                 "$type": "color",
                 "$value": "{color.gray.200}",
@@ -517,6 +563,52 @@
                   }
                 }
               },
+              "classified": {
+                "color": {
+                  "$type": "color",
+                  "$value": "{color.gray.min}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Colors/color/gray/min"
+                      }
+                    }
+                  }
+                },
+                "font-family": {
+                  "$type": "fontFamily",
+                  "$value": "{font.family.noto-sans}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/family/noto-sans"
+                      }
+                    }
+                  }
+                },
+                "font-size": {
+                  "$type": "dimension",
+                  "$value": "{font.size.16}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/size/16"
+                      }
+                    }
+                  }
+                },
+                "font-weight": {
+                  "$type": "fontWeight",
+                  "$value": "{font.weight.regular}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/style/regular"
+                      }
+                    }
+                  }
+                }
+              },
               "divider": {
                 "border-color": {
                   "$type": "color",
@@ -548,7 +640,53 @@
                   }
                 }
               },
-              "lottery": {
+              "legals": {
+                "color": {
+                  "$type": "color",
+                  "$value": "{color.gray.min}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Colors/color/gray/min"
+                      }
+                    }
+                  }
+                },
+                "font-family": {
+                  "$type": "fontFamily",
+                  "$value": "{font.family.noto-sans}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/family/noto-sans"
+                      }
+                    }
+                  }
+                },
+                "font-size": {
+                  "$type": "dimension",
+                  "$value": "{font.size.16}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/size/16"
+                      }
+                    }
+                  }
+                },
+                "font-weight": {
+                  "$type": "fontWeight",
+                  "$value": "{font.weight.regular}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/style/regular"
+                      }
+                    }
+                  }
+                }
+              },
+              "local-job-board": {
                 "color": {
                   "$type": "color",
                   "$value": "{color.gray.min}",
@@ -640,7 +778,7 @@
                   }
                 }
               },
-              "place-a-real-estate-ad": {
+              "obituary": {
                 "color": {
                   "$type": "color",
                   "$value": "{color.gray.min}",
@@ -686,7 +824,7 @@
                   }
                 }
               },
-              "place-an-obituary": {
+              "public-notices": {
                 "color": {
                   "$type": "color",
                   "$value": "{color.gray.min}",
@@ -746,7 +884,7 @@
                   }
                 }
               },
-              "archive-search": {
+              "breaking-news": {
                 "color": {
                   "$type": "color",
                   "$value": "{color.gray.min}",
@@ -823,7 +961,7 @@
                   }
                 }
               },
-              "manage-subscriptions": {
+              "e-edition": {
                 "color": {
                   "$type": "color",
                   "$value": "{color.gray.min}",
@@ -869,99 +1007,7 @@
                   }
                 }
               },
-              "member-services": {
-                "color": {
-                  "$type": "color",
-                  "$value": "{color.gray.min}",
-                  "$extensions": {
-                    "com.mng": {
-                      "figma": {
-                        "variable": "Colors/color/gray/min"
-                      }
-                    }
-                  }
-                },
-                "font-family": {
-                  "$type": "fontFamily",
-                  "$value": "{font.family.noto-sans}",
-                  "$extensions": {
-                    "com.mng": {
-                      "figma": {
-                        "variable": "Type Primitives/font/family/noto-sans"
-                      }
-                    }
-                  }
-                },
-                "font-size": {
-                  "$type": "dimension",
-                  "$value": "{font.size.16}",
-                  "$extensions": {
-                    "com.mng": {
-                      "figma": {
-                        "variable": "Type Primitives/font/size/16"
-                      }
-                    }
-                  }
-                },
-                "font-weight": {
-                  "$type": "fontWeight",
-                  "$value": "{font.weight.regular}",
-                  "$extensions": {
-                    "com.mng": {
-                      "figma": {
-                        "variable": "Type Primitives/font/style/regular"
-                      }
-                    }
-                  }
-                }
-              },
-              "reprints": {
-                "color": {
-                  "$type": "color",
-                  "$value": "{color.gray.min}",
-                  "$extensions": {
-                    "com.mng": {
-                      "figma": {
-                        "variable": "Colors/color/gray/min"
-                      }
-                    }
-                  }
-                },
-                "font-family": {
-                  "$type": "fontFamily",
-                  "$value": "{font.family.noto-sans}",
-                  "$extensions": {
-                    "com.mng": {
-                      "figma": {
-                        "variable": "Type Primitives/font/family/noto-sans"
-                      }
-                    }
-                  }
-                },
-                "font-size": {
-                  "$type": "dimension",
-                  "$value": "{font.size.16}",
-                  "$extensions": {
-                    "com.mng": {
-                      "figma": {
-                        "variable": "Type Primitives/font/size/16"
-                      }
-                    }
-                  }
-                },
-                "font-weight": {
-                  "$type": "fontWeight",
-                  "$value": "{font.weight.regular}",
-                  "$extensions": {
-                    "com.mng": {
-                      "figma": {
-                        "variable": "Type Primitives/font/style/regular"
-                      }
-                    }
-                  }
-                }
-              },
-              "store": {
+              "sign-up-for-newsletters": {
                 "color": {
                   "$type": "color",
                   "$value": "{color.gray.min}",
@@ -1056,7 +1102,7 @@
             }
           },
           "col-2": {
-            "group-about-oc-register": {
+            "group-about-us": {
               "gap": {
                 "$type": "dimension",
                 "$value": {
@@ -1069,7 +1115,53 @@
                   }
                 }
               },
-              "about-oc-register": {
+              "about-southern-california-news-group": {
+                "color": {
+                  "$type": "color",
+                  "$value": "{color.gray.min}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Colors/color/gray/min"
+                      }
+                    }
+                  }
+                },
+                "font-family": {
+                  "$type": "fontFamily",
+                  "$value": "{font.family.noto-sans}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/family/noto-sans"
+                      }
+                    }
+                  }
+                },
+                "font-size": {
+                  "$type": "dimension",
+                  "$value": "{font.size.16}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/size/16"
+                      }
+                    }
+                  }
+                },
+                "font-weight": {
+                  "$type": "fontWeight",
+                  "$value": "{font.weight.regular}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/style/regular"
+                      }
+                    }
+                  }
+                }
+              },
+              "about-us": {
                 "color": {
                   "$type": "color",
                   "$value": "{color.gray.min}",
@@ -1115,7 +1207,53 @@
                   }
                 }
               },
-              "about-southern-california-news-group": {
+              "accessibility": {
+                "color": {
+                  "$type": "color",
+                  "$value": "{color.gray.min}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Colors/color/gray/min"
+                      }
+                    }
+                  }
+                },
+                "font-family": {
+                  "$type": "fontFamily",
+                  "$value": "{font.family.noto-sans}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/family/noto-sans"
+                      }
+                    }
+                  }
+                },
+                "font-size": {
+                  "$type": "dimension",
+                  "$value": "{font.size.16}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/size/16"
+                      }
+                    }
+                  }
+                },
+                "font-weight": {
+                  "$type": "fontWeight",
+                  "$value": "{font.weight.regular}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/style/regular"
+                      }
+                    }
+                  }
+                }
+              },
+              "digital-subscription-faq": {
                 "color": {
                   "$type": "color",
                   "$value": "{color.gray.min}",
@@ -1165,52 +1303,6 @@
                   "$value": {
                     "value": 18,
                     "unit": "px"
-                  }
-                }
-              },
-              "accessibility": {
-                "color": {
-                  "$type": "color",
-                  "$value": "{color.gray.min}",
-                  "$extensions": {
-                    "com.mng": {
-                      "figma": {
-                        "variable": "Colors/color/gray/min"
-                      }
-                    }
-                  }
-                },
-                "font-family": {
-                  "$type": "fontFamily",
-                  "$value": "{font.family.noto-sans}",
-                  "$extensions": {
-                    "com.mng": {
-                      "figma": {
-                        "variable": "Type Primitives/font/family/noto-sans"
-                      }
-                    }
-                  }
-                },
-                "font-size": {
-                  "$type": "dimension",
-                  "$value": "{font.size.16}",
-                  "$extensions": {
-                    "com.mng": {
-                      "figma": {
-                        "variable": "Type Primitives/font/size/16"
-                      }
-                    }
-                  }
-                },
-                "font-weight": {
-                  "$type": "fontWeight",
-                  "$value": "{font.weight.regular}",
-                  "$extensions": {
-                    "com.mng": {
-                      "figma": {
-                        "variable": "Type Primitives/font/style/regular"
-                      }
-                    }
                   }
                 }
               },
@@ -1467,7 +1559,7 @@
                   }
                 }
               },
-              "about-oc-register-link": {
+              "about-us-link": {
                 "gap": {
                   "$type": "dimension",
                   "$value": {
@@ -1491,7 +1583,7 @@
                     }
                   }
                 },
-                "about-oc-register": {
+                "about-us": {
                   "color": {
                     "$type": "color",
                     "$value": "{color.gray.min}",
@@ -2418,7 +2510,7 @@
         },
         "link-columns": {
           "col-1": {
-            "group-about-oc-register": {
+            "group-about-us": {
               "gap": {
                 "$type": "dimension",
                 "$value": {
@@ -2431,7 +2523,53 @@
                   }
                 }
               },
-              "about-oc-register": {
+              "about-southern-california-news-group": {
+                "color": {
+                  "$type": "color",
+                  "$value": "{color.gray.min}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Colors/color/gray/min"
+                      }
+                    }
+                  }
+                },
+                "font-family": {
+                  "$type": "fontFamily",
+                  "$value": "{font.family.noto-sans}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/family/noto-sans"
+                      }
+                    }
+                  }
+                },
+                "font-size": {
+                  "$type": "dimension",
+                  "$value": "{font.size.16}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/size/16"
+                      }
+                    }
+                  }
+                },
+                "font-weight": {
+                  "$type": "fontWeight",
+                  "$value": "{font.weight.regular}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/style/regular"
+                      }
+                    }
+                  }
+                }
+              },
+              "about-us": {
                 "color": {
                   "$type": "color",
                   "$value": "{color.gray.min}",
@@ -2477,7 +2615,53 @@
                   }
                 }
               },
-              "about-southern-california-news-group": {
+              "accessibility": {
+                "color": {
+                  "$type": "color",
+                  "$value": "{color.gray.min}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Colors/color/gray/min"
+                      }
+                    }
+                  }
+                },
+                "font-family": {
+                  "$type": "fontFamily",
+                  "$value": "{font.family.noto-sans}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/family/noto-sans"
+                      }
+                    }
+                  }
+                },
+                "font-size": {
+                  "$type": "dimension",
+                  "$value": "{font.size.16}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/size/16"
+                      }
+                    }
+                  }
+                },
+                "font-weight": {
+                  "$type": "fontWeight",
+                  "$value": "{font.weight.regular}",
+                  "$extensions": {
+                    "com.mng": {
+                      "figma": {
+                        "variable": "Type Primitives/font/style/regular"
+                      }
+                    }
+                  }
+                }
+              },
+              "digital-subscription-faq": {
                 "color": {
                   "$type": "color",
                   "$value": "{color.gray.min}",
@@ -2527,52 +2711,6 @@
                   "$value": {
                     "value": 18,
                     "unit": "px"
-                  }
-                }
-              },
-              "accessibility": {
-                "color": {
-                  "$type": "color",
-                  "$value": "{color.gray.min}",
-                  "$extensions": {
-                    "com.mng": {
-                      "figma": {
-                        "variable": "Colors/color/gray/min"
-                      }
-                    }
-                  }
-                },
-                "font-family": {
-                  "$type": "fontFamily",
-                  "$value": "{font.family.noto-sans}",
-                  "$extensions": {
-                    "com.mng": {
-                      "figma": {
-                        "variable": "Type Primitives/font/family/noto-sans"
-                      }
-                    }
-                  }
-                },
-                "font-size": {
-                  "$type": "dimension",
-                  "$value": "{font.size.16}",
-                  "$extensions": {
-                    "com.mng": {
-                      "figma": {
-                        "variable": "Type Primitives/font/size/16"
-                      }
-                    }
-                  }
-                },
-                "font-weight": {
-                  "$type": "fontWeight",
-                  "$value": "{font.weight.regular}",
-                  "$extensions": {
-                    "com.mng": {
-                      "figma": {
-                        "variable": "Type Primitives/font/style/regular"
-                      }
-                    }
                   }
                 }
               },

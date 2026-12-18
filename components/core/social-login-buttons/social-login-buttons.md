@@ -9,7 +9,7 @@ component_key: ed6dc535042edb21e3130d376a4ba56560c3bdd0
 variants: 2
 tokens: social-login-buttons.tokens.json
 skeleton: social-login-buttons.html
-exported: 2026-12-09
+exported: 2026-12-18
 ---
 
 # Social Login Buttons
@@ -96,4 +96,4 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 - `social-login-buttons.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-09 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-18 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

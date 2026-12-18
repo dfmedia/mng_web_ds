@@ -9,7 +9,7 @@ component_key: 80847e4534b3c549d515dfad06109e91cf6ba52a
 variants: 16
 tokens: error-banner.tokens.json
 skeleton: error-banner.html
-exported: 2026-12-14
+exported: 2026-12-18
 ---
 
 # Error banner
@@ -44,9 +44,9 @@ exported: 2026-12-14
 | `Too many code tries` | 292×84 | [7659:27036](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7659-27036) | 0 | ![](previews/error-banner--too-many-code-tries.png) |
 | `System error` | 292×122 | [7664:27379](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7664-27379) | 0 | ![](previews/error-banner--system-error.png) |
 | `Social sign-in failed · Apple` | 292×84 | [7822:29052](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7822-29052) | 0 | ![](previews/error-banner--social-sign-in-failed-apple.png) |
-| `Social sign-in failed · Facebook` | 292×106 | [7822:29071](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7822-29071) | 0 | ![](previews/error-banner--social-sign-in-failed-facebook.png) |
+| `Social sign-in failed · Facebook` | 292×84 | [7822:29071](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7822-29071) | 0 | ![](previews/error-banner--social-sign-in-failed-facebook.png) |
 | `Social sign-in failed · One Tap · Apple` | 292×84 | [7822:29090](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7822-29090) | 0 | ![](previews/error-banner--social-sign-in-failed-one-tap-apple.png) |
-| `Social sign-in failed · One Tap · Facebook` | 292×106 | [7822:29118](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7822-29118) | 0 | ![](previews/error-banner--social-sign-in-failed-one-tap-facebook.png) |
+| `Social sign-in failed · One Tap · Facebook` | 292×84 | [7822:29118](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7822-29118) | 0 | ![](previews/error-banner--social-sign-in-failed-one-tap-facebook.png) |
 | `Social sign-in failed · One Tap · Google` | 292×84 | [7822:29146](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7822-29146) | 0 | ![](previews/error-banner--social-sign-in-failed-one-tap-google.png) |
 
 ## Anatomy
@@ -74,9 +74,9 @@ From `error-banner.tokens.json`. References point at system tokens (`tokens/core
 | `error-banner.message-too-many-code-tries.message-box.height` | 84px |
 | `error-banner.message-system-error.message-box.height` | 122px |
 | `error-banner.message-social-sign-in-failed-apple.message-box.height` | 84px |
-| `error-banner.message-social-sign-in-failed-facebook.message-box.height` | 106px |
+| `error-banner.message-social-sign-in-failed-facebook.message-box.height` | 84px |
 | `error-banner.message-social-sign-in-failed-one-tap-apple.message-box.height` | 84px |
-| `error-banner.message-social-sign-in-failed-one-tap-facebook.message-box.height` | 106px |
+| `error-banner.message-social-sign-in-failed-one-tap-facebook.message-box.height` | 84px |
 | `error-banner.message-social-sign-in-failed-one-tap-google.message-box.height` | 84px |
 | `error-banner.base.message-box.width` | 292px |
 | `error-banner.base.root.width` | 292px |
@@ -87,8 +87,8 @@ The panel is 324px wide in every placement (screens narrower than 340px: screen 
 
 - **Look:** InLineMessage High priority on a `color/gray/600` panel: title in `color/feedback/high-error` (4.6:1), message `color/gray/min` (16.0:1), links `color/theme/primary`.
 - **Width:** 292px (the body column). Turned on with "Show error banner" on the Body; one banner at a time.
-- **Social sign-in failed** (Log In and Register): "Unable to sign in with <provider>" / "Try again, or log in with your email and password." (second line is placeholder copy until approved).
-- **Social sign-in failed · One Tap:** "Unable to sign in with <provider>" / "Please try again or log in with a different method.", where "log in with a different method" is a Hyperlink that opens the Log In panel in the Standard view; 292 × 88px.
+- **Social log-in failed** (Log In and Register): "Unable to log in with <provider>" / "Please try again or log in with a different method.", where "log in with a different method" is a Hyperlink (Karl, 2026-12-18).
+- **Social log-in failed · One Tap:** "Unable to log in with <provider>" / "Please try again or log in with a different method.", where "log in with a different method" is a Hyperlink that opens the Log In panel in the Standard view; 292 × 88px.
 
 ## Accessibility
 
@@ -118,4 +118,4 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 - `error-banner.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-14 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-18 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

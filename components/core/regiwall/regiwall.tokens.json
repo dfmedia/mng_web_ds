@@ -11,7 +11,7 @@
       },
       "production": "Inline in articles (the regwall). Not checked against production for this export.",
       "layer": "core",
-      "exported": "2026-12-08"
+      "exported": "2026-12-18"
     }
   },
   "regiwall": {
@@ -235,7 +235,7 @@
             }
           }
         },
-        "social-buttons": {
+        "social-login-buttons": {
           "height": {
             "$type": "dimension",
             "$value": {
@@ -524,7 +524,7 @@
             }
           }
         },
-        "social-buttons": {
+        "social-login-buttons": {
           "width": {
             "$type": "dimension",
             "$value": {
@@ -732,7 +732,7 @@
             }
           }
         },
-        "social-buttons": {
+        "social-login-buttons": {
           "width": {
             "$type": "dimension",
             "$value": {
@@ -941,7 +941,7 @@
             }
           }
         },
-        "social-buttons": {
+        "social-login-buttons": {
           "width": {
             "$type": "dimension",
             "$value": {
@@ -1150,7 +1150,7 @@
             }
           }
         },
-        "social-buttons": {
+        "social-login-buttons": {
           "width": {
             "$type": "dimension",
             "$value": {
@@ -1358,7 +1358,7 @@
             }
           }
         },
-        "social-buttons": {
+        "social-login-buttons": {
           "width": {
             "$type": "dimension",
             "$value": {

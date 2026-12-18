@@ -9,7 +9,7 @@ component_key: cb924511379c5efb199f611969c38c87a12f7091
 variants: 16
 tokens: modal.tokens.json
 skeleton: modal.html
-exported: 2026-12-14
+exported: 2026-12-18
 ---
 
 # Modal
@@ -235,7 +235,7 @@ From `modal.tokens.json`. References point at system tokens (`tokens/core/`, `to
 - **Opening:** focus moves into the card, to the title (`tabindex="-1"`), so the screen reader announces it and reads on, and a phone doesn't open the on-screen keyboard before the reader has seen the modal (confirmed by Karl, 2026-12-03).
 - **Keyboard:** Tab and Shift+Tab move through the card in reading order (title area, body and its fields, Message box links, footer links and button, then the close button, last: confirmed by Karl, 2026-12-03) and wrap from last to first, never leaving the card. Esc closes, the same as the close button. Enter in a field submits the form; Enter or Space activates buttons.
 - **Close button:** a real `button` named "Close" (`aria-label`), icon `aria-hidden`; its 40×40 target passes WCAG 2.5.8 (24px minimum). Clicking the overlay is an extra for pointers only: not in the Tab order, not announced.
-- **Closing:** focus goes back to the control that opened the modal. If that control is gone (after signing in, Sign In becomes the account menu), focus goes to its replacement, or to the start of the main content.
+- **Closing:** focus goes back to the control that opened the modal. If that control is gone (after logging in, Log In becomes the account menu), focus goes to its replacement, or to the start of the main content.
 - **Visible focus:** every control shows its focus state (Form Field Focus, the buttons' InFocus), and the focused control is never hidden behind the fixed CTA area, the masthead or the on-screen keyboard (WCAG 2.4.11; the Focus rule in Behavior scrolls it into view).
 - **Scrolling body:** if the Body Container scrolls and holds nothing focusable, it gets `tabindex="0"` and the title as its name, so keyboard users can scroll it with the arrow keys.
 - **Errors and steps:** fields follow the Form Field validation rules (`aria-invalid`, `aria-describedby`, the form-level InLineMessage with `role="alert"`). When the modal moves to a new step (for example "Enter the code"), the title changes and focus moves to it, so the step is announced.
@@ -255,7 +255,7 @@ Reader Dashboard modal (`react-modal`, `.ReactModal__Content`); today it still m
 
 ## Known issues
 
-1. Account Selector Feat. modals are moving from ModalsCenter to Modal (2026-12-14); other files still use ModalsCenter (OLD). Production (Reader Dashboard) differences: design-vs-production entry 31.
+1. Account Selector Feat. modals moved from ModalsCenter to Modal 2026-12-14 (all 32); other files still use ModalsCenter, which is OLD in Figma and no longer exported (removed from the repo 2026-12-14). Production (Reader Dashboard) differences: design-vs-production entry 31.
 
 ## Files
 
@@ -263,4 +263,4 @@ Reader Dashboard modal (`react-modal`, `.ReactModal__Content`); today it still m
 - `modal.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-14 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-18 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

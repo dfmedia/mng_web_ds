@@ -203,7 +203,7 @@
       "file": "jFHYqhZbJjvWQmDI4myCsd",
       "node": "5428:3953",
       "documentationFrame": "7075:7436",
-      "description": "Text-link styled button (used for disclosures and inline CTAs such as \"Forgot password?\"). Underlined brand-primary text at rest; a 1px brand-primary box appears on Hover/Pressed. Optional 16px icon left or right of the label (`Icon` property, added 2026-10-15).",
+      "description": "Text-link styled button (used for disclosures and stand-alone actions such as \"Reset Password\"). Underlined brand-primary text at rest; a 1px brand-primary box appears on Hover/Pressed. Optional 16px icon left or right of the label (`Icon` property, added 2026-10-15).",
       "rules": [
         "Single size at every breakpoint. No Breakpoint property. It stays compact (38px with one line), not 40px (Karl, 2026-10-02).",
         "**Width (Karl, 2026-10-15):** the button always hugs its label. It only gets narrower when other elements in the same parent container constrain it; then the label wraps onto more lines. In Figma the `Label` is Fill + auto height inside a Hug button. `Style=1 Row` has no max width; `Style=Stacked` shows the wrapped case with a max width of 91px (115px with an icon), so the label wraps at 75px. In CSS: `display: inline-flex; max-width: 100%;` on the button and `min-width: 0` on the label, never a fixed width.",
@@ -255,7 +255,7 @@
         "Every state has the same layers (`Button` › `Box` › `Icon`); the `Box` has no fill or border in Default and InFocus.",
         "Usually placed top-right of an InLineMessage panel, with the hit area aligned to the panel padding.",
         "**Focus ring:** InFocus adds one `Focus Ring` frame, absolutely positioned 1px outside the element, with a 2px OUTSIDE stroke bound to `color/gray/black`. It draws outside the component and never changes its size or moves anything inside or around it (the ring surrounds the 40px hit area with 4px corners, matching the Hover/Pressed box). In CSS: `outline: 2px solid var(--mng-color-gray-black); outline-offset: 1px;` or an absolutely positioned pseudo-element; never a border or padding change.",
-        "**Disabled** (Karl, 2026-11-24, option C2): the 12px icon is `color/gray/400`, with no box on hover or press; not focusable. Used on a modal's close button while the modal is busy (for example while signing in), so the reader can't close it halfway."
+        "**Disabled** (Karl, 2026-11-24, option C2): the 12px icon is `color/gray/400`, with no box on hover or press; not focusable. Used on a modal's close button while the modal is busy (for example while logging in), so the reader can't close it halfway."
       ],
       "breakpoints": null,
       "knownIssues": [
@@ -817,7 +817,7 @@
         "**Opening:** focus moves into the card, to the title (`tabindex=\"-1\"`), so the screen reader announces it and reads on, and a phone doesn't open the on-screen keyboard before the reader has seen the modal (confirmed by Karl, 2026-12-03).",
         "**Keyboard:** Tab and Shift+Tab move through the card in reading order (title area, body and its fields, Message box links, footer links and button, then the close button, last: confirmed by Karl, 2026-12-03) and wrap from last to first, never leaving the card. Esc closes, the same as the close button. Enter in a field submits the form; Enter or Space activates buttons.",
         "**Close button:** a real `button` named \"Close\" (`aria-label`), icon `aria-hidden`; its 40×40 target passes WCAG 2.5.8 (24px minimum). Clicking the overlay is an extra for pointers only: not in the Tab order, not announced.",
-        "**Closing:** focus goes back to the control that opened the modal. If that control is gone (after signing in, Sign In becomes the account menu), focus goes to its replacement, or to the start of the main content.",
+        "**Closing:** focus goes back to the control that opened the modal. If that control is gone (after logging in, Log In becomes the account menu), focus goes to its replacement, or to the start of the main content.",
         "**Visible focus:** every control shows its focus state (Form Field Focus, the buttons' InFocus), and the focused control is never hidden behind the fixed CTA area, the masthead or the on-screen keyboard (WCAG 2.4.11; the Focus rule in Behavior scrolls it into view).",
         "**Scrolling body:** if the Body Container scrolls and holds nothing focusable, it gets `tabindex=\"0\"` and the title as its name, so keyboard users can scroll it with the arrow keys.",
         "**Errors and steps:** fields follow the Form Field validation rules (`aria-invalid`, `aria-describedby`, the form-level InLineMessage with `role=\"alert\"`). When the modal moves to a new step (for example \"Enter the code\"), the title changes and focus moves to it, so the step is announced.",
@@ -2232,8 +2232,8 @@
       "rules": [
         "**Size:** 324px wide; height hugs the content. When the panel is taller than the visible area the panel fills it and only the body scrolls (header and footer stay fixed). Loading is about square (324 × 324).",
         "**Padding:** 16px all round (`spacing/200`), 16px between parts; the column inside is 292px.",
-        "**Text:** Noto Sans Regular 16px, `color/gray/min`. Headings (\"To continue, please log in.\", \"Register With\", the Social One Tap heading, \"Reset your password\", \"Check your email\", \"Create a new password\", \"Password updated\"), the OR divider and the \"Can't find it? …\" help line are Noto Sans Regular 14px (`font/size/14`; no 12px text on mobile, 2026-12-07), auto line height (help line 140%).",
-        "**Dividers:** the heading and OR rows are a line, the text, a line (8px apart, 8px above and below): 1px `color/gray/500` lines filling the width. \"Register With\" is uppercase (text case).",
+        "**Text:** Noto Sans Regular 16px, `color/gray/min`. Headings (\"To continue, please log in.\", \"Create A Login\", the Social One Tap heading, \"Reset your password\", \"Check your email\", \"Create a new password\", \"Password updated\"), the OR divider and the \"Can't find it? …\" help line are Noto Sans Regular 14px (`font/size/14`; no 12px text on mobile, 2026-12-07), auto line height (help line 140%).",
+        "**Dividers:** the heading and OR rows are a line, the text, a line (8px apart, 8px above and below): 1px `color/gray/500` lines filling the width. \"Create A Login\" is uppercase (text case).",
         "**Social Login Buttons** (Log In, Register): the Social Login Buttons component, Layout Full width (stacked) or Icons only.",
         "**Error banner** (\"Show error banner\"): one slot. Log In and Register: below the OR divider, above the fields. Social One Tap: between the heading and the sign-in buttons, 16px above and below (Message = Social sign-in failed · One Tap · <provider>); the One Tap panel grows from 232 to 336px.",
         "**Scroll indicator** (\"Show scroll indicator\"): shows whenever the body has more content than fits; a 4px `color/gray/300` track 4px in from the right, stretched to the body height (4px inset top and bottom); Position Top, Middle or Bottom.",
@@ -2268,7 +2268,7 @@
         "**Look:** `color/gray/max` background, no line above it (Karl, 2026-12-14), bottom corners 8px (`radius/lg`). **Shadow** = Off (default) / On: `shadow/sticky` (0 0 8, black 25%) only while content is cut off below the body (Karl, 2026-12-14). The panel has its own shadow.",
         "**Button container:** 8px padding, 8px between the main button and the link row.",
         "**Main button:** Button Tertiary or Button Primary (Mobile); the label is the button's own text (Title Case: \"Continue\", \"Create Account\", \"Send Link\", \"Send Code\", \"Verify Code\", \"Save Password\"). Tertiary while every field is empty, Primary once any field has a value.",
-        "**Link row:** the \"Link question\" text (\"Need an account?\", Noto Sans Regular 14px, `color/gray/min`) and a Button Linkstyle link (\"Sign Up Now\"), centered, 8px apart.",
+        "**Link row:** the \"Link question\" text (\"Need an account?\", Noto Sans Regular 14px, `color/gray/min`) and a Button Linkstyle link (\"Create Account\"), centered, 8px apart.",
         "**Terms row:** `color/gray/200` background, 16px top and bottom, 8px between; \"Terms of Service • Privacy Policy\" as Hyperlinks in `color/gray/max`, white on dark gray (6.5:1 on `color/gray/200`; Karl, 2026-12-08).",
         "**Properties:** Show main button, Show link, Link question, Show Terms. Compact mode (visible area under 560px): the footer keeps only the main button (56px); the link and the Terms row move to the end of the body.",
         "**Waiting for a response:** the main button shows State=Loading (Spinner, waiting label such as \"Logging In…\"); every other button and link in the panel is disabled, the sign-in buttons included (Button Social-Login State=Disabled), and the close button stays visible but disabled."
@@ -2349,8 +2349,8 @@
       "rules": [
         "**Look:** InLineMessage High priority on a `color/gray/600` panel: title in `color/feedback/high-error` (4.6:1), message `color/gray/min` (16.0:1), links `color/theme/primary`.",
         "**Width:** 292px (the body column). Turned on with \"Show error banner\" on the Body; one banner at a time.",
-        "**Social sign-in failed** (Log In and Register): \"Unable to sign in with <provider>\" / \"Try again, or log in with your email and password.\" (second line is placeholder copy until approved).",
-        "**Social sign-in failed · One Tap:** \"Unable to sign in with <provider>\" / \"Please try again or log in with a different method.\", where \"log in with a different method\" is a Hyperlink that opens the Log In panel in the Standard view; 292 × 88px."
+        "**Social log-in failed** (Log In and Register): \"Unable to log in with <provider>\" / \"Please try again or log in with a different method.\", where \"log in with a different method\" is a Hyperlink (Karl, 2026-12-18).",
+        "**Social log-in failed · One Tap:** \"Unable to log in with <provider>\" / \"Please try again or log in with a different method.\", where \"log in with a different method\" is a Hyperlink that opens the Log In panel in the Standard view; 292 × 88px."
       ],
       "breakpoints": "The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; Login Panel places the panel per device.",
       "knownIssues": [

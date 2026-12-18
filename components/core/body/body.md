@@ -9,7 +9,7 @@ component_key: c30d9a35e396b372598791867ffe74d6201c4e4e
 variants: 10
 tokens: body.tokens.json
 skeleton: body.html
-exported: 2026-12-14
+exported: 2026-12-18
 ---
 
 # Body
@@ -234,10 +234,10 @@ From `body.tokens.json`. References point at system tokens (`tokens/core/`, `tok
 | `body.content-register.fields.password-assembly.height` | 205px |
 | `body.content-register.fields.password-assembly.icon-color` | `{color.gray.min}` |
 | `body.content-register.fields.password-assembly.width` | 292px |
-| `body.content-register.heading.register-with.color` | `{color.gray.min}` |
-| `body.content-register.heading.register-with.font-family` | Noto Sans |
-| `body.content-register.heading.register-with.font-size` | `{font.size.14}` |
-| `body.content-register.heading.register-with.font-weight` | 400 |
+| `body.content-register.heading.create-a-login.color` | `{color.gray.min}` |
+| `body.content-register.heading.create-a-login.font-family` | Noto Sans |
+| `body.content-register.heading.create-a-login.font-size` | `{font.size.14}` |
+| `body.content-register.heading.create-a-login.font-weight` | 400 |
 | `body.content-register.root.gap` | 16px |
 | `body.content-register.root.padding-bottom` | 16px |
 | `body.content-register.root.padding-left` | 16px |
@@ -314,8 +314,8 @@ The panel is 324px wide in every placement (screens narrower than 340px: screen 
 
 - **Size:** 324px wide; height hugs the content. When the panel is taller than the visible area the panel fills it and only the body scrolls (header and footer stay fixed). Loading is about square (324 × 324).
 - **Padding:** 16px all round (`spacing/200`), 16px between parts; the column inside is 292px.
-- **Text:** Noto Sans Regular 16px, `color/gray/min`. Headings ("To continue, please log in.", "Register With", the Social One Tap heading, "Reset your password", "Check your email", "Create a new password", "Password updated"), the OR divider and the "Can't find it? …" help line are Noto Sans Regular 14px (`font/size/14`; no 12px text on mobile, 2026-12-07), auto line height (help line 140%).
-- **Dividers:** the heading and OR rows are a line, the text, a line (8px apart, 8px above and below): 1px `color/gray/500` lines filling the width. "Register With" is uppercase (text case).
+- **Text:** Noto Sans Regular 16px, `color/gray/min`. Headings ("To continue, please log in.", "Create A Login", the Social One Tap heading, "Reset your password", "Check your email", "Create a new password", "Password updated"), the OR divider and the "Can't find it? …" help line are Noto Sans Regular 14px (`font/size/14`; no 12px text on mobile, 2026-12-07), auto line height (help line 140%).
+- **Dividers:** the heading and OR rows are a line, the text, a line (8px apart, 8px above and below): 1px `color/gray/500` lines filling the width. "Create A Login" is uppercase (text case).
 - **Social Login Buttons** (Log In, Register): the Social Login Buttons component, Layout Full width (stacked) or Icons only.
 - **Error banner** ("Show error banner"): one slot. Log In and Register: below the OR divider, above the fields. Social One Tap: between the heading and the sign-in buttons, 16px above and below (Message = Social sign-in failed · One Tap · <provider>); the One Tap panel grows from 232 to 336px.
 - **Scroll indicator** ("Show scroll indicator"): shows whenever the body has more content than fits; a 4px `color/gray/300` track 4px in from the right, stretched to the body height (4px inset top and bottom); Position Top, Middle or Bottom.
@@ -350,7 +350,7 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 ## Known issues
 
 1. The Loading screen's pulse and dot animation aren't drawn in Figma (static frames).
-2. **Values not bound to a token** (literal in the component tokens): `content-reset-3-new-password` account-email font-family = Noto Sans; `content-reset-3-new-password` account-email font-size = 14px; `content-reset-3-new-password` account-email font-weight = 400; `content-reset-alt-enter-code` code-buttons-verify-code-tertiary-button-resend-link gap = 8px; `content-reset-4-password-updated` done-text font-family = Noto Sans; `content-reset-4-password-updated` done-text font-size = 14px; `content-reset-4-password-updated` done-text font-weight = 400; `base` fields gap = 14px; `base` heading gap = 8px; `base` heading padding-bottom = 8px; `base` heading padding-top = 8px; `content-register` heading.register-with font-family = Noto Sans; and 94 more.
+2. **Values not bound to a token** (literal in the component tokens): `content-reset-3-new-password` account-email font-family = Noto Sans; `content-reset-3-new-password` account-email font-size = 14px; `content-reset-3-new-password` account-email font-weight = 400; `content-reset-alt-enter-code` code-buttons-verify-code-tertiary-button-resend-link gap = 8px; `content-reset-4-password-updated` done-text font-family = Noto Sans; `content-reset-4-password-updated` done-text font-size = 14px; `content-reset-4-password-updated` done-text font-weight = 400; `base` fields gap = 14px; `base` heading gap = 8px; `base` heading padding-bottom = 8px; `base` heading padding-top = 8px; `content-register` heading.create-a-login font-family = Noto Sans; and 94 more.
 
 ## Files
 
@@ -358,4 +358,4 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 - `body.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-14 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-18 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

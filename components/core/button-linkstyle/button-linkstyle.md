@@ -9,12 +9,12 @@ component_key: f2989bf6601dd76f26f1ecd1ee39d25551450390
 variants: 30
 tokens: button-linkstyle.tokens.json
 skeleton: button-linkstyle.html
-exported: 2026-11-25
+exported: 2026-12-18
 ---
 
 # Button Linkstyle
 
-> Text-link styled button (used for disclosures and inline CTAs such as "Forgot password?"). Underlined brand-primary text at rest; a 1px brand-primary box appears on Hover/Pressed. Optional 16px icon left or right of the label (`Icon` property, added 2026-10-15).
+> Text-link styled button (used for disclosures and stand-alone actions such as "Reset Password"). Underlined brand-primary text at rest; a 1px brand-primary box appears on Hover/Pressed. Optional 16px icon left or right of the label (`Icon` property, added 2026-10-15).
 
 ## Figma
 
@@ -34,7 +34,7 @@ exported: 2026-11-25
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `None / 1 Row / Default` | 138×38 | [5428:3880](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5428-3880) | 122 | ![](previews/button-linkstyle--none-1-row-default.png) |
+| `None / 1 Row / Default` | 138×38 | [5428:3880](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5428-3880) | 342 | ![](previews/button-linkstyle--none-1-row-default.png) |
 | `None / 1 Row / Hover` | 138×38 | [5428:3882](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5428-3882) | 1 | ![](previews/button-linkstyle--none-1-row-hover.png) |
 | `None / 1 Row / Pressed` | 138×38 | [7078:7616](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7078-7616) | 1 | ![](previews/button-linkstyle--none-1-row-pressed.png) |
 | `None / 1 Row / InFocus` | 138×38 | [5428:3884](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5428-3884) | 2 | ![](previews/button-linkstyle--none-1-row-infocus.png) |
@@ -97,6 +97,7 @@ From `button-linkstyle.tokens.json`. References point at system tokens (`tokens/
 | `button-linkstyle.state-infocus.label.color` | `{color.theme.primary}` |
 | `button-linkstyle.icon-left.icon-left.height` | 16px |
 | `button-linkstyle.icon-left.icon-left.width` | 16px |
+| `button-linkstyle.icon-left.root.width` | 115px |
 | `button-linkstyle.state-default.icon-left.icon-color` | `{color.gray.min}` |
 | `button-linkstyle.state-default.icon-right.icon-color` | `{color.gray.min}` |
 | `button-linkstyle.state-default.label.color` | `{color.theme.primary}` |
@@ -111,6 +112,7 @@ From `button-linkstyle.tokens.json`. References point at system tokens (`tokens/
 | `button-linkstyle.state-disabled.label.color` | `{color.gray.400}` |
 | `button-linkstyle.icon-right.icon-right.height` | 16px |
 | `button-linkstyle.icon-right.icon-right.width` | 16px |
+| `button-linkstyle.icon-right.root.width` | 115px |
 | `button-linkstyle.base.label.font-family` | `{font.family.noto-sans}` |
 | `button-linkstyle.base.label.font-size` | `{font.size.16}` |
 | `button-linkstyle.base.label.font-weight` | `{font.weight.regular}` |
@@ -123,6 +125,7 @@ From `button-linkstyle.tokens.json`. References point at system tokens (`tokens/
 | `button-linkstyle.base.root.padding-left` | `{spacing.100}` |
 | `button-linkstyle.base.root.padding-right` | `{spacing.100}` |
 | `button-linkstyle.base.root.padding-top` | `{spacing.100}` |
+| `button-linkstyle.icon-none.root.width` | 91px |
 
 ## Behavior and breakpoints
 
@@ -144,10 +147,10 @@ No Breakpoint property: one size at every width.
 
 ## Where it is used
 
-Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **129**.
+Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **349**.
 
-Inside components: Login Panel ×21, InLineMessage ×15, ModalsCenter ×12, Modals ×12, Form Field OLD ×6, Body ×5, Footer STICKY ×1.
-Placed on pages: Modal Panels | 2026.11.10 ×30, Embedded Login | 2026.11.20 ×13, In-Line Content Containers | 2026.01.02 ×3, Buttons | 2026.09.30 ×2.
+Inside components: Modal ×48, Message box ×42, Login Panel ×33, Error banner ×16, InLineMessage ×15, Modals ×12, ModalsCenter (OLD, don’t use) ×12, ModalsCenter ×12, Body ×10, Form Field OLD ×6, Footer STICKY ×2.
+Placed on pages: Modal Panels | 2026.11.10 ×64, Embedded Login | 2026.11.20 ×48, In-Line Content Containers | 2026.01.02 ×18, Buttons | 2026.09.30 ×2.
 
 **Built from:** Icons ×20
 Icon variants: `new-tab` ×20.
@@ -158,8 +161,6 @@ No production selector recorded yet. Production gaps go in `design-vs-production
 
 ## Known issues
 
-- **Stacked fills its space** (fixed 2026-12-09, Karl): the Stacked variants had a maximum width equal to their drawn width (91px, 115px with an icon), so an instance set to fill a wider column (the Single Use Landing Pages newsletter opt-in/out cards, 276 / 546px) stayed 91px and wrapped one word per line. The maximum width is gone: Stacked is drawn at 91 / 115 and fills its container when set to Fill, wrapping only when the label is longer than the space.
-
 1. **Margin not specified** (open spec gap, per the Figma Specifications column).
 
 ## Files
@@ -168,4 +169,4 @@ No production selector recorded yet. Production gaps go in `design-vs-production
 - `button-linkstyle.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-18 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

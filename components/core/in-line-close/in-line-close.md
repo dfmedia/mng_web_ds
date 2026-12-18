@@ -9,7 +9,7 @@ component_key: f0d7dc9ffa766ef6e54c1d46416a37d1405acaa6
 variants: 5
 tokens: in-line-close.tokens.json
 skeleton: in-line-close.html
-exported: 2026-11-25
+exported: 2026-12-18
 ---
 
 # In-Line Close
@@ -32,7 +32,7 @@ exported: 2026-11-25
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `Default` | 40×40 | [5335:16197](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5335-16197) | 161 | ![](previews/in-line-close--default.png) |
+| `Default` | 40×40 | [5335:16197](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5335-16197) | 375 | ![](previews/in-line-close--default.png) |
 | `Hover` | 40×40 | [5335:16198](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5335-16198) | 2 | ![](previews/in-line-close--hover.png) |
 | `Pressed` | 40×40 | [7078:7697](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7078-7697) | 1 | ![](previews/in-line-close--pressed.png) |
 | `InFocus` | 40×40 | [5335:16199](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5335-16199) | 1 | ![](previews/in-line-close--infocus.png) |
@@ -93,7 +93,7 @@ No Breakpoint property: one size at every width.
 - Every state has the same layers (`Button` › `Box` › `Icon`); the `Box` has no fill or border in Default and InFocus.
 - Usually placed top-right of an InLineMessage panel, with the hit area aligned to the panel padding.
 - **Focus ring:** InFocus adds one `Focus Ring` frame, absolutely positioned 1px outside the element, with a 2px OUTSIDE stroke bound to `color/gray/black`. It draws outside the component and never changes its size or moves anything inside or around it (the ring surrounds the 40px hit area with 4px corners, matching the Hover/Pressed box). In CSS: `outline: 2px solid var(--mng-color-gray-black); outline-offset: 1px;` or an absolutely positioned pseudo-element; never a border or padding change.
-- **Disabled** (Karl, 2026-11-24, option C2): the 12px icon is `color/gray/400`, with no box on hover or press; not focusable. Used on a modal's close button while the modal is busy (for example while signing in), so the reader can't close it halfway.
+- **Disabled** (Karl, 2026-11-24, option C2): the 12px icon is `color/gray/400`, with no box on hover or press; not focusable. Used on a modal's close button while the modal is busy (for example while logging in), so the reader can't close it halfway.
 
 ## Accessibility
 
@@ -103,11 +103,11 @@ No Breakpoint property: one size at every width.
 
 ## Where it is used
 
-Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **165**.
+Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **379**.
 
-Inside components: InLineMessage ×59, Tooltip ×10, ModalsOffset ×9, ModalsCenter ×6, Header STICKY ×1.
-Placed on pages: Modal Panels | 2026.11.10 ×17, In-Line Content Containers | 2026.01.02 ×5, Alerts and Icons ×3, Tooltips | 2026.10.23 ×2, Embedded Login | 2026.11.20 ×1, Buttons | 2026.09.30 ×1.
-45 instances are nested inside other instances.
+Inside components: InLineMessage ×59, Message box ×42, Modal ×32, Toggletip ×24, Error banner ×16, Login Panel ×12, Status Notice ×8, Tooltip ×8, ModalsCenter (OLD, don’t use) ×6, ModalsCenter ×6, Body ×5, Header STICKY ×3, InLine Panel ×2.
+Placed on pages: Modal Panels | 2026.11.10 ×42, Embedded Login | 2026.11.20 ×31, In-Line Content Containers | 2026.01.02 ×22, Tooltips | 2026.10.23 ×3, Alerts and Icons ×3, Buttons | 2026.09.30 ×1.
+48 instances are nested inside other instances.
 
 **Built from:** Icons ×5
 Icon variants: `close` ×5.
@@ -127,4 +127,4 @@ No production selector recorded yet. Production gaps go in `design-vs-production
 - `in-line-close.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-18 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

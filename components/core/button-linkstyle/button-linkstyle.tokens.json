@@ -11,7 +11,7 @@
       },
       "production": null,
       "layer": "core",
-      "exported": "2026-11-25"
+      "exported": "2026-12-18"
     }
   },
   "button-linkstyle": {
@@ -104,6 +104,15 @@
           "$type": "dimension",
           "$value": {
             "value": 16,
+            "unit": "px"
+          }
+        }
+      },
+      "root": {
+        "width": {
+          "$type": "dimension",
+          "$value": {
+            "value": 115,
             "unit": "px"
           }
         }
@@ -289,6 +298,15 @@
             "unit": "px"
           }
         }
+      },
+      "root": {
+        "width": {
+          "$type": "dimension",
+          "$value": {
+            "value": 115,
+            "unit": "px"
+          }
+        }
       }
     },
     "base": {
@@ -414,6 +432,17 @@
                 "variable": "Spacing & Radius/spacing/100"
               }
             }
+          }
+        }
+      }
+    },
+    "icon-none": {
+      "root": {
+        "width": {
+          "$type": "dimension",
+          "$value": {
+            "value": 91,
+            "unit": "px"
           }
         }
       }

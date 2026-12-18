@@ -9,7 +9,7 @@ component_key: 84f47333e168c6d47184245169a01ad2d8be9958
 variants: 2
 tokens: newsletter-signup.tokens.json
 skeleton: newsletter-signup.html
-exported: 2026-11-25
+exported: 2026-12-18
 ---
 
 # Newsletter Signup
@@ -42,7 +42,7 @@ Default variant `(≤799px)` (hidden layers marked):
 - **Device=(≤799px)** `COMPONENT`: 340×116, vertical, gap 0, padding 16/0/0/0, fixed×hug
   - **Newsletter** `FRAME`: 340×100, vertical, gap 0, padding 16/16/16/16, fill×hug
     - **Item** `FRAME`: 308×68, vertical, gap 12, padding 0/0/0/0, fill×hug
-      - **Prompt** `TEXT`: 308×16, fill×fill, "Sign up for Newsletters and Alerts", Noto Sans Bold 15px
+      - **Prompt** `TEXT`: 308×16, fill×fill, "Sign up for newsletters and alerts", Noto Sans Bold 15px
       - **Button Primary** `INSTANCE`: 109×40, vertical, gap 8, padding 0/8/0/8, fixed×hug, instance of Button Primary (Icon=None, State=Default, Breakpoint=Desktop)
 
 ## Component tokens
@@ -115,4 +115,4 @@ Production `.headline-list li.social-links .newsletter-simple .newsletter-item` 
 - `newsletter-signup.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-18 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

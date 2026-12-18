@@ -9,7 +9,7 @@ component_key: 28ca990dddd26e3456af15cfcbf98209015e3e0b
 variants: 42
 tokens: message-box.tokens.json
 skeleton: message-box.html
-exported: 2026-12-10
+exported: 2026-12-18
 ---
 
 # Message box
@@ -64,8 +64,8 @@ exported: 2026-12-10
 | `Regular / Page / Neutral / Mobile` | 328×176 | [7870:16620](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16620) | 0 | ![](previews/message-box--regular-page-neutral-mobile.png) |
 | `Regular / Page / Confirmation / Desktop` | 546×186 | [7870:16555](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16555) | 4 | ![](previews/message-box--regular-page-confirmation-desktop.png) |
 | `Regular / Page / Confirmation / Mobile` | 328×176 | [7870:16734](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16734) | 0 | ![](previews/message-box--regular-page-confirmation-mobile.png) |
-| `Regular / Page / Low / Desktop` | 546×186 | [7870:16501](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16501) | 0 | ![](previews/message-box--regular-page-low-desktop.png) |
-| `Regular / Page / Low / Mobile` | 328×176 | [7870:16658](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16658) | 0 | ![](previews/message-box--regular-page-low-mobile.png) |
+| `Regular / Page / Low / Desktop` | 546×186 | [7870:16501](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16501) | 1 | ![](previews/message-box--regular-page-low-desktop.png) |
+| `Regular / Page / Low / Mobile` | 328×176 | [7870:16658](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16658) | 1 | ![](previews/message-box--regular-page-low-mobile.png) |
 | `Regular / Page / High / Desktop` | 546×186 | [7870:16528](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16528) | 1 | ![](previews/message-box--regular-page-high-desktop.png) |
 | `Regular / Page / High / Mobile` | 328×176 | [7870:16696](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16696) | 0 | ![](previews/message-box--regular-page-high-mobile.png) |
 | `Regular / Modal / Neutral / Desktop` | 364×138 | [7870:16799](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16799) | 0 | ![](previews/message-box--regular-modal-neutral-desktop.png) |
@@ -74,8 +74,8 @@ exported: 2026-12-10
 | `Regular / Modal / Confirmation / Mobile` | 264×151 | [7870:17059](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-17059) | 0 | ![](previews/message-box--regular-modal-confirmation-mobile.png) |
 | `Regular / Modal / Low / Desktop` | 364×138 | [7870:16826](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16826) | 0 | ![](previews/message-box--regular-modal-low-desktop.png) |
 | `Regular / Modal / Low / Mobile` | 264×151 | [7870:16983](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16983) | 0 | ![](previews/message-box--regular-modal-low-mobile.png) |
-| `Regular / Modal / High / Desktop` | 364×138 | [7870:16853](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16853) | 1 | ![](previews/message-box--regular-modal-high-desktop.png) |
-| `Regular / Modal / High / Mobile` | 264×151 | [7870:17021](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-17021) | 69 | ![](previews/message-box--regular-modal-high-mobile.png) |
+| `Regular / Modal / High / Desktop` | 364×138 | [7870:16853](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-16853) | 14 | ![](previews/message-box--regular-modal-high-desktop.png) |
+| `Regular / Modal / High / Mobile` | 264×151 | [7870:17021](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-17021) | 80 | ![](previews/message-box--regular-modal-high-mobile.png) |
 | `Italic / Header / Neutral / Desktop` | 878×124 | [7870:21047](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-21047) | 0 | ![](previews/message-box--italic-header-neutral-desktop.png) |
 | `Italic / Header / Neutral / Mobile` | 360×186 | [7870:21079](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-21079) | 0 | ![](previews/message-box--italic-header-neutral-mobile.png) |
 | `Italic / Header / Low / Desktop` | 878×124 | [7870:21063](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7870-21063) | 0 | ![](previews/message-box--italic-header-low-desktop.png) |
@@ -225,11 +225,11 @@ Size = Desktop / Mobile changes padding and gaps only (Header Desktop also puts 
 
 ## Where it is used
 
-Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **80**.
+Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **106**.
 
-Inside components: Error banner ×16, Body ×5.
-Placed on pages: Embedded Login | 2026.11.20 ×16, In-Line Content Containers | 2026.01.02 ×1.
-30 instances are nested inside other instances.
+Inside components: Modal ×16, Error banner ×16, Body ×5.
+Placed on pages: Embedded Login | 2026.11.20 ×16, Modal Panels | 2026.11.10 ×10, In-Line Content Containers | 2026.01.02 ×1.
+28 instances are nested inside other instances.
 
 **Built from:** Icons ×42, Button Primary ×42
 Icon variants: `info2` ×14, `notification2` ×14, `checkmark3` ×7, `yield-filled` ×7.
@@ -250,4 +250,4 @@ Reader Dashboard messages (subscription, gift articles, saved articles) and the 
 - `message-box.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-10 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-18 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

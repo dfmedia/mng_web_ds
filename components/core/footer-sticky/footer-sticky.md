@@ -9,7 +9,7 @@ component_key: 2e7a364086f596e13c73c86425693280bebd8f4b
 variants: 2
 tokens: footer-sticky.tokens.json
 skeleton: footer-sticky.html
-exported: 2026-12-14
+exported: 2026-12-18
 ---
 
 # Footer STICKY
@@ -101,7 +101,7 @@ The panel is 324px wide in every placement (screens narrower than 340px: screen 
 - **Look:** `color/gray/max` background, no line above it (Karl, 2026-12-14), bottom corners 8px (`radius/lg`). **Shadow** = Off (default) / On: `shadow/sticky` (0 0 8, black 25%) only while content is cut off below the body (Karl, 2026-12-14). The panel has its own shadow.
 - **Button container:** 8px padding, 8px between the main button and the link row.
 - **Main button:** Button Tertiary or Button Primary (Mobile); the label is the button's own text (Title Case: "Continue", "Create Account", "Send Link", "Send Code", "Verify Code", "Save Password"). Tertiary while every field is empty, Primary once any field has a value.
-- **Link row:** the "Link question" text ("Need an account?", Noto Sans Regular 14px, `color/gray/min`) and a Button Linkstyle link ("Sign Up Now"), centered, 8px apart.
+- **Link row:** the "Link question" text ("Need an account?", Noto Sans Regular 14px, `color/gray/min`) and a Button Linkstyle link ("Create Account"), centered, 8px apart.
 - **Terms row:** `color/gray/200` background, 16px top and bottom, 8px between; "Terms of Service • Privacy Policy" as Hyperlinks in `color/gray/max`, white on dark gray (6.5:1 on `color/gray/200`; Karl, 2026-12-08).
 - **Properties:** Show main button, Show link, Link question, Show Terms. Compact mode (visible area under 560px): the footer keeps only the main button (56px); the link and the Terms row move to the end of the body.
 - **Waiting for a response:** the main button shows State=Loading (Spinner, waiting label such as "Logging In…"); every other button and link in the panel is disabled, the sign-in buttons included (Button Social-Login State=Disabled), and the close button stays visible but disabled.
@@ -137,4 +137,4 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 - `footer-sticky.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-14 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-18 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

@@ -9,7 +9,7 @@ component_key: 246fb1c6f25456ffab02434eada3fcf23950919d
 variants: 5
 tokens: regiwall.tokens.json
 skeleton: regiwall.html
-exported: 2026-12-08
+exported: 2026-12-18
 ---
 
 # Regiwall
@@ -54,7 +54,7 @@ Default variant `Desktop` (hidden layers marked):
       - **Line 3** `LINE`: 222×0, fill×fixed
       - **Or continue with:** `TEXT`: 98×16, hug×hug, "Or continue with:", Noto Sans Regular 12px
       - **Line 1** `LINE`: 222×0, fill×fixed
-    - **Social buttons** `INSTANCE`: 558×40, horizontal, gap 0, padding 0/0/0/0, fill×hug, instance of Social Login Buttons (Layout=Icons only)
+    - **Social Login Buttons** `INSTANCE`: 558×40, horizontal, gap 0, padding 0/0/0/0, fill×hug, instance of Social Login Buttons (Layout=Icons only)
     - **Button Row** `FRAME`: 558×40, horizontal, gap 0, padding 0/0/0/0, fill×hug
       - **Subscribe (Button Primary)** `INSTANCE`: 124×40, vertical, gap 8, padding 0/8/0/8, hug×hug, instance of Button Primary (Icon=None, State=Default, Breakpoint=Desktop)
 
@@ -85,7 +85,7 @@ From `regiwall.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `regiwall.base.regiwall-card.or.or-continue-with.color` | `{color.gray.min}` |
 | `regiwall.base.regiwall-card.or.or-continue-with.font-family` | Noto Sans |
 | `regiwall.base.regiwall-card.or.or-continue-with.font-weight` | 400 |
-| `regiwall.base.regiwall-card.social-buttons.height` | 40px |
+| `regiwall.base.regiwall-card.social-login-buttons.height` | 40px |
 | `regiwall.base.regiwall-card.text-block.thanks-for-reading.color` | #1f1e1c |
 | `regiwall.base.regiwall-card.text-block.thanks-for-reading.font-family` | Noto Serif |
 | `regiwall.base.regiwall-card.text-block.thanks-for-reading.font-weight` | 700 |
@@ -108,7 +108,7 @@ From `regiwall.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `regiwall.breakpoint-desktop.regiwall-card.form-group.email-field.height` | 103px |
 | `regiwall.breakpoint-desktop.regiwall-card.form-group.email-field.width` | 558px |
 | `regiwall.breakpoint-desktop.regiwall-card.or.or-continue-with.font-size` | 12px |
-| `regiwall.breakpoint-desktop.regiwall-card.social-buttons.width` | 558px |
+| `regiwall.breakpoint-desktop.regiwall-card.social-login-buttons.width` | 558px |
 | `regiwall.breakpoint-desktop.regiwall-card.text-block.gap` | 8px |
 | `regiwall.breakpoint-desktop.regiwall-card.text-block.thanks-for-reading.font-size` | 28px |
 | `regiwall.breakpoint-desktop.regiwall-card.text-block.unlock-this-story-by-subscribing-to-our-newsletter.font-size` | 17px |
@@ -126,7 +126,7 @@ From `regiwall.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `regiwall.breakpoint-mobile.regiwall-card.form-group.email-field.height` | 81px |
 | `regiwall.breakpoint-mobile.regiwall-card.form-group.email-field.width` | 262px |
 | `regiwall.breakpoint-mobile.regiwall-card.or.or-continue-with.font-size` | `{font.size.14}` |
-| `regiwall.breakpoint-mobile.regiwall-card.social-buttons.width` | 262px |
+| `regiwall.breakpoint-mobile.regiwall-card.social-login-buttons.width` | 262px |
 | `regiwall.breakpoint-mobile.regiwall-card.text-block.gap` | 8px |
 | `regiwall.breakpoint-mobile.regiwall-card.text-block.thanks-for-reading.font-size` | 24px |
 | `regiwall.breakpoint-mobile.regiwall-card.text-block.unlock-this-story-by-subscribing-to-our-newsletter.font-size` | 16px |
@@ -144,7 +144,7 @@ From `regiwall.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `regiwall.breakpoint-tablet-horizontal.regiwall-card.form-group.email-field.height` | 103px |
 | `regiwall.breakpoint-tablet-horizontal.regiwall-card.form-group.email-field.width` | 518px |
 | `regiwall.breakpoint-tablet-horizontal.regiwall-card.or.or-continue-with.font-size` | 12px |
-| `regiwall.breakpoint-tablet-horizontal.regiwall-card.social-buttons.width` | 518px |
+| `regiwall.breakpoint-tablet-horizontal.regiwall-card.social-login-buttons.width` | 518px |
 | `regiwall.breakpoint-tablet-horizontal.regiwall-card.text-block.gap` | 8px |
 | `regiwall.breakpoint-tablet-horizontal.regiwall-card.text-block.thanks-for-reading.font-size` | 26px |
 | `regiwall.breakpoint-tablet-horizontal.regiwall-card.text-block.unlock-this-story-by-subscribing-to-our-newsletter.font-size` | 17px |
@@ -162,7 +162,7 @@ From `regiwall.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `regiwall.breakpoint-tablet-vertical.regiwall-card.form-group.email-field.height` | 103px |
 | `regiwall.breakpoint-tablet-vertical.regiwall-card.form-group.email-field.width` | 654px |
 | `regiwall.breakpoint-tablet-vertical.regiwall-card.or.or-continue-with.font-size` | 12px |
-| `regiwall.breakpoint-tablet-vertical.regiwall-card.social-buttons.width` | 654px |
+| `regiwall.breakpoint-tablet-vertical.regiwall-card.social-login-buttons.width` | 654px |
 | `regiwall.breakpoint-tablet-vertical.regiwall-card.text-block.gap` | 8px |
 | `regiwall.breakpoint-tablet-vertical.regiwall-card.text-block.thanks-for-reading.font-size` | 26px |
 | `regiwall.breakpoint-tablet-vertical.regiwall-card.text-block.unlock-this-story-by-subscribing-to-our-newsletter.font-size` | 16px |
@@ -180,7 +180,7 @@ From `regiwall.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `regiwall.breakpoint-narrow-mobile.regiwall-card.form-group.email-field.height` | 81px |
 | `regiwall.breakpoint-narrow-mobile.regiwall-card.form-group.email-field.width` | 266px |
 | `regiwall.breakpoint-narrow-mobile.regiwall-card.or.or-continue-with.font-size` | `{font.size.14}` |
-| `regiwall.breakpoint-narrow-mobile.regiwall-card.social-buttons.width` | 266px |
+| `regiwall.breakpoint-narrow-mobile.regiwall-card.social-login-buttons.width` | 266px |
 | `regiwall.breakpoint-narrow-mobile.regiwall-card.text-block.gap` | 6px |
 | `regiwall.breakpoint-narrow-mobile.regiwall-card.text-block.thanks-for-reading.font-size` | 20px |
 | `regiwall.breakpoint-narrow-mobile.regiwall-card.text-block.unlock-this-story-by-subscribing-to-our-newsletter.font-size` | 15px |
@@ -241,4 +241,4 @@ Inline in articles (the regwall). Not checked against production for this export
 - `regiwall.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-08 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-18 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

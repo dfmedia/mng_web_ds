@@ -93,9 +93,9 @@
         "set": "Button Linkstyle"
       },
       "variants": 30,
-      "instances": 129,
+      "instances": 349,
       "knownIssues": 1,
-      "exported": "2026-11-25"
+      "exported": "2026-12-18"
     },
     {
       "slug": "button-primary",
@@ -173,9 +173,9 @@
         "set": "Button In-Line Close"
       },
       "variants": 5,
-      "instances": 165,
+      "instances": 379,
       "knownIssues": 2,
-      "exported": "2026-11-25"
+      "exported": "2026-12-18"
     },
     {
       "slug": "non-button-hyperlink",
@@ -223,7 +223,7 @@
       "variants": 10,
       "instances": 39,
       "knownIssues": 2,
-      "exported": "2026-12-14"
+      "exported": "2026-12-18"
     },
     {
       "slug": "error-banner",
@@ -239,7 +239,7 @@
       "variants": 16,
       "instances": 0,
       "knownIssues": 1,
-      "exported": "2026-12-14"
+      "exported": "2026-12-18"
     },
     {
       "slug": "footer-sticky",
@@ -255,7 +255,7 @@
       "variants": 2,
       "instances": 24,
       "knownIssues": 1,
-      "exported": "2026-12-14"
+      "exported": "2026-12-18"
     },
     {
       "slug": "header-sticky",
@@ -287,7 +287,7 @@
       "variants": 12,
       "instances": 10,
       "knownIssues": 2,
-      "exported": "2026-12-14"
+      "exported": "2026-12-18"
     },
     {
       "slug": "scroll-indicator",
@@ -319,7 +319,7 @@
       "variants": 2,
       "instances": 30,
       "knownIssues": 1,
-      "exported": "2026-12-09"
+      "exported": "2026-12-18"
     },
     {
       "slug": "spinner",
@@ -637,9 +637,9 @@
         "set": "Message box"
       },
       "variants": 42,
-      "instances": 80,
+      "instances": 106,
       "knownIssues": 3,
-      "exported": "2026-12-10"
+      "exported": "2026-12-18"
     },
     {
       "slug": "regiwall",
@@ -655,7 +655,7 @@
       "variants": 5,
       "instances": 1,
       "knownIssues": 3,
-      "exported": "2026-12-08"
+      "exported": "2026-12-18"
     },
     {
       "slug": "status-notice",
@@ -687,7 +687,7 @@
       "variants": 16,
       "instances": 8,
       "knownIssues": 1,
-      "exported": "2026-12-14"
+      "exported": "2026-12-18"
     },
     {
       "slug": "toggletip",
@@ -879,7 +879,7 @@
       "variants": 5,
       "instances": 0,
       "knownIssues": 4,
-      "exported": "2026-11-25"
+      "exported": "2026-12-18"
     },
     {
       "slug": "blocks-lead-article-card",
@@ -1183,7 +1183,7 @@
       "variants": 2,
       "instances": 14,
       "knownIssues": 4,
-      "exported": "2026-11-25"
+      "exported": "2026-12-18"
     },
     {
       "slug": "photos-block",
@@ -1292,10 +1292,10 @@
         "node": "910:16425",
         "set": "AccountMenu"
       },
-      "variants": 7,
-      "instances": 253,
+      "variants": 8,
+      "instances": 259,
       "knownIssues": 4,
-      "exported": "2026-11-25"
+      "exported": "2026-12-18"
     },
     {
       "slug": "footer",
@@ -1311,7 +1311,7 @@
       "variants": 5,
       "instances": 39,
       "knownIssues": 3,
-      "exported": "2026-11-25"
+      "exported": "2026-12-18"
     },
     {
       "slug": "masthead",
@@ -1453,9 +1453,9 @@
         "set": "Tab Nav Item"
       },
       "variants": 4,
-      "instances": 94,
+      "instances": 179,
       "knownIssues": 0,
-      "exported": "2026-11-30"
+      "exported": "2026-12-18"
     },
     {
       "slug": "top-nav",

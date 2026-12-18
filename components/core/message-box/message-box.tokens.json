@@ -11,7 +11,7 @@
       },
       "production": "Reader Dashboard messages (subscription, gift articles, saved articles) and the account menu use today's InLineMessage; the embedded login isn't live yet.",
       "layer": "core",
-      "exported": "2026-12-10"
+      "exported": "2026-12-18"
     }
   },
   "message-box": {

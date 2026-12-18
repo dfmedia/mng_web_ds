@@ -9,7 +9,7 @@ component_key: 74fb7b9d194ede23138bd89bbc30c4e69a60b76b
 variants: 12
 tokens: login-panel.tokens.json
 skeleton: login-panel.html
-exported: 2026-12-14
+exported: 2026-12-18
 ---
 
 # Login Panel
@@ -239,4 +239,4 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 - `login-panel.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-14 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-18 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

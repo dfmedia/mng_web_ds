@@ -9,7 +9,7 @@ component_key: 5ed851a93d8fb8b8dd00daf164dc25b74af9edab
 variants: 5
 tokens: blocks-footer.tokens.json
 skeleton: blocks-footer.html
-exported: 2026-11-25
+exported: 2026-12-18
 ---
 
 # Blocks Footer
@@ -32,17 +32,17 @@ exported: 2026-11-25
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `XS-Fold` | 340×1027 | [801:2088](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=801-2088) | 0 | ![](previews/blocks-footer--xs-fold.png) |
-| `SM-Mobile` | 360×1027 | [801:2014](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=801-2014) | 0 | ![](previews/blocks-footer--sm-mobile.png) |
-| `MD-TabletV` | 768×1045 | [801:2491](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=801-2491) | 0 | ![](previews/blocks-footer--md-tabletv.png) |
-| `LG-TabletH` | 1024×837 | [801:2247](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=801-2247) | 0 | ![](previews/blocks-footer--lg-tableth.png) |
-| `XL-Desktop` | 1280×648 | [801:1756](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=801-1756) | 0 | ![](previews/blocks-footer--xl-desktop.png) |
+| `XS-Fold` | 340×1197 | [801:2088](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=801-2088) | 0 | ![](previews/blocks-footer--xs-fold.png) |
+| `SM-Mobile` | 360×1197 | [801:2014](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=801-2014) | 0 | ![](previews/blocks-footer--sm-mobile.png) |
+| `MD-TabletV` | 768×1225 | [801:2491](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=801-2491) | 0 | ![](previews/blocks-footer--md-tabletv.png) |
+| `LG-TabletH` | 1024×957 | [801:2247](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=801-2247) | 0 | ![](previews/blocks-footer--lg-tableth.png) |
+| `XL-Desktop` | 1280×743 | [801:1756](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=801-1756) | 0 | ![](previews/blocks-footer--xl-desktop.png) |
 
 ## Anatomy
 
 Default variant `XS-Fold` (hidden layers marked):
 
-- **Device=XS-Fold** `COMPONENT`: 340×1027, vertical, gap 16, padding 0/0/0/0, fixed×hug
+- **Device=XS-Fold** `COMPONENT`: 340×1197, vertical, gap 16, padding 0/0/0/0, fixed×hug
   - **Footer Content** `FRAME`: 340×691, vertical, gap 8, padding 16/8/16/8, fill×hug
     - **Logo Artwork** `GROUP`: 235.25×48, fixed×fixed
       - **Vector** `VECTOR`: 12.43×15.8, fixed×fixed
@@ -71,8 +71,8 @@ Default variant `XS-Fold` (hidden layers marked):
           - **Form Field** `INSTANCE`: 324×81, vertical, gap 0, padding 0/0/0/0, fill×hug, instance of Form Field (Size=Mobile, State=Blank)
         - **Link Row** `FRAME`: 324×38, vertical, gap 16, padding 0/0/0/0, fill×hug
           - **Divider** `VECTOR`: 324×0, fill×fixed
-          - **SubScribe Link** `FRAME`: 324×22, horizontal, gap 15, padding 0/8/0/0, fill×hug
-            - **SubScribe** `TEXT`: 88×22, hug×hug, "SubScribe", Noto Sans Bold 16px
+          - **Subscribe Link** `FRAME`: 324×22, horizontal, gap 15, padding 0/8/0/0, fill×hug
+            - **Subscribe** `TEXT`: 88×22, hug×hug, "Subscribe", Noto Sans Bold 16px
             - **Icons** `INSTANCE`: 16×16, vertical, gap 8, padding 3/0/3/0, fixed×fixed, instance of Icons (Name=arrow-down)
         - **Link Row** `FRAME`: 324×38, vertical, gap 16, padding 0/0/0/0, fill×hug
           - **Divider** `VECTOR`: 324×0, fill×fixed
@@ -81,8 +81,8 @@ Default variant `XS-Fold` (hidden layers marked):
             - **Icons** `INSTANCE`: 16×16, vertical, gap 8, padding 3/0/3/0, fixed×fixed, instance of Icons (Name=arrow-down)
         - **Link Row** `FRAME`: 324×38, vertical, gap 16, padding 0/0/0/0, fill×hug
           - **Divider** `VECTOR`: 324×0, fill×fixed
-          - **About OC Register Link** `FRAME`: 324×22, horizontal, gap 15, padding 0/8/0/0, fill×hug
-            - **About OC Register** `TEXT`: 163×22, hug×hug, "About OC Register", Noto Sans Bold 16px
+          - **About Us Link** `FRAME`: 324×22, horizontal, gap 15, padding 0/8/0/0, fill×hug
+            - **About Us** `TEXT`: 81×22, hug×hug, "About Us", Noto Sans Bold 16px
             - **Icons** `INSTANCE`: 16×16, vertical, gap 8, padding 3/0/3/0, fixed×fixed, instance of Icons (Name=arrow-down)
         - **Link Row** `FRAME`: 324×38, vertical, gap 16, padding 0/0/0/0, fill×hug
           - **Divider** `VECTOR`: 324×0, fill×fixed
@@ -91,8 +91,8 @@ Default variant `XS-Fold` (hidden layers marked):
             - **Icons** `INSTANCE`: 16×16, vertical, gap 8, padding 3/0/3/0, fixed×fixed, instance of Icons (Name=arrow-down)
         - **Link Row** `FRAME`: 324×38, vertical, gap 16, padding 0/0/0/0, fill×hug
           - **Divider** `VECTOR`: 324×0, fill×fixed
-          - **Contact us Link** `FRAME`: 324×22, horizontal, gap 15, padding 0/8/0/0, fill×hug
-            - **Contact us** `TEXT`: 100×22, hug×hug, "Contact us", Noto Sans Bold 16px
+          - **Contact Us Link** `FRAME`: 324×22, horizontal, gap 15, padding 0/8/0/0, fill×hug
+            - **Contact Us** `TEXT`: 100×22, hug×hug, "Contact Us", Noto Sans Bold 16px
             - **Icons** `INSTANCE`: 16×16, vertical, gap 8, padding 3/0/3/0, fixed×fixed, instance of Icons (Name=arrow-down)
         - **Link Row** `FRAME`: 324×38, vertical, gap 16, padding 0/0/0/0, fill×hug
           - **Divider** `VECTOR`: 324×0, fill×fixed
@@ -100,17 +100,18 @@ Default variant `XS-Fold` (hidden layers marked):
             - **Partners** `TEXT`: 82×22, hug×hug, "Partners", Noto Sans Bold 16px
             - **Icons** `INSTANCE`: 16×16, vertical, gap 8, padding 3/0/3/0, fixed×fixed, instance of Icons (Name=arrow-down)
         - **Button Primary** `INSTANCE`: 324×40, vertical, gap 8, padding 0/8/0/8, fill×hug, instance of Button Primary (Icon=None, State=Default, Breakpoint=Desktop)
-  - **Footer Bottom** `FRAME`: 340×320, vertical, gap 8, padding 16/8/16/8, fill×hug
-    - **Legal Bar** `FRAME`: 276×288, vertical, gap 24, padding 0/0/0/0, hug×hug
-      - **Legal Links** `FRAME`: 276×288, vertical, gap 16, padding 0/0/0/0, hug×hug
-        - **Privacy policy** `TEXT`: 101×22, hug×hug, "Privacy policy", Noto Sans Regular 16px
-        - **terms of use** `TEXT`: 101×22, hug×hug, "terms of use", Noto Sans Regular 16px
-        - **accessibility** `TEXT`: 91×22, hug×hug, "accessibility", Noto Sans Regular 16px
-        - **cookie policy** `TEXT`: 99×22, hug×hug, "cookie policy", Noto Sans Regular 16px
-        - **Do not sell my info** `TEXT`: 145×22, hug×hug, "Do not sell my info", Noto Sans Regular 16px
-        - **arbitration** `TEXT`: 82×22, hug×hug, "arbitration", Noto Sans Regular 16px
-        - **powered by wordPress.com VIP** `TEXT`: 241×22, hug×hug, "powered by wordPress.com VIP", Noto Sans Regular 16px
-        - **Copyright © 2022 MediaNews Group** `TEXT`: 276×22, hug×hug, "Copyright © 2022 MediaNews Group", Noto Sans Regular 16px
+  - **Footer Bottom** `FRAME`: 340×490, vertical, gap 8, padding 16/8/16/8, fill×hug
+    - **Legal Bar** `FRAME`: 324×458, vertical, gap 24, padding 0/0/0/0, fill×hug
+      - **Legal Links** `FRAME`: 324×458, vertical, gap 16, padding 0/0/0/0, fill×hug
+        - **Terms of Use** `TEXT`: 98×22, hug×hug, "Terms of Use", Noto Sans Regular 16px
+        - **Cookie Policy** `TEXT`: 99×22, hug×hug, "Cookie Policy", Noto Sans Regular 16px
+        - **Cookie Preferences** `TEXT`: 145×22, hug×hug, "Cookie Preferences", Noto Sans Regular 16px
+        - **California Notice at Collection** `TEXT`: 223×22, hug×hug, "California Notice at Collection", Noto Sans Regular 16px
+        - **Notice of Financial Incentive** `TEXT`: 212×22, hug×hug, "Notice of Financial Incentive", Noto Sans Regular 16px
+        - **Do Not Sell/Share My Personal Information** `TEXT`: 324×22, hug×hug, "Do Not Sell/Share My Personal Informatio", Noto Sans Regular 16px
+        - **Arbitration** `TEXT`: 82×22, hug×hug, "Arbitration", Noto Sans Regular 16px
+        - **Powered by WordPress.com VIP** `TEXT`: 239×22, hug×hug, "Powered by WordPress.com VIP", Noto Sans Regular 16px
+        - **Copyright** `TEXT`: 324×154, fill×hug, "Copyright 2026 Orange County Register. A", Noto Sans Regular 16px
 
 ## Component tokens
 
@@ -124,34 +125,38 @@ From `blocks-footer.tokens.json`. References point at system tokens (`tokens/cor
 | `blocks-footer.base.footer-bottom.padding-bottom` | `{spacing.200}` |
 | `blocks-footer.base.footer-bottom.padding-top` | `{spacing.200}` |
 | `blocks-footer.base.footer-bottom.legal-bar.legal-links.gap` | `{spacing.200}` |
-| `blocks-footer.base.footer-bottom.legal-bar.legal-links.accessibility.color` | `{color.gray.200}` |
-| `blocks-footer.base.footer-bottom.legal-bar.legal-links.accessibility.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-bottom.legal-bar.legal-links.accessibility.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-bottom.legal-bar.legal-links.accessibility.font-weight` | `{font.weight.regular}` |
 | `blocks-footer.base.footer-bottom.legal-bar.legal-links.arbitration.color` | `{color.gray.200}` |
 | `blocks-footer.base.footer-bottom.legal-bar.legal-links.arbitration.font-family` | `{font.family.noto-sans}` |
 | `blocks-footer.base.footer-bottom.legal-bar.legal-links.arbitration.font-size` | `{font.size.16}` |
 | `blocks-footer.base.footer-bottom.legal-bar.legal-links.arbitration.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.california-notice-at-collection.color` | `{color.gray.200}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.california-notice-at-collection.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.california-notice-at-collection.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.california-notice-at-collection.font-weight` | `{font.weight.regular}` |
 | `blocks-footer.base.footer-bottom.legal-bar.legal-links.cookie-policy.color` | `{color.gray.200}` |
 | `blocks-footer.base.footer-bottom.legal-bar.legal-links.cookie-policy.font-family` | `{font.family.noto-sans}` |
 | `blocks-footer.base.footer-bottom.legal-bar.legal-links.cookie-policy.font-size` | `{font.size.16}` |
 | `blocks-footer.base.footer-bottom.legal-bar.legal-links.cookie-policy.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.base.footer-bottom.legal-bar.legal-links.copyright-2022-medianews-group.color` | `{color.gray.200}` |
-| `blocks-footer.base.footer-bottom.legal-bar.legal-links.copyright-2022-medianews-group.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-bottom.legal-bar.legal-links.copyright-2022-medianews-group.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-bottom.legal-bar.legal-links.copyright-2022-medianews-group.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.base.footer-bottom.legal-bar.legal-links.do-not-sell-my-info.color` | `{color.gray.200}` |
-| `blocks-footer.base.footer-bottom.legal-bar.legal-links.do-not-sell-my-info.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-bottom.legal-bar.legal-links.do-not-sell-my-info.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-bottom.legal-bar.legal-links.do-not-sell-my-info.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.cookie-preferences.color` | `{color.gray.200}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.cookie-preferences.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.cookie-preferences.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.cookie-preferences.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.copyright.color` | `{color.gray.200}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.copyright.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.copyright.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.copyright.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.do-not-sell-share-my-personal-information.color` | `{color.gray.200}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.do-not-sell-share-my-personal-information.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.do-not-sell-share-my-personal-information.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.do-not-sell-share-my-personal-information.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.notice-of-financial-incentive.color` | `{color.gray.200}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.notice-of-financial-incentive.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.notice-of-financial-incentive.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-bottom.legal-bar.legal-links.notice-of-financial-incentive.font-weight` | `{font.weight.regular}` |
 | `blocks-footer.base.footer-bottom.legal-bar.legal-links.powered-by-wordpress-com-vip.color` | `{color.gray.200}` |
 | `blocks-footer.base.footer-bottom.legal-bar.legal-links.powered-by-wordpress-com-vip.font-family` | `{font.family.noto-sans}` |
 | `blocks-footer.base.footer-bottom.legal-bar.legal-links.powered-by-wordpress-com-vip.font-size` | `{font.size.16}` |
 | `blocks-footer.base.footer-bottom.legal-bar.legal-links.powered-by-wordpress-com-vip.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.base.footer-bottom.legal-bar.legal-links.privacy-policy.color` | `{color.gray.200}` |
-| `blocks-footer.base.footer-bottom.legal-bar.legal-links.privacy-policy.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-bottom.legal-bar.legal-links.privacy-policy.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-bottom.legal-bar.legal-links.privacy-policy.font-weight` | `{font.weight.regular}` |
 | `blocks-footer.base.footer-bottom.legal-bar.legal-links.terms-of-use.color` | `{color.gray.200}` |
 | `blocks-footer.base.footer-bottom.legal-bar.legal-links.terms-of-use.font-family` | `{font.family.noto-sans}` |
 | `blocks-footer.base.footer-bottom.legal-bar.legal-links.terms-of-use.font-size` | `{font.size.16}` |
@@ -162,90 +167,94 @@ From `blocks-footer.tokens.json`. References point at system tokens (`tokens/cor
 | `blocks-footer.base.footer-content.link-columns.gap` | `{spacing.400}` |
 | `blocks-footer.base.footer-content.link-columns.col-1.gap` | `{spacing.400}` |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.gap` | `{spacing.200}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.classified.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.classified.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.classified.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.classified.font-weight` | `{font.weight.regular}` |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.divider.border-color` | `{color.gray.min}` |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.divider.border-style` | solid |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.divider.border-width` | 2px |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.divider.height` | 0px |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.lottery.color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.lottery.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.lottery.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.lottery.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.legals.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.legals.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.legals.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.legals.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.local-job-board.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.local-job-board.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.local-job-board.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.local-job-board.font-weight` | `{font.weight.regular}` |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.marketplace.color` | `{color.gray.min}` |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.marketplace.font-family` | `{font.family.noto-sans}` |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.marketplace.font-size` | `{font.size.16}` |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.marketplace.font-weight` | `{font.weight.bold}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.place-a-real-estate-ad.color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.place-a-real-estate-ad.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.place-a-real-estate-ad.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.place-a-real-estate-ad.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.place-an-obituary.color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.place-an-obituary.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.place-an-obituary.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.place-an-obituary.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.obituary.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.obituary.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.obituary.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.obituary.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.public-notices.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.public-notices.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.public-notices.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-marketplace.public-notices.font-weight` | `{font.weight.regular}` |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.gap` | `{spacing.200}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.archive-search.color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.archive-search.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.archive-search.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.archive-search.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.breaking-news.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.breaking-news.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.breaking-news.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.breaking-news.font-weight` | `{font.weight.regular}` |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.divider.border-color` | `{color.gray.min}` |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.divider.border-style` | solid |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.divider.border-width` | 2px |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.divider.height` | 0px |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.manage-subscriptions.color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.manage-subscriptions.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.manage-subscriptions.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.manage-subscriptions.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.member-services.color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.member-services.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.member-services.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.member-services.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.reprints.color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.reprints.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.reprints.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.reprints.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.store.color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.store.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.store.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.store.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.e-edition.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.e-edition.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.e-edition.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.e-edition.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.sign-up-for-newsletters.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.sign-up-for-newsletters.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.sign-up-for-newsletters.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.sign-up-for-newsletters.font-weight` | `{font.weight.regular}` |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.subscribe.color` | `{color.gray.min}` |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.subscribe.font-family` | `{font.family.noto-sans}` |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.subscribe.font-size` | `{font.size.16}` |
 | `blocks-footer.base.footer-content.link-columns.col-1.group-subscribe.subscribe.font-weight` | `{font.weight.bold}` |
 | `blocks-footer.base.footer-content.link-columns.col-2.gap` | `{spacing.400}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.gap` | `{spacing.200}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.about-oc-register.color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.about-oc-register.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.about-oc-register.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.about-oc-register.font-weight` | `{font.weight.bold}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.about-southern-california-news-group.color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.about-southern-california-news-group.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.about-southern-california-news-group.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.about-southern-california-news-group.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.about-southern-california-news-group.line-height` | 18px |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.accessibility.color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.accessibility.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.accessibility.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.accessibility.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.divider.border-color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.divider.border-style` | solid |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.divider.border-width` | 2px |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.divider.height` | 0px |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.medianews-group.color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.medianews-group.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.medianews-group.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.medianews-group.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.news-archive.color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.news-archive.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.news-archive.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.news-archive.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.privacy-policy.color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.privacy-policy.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.privacy-policy.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.privacy-policy.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.work-with-us.color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.work-with-us.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.work-with-us.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-content.link-columns.col-2.group-about-oc-register.work-with-us.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.gap` | `{spacing.200}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.about-southern-california-news-group.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.about-southern-california-news-group.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.about-southern-california-news-group.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.about-southern-california-news-group.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.about-us.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.about-us.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.about-us.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.about-us.font-weight` | `{font.weight.bold}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.accessibility.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.accessibility.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.accessibility.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.accessibility.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.digital-subscription-faq.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.digital-subscription-faq.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.digital-subscription-faq.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.digital-subscription-faq.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.digital-subscription-faq.line-height` | 18px |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.divider.border-color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.divider.border-style` | solid |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.divider.border-width` | 2px |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.divider.height` | 0px |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.medianews-group.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.medianews-group.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.medianews-group.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.medianews-group.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.news-archive.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.news-archive.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.news-archive.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.news-archive.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.privacy-policy.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.privacy-policy.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.privacy-policy.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.privacy-policy.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.work-with-us.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.work-with-us.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.work-with-us.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-columns.col-2.group-about-us.work-with-us.font-weight` | `{font.weight.regular}` |
 | `blocks-footer.base.footer-content.link-columns.col-2.group-advertising-solutions.gap` | `{spacing.200}` |
 | `blocks-footer.base.footer-content.link-columns.col-2.group-advertising-solutions.advertising-solutions.color` | `{color.gray.min}` |
 | `blocks-footer.base.footer-content.link-columns.col-2.group-advertising-solutions.advertising-solutions.font-family` | `{font.family.noto-sans}` |
@@ -296,15 +305,15 @@ From `blocks-footer.tokens.json`. References point at system tokens (`tokens/cor
 | `blocks-footer.base.footer-content.link-list-wrapper.link-list.group-stay-informed.stay-informed.font-size` | `{font.size.16}` |
 | `blocks-footer.base.footer-content.link-list-wrapper.link-list.group-stay-informed.stay-informed.font-weight` | `{font.weight.bold}` |
 | `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.gap` | `{spacing.200}` |
-| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-oc-register-link.gap` | 15px |
-| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-oc-register-link.padding-right` | `{spacing.100}` |
-| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-oc-register-link.about-oc-register.color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-oc-register-link.about-oc-register.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-oc-register-link.about-oc-register.font-size` | `{font.size.16}` |
-| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-oc-register-link.about-oc-register.font-weight` | `{font.weight.bold}` |
-| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-oc-register-link.icons.height` | 16px |
-| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-oc-register-link.icons.icon-color` | `{color.gray.min}` |
-| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-oc-register-link.icons.width` | 16px |
+| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-us-link.gap` | 15px |
+| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-us-link.padding-right` | `{spacing.100}` |
+| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-us-link.about-us.color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-us-link.about-us.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-us-link.about-us.font-size` | `{font.size.16}` |
+| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-us-link.about-us.font-weight` | `{font.weight.bold}` |
+| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-us-link.icons.height` | 16px |
+| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-us-link.icons.icon-color` | `{color.gray.min}` |
+| `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.about-us-link.icons.width` | 16px |
 | `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.advertising-solutions-link.gap` | 15px |
 | `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.advertising-solutions-link.padding-right` | `{spacing.100}` |
 | `blocks-footer.base.footer-content.link-list-wrapper.link-list.link-row.advertising-solutions-link.advertising-solutions.color` | `{color.gray.min}` |
@@ -382,40 +391,44 @@ From `blocks-footer.tokens.json`. References point at system tokens (`tokens/cor
 | `blocks-footer.device-md-tabletv.footer-bottom.padding-right` | `{spacing.500}` |
 | `blocks-footer.device-md-tabletv.footer-content.padding-left` | `{spacing.500}` |
 | `blocks-footer.device-md-tabletv.footer-content.padding-right` | `{spacing.500}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.gap` | `{spacing.200}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.about-oc-register.color` | `{color.gray.min}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.about-oc-register.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.about-oc-register.font-size` | `{font.size.16}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.about-oc-register.font-weight` | `{font.weight.bold}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.about-southern-california-news-group.color` | `{color.gray.min}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.about-southern-california-news-group.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.about-southern-california-news-group.font-size` | `{font.size.16}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.about-southern-california-news-group.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.about-southern-california-news-group.line-height` | 18px |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.accessibility.color` | `{color.gray.min}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.accessibility.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.accessibility.font-size` | `{font.size.16}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.accessibility.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.divider.border-color` | `{color.gray.min}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.divider.border-style` | solid |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.divider.border-width` | 2px |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.divider.height` | 0px |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.medianews-group.color` | `{color.gray.min}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.medianews-group.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.medianews-group.font-size` | `{font.size.16}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.medianews-group.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.news-archive.color` | `{color.gray.min}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.news-archive.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.news-archive.font-size` | `{font.size.16}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.news-archive.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.privacy-policy.color` | `{color.gray.min}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.privacy-policy.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.privacy-policy.font-size` | `{font.size.16}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.privacy-policy.font-weight` | `{font.weight.regular}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.work-with-us.color` | `{color.gray.min}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.work-with-us.font-family` | `{font.family.noto-sans}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.work-with-us.font-size` | `{font.size.16}` |
-| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-oc-register.work-with-us.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.gap` | `{spacing.200}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.about-southern-california-news-group.color` | `{color.gray.min}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.about-southern-california-news-group.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.about-southern-california-news-group.font-size` | `{font.size.16}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.about-southern-california-news-group.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.about-us.color` | `{color.gray.min}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.about-us.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.about-us.font-size` | `{font.size.16}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.about-us.font-weight` | `{font.weight.bold}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.accessibility.color` | `{color.gray.min}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.accessibility.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.accessibility.font-size` | `{font.size.16}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.accessibility.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.digital-subscription-faq.color` | `{color.gray.min}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.digital-subscription-faq.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.digital-subscription-faq.font-size` | `{font.size.16}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.digital-subscription-faq.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.digital-subscription-faq.line-height` | 18px |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.divider.border-color` | `{color.gray.min}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.divider.border-style` | solid |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.divider.border-width` | 2px |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.divider.height` | 0px |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.medianews-group.color` | `{color.gray.min}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.medianews-group.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.medianews-group.font-size` | `{font.size.16}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.medianews-group.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.news-archive.color` | `{color.gray.min}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.news-archive.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.news-archive.font-size` | `{font.size.16}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.news-archive.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.privacy-policy.color` | `{color.gray.min}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.privacy-policy.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.privacy-policy.font-size` | `{font.size.16}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.privacy-policy.font-weight` | `{font.weight.regular}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.work-with-us.color` | `{color.gray.min}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.work-with-us.font-family` | `{font.family.noto-sans}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.work-with-us.font-size` | `{font.size.16}` |
+| `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-about-us.work-with-us.font-weight` | `{font.weight.regular}` |
 | `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-stay-informed.gap` | `{spacing.050}` |
 | `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-stay-informed.divider.border-color` | `{color.gray.min}` |
 | `blocks-footer.device-md-tabletv.footer-content.link-columns.col-1.group-stay-informed.divider.border-style` | solid |
@@ -689,7 +702,7 @@ None yet: a future design. Built from the production Footer (`354:1282`).
 1. No production reference on the 6 review sites; the signup's column placement is a design decision, not an audited fact.
 2. The XL-Desktop email field is narrower than its placeholder text ("email@address.c…").
 3. **Not drawn yet** (2026-11-24): the Stay Informed Terms and Conditions (the Gherkin shows them once the reader starts the form; the Claude design system uses CheckboxTerms with sample text) and a sign-up button (Enter submits there).
-4. **Values not bound to a token** (literal in the component tokens): `base` footer-content.link-list-wrapper.link-list.link-row.about-oc-register-link gap = 15px; `base` footer-content.link-list-wrapper.link-list.link-row.advertising-solutions-link gap = 15px; `base` footer-content.link-list-wrapper.link-list.link-row.contact-us-link gap = 15px; `base` footer-content.link-list-wrapper.link-list.link-row.marketplace-link gap = 15px; `base` footer-content.link-list-wrapper.link-list.link-row.partners-link gap = 15px; `base` footer-content.link-list-wrapper.link-list.link-row.subscribe-link gap = 15px.
+4. **Values not bound to a token** (literal in the component tokens): `base` footer-content.link-list-wrapper.link-list.link-row.about-us-link gap = 15px; `base` footer-content.link-list-wrapper.link-list.link-row.advertising-solutions-link gap = 15px; `base` footer-content.link-list-wrapper.link-list.link-row.contact-us-link gap = 15px; `base` footer-content.link-list-wrapper.link-list.link-row.marketplace-link gap = 15px; `base` footer-content.link-list-wrapper.link-list.link-row.partners-link gap = 15px; `base` footer-content.link-list-wrapper.link-list.link-row.subscribe-link gap = 15px.
 
 ## Files
 
@@ -697,4 +710,4 @@ None yet: a future design. Built from the production Footer (`354:1282`).
 - `blocks-footer.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-18 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

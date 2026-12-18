@@ -11,7 +11,7 @@
       },
       "production": "Reader Dashboard modal (`react-modal`, `.ReactModal__Content`); today it still matches the old ModalsCenter (16px padding, no sticky header or footer, bordered body): design-vs-production 31.",
       "layer": "core",
-      "exported": "2026-12-14"
+      "exported": "2026-12-18"
     }
   },
   "modal": {

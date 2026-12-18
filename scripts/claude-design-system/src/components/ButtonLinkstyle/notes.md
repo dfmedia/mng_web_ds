@@ -4,7 +4,7 @@
 - `Style=Stacked` max widths 91px / 115px (with an icon) are raw numbers from the spec and skeleton (no token); they are documentation of the wrapped case.
 - New-tab links (`target="_blank"`) get visually hidden text " (opens in a new tab)", as the spec's Behavior asks.
 - Contrast: label `color/theme/primary` on white 5.45 / 6.87 / 5.20 (Bold Coastal / Measured Vibrant / Modern Earthy), pass; the control has no fill, so check it against the real background where it is placed.
-- **Not for links inside a sentence** (Karl, 2026-12-17): there, use Hyperlink in sentence case ("Log in for more options", "Or log in to an existing account"). Button Linkstyle is a stand-alone action, labeled in Title Case on every word ("Use A Different Account", "Resend Code (0:59)"); a question before it ("Need an account? Sign Up Now") is fine.
+- **Not for links inside a sentence** (Karl, 2026-12-17): there, use Hyperlink in sentence case ("Log in for more options", "Or log in to an existing account"). Button Linkstyle is a stand-alone action, labeled in Title Case on every word ("Use A Different Account", "Resend Code (0:59)"); a question before it ("Need an account? Create Account") is fine.
 
 ### Behavior (Gherkin)
 

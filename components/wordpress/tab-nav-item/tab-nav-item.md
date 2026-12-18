@@ -9,7 +9,7 @@ component_key: 555019e430769d437d2dc590677f75803092cc5e
 variants: 4
 tokens: tab-nav-item.tokens.json
 skeleton: tab-nav-item.html
-exported: 2026-11-30
+exported: 2026-12-18
 ---
 
 # Tab Nav Item
@@ -30,25 +30,25 @@ exported: 2026-11-30
 
 | Other property | Type | Default |
 |---|---|---|
-| Label | text | Editor's Picks |
+| Label | text | Editor’s Picks |
 
 ## Variants
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `Default` | 94×42 | [3629:44932](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3629-44932) | 84 | ![](previews/tab-nav-item--default.png) |
-| `Hover` | 94×42 | [3629:44936](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3629-44936) | 0 | ![](previews/tab-nav-item--hover.png) |
-| `Active` | 94×42 | [3629:44940](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3629-44940) | 10 | ![](previews/tab-nav-item--active.png) |
-| `Focus` | 94×42 | [3629:44944](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3629-44944) | 0 | ![](previews/tab-nav-item--focus.png) |
+| `Default` | 93×42 | [3629:44932](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3629-44932) | 161 | ![](previews/tab-nav-item--default.png) |
+| `Hover` | 93×42 | [3629:44936](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3629-44936) | 0 | ![](previews/tab-nav-item--hover.png) |
+| `Active` | 93×42 | [3629:44940](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3629-44940) | 18 | ![](previews/tab-nav-item--active.png) |
+| `Focus` | 93×42 | [3629:44944](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3629-44944) | 0 | ![](previews/tab-nav-item--focus.png) |
 
 ## Anatomy
 
 Default variant `Default` (hidden layers marked):
 
-- **State=Default** `COMPONENT`: 94×42, vertical, gap 0, padding 0/0/0/0, hug×hug
-  - **Label Container** `FRAME`: 94×40, horizontal, gap 0, padding 12/8/12/8, hug×hug
-    - **Label** `TEXT`: 78×16, hug×hug, "Editor's Picks", Noto Sans SemiBold 12px
-  - **Underline** `RECTANGLE`: 94×2, fill×fixed
+- **State=Default** `COMPONENT`: 93×42, vertical, gap 0, padding 0/0/0/0, hug×hug
+  - **Label Container** `FRAME`: 93×40, horizontal, gap 0, padding 12/8/12/8, hug×hug
+    - **Label** `TEXT`: 77×16, hug×hug, "Editor’s Picks", Noto Sans SemiBold 12px
+  - **Underline** `RECTANGLE`: 93×2, fill×fixed
 
 ## Component tokens
 
@@ -90,7 +90,7 @@ No Breakpoint property: one size at every width.
 
 ## Where it is used
 
-Scope: instances in the Figma file **WordPress Elements** only (other files that use the library are not counted). Total: **94**.
+Scope: instances in the Figma file **WordPress Elements** only (other files that use the library are not counted). Total: **179**.
 
 
 **Built from:** no nested components.
@@ -109,4 +109,4 @@ None open.
 - `tab-nav-item.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-30 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-18 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
