@@ -47,7 +47,7 @@ Kristen owns our copy: her **2025 Copy Style Guide** sets the voice and the word
 - **Curly apostrophes** (’) everywhere; straight marks only for measurements (5' 10"). Code and URLs keep straight quotes.
 - **Dates and times in AP style:** "Dec. 31, 2025", "July 3, 2025" (March through July are never shortened); "6:30 a.m. to 5 p.m.".
 - **Names:** "Customer Service" for support in general; the Account Menu row is "Contact Us". "e-Edition" and "Ad-Free" as the copy guide writes them. Each market's e-Edition name stays its own ("eNewspaper", "Digital Edition", "Digital Replica Edition").
-- **Subscribe:** "Subscribe" in the masthead, "Subscribe Now" in the section menu, the footer and the account panels, "Subscribe for access" on the Account Menu's locked rows, "Start Subscription" at checkout.
+- **Subscribe:** "Subscribe" in the masthead and the logged-out account panel, "Subscribe Now" in the section menu and the footer, "Subscribe for access" on the Account Menu's locked rows, "Start Subscription" at checkout.
 
 Questions about wording go to Kristen; a new rule that touches components is added here.
 

@@ -134,7 +134,8 @@ function AccountMenu(props) {
   } else if (open && slide) {
     panel = h('div', { id: panelId, ref: panelRef, className: 'mngds-account-menu__panel mngds-account-menu__panel--slide', role: 'dialog', 'aria-label': props.panelLabel || 'Account', onKeyDown: onPanelKey },
       h('div', { className: 'mngds-account-menu__signin' },
-        h(ButtonPrimary, { label: props.subscribeLabel || 'Subscribe Now', href: props.subscribeHref, onClick: props.onSubscribe }),
+        /* "Subscribe", as production on all 6 review sites and the 1040px-and-up button (Karl, 2026-12-18: the same items at every width). */
+        h(ButtonPrimary, { label: props.subscribeLabel || 'Subscribe', href: props.subscribeHref, onClick: props.onSubscribe }),
         h(ButtonPrimary, { label: props.logInLabel || 'Log In', href: props.logInHref, onClick: props.onLogIn })),
       h('div', { className: 'mngds-account-menu__footer' },
         h(AccountMenuNewsletter, { prompt: props.newsletterPrompt, href: props.newsletterHref, onClick: props.onNewsletter })));

@@ -58,7 +58,7 @@ export interface AccountMenuProps extends React.HTMLAttributes<HTMLDivElement> {
   onLogOut?: () => void;
   subscribeHref?: string;
   onSubscribe?: () => void;
-  /** Logged-out button labels. Default 'Subscribe Now' and 'Log In'. */
+  /** Logged-out button labels. Default 'Subscribe' (the proposed dropdown: 'Subscribe Now') and 'Log In'. */
   subscribeLabel?: string;
   logInLabel?: string;
   logInHref?: string;

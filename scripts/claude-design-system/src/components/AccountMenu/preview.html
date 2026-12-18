@@ -29,7 +29,7 @@
         { label: 'Status=loggedIn, View=Open, Device=(all widths), UserType=nonSub', node: h(NS.AccountMenu, { status: 'loggedIn', userType: 'nonSub', view: 'Open', inline: true, user: USER }) },
         { label: 'Status=alert, View=Open, Device=(all widths), UserType=subscriber', node: h(NS.AccountMenu, { status: 'alert', view: 'Open', inline: true, user: USER }) }
       ] })),
-    h(I.SpecimenSection, { title: 'Open, logged out', note: 'Up to 1039px: the panel slides in from the right under the masthead (shown here under the 64px row): Subscribe Now and Log In (Button Primary), then the newsletter sign-up. All widths: Figma’s proposed dropdown (Karl 2026-12-10), not used; the logged-out panel behaves as production at all breakpoints (Karl 2026-12-18).' },
+    h(I.SpecimenSection, { title: 'Open, logged out', note: 'Up to 1039px: the panel slides in from the right under the masthead (shown here under the 64px row): Subscribe and Log In (Button Primary), then the newsletter sign-up. All widths: Figma’s proposed dropdown (Karl 2026-12-10), not used; the logged-out panel behaves as production at all breakpoints (Karl 2026-12-18).' },
       h(I.Specimen, { items: [
         { label: 'Status=loggedOut, View=Open, Device=(up to 1039px), UserType=loggedOut', node: h(NS.AccountMenu, { status: 'loggedOut', view: 'Open', inline: true }) },
         { label: 'Status=loggedOut, View=Open, Device=(all widths), UserType=loggedOut', node: h(NS.AccountMenu, { status: 'loggedOut', device: '(all widths)', view: 'Open', inline: true, marketing: MKT }) }

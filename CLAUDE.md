@@ -94,7 +94,7 @@ We are building a full design system based on in-production websites in our foot
 - **Generic support name:** "Customer Service", capitalized, as the copy guide says; the Account Menu row is "Contact Us" (Karl, 2026-12-16).
 - **Menu and footer link labels** are typed in Title Case with small words lowercase ("Terms of Use"); CSS `text-transform: capitalize` can't do that, so never use it on links (drift 36.2).
 - Product names from the copy guide: "e-Edition", "Ad-Free" (capitalized in product names and benefit lists). **e-Edition names are market-specific** (Karl, 2026-12-18): "e-Edition", "eNewspaper", "Digital Edition", "Digital Replica Edition" and the like stay as each market writes them.
-- **Subscribe wording** stays as it is (Karl, 2026-12-18): "Subscribe" in the masthead, "Subscribe Now" in the section menu, the footer and the Account Menu's logged-out panels, "Subscribe for access" on the Account Menu's locked rows, "Start Subscription" at checkout.
+- **Subscribe wording** stays as it is (Karl, 2026-12-18): "Subscribe" in the masthead and the Account Menu's logged-out panel (as on desktop, the same items at every width), "Subscribe Now" in the section menu and the footer, "Subscribe for access" on the Account Menu's locked rows, "Start Subscription" at checkout.
 - Still to decide (2026-12-18): the Social One Tap heading (placeholder "Test this language." kept for now).
 
 ## Behavior specs: Gherkin (Karl, 2026-11-24)

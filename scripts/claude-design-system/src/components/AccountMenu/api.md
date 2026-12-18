@@ -29,7 +29,7 @@ h(AccountMenu, {
 | `accountLabel` | the trigger's accessible name | logged in `'Account menu'`, logged out `'Log in or subscribe'` |
 | `panelLabel` | the open menu's accessible name (the logged-in menu list, the logged-out dialog) | `'Account'` |
 | `items` | extra rows before Reader Dashboard: `[{ label, href, onClick }]`; without `href` a row is a button, as Log Out | none |
-| `subscribeLabel`, `logInLabel` | the logged-out buttons' labels | `'Subscribe Now'`, `'Log In'` |
+| `subscribeLabel`, `logInLabel` | the logged-out buttons' labels | `'Subscribe'` (the proposed dropdown: `'Subscribe Now'`), `'Log In'` |
 | `*Href`, `on*` | links and handlers for every row and button | |
 | `marketing` | content for the marketing slot (at most 268px wide) | none |
 | `inline` | draw the open panel in the flow (documentation) | `false` |
