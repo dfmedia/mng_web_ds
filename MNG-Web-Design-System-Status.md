@@ -521,7 +521,7 @@ The component specs in `components/` (modal, disclosure, empty-state-status-badg
 27. **Custom checkout: missing WebDS components** (Karl, 2026-12-16; one at a time, check in after each; list = the last table of the review doc "Custom checkout review: Chuck's materials, flows and gaps"). Proposals go on their own page in the main library; Karl publishes.
    - [x] (1) Larger checkbox: CheckBox size = 14 | 24 (2026-12-17); screen 1.3 swapped to instances 2026-12-18.
    - [x] (2) Checkout Header: approved and published 2026-12-18 (republish for the line-height fix). No-card headers on the POC v4 page swapped; the with-card headers swap once the Offer card (3) exists.
-   - [ ] (3) Offer summary card (trial price pill, What's Included link); card shadow shadow/md (Karl, 2026-12-17). Next.
+   - [ ] (3) Offer summary card: proposal built 2026-12-18 (`7972:33634`). Waiting on: Karl's OK, the documentation container, then the open-state screens and the with-card header swaps in the Custom Checkout file.
    - [ ] (4)–(15) Order summary and total; checkout footer; secure checkout badge; card brand marks (the POC's 34px marks: 32 or 36 is a tie, ask Karl); payment-method button; divider with label; inline error and info messages; modal scrim; human-check container; processing state; auto-renewal terms; CC details at desktop width.
    - [x] POC v4 page: the 130 hand-drawn 6/8/16 · 25% shadows use shadow/md (2026-12-18). Sizes rounded 2026-12-17: 410 → 408 (benefit rows), 570 / 581 → 576 (desktop header area and card); padding and gaps were already on the 4 / 8 grid.
 
