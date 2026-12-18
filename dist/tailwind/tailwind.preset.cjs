@@ -65,6 +65,18 @@ module.exports = {
           "Times New Roman",
           "serif"
         ],
+        "noto-sans-mono": [
+          "Noto Sans Mono",
+          "Menlo",
+          "Consolas",
+          "monospace"
+        ],
+        "dm-serif-display": [
+          "DM Serif Display",
+          "Georgia",
+          "Times New Roman",
+          "serif"
+        ],
         "theme-body": [
           "var(--mng-font-theme-body-family)"
         ],

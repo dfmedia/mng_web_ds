@@ -40,6 +40,8 @@ export declare const core: {
     family: {
       "noto-sans": string;
       "noto-serif": string;
+      "noto-sans-mono": string;
+      "dm-serif-display": string;
     };
     size: {
       "10": string;

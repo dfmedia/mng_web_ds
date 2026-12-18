@@ -49,6 +49,8 @@
   "color.tributes.tan-light.rgba": "rgba(232, 230, 226, 1)",
   "font.family.noto-sans": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
   "font.family.noto-serif": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
+  "font.family.noto-sans-mono": "\"Noto Sans Mono\", \"Menlo\", \"Consolas\", monospace",
+  "font.family.dm-serif-display": "\"DM Serif Display\", \"Georgia\", \"Times New Roman\", serif",
   "font.size.10": "10px",
   "font.size.10.rem": "0.625rem",
   "font.size.11": "11px",

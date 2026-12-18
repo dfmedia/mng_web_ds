@@ -38,6 +38,44 @@
             }
           }
         }
+      },
+      "noto-sans-mono": {
+        "$value": [
+          "Noto Sans Mono",
+          "Menlo",
+          "Consolas",
+          "monospace"
+        ],
+        "$description": "Monospace family: code and Gherkin boxes. Faces loaded: 400, 600, 700, 800 (Jira CI-14848; Karl, 2026-12-18). Fallbacks: Menlo, Consolas, monospace (Fonts page, $mono).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Type Primitives",
+              "variable": "font/family/noto-sans-mono",
+              "fallbacks": "Fonts page, Font Styles and Fallbacks (2768:1051): $body / $heading stacks"
+            }
+          }
+        }
+      },
+      "dm-serif-display": {
+        "$value": [
+          "DM Serif Display",
+          "Georgia",
+          "Times New Roman",
+          "serif"
+        ],
+        "$description": "Display serif for Special Article templates only (Jira CI-14848; Karl, 2026-12-18). Faces: Regular 400 and Italic 400; load it only on those templates. Fallbacks: Georgia, Times New Roman, serif (Fonts page, $display).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Type Primitives",
+              "variable": "font/family/dm-serif-display",
+              "fallbacks": "Fonts page, Font Styles and Fallbacks (2768:1051): $body / $heading stacks"
+            }
+          }
+        }
       }
     },
     "size": {

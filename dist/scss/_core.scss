@@ -25,6 +25,8 @@ $mng-color-tributes-tan: #a39c8a;
 $mng-color-tributes-tan-light: #e8e6e2;
 $mng-font-family-noto-sans: "Noto Sans", "Helvetica Neue", "Arial", sans-serif;
 $mng-font-family-noto-serif: "Noto Serif", "Georgia", "Times New Roman", serif;
+$mng-font-family-noto-sans-mono: "Noto Sans Mono", "Menlo", "Consolas", monospace;
+$mng-font-family-dm-serif-display: "DM Serif Display", "Georgia", "Times New Roman", serif;
 $mng-font-size-10: 10px;
 $mng-font-size-11: 11px;
 $mng-font-size-12: 12px;
@@ -119,6 +121,8 @@ $mng-core: (
   "color-tributes-tan-light": $mng-color-tributes-tan-light,
   "font-family-noto-sans": $mng-font-family-noto-sans,
   "font-family-noto-serif": $mng-font-family-noto-serif,
+  "font-family-noto-sans-mono": $mng-font-family-noto-sans-mono,
+  "font-family-dm-serif-display": $mng-font-family-dm-serif-display,
   "font-size-10": $mng-font-size-10,
   "font-size-11": $mng-font-size-11,
   "font-size-12": $mng-font-size-12,

@@ -188,6 +188,16 @@
           "slug": "noto-serif",
           "name": "Noto Serif",
           "fontFamily": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif"
+        },
+        {
+          "slug": "noto-sans-mono",
+          "name": "Noto Sans Mono",
+          "fontFamily": "\"Noto Sans Mono\", \"Menlo\", \"Consolas\", monospace"
+        },
+        {
+          "slug": "dm-serif-display",
+          "name": "Dm Serif Display",
+          "fontFamily": "\"DM Serif Display\", \"Georgia\", \"Times New Roman\", serif"
         }
       ],
       "fontSizes": [
