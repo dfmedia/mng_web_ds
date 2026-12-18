@@ -232,11 +232,16 @@ core_type = {'$description': 'MNG Web Design System core type primitives. Genera
 # Font stacks from the main file's Fonts page, "Font Styles and Fallbacks" frame (2768:1051), Font Stacks block:
 #   $body:    Noto Sans, Helvetica Neue, Arial, sans-serif
 #   $heading: Noto Serif, Georgia, Times New Roman, serif
+#   $mono:    Noto Sans Mono, Menlo, Consolas, monospace (2026-12-18)
+#   $display: DM Serif Display, Georgia, Times New Roman, serif (2026-12-18; Special Article templates only)
 # The theme table in the same frame uses the same fallbacks (condensed 2026-10-14).
 FONT_STACK_SOURCE = 'Fonts page, Font Styles and Fallbacks (2768:1051): $body / $heading stacks'
 FONT_STACKS = {
     'Noto Serif': ['Noto Serif', 'Georgia', 'Times New Roman', 'serif'],
     'Noto Sans': ['Noto Sans', 'Helvetica Neue', 'Arial', 'sans-serif'],
+    # $mono and $display (Karl, 2026-12-18; the Jira CI-14848 families, same Fonts page frame):
+    'Noto Sans Mono': ['Noto Sans Mono', 'Menlo', 'Consolas', 'monospace'],
+    'DM Serif Display': ['DM Serif Display', 'Georgia', 'Times New Roman', 'serif'],  # Special Article templates only
 }
 style_for_weight = {}
 for v in fig['Type Primitives']:

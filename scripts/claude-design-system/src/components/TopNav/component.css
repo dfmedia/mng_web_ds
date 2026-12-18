@@ -86,7 +86,7 @@
    with reduced motion. */
 .mngds-top-nav__panel {
   position: absolute; top: 48px; z-index: 5; border-top: 2px solid var(--mng-color-gray-400); background: var(--mng-color-surface-nav-panel);
-  box-shadow: 0 14px 22px -12px rgba(0, 0, 0, .28); transform-origin: top;
+  box-shadow: var(--mng-shadow-lg); transform-origin: top;
   animation: mngds-top-nav-pull var(--mng-motion-duration-560) var(--mng-motion-easing-panel);
 }
 .mngds-top-nav__cols { display: flex; padding: var(--mng-spacing-100) 0; border: 1px solid var(--mng-color-gray-600); border-top: 0; }
