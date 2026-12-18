@@ -16,7 +16,7 @@ h(ButtonTertiary, { label: 'Continue', breakpoint: 'Mobile' })   // below 640px:
 | `label` | text | `'Tertiary Button'` |
 | `href`, `target` | renders a link | |
 | `loading` | waiting: a 20px Spinner (On light) before `loadingLabel`; can't be pressed again | `false` |
-| `loadingLabel` | the waiting label; say what is happening ("Signing in…") | `'Loading…'` |
+| `loadingLabel` | the waiting label; say what is happening ("Logging In…") | `'Loading…'` |
 | `disabled` | the Disabled look (`color/gray/600` fill, `color/gray/500` border, `color/gray/300` label); not focusable | `false` |
 | `onClick`, `type` | button attributes | |
 

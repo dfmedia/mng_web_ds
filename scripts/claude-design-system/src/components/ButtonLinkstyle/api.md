@@ -1,8 +1,8 @@
-A text-link styled button for disclosures and inline CTAs ("Forgot password?"). Underlined brand-primary text at rest; a 1px brand-primary box replaces the underline on Hover, Pressed and InFocus. Consumer supplies `label`, `onClick` or `href`, and optionally an icon.
+A text-link styled button for disclosures and inline CTAs ("Reset Password"). Underlined brand-primary text at rest; a 1px brand-primary box replaces the underline on Hover, Pressed and InFocus. Consumer supplies `label`, `onClick` or `href`, and optionally an icon.
 
 ```js
 const { ButtonLinkstyle } = window.mng_web_design_system;
-h(ButtonLinkstyle, { label: 'Forgot password?', onClick: reset })
+h(ButtonLinkstyle, { label: 'Reset Password', onClick: reset })
 h(ButtonLinkstyle, { label: 'Privacy policy', icon: 'Right', iconName: 'new-tab', href: url, target: '_blank' })  // adds hidden "(opens in a new tab)"
 ```
 

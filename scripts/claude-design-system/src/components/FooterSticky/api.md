@@ -2,7 +2,7 @@ The bottom of the Embedded Login panel: the main button, "Need an account?" with
 
 ```js
 const { FooterSticky } = window.mng_web_design_system;
-h(FooterSticky, { mainLabel: 'Continue', hasInput: !!email, onMain: submit, linkLabel: 'Sign Up Now', onLink: openRegister })
+h(FooterSticky, { mainLabel: 'Continue', hasInput: !!email, onMain: submit, linkLabel: 'Create Account', onLink: openRegister })
 h(FooterSticky, { mainLabel: 'Continue', loading: true, loadingLabel: 'Logging In…' })
 h(FooterSticky, { mainLabel: 'Send Link', showLink: false })
 ```
@@ -14,6 +14,6 @@ h(FooterSticky, { mainLabel: 'Send Link', showLink: false })
 | `loading`, `loadingLabel` | the waiting state (Spinner + label) | |
 | `onMain`, `mainType` | the main button | `type="submit"` |
 | `showMainButton`, `showLink`, `showTerms` | Figma's show properties | all `true` |
-| `linkQuestion`, `linkLabel`, `linkHref`, `onLink` | the link row | `'Need an account?'`, `'Sign Up Now'` |
+| `linkQuestion`, `linkLabel`, `linkHref`, `onLink` | the link row | `'Need an account?'`, `'Create Account'` |
 | `termsHref`, `privacyHref` | the Terms row links | `#` |
 | `compact` | main button only | `false` |

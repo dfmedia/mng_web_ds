@@ -10,7 +10,7 @@ function SocialLoginButtons(props) {
   var only = layout === 'Icons only';
   return h('div', Object.assign(rest(props, ['layout', 'providers', 'onSelect', 'state', 'disabled', 'className']), {
       className: cx('mngds-social-login-buttons', 'mngds-social-login-buttons--' + slug(layout), props.className),
-      role: 'group', 'aria-label': props['aria-label'] || 'Sign in with'
+      role: 'group', 'aria-label': props['aria-label'] || 'Log in with'
     }),
     providers.map(function (p) {
       return h(ButtonSocialLogin, { key: p, brand: p, iconPosition: only ? 'only' : 'left', fill: !only,

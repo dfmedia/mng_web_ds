@@ -7,7 +7,7 @@
    Button Social-Login State=Disabled, Karl 2026-12-08). */
 var BODY_FOCUSABLE = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
 var BODY_HEADINGS = {
-  'Log In': 'To continue, please log in.', 'Register': 'Register With', 'Social One Tap': 'Test this language.',
+  'Log In': 'To continue, please log in.', 'Register': 'Create A Login', 'Social One Tap': 'Test this language.',
   'Reset 1 Email · Link': 'Reset your password', 'Reset 1 Email · Code': 'Reset your password',
   'Reset 2 Link sent': 'Check your email', 'Reset Alt Enter code': 'Check your email',
   'Reset 3 New password': 'Create a new password', 'Reset 4 Password updated': 'Password updated'
@@ -67,7 +67,7 @@ function Body(props) {
     return h(SocialLoginButtons, { key: 'social', layout: props.socialLayout || 'Full width', providers: providers, onSelect: props.onSocial, disabled: waiting });
   };
   var text = function (key, children, cls) { return h('p', { key: key, className: cx('mngds-body__text', cls) }, children); };
-  var help = text('help', "Can't find it? Check your spam folder for an email from " + site + '. If you usually log in with Apple, Facebook or Google, use that button instead.');
+  var help = text('help', "Can’t find it? Check your spam folder for an email from " + site + '. If you usually log in with Apple, Facebook or Google, use that button instead.');
   var link = function (key, label, onClick) { return h(ButtonLinkstyle, { key: key, label: label, onClick: onClick, disabled: waiting }); };
   var pwFields = { password: Object.assign({ size: 'Mobile', showIcon: true, icon: 'padlock', passwordToggle: true, state: 'Blank', disabled: waiting }, props.password && props.password.fields && props.password.fields.password),
     confirm: Object.assign({ size: 'Mobile', passwordToggle: true, state: 'Blank', disabled: waiting }, props.password && props.password.fields && props.password.fields.confirm) };
@@ -93,12 +93,12 @@ function Body(props) {
     else if (content === 'Register') kids = [head, social(), or, banner, h('div', { key: 'f', className: 'mngds-body__fields' }, emailField('e'), passwordAssembly('p'))];
     else if (content === 'Social One Tap') kids = [head, banner, social(['Apple', 'Google'])];
     else if (content === 'Reset 1 Email · Link' || content === 'Reset 1 Email · Code') kids = [head,
-      text('intro', "Enter the email address you use to log in. If there's an account for it, we'll email you " + (content === 'Reset 1 Email · Code' ? 'a 6-digit code.' : 'a link to reset your password.')), banner, emailField('e')];
+      text('intro', "Enter the email address you use to log in. If there’s an account for it, we’ll email you " + (content === 'Reset 1 Email · Code' ? 'a 6-digit code.' : 'a link to reset your password.')), banner, emailField('e')];
     else if (content === 'Reset 2 Link sent' || content === 'Reset Alt Enter code') {
       var code = content === 'Reset Alt Enter code';
       kids = [head,
         h('div', { key: 'sent', className: 'mngds-body__sent' },
-          text('t', ["If there's an account for ", h('strong', { key: 'b' }, email), code ? ', we sent it a 6-digit code.' : ', we sent it a link to reset your password.']),
+          text('t', ["If there’s an account for ", h('strong', { key: 'b' }, email), code ? ', we sent it a 6-digit code.' : ', we sent it a link to reset your password.']),
           link('change', 'Change Email', props.onChangeEmail)),
         banner,
         code ? h(VerificationCode, Object.assign({ key: 'code', size: 'Desktop', label: 'Verification Code' }, props.code)) : null,

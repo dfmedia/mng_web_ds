@@ -20,7 +20,7 @@ function FooterSticky(props) {
         onClick: props.onMain, type: props.mainType || 'submit', disabled: props.disabled && !loading }) : null,
       showLink ? h('div', { className: 'mngds-footer-sticky__link-row' },
         h('span', { className: 'mngds-footer-sticky__question' }, props.linkQuestion != null ? props.linkQuestion : 'Need an account?'),
-        h(ButtonLinkstyle, { label: props.linkLabel || 'Sign Up Now', href: props.linkHref, onClick: props.onLink, disabled: waitOff })) : null) : null,
+        h(ButtonLinkstyle, { label: props.linkLabel || 'Create Account', href: props.linkHref, onClick: props.onLink, disabled: waitOff })) : null) : null,
     showTerms ? h('div', { className: 'mngds-footer-sticky__terms' },
       h(Hyperlink, { label: 'Terms of Service', href: props.termsHref || '#', 'aria-disabled': waitOff ? 'true' : undefined, tabIndex: waitOff ? -1 : undefined }),
       h('span', { className: 'mngds-footer-sticky__dot', 'aria-hidden': 'true' }, '•'),

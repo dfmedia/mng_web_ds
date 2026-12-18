@@ -116,7 +116,7 @@ function LoginPanel(props) {
   var extras = compact && showFooter && (footerProps.showLink !== false || footerProps.showTerms !== false) ? h('div', { className: 'mngds-login-panel__extras' },
     footerProps.showLink !== false ? h('div', { className: 'mngds-footer-sticky__link-row' },
       h('span', { className: 'mngds-footer-sticky__question' }, footerProps.linkQuestion != null ? footerProps.linkQuestion : 'Need an account?'),
-      h(ButtonLinkstyle, { label: footerProps.linkLabel || 'Sign Up Now', href: footerProps.linkHref, onClick: footerProps.onLink, disabled: waiting })) : null,
+      h(ButtonLinkstyle, { label: footerProps.linkLabel || 'Create Account', href: footerProps.linkHref, onClick: footerProps.onLink, disabled: waiting })) : null,
     footerProps.showTerms !== false ? h('div', { className: 'mngds-footer-sticky__terms' },
       h(Hyperlink, { label: 'Terms of Service', href: footerProps.termsHref || '#' }), h('span', { className: 'mngds-footer-sticky__dot', 'aria-hidden': 'true' }, '•'),
       h(Hyperlink, { label: 'Privacy Policy', href: footerProps.privacyHref || '#' })) : null) : null;

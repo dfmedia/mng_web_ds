@@ -1657,6 +1657,18 @@ Lines: the drawer's top border (under the header, the full 300px) and the divide
 
 **Status:** Open. Added 2026-11-13.
 
+### 10.11 Section menu drawer — "Logout" should read "Log Out"
+
+**Found:** 2026-12-18, link text in the section menu drawer (`#pushnav`, `li.log-out-button`) on all 6 review sites, logged in. **Team:** CMS / site editors (menu labels).
+
+**Production:** "Logout" on ocregister, denverpost, chicagotribune, canoncitydailyrecord and mcall (no `text-transform`); canoncitydailyrecord's log-in row also reads "Log in". orlandosentinel has no drawer row.
+
+**Design:** WordPress Elements ▸ Menus and Parts ▸ Section Menu: "Log Out" and "Log In". Copy rule (Karl, 2026-12-18): "Log In" / "Log Out" (two words, the verb) on every button and link; one word ("login") only as a noun.
+
+**Fix:** retype the menu items "Log Out" and "Log In" on each site.
+
+**Status:** Open. Added 2026-12-18.
+
 ---
 
 ## 11. Account menu — shadow, keyboard, width, position and missing parts
@@ -1788,6 +1800,18 @@ Lines: the drawer's top border (under the header, the full 300px) and the divide
 **Action needed:** set both scrims to `rgba(0, 0, 0, 0.33)` (or `var(--mng-color-surface-overlay)`).
 
 **Status:** Open. Added 2026-12-14.
+
+### 11.13 Log-in link reads "Login" or "Log in"
+
+**Found:** 2026-12-18, `li.log-in-button` in the account panel (`#dfm-digisubs-push-menu`) and the header on all 6 review sites. **Team:** digisubs / site editors.
+
+**Production:** orlandosentinel "Login" (account panel); canoncitydailyrecord "Log in" (account panel and header). The other four read "Log In".
+
+**Design:** "Log In" (UserStatus, AccountMenu). Copy rule (Karl, 2026-12-18): "Log In" is the verb on every button and link; vendor wording ("Sign in with Apple") is the only exception.
+
+**Fix:** retype the label "Log In" on orlandosentinel and canoncitydailyrecord.
+
+**Status:** Open. Added 2026-12-18.
 
 ---
 
@@ -2578,9 +2602,9 @@ Only one instance of the disclosure pattern (Login Methods on Profile) was found
 
 **Why CSS can't fix it:** `text-transform: capitalize` uppercases the first letter of every word ("Terms Of Use", "Powered By WordPress.Com VIP"); no CSS value keeps "of", "to", "the" or "in" lowercase. Proper Title Case has to be typed (or set by script).
 
-**Design (2026-12-16, Karl: match production):** the Footer's columns, links and legal row now use ocregister's production words, shown as typed (Figma's forced Title Case removed from the links), plus production's legal row (Cookie Preferences, California Notice at Collection, Notice of Financial Incentive, Do Not Sell/Share My Personal Information) and its 2026 copyright notice. Headings stay capitals.
+**Design (2026-12-16, Karl: match production; Blocks Footer too, 2026-12-18):** the Footer's columns, links and legal row now use ocregister's production words, shown as typed (Figma's forced Title Case removed from the links), plus production's legal row (Cookie Preferences, California Notice at Collection, Notice of Financial Incentive, Do Not Sell/Share My Personal Information) and its 2026 copyright notice. Headings stay capitals.
 
-**Fix:** a copy rule for menu and footer link labels (Title Case with small words lowercase, as in "Terms of Use"), applied by the people who type the menus on every site; correct the labels above. Part of the UI copy guidance being drafted with Kristen.
+**Fix:** a copy rule for menu and footer link labels (Title Case with small words lowercase, as in "Terms of Use"), applied by the people who type the menus on every site; correct the labels above. Labels to retype (2026-12-18): "Sign Up For Newsletters" → "Sign Up for Newsletters" (ocregister, canoncitydailyrecord); "Advertise With Us" → "Advertise with Us" (denverpost, canoncitydailyrecord); "Contact Us at the Orlando Sentinel" → "Contact Us" and "Photo requests, reprints" → "Photo Requests and Reprints" (orlandosentinel). The Footer and Blocks Footer in Figma (WordPress Elements, `354:1282`, `801:1755`) show production's words as typed today, so they change when production does. Part of the UI copy guidance being drafted with Kristen.
 
 **Status:** Open. Added 2026-12-16.
 ---

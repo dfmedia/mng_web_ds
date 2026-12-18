@@ -15,7 +15,7 @@ export interface FooterStickyProps extends React.HTMLAttributes<HTMLDivElement> 
   onMain?: (e: React.MouseEvent) => void;
   /** Main button type. Default 'submit'. */
   mainType?: 'button' | 'submit';
-  /** Figma "Link question" and the Button Linkstyle label / target. Defaults 'Need an account?' / 'Sign Up Now'. */
+  /** Figma "Link question" and the Button Linkstyle label / target. Defaults 'Need an account?' / 'Create Account'. */
   linkQuestion?: React.ReactNode;
   linkLabel?: string;
   linkHref?: string;
