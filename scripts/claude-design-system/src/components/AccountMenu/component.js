@@ -1,4 +1,4 @@
-/* AccountMenu (WordPress Elements, Menus and Parts, 910:16425; 7 variants since 2026-11-16, Karl): the account control
+/* AccountMenu (WordPress Elements, Menus and Parts, 910:16425; 7 variants since 2026-11-16, Karl; 8 since 2026-12-10): the account control
    at the right of the masthead (Closed) and the menu it opens (Open). Matches production (digisubs, all 6 review
    sites, 2026-11-13) on the 4 / 8 grid; differences are design-vs-production 11.
    Closed, logged in: UserPic Small (30px) and the 16px chevron 4px apart, then the search button 16px away.
@@ -7,7 +7,9 @@
    Open, logged in (all widths): a 300px panel under the trigger (the avatar and up chevron show through its top,
    17px down), right edge where the closed menu ends (the search button's space stays empty, so the avatar and chevron don't move), bottom corners radius/utility, shadow/lg, 40% scrim. `fullWidth`
    (340px and below, Karl 2026-11-16) spans the screen. Open, logged out: a 300px panel that slides in from the right
-   under the masthead. `view` forces a documentation state; without it the menu opens and closes itself.
+   under the masthead. Open, logged out, `device: '(all widths)'` (Karl, 2026-12-10, the new menu style; replaces the slide-in
+   panel once Karl approves): the logged-in dropdown's look with Subscribe Now and Log In, Contact Us, the marketing slot and
+   the newsletter sign-up; no account rows. `view` forces a documentation state; without it the menu opens and closes itself.
    `inline` draws the open panel in the page flow (documentation). */
 var accountMenuSeq = 0;
 function accountMenuStr(v, d) { return v == null ? d : String(v); }
@@ -50,6 +52,9 @@ function AccountMenu(props) {
   var status = /^alert$/i.test(String(props.status)) ? 'alert' : /^loggedout$/i.test(String(props.status)) ? 'loggedOut' : 'loggedIn';
   var device = accountMenuStr(props.device, status === 'loggedOut' ? '(up to 1039px)' : '(all widths)');
   var wide = /1040/.test(device);
+  /* Logged out, (all widths): the new dropdown menu instead of the slide-in panel (Figma 4014:52303, Karl, 2026-12-10). */
+  var outMenu = status === 'loggedOut' && /all widths/.test(device);
+  var slide = status === 'loggedOut' && !outMenu;
   var userType = /^non/i.test(String(props.userType || '')) ? 'nonSub' : 'subscriber';
   var inline = !!props.inline;
   var forced = props.view !== undefined;
@@ -85,7 +90,7 @@ function AccountMenu(props) {
     if (e.key !== 'Tab' || forced) return;
     var l = links(); if (!l.length) return;
     var first = l[0], last = l[l.length - 1];
-    if (status === 'loggedOut') {
+    if (slide) {
       // The slide-in panel keeps focus inside (as production): Tab wraps to the trigger and back.
       if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); if (triggerRef.current) triggerRef.current.focus(); }
     } else if (!e.shiftKey && document.activeElement === last) {
@@ -115,10 +120,21 @@ function AccountMenu(props) {
   }
 
   var panel = null;
-  if (open && status === 'loggedOut') {
+  if (open && outMenu) {
+    /* The dropdown's header holds Subscribe Now and Log In (Button Primary, 8px (spacing/100) above each, 16px below; their edges
+       24px from the panel's sides), then Contact Us, the marketing slot and the newsletter, each with a 1px color/gray/500 line. */
+    panel = h('div', { id: panelId, ref: panelRef, className: 'mngds-account-menu__panel mngds-account-menu__panel--dropdown', onKeyDown: onPanelKey },
+      h('div', { className: 'mngds-account-menu__header' },
+        h('div', { className: 'mngds-account-menu__subscribe' }, h(ButtonPrimary, { label: props.subscribeLabel || 'Subscribe Now', href: props.subscribeHref, onClick: props.onSubscribe })),
+        h('div', { className: 'mngds-account-menu__subscribe' }, h(ButtonPrimary, { label: props.logInLabel || 'Log In', href: props.logInHref, onClick: props.onLogIn }))),
+      h('ul', { className: 'mngds-account-menu__rows', role: 'menu', 'aria-label': props.panelLabel || 'Account' },
+        h(AccountMenuRow, { label: 'Contact Us', href: props.contactHref || '#', state: props.rowState && props.rowState['Contact Us'] })),
+      props.marketing ? h('div', { className: 'mngds-account-menu__marketing' }, props.marketing) : null,
+      props.showNewsletter === false ? null : h(AccountMenuNewsletter, { prompt: props.newsletterPrompt, href: props.newsletterHref, onClick: props.onNewsletter }));
+  } else if (open && slide) {
     panel = h('div', { id: panelId, ref: panelRef, className: 'mngds-account-menu__panel mngds-account-menu__panel--slide', role: 'dialog', 'aria-label': props.panelLabel || 'Account', onKeyDown: onPanelKey },
       h('div', { className: 'mngds-account-menu__signin' },
-        h(ButtonPrimary, { label: props.subscribeLabel || 'Subscribe', href: props.subscribeHref, onClick: props.onSubscribe }),
+        h(ButtonPrimary, { label: props.subscribeLabel || 'Subscribe Now', href: props.subscribeHref, onClick: props.onSubscribe }),
         h(ButtonPrimary, { label: props.logInLabel || 'Log In', href: props.logInHref, onClick: props.onLogIn })),
       h('div', { className: 'mngds-account-menu__footer' },
         h(AccountMenuNewsletter, { prompt: props.newsletterPrompt, href: props.newsletterHref, onClick: props.onNewsletter })));
@@ -160,15 +176,15 @@ function AccountMenu(props) {
     'logOutHref', 'onLogOut', 'giftedPrompt', 'savedPrompt', 'giftedNote', 'savedNote', 'marketing', 'showNewsletter', 'newsletterPrompt', 'newsletterHref',
     'onNewsletter', 'alertTitle', 'alertText', 'alertButtonLabel', 'updatePaymentHref', 'onUpdatePayment', 'rowState', 'items', 'className', 'id']), {
     ref: rootRef,
-    className: cx('mngds-account-menu', 'mngds-account-menu--' + slug(status), open && 'is-open', inline && 'mngds-account-menu--inline',
+    className: cx('mngds-account-menu', 'mngds-account-menu--' + (outMenu ? 'logged-out-menu' : slug(status)), open && 'is-open', inline && 'mngds-account-menu--inline',
       props.fullWidth && 'mngds-account-menu--full-width', wide && 'mngds-account-menu--wide', props.className)
   });
-  var scrim = open && !inline ? h('div', { className: cx('mngds-account-menu__scrim', status === 'loggedOut' && 'mngds-account-menu__scrim--panel'), 'aria-hidden': 'true',
+  var scrim = open && !inline ? h('div', { className: cx('mngds-account-menu__scrim', slide && 'mngds-account-menu__scrim--panel'), 'aria-hidden': 'true',
     onClick: function () { setOpen(false); } }) : null;
   return h('div', root,
     h('div', { className: 'mngds-account-menu__bar' },
-      h('div', { className: 'mngds-account-menu__anchor' }, control, status === 'loggedOut' ? null : panel),
+      h('div', { className: 'mngds-account-menu__anchor' }, control, slide ? null : panel),
       search),
-    status === 'loggedOut' ? panel : null,
+    slide ? panel : null,
     scrim);
 }

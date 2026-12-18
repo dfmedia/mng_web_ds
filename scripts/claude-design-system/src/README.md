@@ -24,6 +24,33 @@ The MNG Web Design System is the shared set of colors, fonts, spacing and buildi
 - **Production:** the live websites, as readers see them today.
 - **Contrast:** how easy text is to read against what's behind it. Every color pairing that ships passes WCAG AA, the accessibility standard we follow.
 
+## Words in components
+
+Kristen owns our copy: her **2025 Copy Style Guide** sets the voice and the wording. The rules below are the part of it that lives in components (buttons, links, labels, messages), with the decisions made while building them (Karl, December 2026). The components here already follow them.
+
+**Buttons and links**
+- **Buttons are Title Case on every word:** "Send Link", "Back To Log In", "Create Account". The sites' CSS can't keep small words lowercase, so they're typed this way. The Apple, Google and Facebook buttons keep their own wording ("Continue with Apple").
+- **A link inside a sentence is a Hyperlink and keeps sentence case:** "Log in for more options", "Or log in to an existing account". A stand-alone action is a Button Linkstyle in Title Case: "Reset Password", "Return To Homepage". A question followed by an action stays that way: "Need an account? Create Account".
+- **Menu and footer links** are Title Case with small words lowercase: "Terms of Use", "Sign Up for Newsletters". Type them that way; CSS can't do it.
+
+**Logging in**
+- **"Log In" and "Log Out"**, two words, on every button, link, heading and message: "Unable to log in with Google", "We couldn’t log you in", "Logging In…". One word, "login", only as a noun: "Login unavailable", "Create A Login". "Sign in" only where a vendor requires it ("Sign in with Apple").
+- **Creating an account:** "Create Account" on buttons and links, "create an account" in sentences; the Register heading is "Create A Login". "Create A Digital Account" names its own task and stays.
+- **"Reset Password"**, never "Forgot password?".
+
+**Messages and fields**
+- **Error lines start "Please try again…":** "Please try again or log in with a different method." "Please try again, use a login button above, reset your password, or create an account."
+- **Field labels are Title Case:** "Email Address", "Password", "Confirm Password", "Phone Number". Placeholders show an example: "email@address.com", "###-###-####".
+- **Timers:** "Resend Code (0:59)".
+
+**Style**
+- **Curly apostrophes** (’) everywhere; straight marks only for measurements (5' 10"). Code and URLs keep straight quotes.
+- **Dates and times in AP style:** "Dec. 31, 2025", "July 3, 2025" (March through July are never shortened); "6:30 a.m. to 5 p.m.".
+- **Names:** "Customer Service" for support in general; the Account Menu row is "Contact Us". "e-Edition" and "Ad-Free" as the copy guide writes them. Each market's e-Edition name stays its own ("eNewspaper", "Digital Edition", "Digital Replica Edition").
+- **Subscribe:** "Subscribe" in the masthead, "Subscribe Now" in the section menu, the footer and the account panels, "Subscribe for access" on the Account Menu's locked rows, "Start Subscription" at checkout.
+
+Questions about wording go to Kristen; a new rule that touches components is added here.
+
 ## Where things are in Figma
 
 | What | Figma |

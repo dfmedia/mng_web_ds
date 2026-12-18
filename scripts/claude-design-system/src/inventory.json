@@ -968,7 +968,7 @@
     {
      "name": "AccountMenu",
      "where": "Menus and Parts, 910:16425 (7 variants)",
-     "note": "Built 2026-11-16: the account button (logged in or out), the open menu (subscriber, non-subscriber, payment problem) and the logged-out slide-in panel. 7 variants. On Obituaries and BestReviews it has no search button. 2026-12-07: the button is named \"Account menu\" without the reader's name, and a page can add rows at the top of the menu (such as \"For You\").",
+     "note": "Built 2026-11-16: the account button (logged in or out), the open menu (subscriber, non-subscriber, payment problem) and the logged-out slide-in panel. 8 variants (the eighth, 2026-12-10, is the new logged-out menu: the same dropdown as logged in, with Subscribe Now, Log In, Contact Us, the marketing slot and the newsletter; it replaces the slide-in panel once Karl approves). On Obituaries and BestReviews it has no search button. 2026-12-07: the button is named \"Account menu\" without the reader's name, and a page can add rows at the top of the menu (such as \"For You\").",
      "component": "AccountMenu",
      "status": "In system",
      "updated": "2026-12-18"

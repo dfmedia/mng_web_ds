@@ -1,4 +1,4 @@
-The masthead's account control and its menu. Logged in, the avatar (UserPic) and chevron open a 300px dropdown at every width (full width at 340px and below: `fullWidth`). Logged out, below 1040px the user icon opens a panel that slides in from the right; from 1040px up, Subscribe and Log In show instead. The menu opens and closes itself (Esc, a click on the scrim or tabbing past the last link closes it and returns focus to the avatar); `view` forces a state for documentation.
+The masthead's account control and its menu. Logged in, the avatar (UserPic) and chevron open a 300px dropdown at every width (full width at 340px and below: `fullWidth`). Logged out, below 1040px the user icon opens a panel that slides in from the right; from 1040px up, Subscribe and Log In show instead. `device: '(all widths)'` with `status: 'loggedOut'` is the new logged-out menu (Karl, 2026-12-10; it replaces the slide-in panel once approved): the user icon opens the same 300px dropdown as logged in, with Subscribe Now and Log In, Contact Us, the marketing slot and the newsletter sign-up. The menu opens and closes itself (Esc, a click on the scrim or tabbing past the last link closes it and returns focus to the avatar); `view` forces a state for documentation.
 
 **The button's name.** Logged in, the trigger is named "Account menu", without the reader's name (2026-12-07); `aria-haspopup="true"` and `aria-expanded` already tell a screen reader it opens a menu, so it doesn't add "dropdown" (production says "Account menu dropdown"). Logged out it's "Log in or subscribe". `accountLabel` overrides either, e.g. to add an alert: `'Account menu, 1 alert'`. The name stays the same when the menu opens and closes.
 
@@ -21,7 +21,7 @@ h(AccountMenu, {
 |---|---|---|
 | `status` | `'loggedOut'`, `'loggedIn'`, `'alert'` (payment issue panel) | `'loggedIn'` |
 | `view` | `'Closed'`, `'Open'` (documentation; leave out in use) | interactive |
-| `device` | `'(up to 1039px)'`, `'(1040px and up)'` (logged out), `'(all widths)'` | by status |
+| `device` | `'(up to 1039px)'`, `'(1040px and up)'` (logged out), `'(all widths)'` (logged in; logged out, the new dropdown menu) | by status |
 | `userType` | `'subscriber'`, `'nonSub'` (Subscribe Now and the "Subscribe for access" links) | `'subscriber'` |
 | `user` | `{ src, name, email, initials, graphic, status, alert }` (UserPic) | |
 | `userName`, `userEmail`, `subscriptionType` | the Figma text properties (group partner text, "Anonymous User") | sample text |
@@ -29,6 +29,7 @@ h(AccountMenu, {
 | `accountLabel` | the trigger's accessible name | logged in `'Account menu'`, logged out `'Log in or subscribe'` |
 | `panelLabel` | the open menu's accessible name (the logged-in menu list, the logged-out dialog) | `'Account'` |
 | `items` | extra rows before Reader Dashboard: `[{ label, href, onClick }]`; without `href` a row is a button, as Log Out | none |
+| `subscribeLabel`, `logInLabel` | the logged-out buttons' labels | `'Subscribe Now'`, `'Log In'` |
 | `*Href`, `on*` | links and handlers for every row and button | |
 | `marketing` | content for the marketing slot (at most 268px wide) | none |
 | `inline` | draw the open panel in the flow (documentation) | `false` |

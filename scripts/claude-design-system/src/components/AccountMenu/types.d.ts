@@ -25,7 +25,7 @@ export interface AccountMenuProps extends React.HTMLAttributes<HTMLDivElement> {
   status?: 'loggedOut' | 'loggedIn' | 'alert';
   /** Figma View: forces a documentation state. Leave it out and the menu opens and closes itself. */
   view?: 'Closed' | 'Open';
-  /** Figma Device. Logged out: '(up to 1039px)' (user icon and slide-in panel) or '(1040px and up)' (Subscribe and Log In, no menu). Logged in: '(all widths)'. */
+  /** Figma Device. Logged out: '(up to 1039px)' (user icon and slide-in panel), '(1040px and up)' (Subscribe and Log In, no menu) or '(all widths)' (the new dropdown menu, Karl 2026-12-10). Logged in: '(all widths)'. */
   device?: '(up to 1039px)' | '(1040px and up)' | '(all widths)';
   /** Figma UserType for the open, logged-in menu. Default 'subscriber'. */
   userType?: 'subscriber' | 'nonSub';
@@ -58,6 +58,9 @@ export interface AccountMenuProps extends React.HTMLAttributes<HTMLDivElement> {
   onLogOut?: () => void;
   subscribeHref?: string;
   onSubscribe?: () => void;
+  /** Logged-out button labels. Default 'Subscribe Now' and 'Log In'. */
+  subscribeLabel?: string;
+  logInLabel?: string;
   logInHref?: string;
   onLogIn?: () => void;
   newsletterHref?: string;
