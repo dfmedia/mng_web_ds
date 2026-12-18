@@ -1,4 +1,5 @@
-@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Noto+Serif:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Noto+Serif:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700&family=Noto+Sans+Mono:wght@400;600;700;800&display=swap"); /* Jira CI-14848 faces: the production request (design-vs-production.md 9.4) */
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap"); /* CI-14848: Special Article templates only */
 @import url("https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@500&display=swap"); /* Button Social-Login Brand=Google only */
 /* MNG Web Design System: component stylesheet (scripts/claude-design-system/). Load after tokens.css.
    Every value here is a token variable (--mng-*) from tokens.css, the per-theme block below, or the

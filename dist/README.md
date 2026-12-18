@@ -28,3 +28,11 @@ These files set font families and weights; they don't load the font files. Load 
 ```
 
 That's Noto Sans 400, 400 italic, 500, 600, 700, 800; Noto Serif 400, 400 italic, 600, 700, 700 italic, 800; Noto Sans Mono 400, 600, 700, 800. Without a face the browser draws the nearest one it has: `--mng-font-weight-semibold` (600) and `--mng-font-weight-extrabold` (800) render Bold, `--mng-font-weight-medium` (500) renders Regular. Arvo, Droid Sans / Droid Serif, Source Sans Pro and Open Sans aren't part of the design system (`design-vs-production.md` 2.1).
+
+`--mng-font-family-noto-sans-mono` is Noto Sans Mono (code, Gherkin). `--mng-font-family-dm-serif-display` is DM Serif Display, Regular and Italic, for Special Article templates only; load it only on those pages (CI-14848):
+
+```html
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap">
+```
+
+Italic is `font-style: italic` on a face that's loaded (Noto Sans 400; Noto Serif 400 and 700; DM Serif Display 400). In Figma: `font/style/italic` and `font/style/bold-italic` (2026-12-18).

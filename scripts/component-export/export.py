@@ -646,7 +646,7 @@ def main():
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>%(name)s: skeleton</title>
 <!-- Generated %(date)s by scripts/component-export/export.py from Figma %(file)s (%(fk)s), set %(sid)s. Structure and tokens only; rules are in %(slug)s.md. -->
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Noto+Serif:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700&family=Noto+Sans+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="%(rel)s/dist/css/core.css">
 <link rel="stylesheet" href="%(rel)s/dist/css/themes/bold-coastal.css">
 <style>
