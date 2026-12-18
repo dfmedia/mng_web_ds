@@ -40,7 +40,9 @@ export const core = {
   "font": {
     "family": {
       "noto-sans": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
-      "noto-serif": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif"
+      "noto-serif": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
+      "noto-sans-mono": "\"Noto Sans Mono\", \"Menlo\", \"Consolas\", monospace",
+      "dm-serif-display": "\"DM Serif Display\", \"Georgia\", \"Times New Roman\", serif"
     },
     "size": {
       "10": "10px",
@@ -1991,6 +1993,8 @@ export const cssVars = {
   "color.tributes.tan-light": "var(--mng-color-tributes-tan-light)",
   "font.family.noto-sans": "var(--mng-font-family-noto-sans)",
   "font.family.noto-serif": "var(--mng-font-family-noto-serif)",
+  "font.family.noto-sans-mono": "var(--mng-font-family-noto-sans-mono)",
+  "font.family.dm-serif-display": "var(--mng-font-family-dm-serif-display)",
   "font.size.10": "var(--mng-font-size-10)",
   "font.size.11": "var(--mng-font-size-11)",
   "font.size.12": "var(--mng-font-size-12)",

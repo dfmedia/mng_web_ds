@@ -28,6 +28,8 @@
   --color-tributes-tan-light: #e8e6e2;
   --font-noto-sans: "Noto Sans", "Helvetica Neue", "Arial", sans-serif;
   --font-noto-serif: "Noto Serif", "Georgia", "Times New Roman", serif;
+  --font-noto-sans-mono: "Noto Sans Mono", "Menlo", "Consolas", monospace;
+  --font-dm-serif-display: "DM Serif Display", "Georgia", "Times New Roman", serif;
   --text-10: 0.625rem;
   --text-11: 0.6875rem;
   --text-12: 0.75rem;

@@ -1,11 +1,11 @@
 {
  "$description": "Snapshot of the MNG Web Design System Figma variables and shadow/* effect styles (file jFHYqhZbJjvWQmDI4myCsd), from one full read with scripts/build-tokens/extract.js through the Desktop Bridge plugin, saved by scripts/build-tokens/save-snapshot.py; never edit by hand. \"read\" is the date of that read; \"counts\" and \"hashes\" are what the read reported, and the saved data matches them. wordpressEffectStyles: the WordPress Elements shadow/* effect styles (shadow/masthead), read the same way in that file. Input for make-tokens.py. Dashboard Typography is not included yet (Reader Dashboard tokens are added to core when ready).",
  "file": "jFHYqhZbJjvWQmDI4myCsd",
- "read": "2026-12-17",
+ "read": "2026-12-18",
  "counts": {
   "collections": {
    "Colors": 34,
-   "Type Primitives": 33,
+   "Type Primitives": 37,
    "Typeography Tokens": 110,
    "Typography Theme": 7,
    "Spacing & Radius": 14,
@@ -17,15 +17,15 @@
  },
  "hashes": {
   "collections": {
-   "Colors": "17556b19310b00",
-   "Type Primitives": "077f2b7148a7ab",
+   "Colors": "1dcb5a50aa829c",
+   "Type Primitives": "1b247630f87178",
    "Typeography Tokens": "0b5b4326362dd5",
    "Typography Theme": "003945fc31d96f",
    "Spacing & Radius": "1ee232b556ebf5",
    "Opacity": "1057b2c72e8f70",
    "Motion": "1a3bdf60bf46b6"
   },
-  "effectStyles": "0fe95fab3186ba",
+  "effectStyles": "0f32202d7b9763",
   "wordpressEffectStyles": "1f5306241068c5"
  },
  "collections": {
@@ -271,36 +271,6 @@
     ]
    },
    {
-    "name": "color/gray/max",
-    "type": "COLOR",
-    "values": {
-     "MeasuredVibrant": "#ffffff",
-     "ModernEarthy": "#ffffff",
-     "BoldCoastal": "#ffffff",
-     "DenverPost": "#ffffff",
-     "Endless Tributes": "#ffffff",
-     "Chicago Tribune": "#ffffff",
-     "South Florida Sun Sentinel": "#ffffff",
-     "Orlando Sentinel": "#ffffff",
-     "Daily Herald": "#ffffff",
-     "The Mercury News + East Bay Times": "#ffffff",
-     "St. Paul Pioneer Press": "#ffffff",
-     "Petaluma Argus-Courier": "#ffffff",
-     "The Press Democrat": "#ffffff",
-     "The Sonoma Index-Tribune": "#ffffff",
-     "Morning Call": "#ffffff",
-     "21C Michigan Sites (Combined)": "#ffffff",
-     "NEPA-PMP": "#ffffff",
-     "Boston Herald": "#ffffff",
-     "Hartford Courant": "#ffffff",
-     "GrowthSpotter": "#ffffff"
-    },
-    "description": "",
-    "scopes": [
-     "ALL_SCOPES"
-    ]
-   },
-   {
     "name": "color/theme/primary-lighter",
     "type": "COLOR",
     "values": {
@@ -326,6 +296,36 @@
      "GrowthSpotter": "#529950"
     },
     "description": "Theme primary ramp — lighter step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/tributes/primary-lighter (#F15F87) — the prior UI Style Guide value (#A39C8A) was a row-misalignment error that actually matched the Tan swatch, not this ramp step.",
+    "scopes": [
+     "ALL_SCOPES"
+    ]
+   },
+   {
+    "name": "color/gray/max",
+    "type": "COLOR",
+    "values": {
+     "MeasuredVibrant": "#ffffff",
+     "ModernEarthy": "#ffffff",
+     "BoldCoastal": "#ffffff",
+     "DenverPost": "#ffffff",
+     "Endless Tributes": "#ffffff",
+     "Chicago Tribune": "#ffffff",
+     "South Florida Sun Sentinel": "#ffffff",
+     "Orlando Sentinel": "#ffffff",
+     "Daily Herald": "#ffffff",
+     "The Mercury News + East Bay Times": "#ffffff",
+     "St. Paul Pioneer Press": "#ffffff",
+     "Petaluma Argus-Courier": "#ffffff",
+     "The Press Democrat": "#ffffff",
+     "The Sonoma Index-Tribune": "#ffffff",
+     "Morning Call": "#ffffff",
+     "21C Michigan Sites (Combined)": "#ffffff",
+     "NEPA-PMP": "#ffffff",
+     "Boston Herald": "#ffffff",
+     "Hartford Courant": "#ffffff",
+     "GrowthSpotter": "#ffffff"
+    },
+    "description": "",
     "scopes": [
      "ALL_SCOPES"
     ]
@@ -1413,6 +1413,50 @@
     "description": "\"ExtraBold\" (weight 800; Karl, 2026-12-04). Figma companion to the matching font weight. In Figma, bind this to a text layer's font style instead of binding the numeric weight: binding the weight makes Figma pick the Noto Sans / Noto Serif Display styles, which production never uses. Code and the token exports keep using the weight.",
     "scopes": [
      "ALL_SCOPES"
+    ]
+   },
+   {
+    "name": "font/family/noto-sans-mono",
+    "type": "STRING",
+    "values": {
+     "Mode 1": "Noto Sans Mono"
+    },
+    "description": "Monospace family: code and Gherkin boxes. Faces loaded: 400, 600, 700, 800 (Jira CI-14848; Karl, 2026-12-18). Fallbacks: Menlo, Consolas, monospace (Fonts page, $mono).",
+    "scopes": [
+     "FONT_FAMILY"
+    ]
+   },
+   {
+    "name": "font/family/dm-serif-display",
+    "type": "STRING",
+    "values": {
+     "Mode 1": "DM Serif Display"
+    },
+    "description": "Display serif for Special Article templates only (Jira CI-14848; Karl, 2026-12-18). Faces: Regular 400 and Italic 400; load it only on those templates. Fallbacks: Georgia, Times New Roman, serif (Fonts page, $display).",
+    "scopes": [
+     "FONT_FAMILY"
+    ]
+   },
+   {
+    "name": "font/style/italic",
+    "type": "STRING",
+    "values": {
+     "Mode 1": "Italic"
+    },
+    "description": "\"Italic\" (weight 400, italic). Figma companion for italic text: Noto Sans Italic, Noto Serif Italic, DM Serif Display Italic (the faces loaded per Jira CI-14848; Karl, 2026-12-18). In code: font-style: italic with font/weight/regular.",
+    "scopes": [
+     "FONT_STYLE"
+    ]
+   },
+   {
+    "name": "font/style/bold-italic",
+    "type": "STRING",
+    "values": {
+     "Mode 1": "Bold Italic"
+    },
+    "description": "\"Bold Italic\" (weight 700, italic). Figma companion for Noto Serif Bold Italic, the only bold italic face loaded (Jira CI-14848; Karl, 2026-12-18). In code: font-style: italic with font/weight/bold. Noto Sans has no Bold Italic face loaded.",
+    "scopes": [
+     "FONT_STYLE"
     ]
    }
   ],
@@ -3017,7 +3061,7 @@
     "offsetY": "spacing/050",
     "radius": "spacing/100"
    },
-   "description": "Cards that sit on the page (e.g. obituary cards). 0 4px 8px 0, black 20%. Offset y spacing/050, blur spacing/100. Added 2026-10-23 (Karl, option A)."
+   "description": "Cards that sit on the page (e.g. obituary cards, the custom checkout's offer card and page panel). 0 4px 8px 0, black 20%. Offset y spacing/050, blur spacing/100. Added 2026-10-23 (Karl, option A)."
   },
   "shadow/sm": {
    "type": "DROP_SHADOW",
