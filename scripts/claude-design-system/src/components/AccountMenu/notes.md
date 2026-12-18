@@ -16,11 +16,11 @@
   - The "reader active with an alert" preview and UserPic's example still use "Account menu, Gritty McGee, 1 alert" as the override.
 - 2026-12-10: the panel slide uses `motion/duration/250` and `motion/easing/ease-in-out`, and the 50% scrim behind the logged-out panel used `opacity/50` with `color/gray/black` (same values; the 40% scrim has no token).
 - 2026-12-14 (Karl): the scrim behind the logged-out panel is `color/surface/overlay`, black 33%, like every other overlay (was 50%, production's value; drift 11). Later the same day (Karl): the scrim behind the logged-in menu is `color/surface/overlay` too (was 40%, production's value; drift 11.12).
-- 2026-12-18 (Karl: update Account Menu; then "The menu is the same width at every screen size. It doesn't slide in. It drops down."): logged out, the user icon (below 1040px) opens the same 300px dropdown as logged in, Figma's eighth variant **Status=loggedOut, View=Open, Device=(all widths)** (`4014:52303`, 2026-12-10): under the trigger, `radius/utility` bottom corners, `shadow/lg`, 33% scrim; Subscribe Now and Log In (Button Primary, 8px above each, 16px below, edges 24px from the sides), a 1px `color/gray/500` line, Contact Us (a row with its chevron), the marketing slot (`marketing`; Figma shows a sample, about 190px tall) and the newsletter sign-up. 300 × 595px (Figma 598). It uses the logged-in menu's tokens (the button rows' 8px is now a base token, since both menus have it). Tab past the last link closes it, as logged in. **The slide-in panel is gone** (the code, its CSS and its preview); `device: '(up to 1039px)'` and `'(all widths)'` both draw the dropdown. Figma still has the old slide-in variant (`910:16443`, Status=loggedOut, View=Open, Device=(up to 1039px), 5 instances) until Karl retires it. Production still slides a full-height panel in from the right: drift 11.14. From 1040px up nothing changes: Subscribe and Log In, no menu.
+- 2026-12-18 (Karl: update Account Menu): the 8th Figma variant, **Status=loggedOut, View=Open, Device=(all widths)** (`4014:52303`, added 2026-12-10, "the new menu style; replaces the production-style logged-out panel once Karl approves"), is `status: 'loggedOut', device: '(all widths)'`. The user icon opens the logged-in dropdown (300px under the trigger, `radius/utility` bottom corners, `shadow/lg`, 33% scrim) with Subscribe Now and Log In (Button Primary, 8px above each, 16px below, edges 24px from the sides), a 1px `color/gray/500` line, Contact Us (a row with its chevron), the marketing slot (`marketing`; Figma shows a sample, about 190px tall) and the newsletter sign-up. It uses the same tokens as the logged-in menu (the button rows' 8px is now a base token, since both menus have it). Tab past the last link closes it, as the logged-in menu; the slide-in panel still keeps focus inside. **Karl, 2026-12-18: the logged-out panel behaves as production does today at all breakpoints**: below 1040px the user icon slides the panel in from the right; from 1040px up, Subscribe and Log In with no panel. So the dropdown is only Figma's proposal (`device: '(all widths)'`, never the default); an update that day that made it the default was undone. Its first button's default label is now "Subscribe Now", as in both Figma panels (was "Subscribe").
 
 ### Behavior (Gherkin)
 
-The same Gherkin as the Figma spec in WordPress Elements (2026-11-24; logged-out menu rule 2026-12-18). Behavior only; sizes, colors and tokens are in the spec above.
+The same Gherkin as the Figma spec in WordPress Elements (2026-11-24). Behavior only; sizes, colors and tokens are in the spec above.
 
 ```gherkin
 Feature: AccountMenu
@@ -68,13 +68,13 @@ Feature: AccountMenu
         | tabs past the last link |
         | selects the scrim       |
 
-  Rule: Logged-out menu (up to 1039px)
-    Scenario: The reader opens the menu
+  Rule: Logged-out panel (up to 1039px)
+    Scenario: The reader opens the panel
       Given the reader is logged out on a screen up to 1039px wide
       When the reader selects the user icon
-      Then a 300px menu drops down under the trigger, as when logged in
-      And it shows "Subscribe Now", "Log In", "Contact Us", the marketing slot and the newsletter sign-up
+      Then a 300px panel slides in from the right in 250ms
       And a 33% black scrim covers the page
+      And focus stays inside the panel until Esc closes it
 
   Rule: Keyboard
     Scenario: The reader opens the menu from the keyboard
