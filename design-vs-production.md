@@ -1767,7 +1767,7 @@ Lines: the drawer's top border (under the header, the full 300px) and the divide
 
 **Action needed:** style the two links as Button Primary (as in 10.10), round the spacing to the values above, use the buttons on Cañon City (NEPA-PMP) too, add Esc and focus return, and make the scrim black 33% (`rgba(0, 0, 0, 0.33)`; with the logged-in scrim, 11.12).
 
-**Status:** Open. Added 2026-11-16; scrim added 2026-12-14.
+**Status:** Replaced by 11.14 (2026-12-18): the design's logged-out menu now drops down like the logged-in one, so the slide-in panel and its fixes above go. Added 2026-11-16; scrim added 2026-12-14.
 
 ### 11.10 Saved Articles is missing on 3 of the 6 review sites
 
@@ -1810,6 +1810,16 @@ Lines: the drawer's top border (under the header, the full 300px) and the divide
 **Design:** "Log In" (UserStatus, AccountMenu). Copy rule (Karl, 2026-12-18): "Log In" is the verb on every button and link; vendor wording ("Sign in with Apple") is the only exception.
 
 **Fix:** retype the label "Log In" on orlandosentinel and canoncitydailyrecord.
+
+**Status:** Open. Added 2026-12-18.
+
+### 11.14 Logged-out menu slides in; the design drops down
+
+**Found:** 2026-12-18 (Karl: "The menu is the same width at every screen size. It doesn't slide in. It drops down."). Production: logged out, below 1040px, the user icon (`#digisubs-toggle`) slides a full-height 300px panel (`.wrapper-nav-subs`) in from the right under the masthead, with Subscribe and Log In and the newsletter block, over a 50% scrim (all 6 review sites, read 2026-11-16; 11.9). **Team:** digisubs and CMS (theme CSS).
+
+**Design:** WordPress Elements ▸ Menus and Parts ▸ AccountMenu, Status=loggedOut, View=Open, Device=(all widths) (`4014:52303`). The user icon opens the same dropdown as the logged-in menu: 300px under the trigger (the user icon and up chevron showing through its top), `color/gray/max`, bottom corners `radius/utility` (5px), `shadow/lg`, black 33% scrim (`color/surface/overlay`). Inside: Subscribe Now and Log In (Button Primary, 8px above each, 16px below, edges 24px from the panel's sides), a 1px `color/gray/500` line, Contact Us (a row like the logged-in rows, with its chevron), the marketing slot and the newsletter sign-up (prompt Bold 14 centered, Button Primary Sign Up). Esc, a click on the scrim or tabbing past the last link closes it and focus returns to the user icon. From 1040px up nothing changes: Subscribe and Log In in the masthead, no menu.
+
+**Fix:** replace the slide-in panel with the logged-in menu's dropdown and the content above (11.9 is replaced by this).
 
 **Status:** Open. Added 2026-12-18.
 

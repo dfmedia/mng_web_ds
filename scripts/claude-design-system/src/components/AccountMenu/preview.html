@@ -15,6 +15,9 @@
   function Try() {
     return h('div', { className: 'demo-try' }, h(NS.AccountMenu, { status: 'loggedIn', user: USER }));
   }
+  function TryOut() {
+    return h('div', { className: 'demo-try' }, h(NS.AccountMenu, { status: 'loggedOut' }));
+  }
   ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
     h(I.SpecimenSection, { title: 'Closed', note: 'Logged in: UserPic Small (30px) and the 16px chevron, 4px apart; the search button 16px to the right. Logged out: the user icon below 1040px, Subscribe and Log In from 1040px up (no menu).' },
       h(I.Specimen, { items: [
@@ -29,10 +32,9 @@
         { label: 'Status=loggedIn, View=Open, Device=(all widths), UserType=nonSub', node: h(NS.AccountMenu, { status: 'loggedIn', userType: 'nonSub', view: 'Open', inline: true, user: USER }) },
         { label: 'Status=alert, View=Open, Device=(all widths), UserType=subscriber', node: h(NS.AccountMenu, { status: 'alert', view: 'Open', inline: true, user: USER }) }
       ] })),
-    h(I.SpecimenSection, { title: 'Open, logged out', note: 'Up to 1039px: the panel slides in from the right under the masthead (shown here under the 64px row): Subscribe Now and Log In (Button Primary), then the newsletter sign-up. All widths (the new menu style, Karl 2026-12-10; replaces the slide-in panel once approved): the logged-in dropdown’s look with Subscribe Now and Log In, Contact Us, the marketing slot and the newsletter sign-up.' },
+    h(I.SpecimenSection, { title: 'Open, logged out', note: 'Below 1040px the user icon opens the same 300px menu as logged in; it drops down, the same width at every screen size (Karl, 2026-12-18; no slide-in panel): Subscribe Now and Log In (Button Primary), Contact Us, the marketing slot and the newsletter sign-up. From 1040px up there is no menu: Subscribe and Log In show in the masthead.' },
       h(I.Specimen, { items: [
-        { label: 'Status=loggedOut, View=Open, Device=(up to 1039px), UserType=loggedOut', node: h(NS.AccountMenu, { status: 'loggedOut', view: 'Open', inline: true }) },
-        { label: 'Status=loggedOut, View=Open, Device=(all widths), UserType=loggedOut', node: h(NS.AccountMenu, { status: 'loggedOut', device: '(all widths)', view: 'Open', inline: true, marketing: MKT }) }
+        { label: 'Status=loggedOut, View=Open, Device=(all widths), UserType=loggedOut', node: h(NS.AccountMenu, { status: 'loggedOut', view: 'Open', inline: true, marketing: MKT }) }
       ] })),
     h(I.SpecimenSection, { title: 'Examples: text properties and 340px', note: 'Group and anonymous wording from the earlier groupSub and GroupAnon variants (Karl, 2026-11-16). At 340px and below the menu spans the full width.' },
       h(I.Specimen, { items: [
@@ -46,8 +48,8 @@
         { label: 'Reader Dashboard hover, Subscription pressed, Gifted Articles focus', node: h(NS.AccountMenu, { view: 'Open', inline: true, user: USER, showNewsletter: false,
           rowState: { 'Reader Dashboard': 'hover', 'Subscription': 'pressed', 'Gifted Articles': 'focus' } }) }
       ] })),
-    h(I.SpecimenSection, { title: 'Try it', note: 'Click the avatar (or Tab to it and press Enter): focus moves into the menu; Esc, a click on the scrim or tabbing past Log Out closes it and focus returns to the avatar.' },
-      h(Try))));
+    h(I.SpecimenSection, { title: 'Try it', note: 'Click the avatar or the user icon (or Tab to it and press Enter): focus moves into the menu; Esc, a click on the scrim or tabbing past the last link closes it and focus returns to the trigger.' },
+      h(Try), h('div', { style: { height: '16px' } }), h(TryOut))));
 </script>
 </body>
 </html>

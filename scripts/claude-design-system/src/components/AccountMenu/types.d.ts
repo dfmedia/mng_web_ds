@@ -25,7 +25,7 @@ export interface AccountMenuProps extends React.HTMLAttributes<HTMLDivElement> {
   status?: 'loggedOut' | 'loggedIn' | 'alert';
   /** Figma View: forces a documentation state. Leave it out and the menu opens and closes itself. */
   view?: 'Closed' | 'Open';
-  /** Figma Device. Logged out: '(up to 1039px)' (user icon and slide-in panel), '(1040px and up)' (Subscribe and Log In, no menu) or '(all widths)' (the new dropdown menu, Karl 2026-12-10). Logged in: '(all widths)'. */
+  /** Figma Device. Logged out: '(up to 1039px)' or '(all widths)' (the user icon and its dropdown menu; no slide-in panel, Karl 2026-12-18), or '(1040px and up)' (Subscribe and Log In, no menu). Logged in: '(all widths)'. */
   device?: '(up to 1039px)' | '(1040px and up)' | '(all widths)';
   /** Figma UserType for the open, logged-in menu. Default 'subscriber'. */
   userType?: 'subscriber' | 'nonSub';
@@ -43,7 +43,7 @@ export interface AccountMenuProps extends React.HTMLAttributes<HTMLDivElement> {
   /** false: hide the search button but keep its space, empty (production's obituaries). Default true. */
   /** The trigger's accessible name. Default: logged in "Account menu" (no reader name; 2026-12-07), logged out "Log in or subscribe". */
   accountLabel?: string;
-  /** The open menu's accessible name (the logged-in menu list, the logged-out dialog). Default "Account". */
+  /** The open menu's accessible name. Default "Account". */
   panelLabel?: string;
   /** Extra rows at the top of the logged-in menu, before Reader Dashboard (For You prototype, 2026-12-07). Logged-out readers see no rows. */
   items?: AccountMenuItem[];
