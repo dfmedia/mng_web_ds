@@ -59,7 +59,7 @@
 .mngds-account-menu__name { font-size: var(--mng-account-menu-base-section-item-section-item-container-user-name-font-size); font-weight: var(--mng-account-menu-base-section-item-section-item-container-user-name-font-weight); }
 .mngds-account-menu__email { font-size: var(--mng-account-menu-base-section-item-section-item-container-user-email-font-size); font-weight: var(--mng-account-menu-base-section-item-section-item-container-user-email-font-weight); }
 /* Non-subscribers: Button Primary, full width, 8px (spacing/100) below the email. */
-.mngds-account-menu__subscribe { display: flex; padding-top: var(--mng-account-menu-usertype-nonsub-section-item-section-item-container-button-padding-top); }
+.mngds-account-menu__subscribe { display: flex; padding-top: var(--mng-account-menu-base-section-item-section-item-container-button-padding-top); }
 /* Button Primary keeps its 8px side margins, so its edges sit 24px (header) and 36px (sign-in, newsletter) from the panel's sides. */
 .mngds-account-menu__subscribe > .mngds-button-primary, .mngds-account-menu__newsletter-button > .mngds-button-primary, .mngds-account-menu__signin > .mngds-button-primary { flex: 0 0 auto; width: 100%; }
 .mngds-account-menu__subscribe .mngds-button-primary__button, .mngds-account-menu__newsletter-button .mngds-button-primary__button, .mngds-account-menu__signin .mngds-button-primary__button { width: 100%; }

@@ -129,7 +129,7 @@
      "name": "Button Primary",
      "where": "Buttons | 2026.09.30, 5328:15928",
      "status": "In system",
-     "updated": "2026-12-15",
+     "updated": "2026-12-18",
      "component": "ButtonPrimary"
     },
     {
@@ -143,14 +143,14 @@
      "name": "Button Tertiary",
      "where": "Buttons, 5333:16089",
      "status": "In system",
-     "updated": "2026-12-01",
+     "updated": "2026-12-18",
      "component": "ButtonTertiary"
     },
     {
      "name": "Button Linkstyle",
      "where": "Buttons, 5428:3953",
      "status": "In system",
-     "updated": "2026-12-01",
+     "updated": "2026-12-18",
      "component": "ButtonLinkstyle"
     },
     {
@@ -198,7 +198,7 @@
      "where": "Buttons, 6282:5568",
      "status": "In system",
      "note": "Called \"Non-Button Hyperlink\" in older files.",
-     "updated": "2026-12-10",
+     "updated": "2026-12-18",
      "component": "Hyperlink"
     },
     {
@@ -299,7 +299,7 @@
      "where": "Embedded Login | 2026.11.20, 7654:903 (12 variants)",
      "status": "In system",
      "note": "The sign-in panel (renamed from OverlayContainers, Karl, 2026-12-08): Header, Body and Footer for every device, placement (bottom-docked on phones, centered, or near login for Social One Tap) and keyboard state (compact mode under 560px).",
-     "updated": "2026-12-08",
+     "updated": "2026-12-18",
      "component": "LoginPanel"
     },
     {
@@ -315,7 +315,7 @@
      "where": "Modal Panels, 7654:675 (10 variants; moved from Embedded Login 2026-12-09)",
      "status": "In system",
      "note": "The panel's scrolling content. Content = Log In, Register, Social One Tap, Reset 1 Email · Link, Reset 1 Email · Code, Reset 2 Link sent, Reset 3 New password, Reset 4 Password updated, Reset Alt Enter code, Loading. Properties: Show error banner, Show scroll indicator, Message.",
-     "updated": "2026-12-08",
+     "updated": "2026-12-18",
      "component": "Body"
     },
     {
@@ -323,7 +323,7 @@
      "where": "Modal Panels, 7654:664 (moved from Embedded Login 2026-12-09)",
      "status": "In system",
      "note": "Main button + \"or\" question and link, and the Terms row, set by properties; compact mode keeps only the main button.",
-     "updated": "2026-12-08",
+     "updated": "2026-12-18",
      "component": "FooterSticky"
     },
     {
@@ -331,7 +331,7 @@
      "where": "Buttons, 7654:783 (2 variants; moved from Embedded Login 2026-12-09)",
      "status": "In system",
      "note": "Apple, Facebook and Google sign-in buttons; Layout = Full width (panel) or Icons only (Regiwall). Called SocialLoginButtons here (SocialButtons is the article share bar).",
-     "updated": "2026-12-08",
+     "updated": "2026-12-18",
      "component": "SocialLoginButtons"
     },
     {
@@ -363,7 +363,7 @@
      "where": "In-Line Content Containers, 7654:792 (16 variants; retired in Figma 2026-12-09)",
      "status": "In system",
      "note": "The Embedded Login panel's single error slot. Since 2026-12-09 the Embedded Login screens use Message box (High, Modal, Mobile) instances directly and the Figma set is retired; here ErrorBanner is drawn with MessageBox and keeps the 16 messages' copy and links. Social sign-in failed comes per provider for Log In and Register, and as a One Tap version.",
-     "updated": "2026-12-09",
+     "updated": "2026-12-18",
      "component": "ErrorBanner"
     },
     {
@@ -379,7 +379,7 @@
      "where": "In-Line Content Containers | 2026.01.02, 7654:18867 (5 variants)",
      "status": "In system",
      "note": "Inline registration wall in articles: Subscribe, email field and icon-only social sign-in (\"Or continue with:\").",
-     "updated": "2026-12-08",
+     "updated": "2026-12-18",
      "component": "Regiwall"
     },
     {
@@ -654,7 +654,7 @@
      "where": "Homepage, Blocks section, 801:1755",
      "status": "In system",
      "note": "Future footer with the Stay Informed email signup (not in production yet). In the system 2026-11-24 (Karl); its Terms and Conditions and a sign-up button aren't drawn in Figma yet.",
-     "updated": "2026-11-24",
+     "updated": "2026-12-18",
      "component": "BlocksFooter"
     },
     {
@@ -792,7 +792,7 @@
      "where": "Homepage, 3336:44765 (2 variants)",
      "status": "In system",
      "note": "Two versions: up to 799px and 800px and wider. Matches the live sites (2026-11-02); the button is the main button on every theme.",
-     "updated": "2026-11-02",
+     "updated": "2026-12-18",
      "component": "NewsletterSignup"
     },
     {
@@ -971,7 +971,7 @@
      "note": "Built 2026-11-16: the account button (logged in or out), the open menu (subscriber, non-subscriber, payment problem) and the logged-out slide-in panel. 7 variants. On Obituaries and BestReviews it has no search button. 2026-12-07: the button is named \"Account menu\" without the reader's name, and a page can add rows at the top of the menu (such as \"For You\").",
      "component": "AccountMenu",
      "status": "In system",
-     "updated": "2026-12-07"
+     "updated": "2026-12-18"
     },
     {
      "name": "SearchBar",
@@ -992,7 +992,7 @@
      "where": "Menus and Parts, 354:1282",
      "status": "In system",
      "note": "All 5 devices; production spacing kept on purpose. Legal links color/gray/200 since 2026-10-30 (contrast fix).",
-     "updated": "2026-11-24",
+     "updated": "2026-12-18",
      "component": "Footer"
     },
     {
