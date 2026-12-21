@@ -28,6 +28,7 @@ mng_web_ds/
 ├── MNG-Web-Design-System-Status.md         ← project status (the entry point)
 ├── EXPORT-STANDARD.md                      ← format rules for every token and component export (DTCG)
 ├── design-vs-production.md     ← production gaps for Engineering
+├── Kristen-Review-List.md      ← design decisions to review with Kristen (started 2026-12-21, Karl)
 ├── gute-scootin-boogie/         ← GuteScootinBoogie: the to-do list for cleaning up and building the new design system (moves to its own repo later)
 ├── Reader-Dashboard-Library-Impact-Map.md
 ├── components/                             ← component audits and checklists (.md), plus the exports:
