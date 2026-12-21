@@ -1,11 +1,11 @@
 {
  "description": "Credit card payment badges (Visa, Mastercard, American Express, Discover): official brand artwork placed at the sizes of the Figma Icons set's payment variants. Source for scripts/payment-badges/build.py. Sizes are the Figma sizes as of 2026-12-04 (Karl: keep the exact sizes). Payment marks are not in the icon font.",
- "updated": "2026-12-09",
+ "updated": "2026-12-21",
  "figma": {
   "file": "jFHYqhZbJjvWQmDI4myCsd",
   "componentSet": "4693:5",
   "componentSetName": "Icons",
-  "variantLayout": "Each variant is a horizontal auto-layout frame with 2px padding that centers its badge (66.48 x 44, 42 x 28; MastcardSMALL hugs, 40.32 x 28). The badge keeps the width and height the variant already had, so no variant changes size.",
+  "variantLayout": "Each variant is a horizontal auto-layout frame with 2px padding that centers its badge (66.48 x 44, 42 x 28). The small badges are exact 0.6 scale-downs of the default badges' artwork (Karl, 2026-12-21: keep every badge size's aspect ratio), with the card's 1px border kept at 1px.",
   "page": "Icons | 2026.08.28",
   "documentationRow": "3737:2728"
  },
@@ -170,14 +170,14 @@
    "brand": "mastercard",
    "size": "small",
    "file": "badges/mastercard-small.svg",
-   "width": 36.320858001708984,
+   "width": 37.8,
    "height": 24,
    "figma": [
     {
      "node": "3011:1810",
      "name": "Name=MastcardSMALL",
      "component": [
-      40.320858001708984,
+      42,
       28
      ]
     }
@@ -254,7 +254,7 @@
    "brand": "discover",
    "size": "small",
    "file": "badges/discover-small.svg",
-   "width": 35,
+   "width": 34.8,
    "height": 24,
    "figma": [
     {

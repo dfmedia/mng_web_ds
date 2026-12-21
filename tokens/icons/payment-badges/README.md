@@ -37,11 +37,11 @@ Discover offers vector artwork only as EPS and AI. `source/discover-network-acce
 | Brand | Default | Small | Figma variants |
 |---|---|---|---|
 | American Express | 62.51 × 40 | 37.5 × 24 | Name=AmEx, Name=AmExSMALL |
-| Mastercard | 63 × 40 | 36.32 × 24 | Name=MasterCard, Name=MastcardSMALL |
+| Mastercard | 63 × 40 | 37.8 × 24 | Name=MasterCard, Name=MastcardSMALL |
 | Visa | 62.89 × 40 | 37.73 × 24 | Name=Visa, Name=VisaSMALL |
-| Discover | 58 × 40 | 35 × 24 | Name=Discover, Name=DiscoverSMALL |
+| Discover | 58 × 40 | 34.8 × 24 | Name=Discover, Name=DiscoverSMALL |
 
-The variants are auto-layout frames with 2px padding around the badge (66.48 × 44 and 42 × 28; MastcardSMALL 40.32 × 28). The Payment Options row's badges are 63 × 40 (Discover 58 × 40).
+The variants are auto-layout frames with 2px padding around the badge (66.48 × 44 and 42 × 28). Every small badge is an exact 0.6 scale-down of its default badge, so both sizes have the same width-to-height ratio (Karl, 2026-12-21; MastcardSMALL was 36.32 × 24 in a 40.32 × 28 frame, Discover small 35 × 24). The Payment Options row's badges are 63 × 40 (Discover 58 × 40).
 
 ## Brand rules to keep
 
