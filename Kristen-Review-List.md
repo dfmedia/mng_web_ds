@@ -36,3 +36,8 @@ Figma files: MNG Web Design System (main library) `jFHYqhZbJjvWQmDI4myCsd` · Wo
 
 - [ ] **9. "Offer Summary" and "Your Total" in all caps.** The Offer Card and Order Summary show "OFFER SUMMARY" (the Eyebrow's uppercase) and "YOUR TOTAL" (typed in caps).
   **Question:** keep them in caps, or follow the Title Case rule for labels ("Your Total")?
+
+## Added 2026-12-21, later
+
+- [ ] **10. Button Primary's Mobile version on mobile screens** ([Custom Checkout, sample section 11532:50855](https://www.figma.com/design/2ATKWXpviAmbYUhREEq2Mc/?node-id=11532-50855) on "Checkout Components"). 32 Button Primary buttons on 29 mobile screens used the Desktop version (Breakpoint = Desktop), stretched to the 308px column with their own label styling. Karl, 2026-12-21: switched to Breakpoint = Mobile (fills the column, 40px tall, standard label); 6 Button Secondary on mobile screens too. All 32 were the hidden "Continue" under the card form, so the screens look the same. The sample shows A1 mobile before (Desktop) and after (Mobile), with the button turned on.
+  **Question:** agree that mobile screens always use the Mobile version (full width)? Should the Desktop version ever stretch to full width?
