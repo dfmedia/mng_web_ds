@@ -9,7 +9,7 @@ component_key: f2989bf6601dd76f26f1ecd1ee39d25551450390
 variants: 30
 tokens: button-linkstyle.tokens.json
 skeleton: button-linkstyle.html
-exported: 2026-12-18
+exported: 2026-12-21
 ---
 
 # Button Linkstyle
@@ -54,7 +54,7 @@ exported: 2026-12-18
 | `Left / Stacked / Pressed` | 115×60 | [7236:30083](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7236-30083) | 0 | ![](previews/button-linkstyle--left-stacked-pressed.png) |
 | `Left / Stacked / InFocus` | 115×60 | [7236:30068](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7236-30068) | 0 | ![](previews/button-linkstyle--left-stacked-infocus.png) |
 | `Left / Stacked / Disabled` | 115×60 | [7673:28843](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7673-28843) | 0 | ![](previews/button-linkstyle--left-stacked-disabled.png) |
-| `Right / 1 Row / Default` | 162×38 | [7236:30090](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7236-30090) | 1 | ![](previews/button-linkstyle--right-1-row-default.png) |
+| `Right / 1 Row / Default` | 162×38 | [7236:30090](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7236-30090) | 5 | ![](previews/button-linkstyle--right-1-row-default.png) |
 | `Right / 1 Row / Hover` | 162×38 | [7236:30110](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7236-30110) | 0 | ![](previews/button-linkstyle--right-1-row-hover.png) |
 | `Right / 1 Row / Pressed` | 162×38 | [7236:30152](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7236-30152) | 0 | ![](previews/button-linkstyle--right-1-row-pressed.png) |
 | `Right / 1 Row / InFocus` | 162×38 | [7236:30130](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7236-30130) | 0 | ![](previews/button-linkstyle--right-1-row-infocus.png) |
@@ -92,20 +92,20 @@ From `button-linkstyle.tokens.json`. References point at system tokens (`tokens/
 | `button-linkstyle.state-infocus.focus-ring.border-radius` | `{radius.sm}` |
 | `button-linkstyle.state-infocus.focus-ring.border-style` | solid |
 | `button-linkstyle.state-infocus.focus-ring.border-width` | 2px |
-| `button-linkstyle.state-infocus.icon-left.icon-color` | `{color.gray.min}` |
-| `button-linkstyle.state-infocus.icon-right.icon-color` | `{color.gray.min}` |
+| `button-linkstyle.state-infocus.icon-left.icon-color` | `{color.theme.primary}` |
+| `button-linkstyle.state-infocus.icon-right.icon-color` | `{color.theme.primary}` |
 | `button-linkstyle.state-infocus.label.color` | `{color.theme.primary}` |
 | `button-linkstyle.icon-left.icon-left.height` | 16px |
 | `button-linkstyle.icon-left.icon-left.width` | 16px |
 | `button-linkstyle.icon-left.root.width` | 115px |
-| `button-linkstyle.state-default.icon-left.icon-color` | `{color.gray.min}` |
-| `button-linkstyle.state-default.icon-right.icon-color` | `{color.gray.min}` |
+| `button-linkstyle.state-default.icon-left.icon-color` | `{color.theme.primary}` |
+| `button-linkstyle.state-default.icon-right.icon-color` | `{color.theme.primary}` |
 | `button-linkstyle.state-default.label.color` | `{color.theme.primary}` |
-| `button-linkstyle.state-hover.icon-left.icon-color` | `{color.gray.min}` |
-| `button-linkstyle.state-hover.icon-right.icon-color` | `{color.gray.min}` |
+| `button-linkstyle.state-hover.icon-left.icon-color` | `{color.theme.primary}` |
+| `button-linkstyle.state-hover.icon-right.icon-color` | `{color.theme.primary}` |
 | `button-linkstyle.state-hover.label.color` | `{color.theme.primary}` |
-| `button-linkstyle.state-pressed.icon-left.icon-color` | `{color.gray.min}` |
-| `button-linkstyle.state-pressed.icon-right.icon-color` | `{color.gray.min}` |
+| `button-linkstyle.state-pressed.icon-left.icon-color` | `{color.theme.primary}` |
+| `button-linkstyle.state-pressed.icon-right.icon-color` | `{color.theme.primary}` |
 | `button-linkstyle.state-pressed.label.color` | `{color.theme.primary}` |
 | `button-linkstyle.state-disabled.icon-left.icon-color` | `{color.gray.400}` |
 | `button-linkstyle.state-disabled.icon-right.icon-color` | `{color.gray.400}` |
@@ -147,9 +147,9 @@ No Breakpoint property: one size at every width.
 
 ## Where it is used
 
-Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **349**.
+Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **353**.
 
-Inside components: Modal ×48, Message box ×42, Login Panel ×33, Error banner ×16, InLineMessage ×15, Modals ×12, ModalsCenter (OLD, don’t use) ×12, ModalsCenter ×12, Body ×10, Form Field OLD ×6, Footer STICKY ×2.
+Inside components: Modal ×48, Message box ×42, Login Panel ×33, Error banner ×16, InLineMessage ×15, Modals ×12, ModalsCenter (OLD, don’t use) ×12, ModalsCenter ×12, Body ×10, Form Field OLD ×6, Offer Card (proposal) ×4, Footer STICKY ×2.
 Placed on pages: Modal Panels | 2026.11.10 ×64, Embedded Login | 2026.11.20 ×48, In-Line Content Containers | 2026.01.02 ×18, Buttons | 2026.09.30 ×2.
 
 **Built from:** Icons ×20
@@ -169,4 +169,4 @@ No production selector recorded yet. Production gaps go in `design-vs-production
 - `button-linkstyle.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-18 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-21 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

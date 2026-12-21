@@ -9,12 +9,12 @@ component_key: a8093d9af051cf493da6a481a57b6c9119f9cbbf
 variants: 3
 tokens: latest-headlines.tokens.json
 skeleton: latest-headlines.html
-exported: 2026-11-25
+exported: 2026-12-21
 ---
 
 # Latest Headlines
 
-> The Zone 1 Latest Headlines rail (Editor's Picks): Section Title / Eyebrow, 8 Latest Headlines List Items (First, Standard ×6, Sponsored) and Newsletter Signup in one column. Device values are production's own breakpoints for this list (`.busy .headline-list`, identical on all 6 review sites); only the width changes.
+> The Zone 1 Latest Headlines rail (Editor's Picks): Section Title, 8 Latest Headlines List Items (First, Standard ×6, Sponsored) and Newsletter Signup in one column. Device values are production's own breakpoints for this list (`.busy .headline-list`, identical on all 6 review sites); only the width changes.
 
 ## Figma
 
@@ -34,7 +34,7 @@ exported: 2026-11-25
 |---|---|---|---|---|
 | `XS (≤639px)` | 340×806 | [3476:62139](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3476-62139) | 3 | ![](previews/latest-headlines--xs-639px.png) |
 | `S (640–799px)` | 748×642 | [3476:62152](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3476-62152) | 2 | ![](previews/latest-headlines--s-640-799px.png) |
-| `(≥800px)` | 226×1000 | [3476:62164](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3476-62164) | 6 | ![](previews/latest-headlines--800px.png) |
+| `(≥800px)` | 226×1005 | [3476:62164](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3476-62164) | 6 | ![](previews/latest-headlines--800px.png) |
 
 ## Anatomy
 
@@ -42,7 +42,7 @@ Default variant `XS (≤639px)` (hidden layers marked):
 
 - **Device=XS (≤639px)** `COMPONENT`: 340×806, vertical, gap 0, padding 0/0/0/0, fixed×hug
   - **Header Container** `FRAME`: 340×48, vertical, gap 8, padding 0/0/16/0, fill×hug
-    - **Section Title / Eyebrow** `INSTANCE`: 340×32, vertical, gap 8, padding 0/0/0/0, fill×hug, instance of Section Title / Eyebrow (Style=Underline)
+    - **Section Title** `INSTANCE`: 340×32, vertical, gap 8, padding 0/0/0/0, fill×hug, instance of Section Title (Style=Underline, Case=All Caps)
   - **List** `FRAME`: 340×758, vertical, gap 12, padding 0/0/0/0, fill×hug
     - **Latest Headlines List Item** `INSTANCE`: 340×44, vertical, gap 4, padding 0/0/0/0, fill×hug, instance of Latest Headlines List Item (Type=First)
     - **Latest Headlines List Item** `INSTANCE`: 340×60, vertical, gap 16, padding 0/0/0/0, fill×hug, instance of Latest Headlines List Item (Type=Standard)
@@ -62,25 +62,25 @@ From `latest-headlines.tokens.json`. References point at system tokens (`tokens/
 |---|---|
 | `latest-headlines.base.header-container.background` | `{color.gray.max}` |
 | `latest-headlines.base.header-container.padding-bottom` | `{spacing.200}` |
-| `latest-headlines.base.header-container.section-title-eyebrow.height` | 32px |
-| `latest-headlines.base.header-container.section-title-eyebrow.icon-color` | `{color.gray.100}` |
+| `latest-headlines.base.header-container.section-title.height` | 32px |
+| `latest-headlines.base.header-container.section-title.icon-color` | `{color.gray.100}` |
 | `latest-headlines.base.list.gap` | `{spacing.150}` |
 | `latest-headlines.base.list.latest-headlines-list-item.icon-color` | `{color.theme.secondary}` |
 | `latest-headlines.base.list.newsletter-signup.icon-color` | `{color.gray.min}` |
 | `latest-headlines.base.root.background` | `{color.gray.max}` |
-| `latest-headlines.device-xs-639px.header-container.section-title-eyebrow.width` | 340px |
+| `latest-headlines.device-xs-639px.header-container.section-title.width` | 340px |
 | `latest-headlines.device-xs-639px.list.latest-headlines-list-item.height` | 123px |
 | `latest-headlines.device-xs-639px.list.latest-headlines-list-item.width` | 340px |
 | `latest-headlines.device-xs-639px.list.newsletter-signup.height` | 116px |
 | `latest-headlines.device-xs-639px.list.newsletter-signup.width` | 340px |
 | `latest-headlines.device-xs-639px.root.width` | 340px |
-| `latest-headlines.device-s-640-799px.header-container.section-title-eyebrow.width` | 748px |
+| `latest-headlines.device-s-640-799px.header-container.section-title.width` | 748px |
 | `latest-headlines.device-s-640-799px.list.latest-headlines-list-item.height` | 104px |
 | `latest-headlines.device-s-640-799px.list.latest-headlines-list-item.width` | 748px |
 | `latest-headlines.device-s-640-799px.list.newsletter-signup.height` | 116px |
 | `latest-headlines.device-s-640-799px.list.newsletter-signup.width` | 748px |
 | `latest-headlines.device-s-640-799px.root.width` | 748px |
-| `latest-headlines.device-800px.header-container.section-title-eyebrow.width` | 226px |
+| `latest-headlines.device-800px.header-container.section-title.width` | 226px |
 | `latest-headlines.device-800px.list.latest-headlines-list-item.height` | 142px |
 | `latest-headlines.device-800px.list.latest-headlines-list-item.width` | 226px |
 | `latest-headlines.device-800px.list.newsletter-signup.height` | 132px |
@@ -102,9 +102,9 @@ From `latest-headlines.tokens.json`. References point at system tokens (`tokens/
 - **XS** (639px and below, built 340): full width of the page. Production caps it at 540px (33.75em) and centers it.
 - **S** (640–799px, built 748): full width of the column. The items and Newsletter Signup fill the variant (fixed 2026-10-30, Karl: they were stuck at 340), as production does (680px wide on ocregister.com at a 700px window).
 - **(≥800px)** (built 226): the side column beside the Zone 1 lead. Production width `calc(40% - 0.75rem)` at 800–1039, `calc(30.7692% - 0.87rem)` at 1040–1279 and `calc(25% - 0.94rem)` at 1280 and up (224px). TOP ZONE Block draws it at 252 (1024) and 219 (1100). Everything inside fills the width.
-- **Title:** Section Title / Eyebrow, Style = Underline. Title to the first item is 16px (`spacing/200`), the Header Container's bottom padding (Karl, 2026-10-30): production uses the title's `margin-bottom`, measured 15px on Bold Coastal, 17px on Measured Vibrant and 21px on Modern Earthy; 16 is the nearest multiple of 4 / 8 with a token (design-vs-production 16.5). Before 2026-10-30 Figma had 16px (XS, S) and 12px (≥800).
+- **Title:** Section Title, Style = Underline. Title to the first item is 16px (`spacing/200`), the Header Container's bottom padding (Karl, 2026-10-30): production uses the title's `margin-bottom`, measured 15px on Bold Coastal, 17px on Measured Vibrant and 21px on Modern Earthy; 16 is the nearest multiple of 4 / 8 with a token (design-vs-production 16.5). Before 2026-10-30 Figma had 16px (XS, S) and 12px (≥800).
 - **List:** 12px (`spacing/150`) between the items and before Newsletter Signup (the `List` frame); Standard and Sponsored items draw their own top rule. Production: `margin-top: 12px` on every `li` after the first.
-- **Contrast** is in the parts: headline 21:1 and time 6.6:1 (Latest Headlines List Item), eyebrow `color/gray/100` 11.6:1 (Section Title / Eyebrow).
+- **Contrast** is in the parts: headline 21:1 and time 6.6:1 (Latest Headlines List Item), Section Title `color/gray/100` 11.6:1 (Section Title).
 
 ## Accessibility
 
@@ -120,7 +120,7 @@ Inside components: TOP ZONE Block ×5.
 Placed on pages: Homepage ×3.
 3 instances are nested inside other instances.
 
-**Built from:** Latest Headlines List Item ×24, Section Title / Eyebrow ×3, Newsletter Signup ×3
+**Built from:** Latest Headlines List Item ×24, Section Title ×3, Newsletter Signup ×3
 
 ## Production
 
@@ -131,7 +131,7 @@ Production homepage Zone 1 `.feature-primary.busy .headline-list` (`div.headline
 1. One variant, `(≥800px)`, covers three production ranges whose only difference is the column width (the list is the same).
 2. Below 640px production caps the list at 540px; the XS variant is drawn at 340.
 3. Production's title-to-list gap is 15 / 17 / 21px by theme; the design is 16px (`spacing/200`) on every theme (design-vs-production 16.5).
-4. The eyebrow's production color and underline differ (design-vs-production 14).
+4. The Section Title's production color and underline differ (design-vs-production 14).
 
 ## Files
 
@@ -139,4 +139,4 @@ Production homepage Zone 1 `.feature-primary.busy .headline-list` (`div.headline
 - `latest-headlines.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-21 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

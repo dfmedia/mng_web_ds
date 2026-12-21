@@ -11,7 +11,7 @@
       },
       "production": null,
       "layer": "core",
-      "exported": "2026-12-18"
+      "exported": "2026-12-21"
     }
   },
   "button-linkstyle": {
@@ -54,11 +54,11 @@
       "icon-left": {
         "icon-color": {
           "$type": "color",
-          "$value": "{color.gray.min}",
+          "$value": "{color.theme.primary}",
           "$extensions": {
             "com.mng": {
               "figma": {
-                "variable": "Colors/color/gray/min"
+                "variable": "Colors/color/theme/primary"
               }
             }
           }
@@ -67,11 +67,11 @@
       "icon-right": {
         "icon-color": {
           "$type": "color",
-          "$value": "{color.gray.min}",
+          "$value": "{color.theme.primary}",
           "$extensions": {
             "com.mng": {
               "figma": {
-                "variable": "Colors/color/gray/min"
+                "variable": "Colors/color/theme/primary"
               }
             }
           }
@@ -122,11 +122,11 @@
       "icon-left": {
         "icon-color": {
           "$type": "color",
-          "$value": "{color.gray.min}",
+          "$value": "{color.theme.primary}",
           "$extensions": {
             "com.mng": {
               "figma": {
-                "variable": "Colors/color/gray/min"
+                "variable": "Colors/color/theme/primary"
               }
             }
           }
@@ -135,11 +135,11 @@
       "icon-right": {
         "icon-color": {
           "$type": "color",
-          "$value": "{color.gray.min}",
+          "$value": "{color.theme.primary}",
           "$extensions": {
             "com.mng": {
               "figma": {
-                "variable": "Colors/color/gray/min"
+                "variable": "Colors/color/theme/primary"
               }
             }
           }
@@ -163,11 +163,11 @@
       "icon-left": {
         "icon-color": {
           "$type": "color",
-          "$value": "{color.gray.min}",
+          "$value": "{color.theme.primary}",
           "$extensions": {
             "com.mng": {
               "figma": {
-                "variable": "Colors/color/gray/min"
+                "variable": "Colors/color/theme/primary"
               }
             }
           }
@@ -176,11 +176,11 @@
       "icon-right": {
         "icon-color": {
           "$type": "color",
-          "$value": "{color.gray.min}",
+          "$value": "{color.theme.primary}",
           "$extensions": {
             "com.mng": {
               "figma": {
-                "variable": "Colors/color/gray/min"
+                "variable": "Colors/color/theme/primary"
               }
             }
           }
@@ -204,11 +204,11 @@
       "icon-left": {
         "icon-color": {
           "$type": "color",
-          "$value": "{color.gray.min}",
+          "$value": "{color.theme.primary}",
           "$extensions": {
             "com.mng": {
               "figma": {
-                "variable": "Colors/color/gray/min"
+                "variable": "Colors/color/theme/primary"
               }
             }
           }
@@ -217,11 +217,11 @@
       "icon-right": {
         "icon-color": {
           "$type": "color",
-          "$value": "{color.gray.min}",
+          "$value": "{color.theme.primary}",
           "$extensions": {
             "com.mng": {
               "figma": {
-                "variable": "Colors/color/gray/min"
+                "variable": "Colors/color/theme/primary"
               }
             }
           }

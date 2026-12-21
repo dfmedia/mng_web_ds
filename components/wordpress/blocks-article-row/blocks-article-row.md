@@ -9,7 +9,7 @@ component_key: f3543c3d3a1ab06000ea1bced9cef16e9c49ea63
 variants: 9
 tokens: blocks-article-row.tokens.json
 skeleton: blocks-article-row.html
-exported: 2026-12-10
+exported: 2026-12-21
 ---
 
 # Blocks Article Row
@@ -59,7 +59,7 @@ Default variant `Default / Desktop` (hidden layers marked):
   - **Card Body** `FRAME`: 626×130, vertical, gap 12, padding 16/16/16/16, fill×hug
     - **Headline Container** `FRAME`: 594×59, vertical, gap 8, padding 0/0/0/0, fill×hug
       - **Article Status Badge** `INSTANCE`: 122×23, horizontal, gap 8, padding 0/4/0/4, hug×hug, instance of Article Status Badge (Type=Subscriber), **hidden**
-      - **Article Section Kicker** `INSTANCE`: 91×13, horizontal, gap 0, padding 0/0/0/0, hug×hug, instance of Article Section Kicker ()
+      - **Eyebrow** `INSTANCE`: 91×13, horizontal, gap 0, padding 0/0/0/0, hug×hug, instance of Eyebrow (Style=Kicker 10)
       - **Headline** `TEXT`: 594×38, fill×hug, "Plans to address cracks, compromised cli", Noto Serif Bold 16px
     - **Card Footer** `FRAME`: 594×27, horizontal, gap 12, padding 8/0/0/0, fill×hug
       - **Article Author** `INSTANCE`: 91×16, horizontal, gap 0, padding 0/0/0/0, hug×hug, instance of Article Author ()
@@ -83,9 +83,9 @@ From `blocks-article-row.tokens.json`. References point at system tokens (`token
 | `blocks-article-row.base.card-body.card-footer.article-timestamp.height` | 18px |
 | `blocks-article-row.base.card-body.card-footer.article-timestamp.width` | 81px |
 | `blocks-article-row.base.card-body.headline-container.gap` | `{spacing.100}` |
-| `blocks-article-row.base.card-body.headline-container.article-section-kicker.height` | 13px |
-| `blocks-article-row.base.card-body.headline-container.article-section-kicker.icon-color` | `{color.theme.primary}` |
-| `blocks-article-row.base.card-body.headline-container.article-section-kicker.width` | 91px |
+| `blocks-article-row.base.card-body.headline-container.eyebrow.height` | 13px |
+| `blocks-article-row.base.card-body.headline-container.eyebrow.icon-color` | `{color.theme.primary}` |
+| `blocks-article-row.base.card-body.headline-container.eyebrow.width` | 91px |
 | `blocks-article-row.base.card-body.headline-container.headline.font-family` | `{font.theme.heading-family}` |
 | `blocks-article-row.base.card-body.headline-container.headline.font-size` | `{font.size.16}` |
 | `blocks-article-row.base.card-body.headline-container.headline.font-weight` | `{font.weight.bold}` |
@@ -144,7 +144,7 @@ From `blocks-article-row.tokens.json`. References point at system tokens (`token
 
 - **Container:** `color/gray/max` fill, 1px `color/gray/500` border, `radius/lg` (8px), clips its content. No shadow at rest.
 - **Image:** Article Image Placeholder pinned top-left. 640px and up: 220px wide, filling the row height (minimum 132, 5:3). Below 640px: 90×54, with white space below it.
-- **Body:** Article Section Kicker; headline `Editorial/Titles/CardTertiaryCompact` (`color/gray/min`), not clamped; footer with a 1px `color/gray/500` top border, Article Author and Article Timestamp side by side.
+- **Body:** Eyebrow (Kicker 10); headline `Editorial/Titles/CardTertiaryCompact` (`color/gray/min`), not clamped; footer with a 1px `color/gray/500` top border, Article Author and Article Timestamp side by side.
 - **Spacing:** body padding 16px (`spacing/200`), 12px (`spacing/150`) below 640px; 8px (`spacing/100`) kicker to headline; 12px (`spacing/150`) headline group to footer; 8px (`spacing/100`) above the footer content; 12px (`spacing/150`) between author and timestamp.
 - **Hover** (prototype `.row:hover`): border and a 1px outside ring in `color/theme/primary`, headline `color/theme/primary`. Plus `shadow/md` under it (0 4px 8px, `color/gray/black` at 20%; Karl, 2026-11-04): in Figma the Hover variant carries the `shadow/md` effect style, and because a layer takes one effect style the ring is drawn in a detached Hover Sample (ring + `shadow/md`) in the Specifications; in code `box-shadow: 0 0 0 1px <primary>, var(--mng-shadow-md)`.
 - **Hover animation** (Karl, 2026-11-04): border color and box shadow (ring + `shadow/md`) ease over 150ms in and out (`transition: border-color 150ms ease, box-shadow 150ms ease`, from the For You prototype); the headline color changes at once; none with `prefers-reduced-motion: reduce`. Tokens since 2026-12-10: `motion/duration/150`, `motion/easing/ease`. Developer notes: `components/for-you-interaction-and-accessibility.md`.
@@ -163,7 +163,7 @@ From `blocks-article-row.tokens.json`. References point at system tokens (`token
 Scope: instances in the Figma file **WordPress Elements** only (other files that use the library are not counted). Total: **0**.
 
 
-**Built from:** Article Image Placeholder ×9, Gallery Icon Badge ×9, Article Section Kicker ×9, Article Author ×9, Article Timestamp ×9
+**Built from:** Article Image Placeholder ×9, Gallery Icon Badge ×9, Eyebrow ×9, Article Author ×9, Article Timestamp ×9
 
 ## Production
 
@@ -179,4 +179,4 @@ New: the For You tab (prototype `.row`).
 - `blocks-article-row.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-10 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-21 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

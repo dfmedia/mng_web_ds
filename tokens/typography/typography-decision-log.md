@@ -19,7 +19,7 @@ Sites checked live: ocregister.com, denverpost.com, chicagotribune.com, orlandos
 3. **Button label sizes** are `Shared/Buttons/Utility|Small|Medium|Large/Size` → 12 / 13 / 14 / 19px, measured live.
 4. **Headings follow the theme.** `Editorial/Titles/Display`, `Title`, `Subtitle` and `SectionHeader` use `font/theme/heading-family`, so Modern Earthy correctly gets sans headings and serif body. Subtitle (the deck) is treated as a heading.
 5. **Editorial body copy is 16.5px** (`font/size/16-5`), confirmed live on all 6 sites. `font/size/16` is kept for Reader Dashboard only.
-6. **Eyebrows are per theme.** There is no single eyebrow size (an earlier "standardize on 20px" decision never shipped). The size, weight and family tokens are:
+6. **Section Titles are per theme** (called eyebrows until 2026-12-21; the tokens are `font/theme/section-title-*`). There is no single Section Title size (an earlier "standardize on 20px" decision never shipped). The size, weight and family tokens are:
 
    | Theme | Size | Weight | Family | Confirmed on |
    |---|---|---|---|---|
@@ -27,7 +27,7 @@ Sites checked live: ocregister.com, denverpost.com, chicagotribune.com, orlandos
    | Measured Vibrant | 17px | 700 | Noto Sans | chicagotribune.com, orlandosentinel.com |
    | Modern Earthy | 21px | 400 | Noto Serif | mcall.com, canoncitydailyrecord.com |
 
-   The eyebrow family is independent of the heading family (Modern Earthy headings are sans, its eyebrow is serif).
+   The Section Title family is independent of the heading family (Modern Earthy headings are sans, its Section Title is serif).
 7. **40px is the section-front H1**, e.g. the "Sports" heading on a category page (`class="section-header"`, confirmed on ocregister.com and chicagotribune.com). It is not a kicker label; kickers are 16px/700/uppercase. Added as `Editorial/Titles/SectionHeader`.
 8. **New editorial tokens from live checks (2026-09-10, all 6 sites):**
    - `Editorial/Navigation/PrimaryLabel`: Noto Sans / 15px / 600.

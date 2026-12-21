@@ -105,8 +105,8 @@
   --color-theme-tertiary: var(--mng-color-theme-tertiary);
   --color-theme-white: var(--mng-color-theme-white);
   --font-theme-body: var(--mng-font-theme-body-family);
-  --font-theme-eyebrow: var(--mng-font-theme-eyebrow-family);
   --font-theme-heading: var(--mng-font-theme-heading-family);
+  --font-theme-section-title: var(--mng-font-theme-section-title-family);
   --font-theme-small-headline: var(--mng-font-theme-small-headline-family);
 }
 

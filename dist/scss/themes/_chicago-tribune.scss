@@ -11,9 +11,9 @@ $mng-color-theme-white: #fbfbfb;
 $mng-color-theme-nav-text: #1f1e1c;
 $mng-font-theme-heading-family: "Noto Serif", "Georgia", "Times New Roman", serif;
 $mng-font-theme-body-family: "Noto Sans", "Helvetica Neue", "Arial", sans-serif;
-$mng-font-theme-eyebrow-size: 17px;
-$mng-font-theme-eyebrow-weight: 700;
-$mng-font-theme-eyebrow-family: "Noto Sans", "Helvetica Neue", "Arial", sans-serif;
+$mng-font-theme-section-title-size: 17px;
+$mng-font-theme-section-title-weight: 700;
+$mng-font-theme-section-title-family: "Noto Sans", "Helvetica Neue", "Arial", sans-serif;
 $mng-font-theme-small-headline-family: "Noto Serif", "Georgia", "Times New Roman", serif;
 
 $mng-theme: (
@@ -29,8 +29,8 @@ $mng-theme: (
   "color-theme-nav-text": $mng-color-theme-nav-text,
   "font-theme-heading-family": $mng-font-theme-heading-family,
   "font-theme-body-family": $mng-font-theme-body-family,
-  "font-theme-eyebrow-size": $mng-font-theme-eyebrow-size,
-  "font-theme-eyebrow-weight": $mng-font-theme-eyebrow-weight,
-  "font-theme-eyebrow-family": $mng-font-theme-eyebrow-family,
+  "font-theme-section-title-size": $mng-font-theme-section-title-size,
+  "font-theme-section-title-weight": $mng-font-theme-section-title-weight,
+  "font-theme-section-title-family": $mng-font-theme-section-title-family,
   "font-theme-small-headline-family": $mng-font-theme-small-headline-family
 );

@@ -9,7 +9,7 @@ component_key: ee1e934379e375720ebe6d4cb298046435b8d9a1
 variants: 12
 tokens: blocks-lead-article-card.tokens.json
 skeleton: blocks-lead-article-card.html
-exported: 2026-12-10
+exported: 2026-12-21
 ---
 
 # Blocks Lead Article Card
@@ -59,7 +59,7 @@ Default variant `Default / Desktop / Image` (hidden layers marked):
   - **1st Col** `FRAME`: 296×273, vertical, gap 4, padding 0/0/0/0, fixed×hug
     - **Headline Group** `FRAME`: 296×182, vertical, gap 4, padding 0/0/0/0, fill×hug
       - **Article Status Badge** `INSTANCE`: 122×23, horizontal, gap 8, padding 0/4/0/4, hug×hug, instance of Article Status Badge (Type=Subscriber), **hidden**
-      - **Article Section Kicker** `INSTANCE`: 135×13, horizontal, gap 0, padding 0/0/0/0, hug×hug, instance of Article Section Kicker ()
+      - **Eyebrow** `INSTANCE`: 135×13, horizontal, gap 0, padding 0/0/0/0, hug×hug, instance of Eyebrow (Style=Kicker 10)
       - **Headline Container** `FRAME`: 296×165, horizontal, gap 8, padding 0/0/0/0, fill×hug
         - **Norte fire that destroyed homes in South Orange County is at 80% containment** `TEXT`: 296×165, fill×hug, "Norte fire that destroyed homes in South", Noto Serif Bold 29px
     - **Excerpt Container** `FRAME`: 296×57, horizontal, gap 8, padding 0/0/0/0, fill×hug
@@ -90,9 +90,9 @@ From `blocks-lead-article-card.tokens.json`. References point at system tokens (
 | `blocks-lead-article-card.base.1st-col.excerpt-container.the-norte-fire-broke-out-in-the-area-of-portico-del-norte-in-san-clemente-shortly-after-11-30-a-m-on-friday-oct-16.font-weight` | `{font.weight.regular}` |
 | `blocks-lead-article-card.base.1st-col.excerpt-container.the-norte-fire-broke-out-in-the-area-of-portico-del-norte-in-san-clemente-shortly-after-11-30-a-m-on-friday-oct-16.line-height` | 19px |
 | `blocks-lead-article-card.base.1st-col.headline-group.gap` | `{spacing.050}` |
-| `blocks-lead-article-card.base.1st-col.headline-group.article-section-kicker.height` | 13px |
-| `blocks-lead-article-card.base.1st-col.headline-group.article-section-kicker.icon-color` | `{color.theme.primary}` |
-| `blocks-lead-article-card.base.1st-col.headline-group.article-section-kicker.width` | 135px |
+| `blocks-lead-article-card.base.1st-col.headline-group.eyebrow.height` | 13px |
+| `blocks-lead-article-card.base.1st-col.headline-group.eyebrow.icon-color` | `{color.theme.primary}` |
+| `blocks-lead-article-card.base.1st-col.headline-group.eyebrow.width` | 135px |
 | `blocks-lead-article-card.base.1st-col.headline-group.headline-container.norte-fire-that-destroyed-homes-in-south-orange-county-is-at-80-containment.font-family` | `{font.theme.heading-family}` |
 | `blocks-lead-article-card.base.1st-col.headline-group.headline-container.norte-fire-that-destroyed-homes-in-south-orange-county-is-at-80-containment.font-size` | `{font.size.29}` |
 | `blocks-lead-article-card.base.1st-col.headline-group.headline-container.norte-fire-that-destroyed-homes-in-south-orange-county-is-at-80-containment.font-weight` | `{font.weight.bold}` |
@@ -150,9 +150,9 @@ From `blocks-lead-article-card.tokens.json`. References point at system tokens (
 | `blocks-lead-article-card.device-mobile.excerpt-container.the-norte-fire-broke-out-in-the-area-of-portico-del-norte-in-san-clemente-shortly-after-11-30-a-m-on-friday-oct-16.font-weight` | `{font.weight.regular}` |
 | `blocks-lead-article-card.device-mobile.excerpt-container.the-norte-fire-broke-out-in-the-area-of-portico-del-norte-in-san-clemente-shortly-after-11-30-a-m-on-friday-oct-16.line-height` | 19px |
 | `blocks-lead-article-card.device-mobile.headline-group.gap` | `{spacing.050}` |
-| `blocks-lead-article-card.device-mobile.headline-group.article-section-kicker.height` | 13px |
-| `blocks-lead-article-card.device-mobile.headline-group.article-section-kicker.icon-color` | `{color.theme.primary}` |
-| `blocks-lead-article-card.device-mobile.headline-group.article-section-kicker.width` | 135px |
+| `blocks-lead-article-card.device-mobile.headline-group.eyebrow.height` | 13px |
+| `blocks-lead-article-card.device-mobile.headline-group.eyebrow.icon-color` | `{color.theme.primary}` |
+| `blocks-lead-article-card.device-mobile.headline-group.eyebrow.width` | 135px |
 | `blocks-lead-article-card.device-mobile.headline-group.headline-container.norte-fire-that-destroyed-homes-in-south-orange-county-is-at-80-containment.font-family` | `{font.theme.heading-family}` |
 | `blocks-lead-article-card.device-mobile.headline-group.headline-container.norte-fire-that-destroyed-homes-in-south-orange-county-is-at-80-containment.font-size` | `{font.size.25}` |
 | `blocks-lead-article-card.device-mobile.headline-group.headline-container.norte-fire-that-destroyed-homes-in-south-orange-county-is-at-80-containment.font-weight` | `{font.weight.bold}` |
@@ -169,7 +169,7 @@ From `blocks-lead-article-card.tokens.json`. References point at system tokens (
 | Tablet | 640px and up (768 template) | Two columns, 50% / 50%, 20px apart |
 | Desktop | 1024px and up | Two columns, 43.75% / 56.25% (slideshow 50%), 20px apart |
 
-- **Content:** Article Section Kicker 4px (`spacing/050`) above the headline; headline Noto Serif Bold 29/33, −0.87px at 640px and up, 25/29, −0.03em below; excerpt Noto Sans 15/19 `color/gray/100`, 4px below; byline (Article Author and Article Timestamp, 12px `spacing/150` apart, 12px above). No border, badge or Related list.
+- **Content:** Eyebrow (Kicker 10) 4px (`spacing/050`) above the headline; headline Noto Serif Bold 29/33, −0.87px at 640px and up, 25/29, −0.03em below; excerpt Noto Sans 15/19 `color/gray/100`, 4px below; byline (Article Author and Article Timestamp, 12px `spacing/150` apart, 12px above). No border, badge or Related list.
 - **Layout:** follows the lead's width: two columns when it's about 700px wide or more, one column (headline, excerpt, byline, then the image or slideshow) when narrower. The For You feed has no side column, so that means two columns at 640px and up and one column below. Mobile has a 1px bottom rule 20px below the byline. Sizes as Zone 1 Lead Article Card (Karl, 2026-11-03: match production): the card fills its column; Desktop text 43.75% and image 56.25%, Tablet 50% / 50%, 20px (`spacing/250`) apart; photo 3:2 (built 296 + 20 + 384×256 = 700 Desktop, 364 + 20 + 364×243 = 748 Tablet, 340×227 Mobile; was 295 + 20 + 391×271, 358 + 32 + 358 and 340×236).
 - **Gallery=Slideshow:** the image is replaced by the Zone 1 Slideshow (Desktop: text 43.75%, slideshow 50%, built 296 and 352; Tablet: 50% each, 20px apart).
 - **Hover:** the headline is the link and turns `color/theme/primary` (prototype `a:hover`, production `h3 a:hover`). Large text, so 3:1 is enough; theme primary on white is 4.75:1 or more on every site.
@@ -188,7 +188,7 @@ From `blocks-lead-article-card.tokens.json`. References point at system tokens (
 Scope: instances in the Figma file **WordPress Elements** only (other files that use the library are not counted). Total: **0**.
 
 
-**Built from:** Article Section Kicker ×12, Article Author ×12, Article Timestamp ×12, Article Image Placeholder ×6, Zone 1 Slideshow ×6
+**Built from:** Eyebrow ×12, Article Author ×12, Article Timestamp ×12, Article Image Placeholder ×6, Zone 1 Slideshow ×6
 
 ## Production
 
@@ -205,4 +205,4 @@ New: the For You tab (prototype `.fy-lead`), based on production's Zone 1 lead (
 - `blocks-lead-article-card.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-10 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-21 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

@@ -2,7 +2,7 @@
 
 > **Updated 2026-09-24.**
 > - Every token and value in this doc was re-checked against the live Figma variables on 2026-09-24 and matches.
-> - Modern Earthy eyebrow is now **confirmed**, not a placeholder. See §3.
+> - Modern Earthy Section Title is now **confirmed**, not a placeholder. See §3.
 > - **Added 2026-09-24:** 7 new Editorial styles (card tiers, headline list, related headline, lead-story media variant, body copy) and a new theme token, `font/theme/small-headline-family`. Measured live the same day on 7 sites.
 > - History and reasoning live in `typography-decision-log.md` (this folder). Known Figma-vs-production gaps live in `design-vs-production.md` (repo top level).
 
@@ -40,7 +40,7 @@ In Figma the variables hold bare family names. In code (`tokens/core/typography.
 | `font/size/16-5` | 16.5px | Universal editorial body copy. Confirmed live on all 6 audited sites/themes. |
 | `font/size/18` | 18px | Reader Dashboard Section Title and the article-page "More News" headlines (`RelatedHeadline`). Confirmed live. |
 | `font/size/19` | 19px | Large/full-width CTA button label (~19.2px measured live) and the fourth-tier card headline (`CardQuaternary`). |
-| `font/size/20` | 20px | Homepage module header (600) and the third-tier card headline (`CardTertiary`, 700). Both follow `font/theme/heading-family`. Not the eyebrow; the eyebrow uses `font/theme/eyebrow-*` (§3). |
+| `font/size/20` | 20px | Homepage module header (600) and the third-tier card headline (`CardTertiary`, 700). Both follow `font/theme/heading-family`. Not the Section Title; the Section Title uses `font/theme/section-title-*` (§3). |
 | `font/size/21` | 21px | Most Popular / Recommended rank number (600, line height 32). Confirmed live 2026-10-08. |
 | `font/size/23` | 23px | Article deck/subhead. Confirmed live across all sites/themes. |
 | `font/size/24` | 24px | Reader Dashboard profile display name (confirmed live). No confirmed editorial use. |
@@ -143,7 +143,7 @@ Confirmed live 2026-09-10 on all 6 repertoire sites; not theme-varying.
 
 ### Editorial/ModuleHeader: homepage module header
 
-The visible bold header on a homepage widget. Different from the theme eyebrow. Confirmed live 2026-09-10 on all 6 repertoire sites.
+The visible bold header on a homepage widget. Different from the theme Section Title. Confirmed live 2026-09-10 on all 6 repertoire sites.
 
 | Property | Value |
 |---|---|
@@ -178,7 +178,7 @@ Measured live from production buttons.
 
 ## 3. Typography Theme collection
 
-Modes: Bold Coastal, Modern Earthy, Measured Vibrant. Feeds the `Family` properties in §2 and holds the eyebrow tokens.
+Modes: Bold Coastal, Modern Earthy, Measured Vibrant. Feeds the `Family` properties in §2 and holds the Section Title tokens (`font/theme/section-title-*`; named `eyebrow-*` until 2026-12-21, Karl).
 
 `font/theme/small-headline-family` (added 2026-09-24) is for the 19px and 15px homepage headlines. On Bold Coastal these are sans even though its heading family is serif, so they can't use `heading-family`. Confirmed live 2026-09-24 on all 7 sites checked.
 
@@ -187,18 +187,18 @@ Modes: Bold Coastal, Modern Earthy, Measured Vibrant. Feeds the `Family` propert
 | `font/theme/heading-family` | Noto Serif | Noto Sans | Noto Serif |
 | `font/theme/body-family` | Noto Sans | Noto Serif | Noto Sans |
 | `font/theme/small-headline-family` | Noto Sans | Noto Sans | Noto Serif |
-| `font/theme/eyebrow-size` | 20px | 21px | 17px |
-| `font/theme/eyebrow-weight` | 400 | 400 | 700 |
-| `font/theme/eyebrow-family` | Noto Sans | Noto Serif | Noto Sans |
+| `font/theme/section-title-size` | 20px | 21px | 17px |
+| `font/theme/section-title-weight` | 400 | 400 | 700 |
+| `font/theme/section-title-family` | Noto Sans | Noto Serif | Noto Sans |
 
 **Confidence:**
-- Bold Coastal eyebrow: confirmed live on ocregister.com and denverpost.com.
-- Measured Vibrant eyebrow: confirmed live on chicagotribune.com and orlandosentinel.com.
-- Modern Earthy eyebrow: **confirmed** (updated 2026-09-24). 21px/400/Noto Serif was measured live on mcall.com and canoncitydailyrecord.com. Both load `modernearthy.css`, and Cañon City Daily Record is a Prairie Mountain Publishing site.
+- Bold Coastal Section Title: confirmed live on ocregister.com and denverpost.com.
+- Measured Vibrant Section Title: confirmed live on chicagotribune.com and orlandosentinel.com.
+- Modern Earthy Section Title: **confirmed** (updated 2026-09-24). 21px/400/Noto Serif was measured live on mcall.com and canoncitydailyrecord.com. Both load `modernearthy.css`, and Cañon City Daily Record is a Prairie Mountain Publishing site.
 - PMP sites (all 19) load `modernearthy.css`, so they use the **Modern Earthy** typography column. The PMP color override changes colors only.
 - Morning Call is not a theme. It's a site (mcall.com) that runs Modern Earthy with its own color override.
 - `heading-family` / `body-family`: confirmed live across all 6 sites, 2026-08-27. The pairing is reversed on Modern Earthy, the only theme where the heading is sans.
-- The eyebrow family doesn't always follow `heading-family`. On Modern Earthy the heading is Noto Sans but the eyebrow is Noto Serif.
+- The Section Title family doesn't always follow `heading-family`. On Modern Earthy the heading is Noto Sans but the Section Title is Noto Serif.
 
 ---
 

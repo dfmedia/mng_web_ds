@@ -24,9 +24,9 @@
   --mng-color-theme-subsite-custom-rgb: 0 0 0;
   --mng-font-theme-heading-family: var(--mng-font-family-noto-serif);
   --mng-font-theme-body-family: var(--mng-font-family-noto-sans);
-  --mng-font-theme-eyebrow-size: 17px;
-  --mng-font-theme-eyebrow-size-rem: 1.0625rem;
-  --mng-font-theme-eyebrow-weight: var(--mng-font-weight-bold);
-  --mng-font-theme-eyebrow-family: var(--mng-font-family-noto-sans);
+  --mng-font-theme-section-title-size: 17px;
+  --mng-font-theme-section-title-size-rem: 1.0625rem;
+  --mng-font-theme-section-title-weight: var(--mng-font-weight-bold);
+  --mng-font-theme-section-title-family: var(--mng-font-family-noto-sans);
   --mng-font-theme-small-headline-family: var(--mng-font-family-noto-serif);
 }

@@ -460,15 +460,15 @@ for mode in ['Bold Coastal', 'Modern Earthy', 'Measured Vibrant']:
         k = n.split('/')[-1]
         val = v['values'][mode]
         figma = {'file': FIGMA_FILE, 'collection': 'Typography Theme', 'variable': n, 'mode': mode}
-        if k == 'eyebrow-style':
-            continue  # Figma companion of eyebrow-weight; kept as figmaStyle
+        if k == 'section-title-style':
+            continue  # Figma companion of section-title-weight; kept as figmaStyle (was eyebrow-*, renamed 2026-12-21)
         if k.endswith('family'):
             t = {'$type': 'fontFamily', '$value': ref(val, 'family')}
         elif k.endswith('size'):
             t = {'$type': 'dimension', '$value': ref(val, 'size')}
         elif k.endswith('weight'):
             t = {'$type': 'fontWeight', '$value': ref(val, 'weight')}
-            st = next(x for x in tth if x['name'] == 'font/theme/eyebrow-style')['values'][mode]
+            st = next(x for x in tth if x['name'] == 'font/theme/section-title-style')['values'][mode]
             fstyle = style_for_weight.get(st.strip('{}').split('/')[-1], st)
         else:
             continue
@@ -478,7 +478,7 @@ for mode in ['Bold Coastal', 'Modern Earthy', 'Measured Vibrant']:
             t['$extensions']['com.mng']['figmaStyle'] = fstyle
         font_theme[k] = t
     write('tokens/wordpress/type-theme/%s.tokens.json' % slug(mode),
-          {'$description': 'WordPress theme typography for %s: heading, body and small-headline families and the eyebrow. '
+          {'$description': 'WordPress theme typography for %s: heading, body and small-headline families and the Section Title. '
                            'Generated from the Figma "Typography Theme" collection (mode %s); never edit by hand.' % (mode, mode),
            'font': {'theme': font_theme}})
 

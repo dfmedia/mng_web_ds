@@ -283,25 +283,28 @@
       "production": null
     },
     {
-      "slug": "article-section-kicker",
-      "name": "Article Section Kicker",
-      "group": "article-parts",
-      "layer": "wordpress",
+      "slug": "eyebrow",
+      "name": "Eyebrow",
+      "group": "in-line-content",
+      "layer": "core",
       "order": 1,
-      "file": "b1iZxkFwtAYq9rElmnCAzd",
-      "node": "3609:39112",
-      "documentationFrame": "3609:39117",
-      "description": "Section label above an article headline in For You cards, rows and the featured story: the article's section (articleSection), shown uppercase in the theme primary color.",
+      "file": "jFHYqhZbJjvWQmDI4myCsd",
+      "node": "7977:33886",
+      "documentationFrame": "7977:33849",
+      "description": "A short uppercase label that names what follows it: the article's section above a headline (Kicker 10, Kicker 12), a block of a page (Band) or a section of a card (Label). Not a section title (Section Title, WordPress Elements). Was Article Section Kicker in WordPress Elements (moved to the main library 2026-12-21, Karl).",
       "rules": [
-        "**Text:** the section name typed as written (`Section` text property); uppercase comes from the text case. One line.",
-        "**Type:** Noto Sans Bold 10 (`font/size/10`, `font/style/bold`), line height 12.5px (no line-height token yet), no letter spacing, matching the production top nav and Subscriber Only badge (Karl, 2026-10-23).",
-        "**Color:** `color/theme/primary`, so it changes per theme. Passes WCAG AA on white on all 96 sites (lowest 4.75:1, orlandosentinel.com).",
-        "**Size and spacing:** hugs its text, no padding. 8px (`spacing/100`) between it and the headline in For You cards and rows; 4px (`spacing/050`) in the featured story.",
-        "**Used in:** 1Col Article Card, Horizontal Thumbnail Card and Zone 1 Lead Article Card (`Style=For You`), as an exposed instance."
+        "**Style** (variant): Kicker 10 (default), Kicker 12, Band, Label (Karl, 2026-12-21). One `Text` property (was `Section`); every style shows it in uppercase (text case). One line.",
+        "**Kicker 10:** Noto Sans Bold 10 (`font/size/10`, `font/style/bold`), line height 12.5px, no letter spacing, `color/theme/primary`. Above the headline in For You cards, rows and the featured story. Hugs its text, no padding.",
+        "**Kicker 12:** the same at 12px (`font/size/12`), line height 12.5px: BestReviews (Kristen, 2026-12-17).",
+        "**Band:** Noto Sans Bold 12 (`font/size/12`), line height 16px, `color/gray/min` on a `color/gray/600` band, 4px (`spacing/050`) padding, square corners, no stroke. Fills its container's width. Single Use Landing Pages (\"Subscription Details\", \"Digital Login\").",
+        "**Label:** Noto Sans Bold 15 (`font/size/15`), line height 24px, `color/gray/200`. Hugs its text. The custom checkout Offer Card (\"Offer Summary\").",
+        "**Contrast (WCAG AA):** Kicker 10 and 12 `color/theme/primary` on white, 4.75:1 at lowest (orlandosentinel.com); Band 16.04:1; Label 6.57:1 on white.",
+        "**Spacing:** 8px (`spacing/100`) between a kicker and its headline in For You cards and rows; 4px (`spacing/050`) in the featured story.",
+        "**Used in:** 1Col Article Card, Horizontal Thumbnail Card and Zone 1 Lead Article Card (`Style=For You`), as an exposed instance; WordPress assemblies use it from the main library."
       ],
       "breakpoints": null,
       "knownIssues": [
-        "Line height 12.5px has no token."
+        "Line heights (12.5, 16, 24px) have no tokens."
       ],
       "production": null
     },
@@ -568,17 +571,19 @@
       "production": "Production World Cup tabs (`ul.sr-nav-tabs > button.tab-btn`, staging.dailylocal.com/world-cup/); differences are design-vs-production entry 12."
     },
     {
-      "slug": "section-title-eyebrow",
-      "name": "Section Title / Eyebrow",
+      "slug": "section-title",
+      "name": "Section Title",
       "group": "homepage",
       "layer": "wordpress",
       "order": 1,
       "file": "b1iZxkFwtAYq9rElmnCAzd",
       "node": "3333:42278",
       "documentationFrame": "3484:67627",
-      "description": "Section header for homepage blocks and the For You feed. Style = Underline, Bold; Chevron (on by default), Show Subhead (off by default), Subhead text and Show Info properties.",
+      "description": "Section header for homepage blocks and the For You feed (a Section Title, not an eyebrow: Kristen, 2026-12-18). Title text property; Style = Underline, Bold; Case = All Caps, Title Case; Chevron (on by default), Show Subhead (off by default), Subhead text and Show Info properties.",
       "rules": [
-        "**Title:** the theme's eyebrow tokens (`font/theme/eyebrow-family`, `-size`, `-weight`: Bold Coastal Noto Sans 20 / 400, Measured Vibrant Noto Sans 17 / 700, Modern Earthy Noto Serif 21 / 400), uppercase, 3.5% letter spacing. Underline: `color/gray/100`, line height 22px. Bold: `color/theme/primary`, line height auto.",
+        "**Title:** the theme's Section Title tokens (`font/theme/section-title-family`, `-size`, `-weight`: Bold Coastal Noto Sans 20 / 400, Measured Vibrant Noto Sans 17 / 700, Modern Earthy Noto Serif 21 / 400), 3.5% letter spacing. Underline: `color/gray/100`, line height 22px. Bold: `color/theme/primary`, line height auto.",
+        "**Properties:** Title (text; typed as written), Style (Underline, Bold), Case (All Caps default, Title Case; Karl, 2026-12-21), Chevron (on by default; off where the title doesn't link), Show Subhead, Subhead, Show Info.",
+        "**Case:** All Caps shows the title in uppercase (text case); Title Case shows it as typed, in Title Case.",
         "**Underline (Style=Underline):** 2px `color/theme/primary`, as wide as the title (the component hugs its text). Bold has no underline.",
         "**Chevron:** 16px arrow-right icon, `color/theme/primary`; on by default.",
         "**Spacing:** 8px (`spacing/100`) between the title row, the underline and the subhead row, and between the title and the arrow (Karl, 2026-10-27). 4px (`spacing/050`) between the subhead and the info icon. No outer padding or margins: the block that uses the title sets the space around it.",
@@ -655,23 +660,23 @@
       "file": "b1iZxkFwtAYq9rElmnCAzd",
       "node": "3476:62396",
       "documentationFrame": "3484:67618",
-      "description": "The Zone 1 Latest Headlines rail (Editor's Picks): Section Title / Eyebrow, 8 Latest Headlines List Items (First, Standard ×6, Sponsored) and Newsletter Signup in one column. Device values are production's own breakpoints for this list (`.busy .headline-list`, identical on all 6 review sites); only the width changes.",
+      "description": "The Zone 1 Latest Headlines rail (Editor's Picks): Section Title, 8 Latest Headlines List Items (First, Standard ×6, Sponsored) and Newsletter Signup in one column. Device values are production's own breakpoints for this list (`.busy .headline-list`, identical on all 6 review sites); only the width changes.",
       "rules": [
         "**Matches production** (Karl, 2026-10-30: components match production, rounded to the nearest multiple of 4 / 8 and its token). CSS and live measurements on all 6 review sites 2026-10-30.",
         "**Breakpoints are production's, for this component** (Karl, 2026-10-30): each Device value is named by the range it covers (`XS (≤639px)`, `S (640–799px)`, `(≥800px)`); the width a variant is drawn at is a note, not a breakpoint. The list is one column at every width. Production CSS `.busy .headline-list` at 640 / 800 / 1040 / 1280px, the same on all 6 review sites (scan 2026-10-30, `components/breakpoint-audit.md`).",
         "**XS** (639px and below, built 340): full width of the page. Production caps it at 540px (33.75em) and centers it.",
         "**S** (640–799px, built 748): full width of the column. The items and Newsletter Signup fill the variant (fixed 2026-10-30, Karl: they were stuck at 340), as production does (680px wide on ocregister.com at a 700px window).",
         "**(≥800px)** (built 226): the side column beside the Zone 1 lead. Production width `calc(40% - 0.75rem)` at 800–1039, `calc(30.7692% - 0.87rem)` at 1040–1279 and `calc(25% - 0.94rem)` at 1280 and up (224px). TOP ZONE Block draws it at 252 (1024) and 219 (1100). Everything inside fills the width.",
-        "**Title:** Section Title / Eyebrow, Style = Underline. Title to the first item is 16px (`spacing/200`), the Header Container's bottom padding (Karl, 2026-10-30): production uses the title's `margin-bottom`, measured 15px on Bold Coastal, 17px on Measured Vibrant and 21px on Modern Earthy; 16 is the nearest multiple of 4 / 8 with a token (design-vs-production 16.5). Before 2026-10-30 Figma had 16px (XS, S) and 12px (≥800).",
+        "**Title:** Section Title, Style = Underline. Title to the first item is 16px (`spacing/200`), the Header Container's bottom padding (Karl, 2026-10-30): production uses the title's `margin-bottom`, measured 15px on Bold Coastal, 17px on Measured Vibrant and 21px on Modern Earthy; 16 is the nearest multiple of 4 / 8 with a token (design-vs-production 16.5). Before 2026-10-30 Figma had 16px (XS, S) and 12px (≥800).",
         "**List:** 12px (`spacing/150`) between the items and before Newsletter Signup (the `List` frame); Standard and Sponsored items draw their own top rule. Production: `margin-top: 12px` on every `li` after the first.",
-        "**Contrast** is in the parts: headline 21:1 and time 6.6:1 (Latest Headlines List Item), eyebrow `color/gray/100` 11.6:1 (Section Title / Eyebrow)."
+        "**Contrast** is in the parts: headline 21:1 and time 6.6:1 (Latest Headlines List Item), Section Title `color/gray/100` 11.6:1 (Section Title)."
       ],
       "breakpoints": "| Device (production range) | Grid token | Production layout | Built at | Future MNG Device breakpoint (not adopted yet) |\n|---|---|---|---|---|\n| XS (≤639px) | `wordpress-grid.xs` | Full width, capped at 540px and centered | 340px | Mobile (below 768) |\n| S (640–799px) | `wordpress-grid.s` | Full width of the column | 748px | Mobile / Tablet (decide when standardizing) |\n| (≥800px), M (800–1039px) | `wordpress-grid.m` | Side column, 40% − 12px | 226px (TOP ZONE Block 252) | Tablet (768–1023) |\n| (≥800px), L (1040–1279px) | `wordpress-grid.l` | Side column, 30.77% − 13.92px | 226px (TOP ZONE Block 219) | Tablet landscape (1024–1279) |\n| (≥800px), XL (≥1280px) | `wordpress-grid.xl` | Side column, 25% − 15px (224px) | 226px | Desktop (1280 and up) |",
       "knownIssues": [
         "One variant, `(≥800px)`, covers three production ranges whose only difference is the column width (the list is the same).",
         "Below 640px production caps the list at 540px; the XS variant is drawn at 340.",
         "Production's title-to-list gap is 15 / 17 / 21px by theme; the design is 16px (`spacing/200`) on every theme (design-vs-production 16.5).",
-        "The eyebrow's production color and underline differ (design-vs-production 14)."
+        "The Section Title's production color and underline differ (design-vs-production 14)."
       ],
       "production": "Production homepage Zone 1 `.feature-primary.busy .headline-list` (`div.headline-list > h2.headline-list-title + ul`), 7 headlines plus the newsletter `li.social-links`. CSS scanned on all 6 review sites 2026-10-30; measured live at 1728px on all 6 and on ocregister.com at 700px (Karl resized the window)."
     },
@@ -738,18 +743,18 @@
       "file": "b1iZxkFwtAYq9rElmnCAzd",
       "node": "3352:20526",
       "documentationFrame": "3484:67652",
-      "description": "The Blueconic Block (homepage Zone 2; production `.dfm-most-popular-flex-container`): the theme eyebrow title, a primary rule and 10 numbered Blueconic List Items in one column below 640px and two from 640px. Was \"Blueconic Block (Most Popular)\" (renamed 2026-11-02, Karl). Device values are production's breakpoints.",
+      "description": "The Blueconic Block (homepage Zone 2; production `.dfm-most-popular-flex-container`): the theme's Section Title, a primary rule and 10 numbered Blueconic List Items in one column below 640px and two from 640px. Was \"Blueconic Block (Most Popular)\" (renamed 2026-11-02, Karl). Device values are production's breakpoints.",
       "rules": [
         "**Built raw, as production renders it** (Karl, 2026-11-02): this block is built in Blueconic, a third-party platform we don't control like our WordPress themes, so its values stay as production has them (not rounded to the 4 / 8 grid), with tokens only where a value matches one exactly.",
         "**Breakpoints are production's:** `XS (≤639px)` one column (built 340; full width, 340 at a 360px window), `(640–1039px)` two CSS columns (built 748), `(≥1040px)` two columns with the larger list metrics (built 940; 459 + 21.25 + 459 at 1280px). The 1024, 1100 and unused Desktop variants were removed and their template instances moved to the range variants (Karl, 2026-11-02). The block fills its column.",
-        "**Title:** the theme eyebrow (`font/theme/eyebrow-family`, `-size`, `-weight`: Noto Sans 20 / 400 Bold Coastal, Noto Sans 17 / 700 Measured Vibrant, Noto Serif 21 / 400 Modern Earthy, as production), uppercase, 3.5% letter spacing, 110% line height, `color/theme/primary` (5.5:1 / 6.9:1 / 5.2:1 on `color/gray/max`). Blueconic sets the text (\"Most Popular\", \"Recommended For You\").",
-        "**List:** 2px `color/theme/primary` rule on top (production `border-top`; none on Measured Vibrant). Padding above and below 11.72px below 1040px and 13.28px from 1040px; columns 18.75px / 21.25px apart. These are Bold Coastal's values: production sets them in em of the list's font size (`0.625em` padding, `1em` column gap), which follows the theme's eyebrow size.",
+        "**Title:** the theme's Section Title tokens (`font/theme/section-title-family`, `-size`, `-weight`: Noto Sans 20 / 400 Bold Coastal, Noto Sans 17 / 700 Measured Vibrant, Noto Serif 21 / 400 Modern Earthy, as production), uppercase, 3.5% letter spacing, 110% line height, `color/theme/primary` (5.5:1 / 6.9:1 / 5.2:1 on `color/gray/max`). Blueconic sets the text (\"Most Popular\", \"Recommended For You\").",
+        "**List:** 2px `color/theme/primary` rule on top (production `border-top`; none on Measured Vibrant). Padding above and below 11.72px below 1040px and 13.28px from 1040px; columns 18.75px / 21.25px apart. These are Bold Coastal's values: production sets them in em of the list's font size (`0.625em` padding, `1em` column gap), which follows the theme's Section Title size.",
         "**Items:** 10 Blueconic List Items, 5 per column from 640px, with no gap between them. From 1040px the items are `Device=(≥1040px)`.",
-        "**Outer space:** production gives the block a top margin of the eyebrow size (20 / 17 / 21px) and, on Bold Coastal, 15px below; the block that holds it sets that space, so it isn't drawn."
+        "**Outer space:** production gives the block a top margin of the Section Title size (20 / 17 / 21px) and, on Bold Coastal, 15px below; the block that holds it sets that space, so it isn't drawn."
       ],
       "breakpoints": "| Device (production range) | Grid token | Production layout | Built at | Future MNG Device breakpoint (not adopted yet) |\n|---|---|---|---|---|\n| XS (≤639px) | `wordpress-grid.xs` | One column, full width | 340px | Mobile (below 768) |\n| (640–1039px) | `wordpress-grid.s`, `.m` | Two CSS columns, 18.75px apart; list padding 11.72px | 748px | Mobile / Tablet |\n| (≥1040px) | `wordpress-grid.l`, `.xl` | Two columns, 21.25px apart; list padding 13.28px; items 16.94px, −0.32px | 940px | Tablet landscape, Desktop |",
       "knownIssues": [
-        "Per theme in production: no rule on Measured Vibrant; list padding and column gap scale with the eyebrow size (Measured Vibrant 9.96 / 15.94px, Modern Earthy 12.30 / 19.69px below 1040px). Figma draws Bold Coastal.",
+        "Per theme in production: no rule on Measured Vibrant; list padding and column gap scale with the Section Title size (Measured Vibrant 9.96 / 15.94px, Modern Earthy 12.30 / 19.69px below 1040px). Figma draws Bold Coastal.",
         "CSS columns balance by height in production, so the split isn't always 5 / 5; Figma draws 5 / 5.",
         "Blueconic serves a second template on some sites (orlandosentinel and mcall on 2026-11-02: 14 items in 300×136 cards). It isn't in Figma yet (to-do, Karl)."
       ],
@@ -886,7 +891,7 @@
       "description": "The article card for Blocks (first used in the For You tab grid). State = Default / Hover / Focus; Show Gallery Icon. Built 2026-10-28 from 1Col Article Card, Style=For You, as its own component, separate from the Zone article cards (Karl).",
       "rules": [
         "**Container:** `color/gray/max` fill, 1px `color/gray/500` border, `radius/lg` (8px), clips its content. No shadow at rest.",
-        "**Content:** 16:9 Article Image Placeholder; Article Section Kicker; headline `Editorial/Titles/CardTertiaryCompact` (Noto Serif Bold 16/18.88, `color/gray/min`), max 5 lines; footer with a 1px `color/gray/500` top border, Article Author with Article Timestamp under it.",
+        "**Content:** 16:9 Article Image Placeholder; Eyebrow (Kicker 10); headline `Editorial/Titles/CardTertiaryCompact` (Noto Serif Bold 16/18.88, `color/gray/min`), max 5 lines; footer with a 1px `color/gray/500` top border, Article Author with Article Timestamp under it.",
         "**Spacing:** 16px (`spacing/200`) body padding; 8px (`spacing/100`) kicker to headline; 12px (`spacing/150`) headline group to footer; 8px (`spacing/100`) above the author.",
         "**Width:** fills its column; 16px gaps; 3-up from 800px, 2-up at 640–799px, 1-up below 640px. Built at 296px.",
         "**Hover** (the whole card is one link; For You prototype `.card:hover`): border and a 1px outside ring in `color/theme/primary` (CSS `border-color` plus `box-shadow: 0 0 0 1px`), headline `color/theme/primary`. Contrast: theme primary on white passes AA on every site (lowest 4.75:1). Plus `shadow/md` under it (0 4px 8px, `color/gray/black` at 20%; Karl, 2026-11-04): in Figma the Hover variant carries the `shadow/md` effect style, and because a layer takes one effect style the ring is drawn in a detached Hover Sample (ring + `shadow/md`) in the Specifications; in code `box-shadow: 0 0 0 1px <primary>, var(--mng-shadow-md)`.",
@@ -915,7 +920,7 @@
       "rules": [
         "**Container:** `color/gray/max` fill, 1px `color/gray/500` border, `radius/lg` (8px), clips its content. No shadow at rest.",
         "**Image:** Article Image Placeholder pinned top-left. 640px and up: 220px wide, filling the row height (minimum 132, 5:3). Below 640px: 90×54, with white space below it.",
-        "**Body:** Article Section Kicker; headline `Editorial/Titles/CardTertiaryCompact` (`color/gray/min`), not clamped; footer with a 1px `color/gray/500` top border, Article Author and Article Timestamp side by side.",
+        "**Body:** Eyebrow (Kicker 10); headline `Editorial/Titles/CardTertiaryCompact` (`color/gray/min`), not clamped; footer with a 1px `color/gray/500` top border, Article Author and Article Timestamp side by side.",
         "**Spacing:** body padding 16px (`spacing/200`), 12px (`spacing/150`) below 640px; 8px (`spacing/100`) kicker to headline; 12px (`spacing/150`) headline group to footer; 8px (`spacing/100`) above the footer content; 12px (`spacing/150`) between author and timestamp.",
         "**Hover** (prototype `.row:hover`): border and a 1px outside ring in `color/theme/primary`, headline `color/theme/primary`. Plus `shadow/md` under it (0 4px 8px, `color/gray/black` at 20%; Karl, 2026-11-04): in Figma the Hover variant carries the `shadow/md` effect style, and because a layer takes one effect style the ring is drawn in a detached Hover Sample (ring + `shadow/md`) in the Specifications; in code `box-shadow: 0 0 0 1px <primary>, var(--mng-shadow-md)`.",
         "**Hover animation** (Karl, 2026-11-04): border color and box shadow (ring + `shadow/md`) ease over 150ms in and out (`transition: border-color 150ms ease, box-shadow 150ms ease`, from the For You prototype); the headline color changes at once; none with `prefers-reduced-motion: reduce`. Tokens since 2026-12-10: `motion/duration/150`, `motion/easing/ease`. Developer notes: `components/for-you-interaction-and-accessibility.md`.",
@@ -940,7 +945,7 @@
       "documentationFrame": "3663:31548",
       "description": "The featured (lead) story for Blocks (first used at the top of the For You tab feed). State = Default / Hover × Device = Mobile / Tablet / Desktop × Gallery = Image / Slideshow. Built 2026-10-28 from Zone 1 Lead Article Card, Style=For You, as its own component (Karl).",
       "rules": [
-        "**Content:** Article Section Kicker 4px (`spacing/050`) above the headline; headline Noto Serif Bold 29/33, −0.87px at 640px and up, 25/29, −0.03em below; excerpt Noto Sans 15/19 `color/gray/100`, 4px below; byline (Article Author and Article Timestamp, 12px `spacing/150` apart, 12px above). No border, badge or Related list.",
+        "**Content:** Eyebrow (Kicker 10) 4px (`spacing/050`) above the headline; headline Noto Serif Bold 29/33, −0.87px at 640px and up, 25/29, −0.03em below; excerpt Noto Sans 15/19 `color/gray/100`, 4px below; byline (Article Author and Article Timestamp, 12px `spacing/150` apart, 12px above). No border, badge or Related list.",
         "**Layout:** follows the lead's width: two columns when it's about 700px wide or more, one column (headline, excerpt, byline, then the image or slideshow) when narrower. The For You feed has no side column, so that means two columns at 640px and up and one column below. Mobile has a 1px bottom rule 20px below the byline. Sizes as Zone 1 Lead Article Card (Karl, 2026-11-03: match production): the card fills its column; Desktop text 43.75% and image 56.25%, Tablet 50% / 50%, 20px (`spacing/250`) apart; photo 3:2 (built 296 + 20 + 384×256 = 700 Desktop, 364 + 20 + 364×243 = 748 Tablet, 340×227 Mobile; was 295 + 20 + 391×271, 358 + 32 + 358 and 340×236).",
         "**Gallery=Slideshow:** the image is replaced by the Zone 1 Slideshow (Desktop: text 43.75%, slideshow 50%, built 296 and 352; Tablet: 50% each, 20px apart).",
         "**Hover:** the headline is the link and turns `color/theme/primary` (prototype `a:hover`, production `h3 a:hover`). Large text, so 3:1 is enough; theme primary on white is 4.75:1 or more on every site.",
@@ -1502,17 +1507,17 @@
       "file": "b1iZxkFwtAYq9rElmnCAzd",
       "node": "3352:22067",
       "documentationFrame": "3484:67667",
-      "description": "A narrow section rail (production `.landing-four-up .section-highlight`): Section Title / Eyebrow, the 1Col Article Card lead and three Headline List Items. Split from Section Rail Card (Layout = Narrow) 2026-11-02 (Karl). Device values are production's breakpoint.",
+      "description": "A narrow section rail (production `.landing-four-up .section-highlight`): Section Title, the 1Col Article Card lead and three Headline List Items. Split from Section Rail Card (Layout = Narrow) 2026-11-02 (Karl). Device values are production's breakpoint.",
       "rules": [
         "**Built raw, as production renders it** (Karl, 2026-11-02, for the Section Rail Cards and Horizontal Feature Card only): the Figma values match production (CSS `.section-highlight`, identical on all 6 review sites; measured on ocregister.com at 1280, 1100, 900 and 700px, fonts checked on chicagotribune.com and mcall.com). Where no token matches a production value, the value stays raw (not rounded to the 4 / 8 grid).",
         "**Breakpoint is production's:** `(≤799px)` (built 340): the lead has a 1px rule under it; `(≥800px)` (built 300): no rule. Otherwise only the width changes: the card fills its column, 100% below 640px, 50% from 640 to 1039px and 25% from 1040px (production: 340 at 360, 330 at 700, 430 at 900, 255 at 1100, 300 at 1280). The Tablet, 1024 and 1100 variants of the old Section Rail Card were swapped to these and removed.",
-        "**Title:** Section Title / Eyebrow (Style = Underline, with the chevron), 20px (`spacing/250`, the Header's bottom padding) to the lead (production title margin-bottom: 1em of Bold Coastal's 20px eyebrow).",
+        "**Title:** Section Title (Style = Underline, with the chevron), 20px (`spacing/250`, the Header's bottom padding) to the lead (production title margin-bottom: 1em of Bold Coastal's 20px Section Title).",
         "**Lead:** 1Col Article Card (Style = Standard) with overrides inside this card only (Karl, 2026-11-02: the 1Col card is shared, so it isn't changed): 12px from headline to excerpt (Headline Container padding 4px); below the excerpt, Excerpt Container padding 15.5px at `(≤799px)`, then the rule (23.5px from the excerpt), and 23.5px at `(≥800px)`, where the rule is hidden; then the card's 16px (`spacing/200`) to the list. As production: 16px from the rule to the list below 800px, 39.5px from the excerpt to the list from 800px (fixed 2026-11-02: the card had 20px more before the list).",
         "**List:** three Headline List Items 16px (`spacing/200`) apart, the last with Rule = None."
       ],
       "breakpoints": "| Device (production range) | Grid token | Production layout | Built at | Future MNG Device breakpoint (not adopted yet) |\n|---|---|---|---|---|\n| (≤799px) | `wordpress-grid.xs`, `.s` | 100% below 640px, 50% at 640–799; rule under the lead | 340px | Mobile |\n| (≥800px) | `wordpress-grid.m`, `.l`, `.xl` | 50% at 800–1039, 25% from 1040; no rule under the lead | 300px | Tablet, Tablet landscape, Desktop |",
       "knownIssues": [
-        "The title-to-lead gap is 1em of the theme's eyebrow size in production (20 / 17 / 21px); Figma draws Bold Coastal's 20.",
+        "The title-to-lead gap is 1em of the theme's Section Title size in production (20 / 17 / 21px); Figma draws Bold Coastal's 20.",
         "The lead's rule is the 1Col card's `color/gray/500` (#CCCAC7); production's `.section-feature` rule is #D7D6D2 on Bold Coastal, other grays on the other themes (design-vs-production 16.7).",
         "Raw values: 15.5 / 23.5px under the lead's excerpt (production's 7.5px excerpt margin plus 16px padding)."
       ],
@@ -1527,17 +1532,17 @@
       "file": "b1iZxkFwtAYq9rElmnCAzd",
       "node": "3709:43975",
       "documentationFrame": "3709:43976",
-      "description": "A wide section rail (production `.landing-three-one .section-highlight`): Section Title / Eyebrow and Feature + List Content Block. Split from Section Rail Card (Layout = Wide) 2026-11-02 (Karl). Device values are production's breakpoints.",
+      "description": "A wide section rail (production `.landing-three-one .section-highlight`): Section Title and Feature + List Content Block. Split from Section Rail Card (Layout = Wide) 2026-11-02 (Karl). Device values are production's breakpoints.",
       "rules": [
         "**Built raw, as production renders it** (Karl, 2026-11-02, for the Section Rail Cards and Horizontal Feature Card only): the Figma values match production (CSS `.section-highlight`, identical on all 6 review sites; measured on ocregister.com at 1280, 1100, 900 and 700px, fonts checked on chicagotribune.com and mcall.com). Where no token matches a production value, the value stays raw (not rounded to the 4 / 8 grid).",
         "**Breakpoints are production's:** `(≤799px)` stacked (built 748; 680 at a 700px window), `M (800–1039px)` (built 520: 60% of the row less 8px), `L (1040–1279px)` (built 741.4: 69.2% less 6px), `XL (≥1280px)` (built 940: 75% less 5px). The card fills its column.",
-        "**Title:** Section Title / Eyebrow (Style = Underline, with the chevron), 20px (`spacing/250`) to the content.",
+        "**Title:** Section Title (Style = Underline, with the chevron), 20px (`spacing/250`) to the content.",
         "**Bottom space:** from 800px the rail has 32px (`spacing/400`) padding below it (production `padding-bottom: 2em`; the last rail has none); below 800px none (production uses a 32px margin outside).",
         "**Content:** Feature + List Content Block with the same Device."
       ],
       "breakpoints": "| Device (production range) | Grid token | Production layout | Built at | Future MNG Device breakpoint (not adopted yet) |\n|---|---|---|---|---|\n| (≤799px) | `wordpress-grid.xs`, `.s` | Full width, stacked | 748px | Mobile |\n| M (800–1039px) | `wordpress-grid.m` | 60% − 8px | 520px | Tablet |\n| L (1040–1279px) | `wordpress-grid.l` | 69.2% − 6px | 741.4px | Tablet landscape |\n| XL (≥1280px) | `wordpress-grid.xl` | 75% − 5px | 940px | Desktop |",
       "knownIssues": [
-        "The title-to-content gap is 1em of the theme's eyebrow size in production (20 / 17 / 21px); Figma draws Bold Coastal's 20.",
+        "The title-to-content gap is 1em of the theme's Section Title size in production (20 / 17 / 21px); Figma draws Bold Coastal's 20.",
         "Per theme in production: the rule colors differ (design-vs-production 16.7)."
       ],
       "production": "Production `.landing-three-one .section-highlight` (homepage section rail beside the Blueconic Block). Measured live on ocregister.com at 1280, 1100, 900 and 700px (Karl resized the window) and the CSS checked on all 6 review sites, 2026-11-02."
@@ -1551,18 +1556,18 @@
       "file": "b1iZxkFwtAYq9rElmnCAzd",
       "node": "3352:20865",
       "documentationFrame": "3484:67715",
-      "description": "The homepage Photos block (production `.feature-media`, Zone 7, in the left column of `.landing-three-one`): Section Title / Eyebrow, a 1Col Article Card (Style = Media Lead) lead, 6 Horizontal Thumbnail Cards and the Show More Affordance. Device values are production's breakpoints.",
+      "description": "The homepage Photos block (production `.feature-media`, Zone 7, in the left column of `.landing-three-one`): Section Title, a 1Col Article Card (Style = Media Lead) lead, 6 Horizontal Thumbnail Cards and the Show More Affordance. Device values are production's breakpoints.",
       "rules": [
         "**Matches production on the 4 / 8 grid** (CLAUDE.md, Design vs. production): CSS `.feature-media`, the same layout on all 6 review sites (only the title, rule and excerpt colors change by theme); measured 2026-11-02 at 360, 778, 900, 1100 and 1728px. Production values that aren't multiples of 4 are rounded to the nearest one and its token: 15px image-to-headline gap → 16 (`spacing/200`), 20.16px column gap → 20 (`spacing/250`), 11.25px under the excerpt → 12 (`spacing/150`).",
         "**Breakpoints are production's:** `XS (≤639px)` one column (built 340), `S (640–799px)` thumbnails 2 per row (built 748), `M (800–1039px)` as S with the excerpt (built 585), `L (1040–1279px)` lead 442 beside the list 269 (built 731), `XL (≥1280px)` lead 580 beside the list 340 (built 940). The block fills its column; in L and XL the lead is 61.5% / 62.5% of the row and the list the rest less the 20px gap.",
-        "**Title:** Section Title / Eyebrow (Style = Underline, with the chevron), 20px (`spacing/250`) to the content.",
+        "**Title:** Section Title (Style = Underline, with the chevron), 20px (`spacing/250`) to the content.",
         "**Lead:** 1Col Article Card, Style = Media Lead, with in-block overrides (the card is shared, so it isn't changed): no bottom rule, 12px (`spacing/150`) headline to excerpt, 12px (`spacing/150`) below. No excerpt in XS and S (production hides it below 800px).",
         "**Thumbnails:** 6 Horizontal Thumbnail Cards (Device = Mobile: 90×51 image) with in-block overrides: no top or bottom padding, 16px (`spacing/200`) image to headline; the rule 24px (`spacing/300`) below the content in XS, S and M (production: the article's 16px margin plus the item's 8px padding), 8px (`spacing/100`) in L and XL; 16px (`spacing/200`) from the rule to the next thumbnail. The last thumbnail has no rule (it keeps the space below). In XS and S the image has 16px (`spacing/200`) below it (production `figure { margin-bottom: 1em }` below 800px). Items in a row share the row's height, so their rules line up. The gallery icon shows only on gallery articles.",
         "**Show More Affordance** (Label = Show More Photos) 8px (`spacing/100`) below the content; the block has 32px (`spacing/400`) below it."
       ],
       "breakpoints": "| Device (production range) | Grid token | Production layout | Built at | Future MNG Device breakpoint (not adopted yet) |\n|---|---|---|---|---|\n| XS (≤639px) | `wordpress-grid.xs` | One column, no excerpt | 340px | Mobile |\n| S (640–799px) | `wordpress-grid.s` | Lead, thumbnails 2 per row, no excerpt | 748px | Mobile |\n| M (800–1039px) | `wordpress-grid.m` | Lead with excerpt, thumbnails 2 per row | 585px | Tablet |\n| L (1040–1279px) | `wordpress-grid.l` | Lead 61.5% beside the list | 731px | Tablet landscape |\n| XL (≥1280px) | `wordpress-grid.xl` | Lead 62.5% beside the list | 940px | Desktop |",
       "knownIssues": [
-        "Per theme in production: the title-to-content gap is 1em of the eyebrow size (20 / 17 / 21px), and the rule (#D7D6D2 / #C8C4C0 / #DDD8D5) and lead excerpt colors differ (design-vs-production 16.8, same grays as 16.5 and 16.7).",
+        "Per theme in production: the title-to-content gap is 1em of the Section Title size (20 / 17 / 21px), and the rule (#D7D6D2 / #C8C4C0 / #DDD8D5) and lead excerpt colors differ (design-vs-production 16.8, same grays as 16.5 and 16.7).",
         "The parts keep their own values: the Horizontal Thumbnail Card image is 90×51 (production 90×50.6, 16:9) and the 1Col Article Card excerpt is its own gray.",
         "Production's thumbnail headline is CSS weight 600, rendered Bold (only the 400 and 700 faces load); the design is SemiBold."
       ],

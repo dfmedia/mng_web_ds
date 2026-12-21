@@ -210,8 +210,8 @@
           "fontFamily": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif"
         },
         {
-          "slug": "eyebrow",
-          "name": "Eyebrow",
+          "slug": "section-title",
+          "name": "Section Title",
           "fontFamily": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif"
         },
         {
@@ -434,8 +434,8 @@
         "extrabold": "800"
       },
       "font-theme": {
-        "eyebrow-size": "21px",
-        "eyebrow-weight": "400"
+        "section-title-size": "21px",
+        "section-title-weight": "400"
       }
     }
   }

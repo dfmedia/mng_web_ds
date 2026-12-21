@@ -1893,7 +1893,7 @@ Production's date is #5D5B5A on every site. It fails on The Mercury News (#FFC51
 
 **Found:** the Article Card / Teaser audit (color and underline); spacing measured 2026-10-27 on the homepage section titles (`.section-highlight h2.entry-title` and `.headline-list-title`) of all 6 review sites, while documenting the component. **Team:** CMS.
 
-**Design:** WordPress Elements ▸ Homepage ▸ **Section Title / Eyebrow** (`3333:42278`), Style = Underline / Bold (the "Latest Headlines" title in Section Highlight). Size, weight and family come from the per-theme eyebrow tokens: Bold Coastal 20px / 400 / Noto Sans, Measured Vibrant 17px / 700 / Noto Sans, Modern Earthy 21px / 400 / Noto Serif (`tokens/typography/typography-decision-log.md`, decision 6); production already matches these sizes. The 8px gaps were 6px in the first draft, a tie between `spacing/050` and `spacing/100` (Karl, 2026-10-27: 8).
+**Design:** WordPress Elements ▸ Homepage ▸ **Section Title** (`3333:42278`; was Section Title / Eyebrow), Style = Underline / Bold (the "Latest Headlines" title in Section Highlight). Size, weight and family come from the per-theme eyebrow tokens: Bold Coastal 20px / 400 / Noto Sans, Measured Vibrant 17px / 700 / Noto Sans, Modern Earthy 21px / 400 / Noto Serif (`tokens/typography/typography-decision-log.md`, decision 6); production already matches these sizes. The 8px gaps were 6px in the first draft, a tie between `spacing/050` and `spacing/100` (Karl, 2026-10-27: 8).
 
 | Property | Production | Design |
 |---|---|---|
@@ -2017,7 +2017,7 @@ Everything else matches: spacing (16px `li` padding + 16px block padding, 12px p
 - **Rule between list items:** #D7D6D2 on Bold Coastal (the design's raw value), #C8C4C0 on Measured Vibrant, #DDD8D5 on Modern Earthy. The last item's darker rule below 1040px is #AAA7A4 on Bold Coastal (not measured on the other themes). No gray token matches these; the same grays as Latest Headlines (16.5).
 - **Narrow lead rule:** production's `.section-feature` rule is #D7D6D2; the design's lead is the shared 1Col Article Card, whose rule is `color/gray/500` (#CCCAC7).
 - **Wide lead excerpt:** #38322A on Bold Coastal (the design's raw value; 12.7:1). Not measured on the other themes.
-- **Title gap:** the title's `margin-bottom` is 1em of the theme's eyebrow size (20px Bold Coastal, 17px Measured Vibrant, 21px Modern Earthy). The design is 20px (`spacing/250`) on every theme.
+- **Title gap:** the title's `margin-bottom` is 1em of the theme's Section Title size (20px Bold Coastal, 17px Measured Vibrant, 21px Modern Earthy). The design is 20px (`spacing/250`) on every theme.
 - **List headline weight:** CSS `font-weight: 600`, rendered Bold (the sites load only the 400 and 700 faces). The design is SemiBold.
 - **Raw values kept** (production's em and percentage values): 7.25px headline to excerpt and 7.5px under the excerpt in the Horizontal Feature Card, the 9.9 / 10.5 / 20.2px column gaps at 1040 and 1280px, 15.5 / 23.5px under the Narrow lead's excerpt.
 
@@ -2033,7 +2033,7 @@ Everything else matches: spacing (16px `li` padding + 16px block padding, 12px p
 
 **Production (differs from the design):**
 - **Off-grid gaps (rounded in the design):** thumbnail image to headline 15px (`.media-feature-secondary figure { margin-right: 0.9375em }`; design 16px, `spacing/200`); lead-to-list column gap 20.16px at 1040px and up (`calc(62.5% − 0.47rem)` / `calc(37.5% − 0.79rem)`, and 61.54% / 38.46% at 1040–1279; design 20px, `spacing/250`); 2-per-row gap below 1040px 20.16px (`calc(50% − 0.63rem)`; design 20px); 11.25px under the lead excerpt (`0.75em`; design 12px, `spacing/150`).
-- **Title gap:** 1em of the theme's eyebrow size (20px Bold Coastal, 17px Measured Vibrant, 21px Modern Earthy); design 20px on every theme. The title itself is entry 14.
+- **Title gap:** 1em of the theme's Section Title size (20px Bold Coastal, 17px Measured Vibrant, 21px Modern Earthy); design 20px on every theme. The title itself is entry 14.
 - **Rule between thumbnails:** #D7D6D2 Bold Coastal, #C8C4C0 Measured Vibrant, #DDD8D5 Modern Earthy; design `color/gray/500` (#CCCAC7), the Horizontal Thumbnail Card's rule. The same grays as 16.5, 16.7 and entry 18.
 - **Lead excerpt color:** #38322A Bold Coastal, #484642 Measured Vibrant, #1F1E1E Modern Earthy; design #393938 (the 1Col Article Card's excerpt).
 - **Thumbnail image:** 90 × 50.6px (16:9); design 90 × 51.

@@ -1,7 +1,7 @@
 {
  "$description": "Snapshot of the MNG Web Design System Figma variables and shadow/* effect styles (file jFHYqhZbJjvWQmDI4myCsd), from one full read with scripts/build-tokens/extract.js through the Desktop Bridge plugin, saved by scripts/build-tokens/save-snapshot.py; never edit by hand. \"read\" is the date of that read; \"counts\" and \"hashes\" are what the read reported, and the saved data matches them. wordpressEffectStyles: the WordPress Elements shadow/* effect styles (shadow/masthead), read the same way in that file. Input for make-tokens.py. Dashboard Typography is not included yet (Reader Dashboard tokens are added to core when ready).",
  "file": "jFHYqhZbJjvWQmDI4myCsd",
- "read": "2026-12-18",
+ "read": "2026-12-21",
  "counts": {
   "collections": {
    "Colors": 34,
@@ -17,10 +17,10 @@
  },
  "hashes": {
   "collections": {
-   "Colors": "1dcb5a50aa829c",
+   "Colors": "17556b19310b00",
    "Type Primitives": "1b247630f87178",
    "Typeography Tokens": "0b5b4326362dd5",
-   "Typography Theme": "003945fc31d96f",
+   "Typography Theme": "07eb27b110067b",
    "Spacing & Radius": "1ee232b556ebf5",
    "Opacity": "1057b2c72e8f70",
    "Motion": "1a3bdf60bf46b6"
@@ -271,36 +271,6 @@
     ]
    },
    {
-    "name": "color/theme/primary-lighter",
-    "type": "COLOR",
-    "values": {
-     "MeasuredVibrant": "#717fd1",
-     "ModernEarthy": "#fe521e",
-     "BoldCoastal": "#1799a5",
-     "DenverPost": "#c81632",
-     "Endless Tributes": "#f15f87",
-     "Chicago Tribune": "#1583db",
-     "South Florida Sun Sentinel": "#4a92af",
-     "Orlando Sentinel": "#5c95dd",
-     "Daily Herald": "#3b97dc",
-     "The Mercury News + East Bay Times": "#a0d0ed",
-     "St. Paul Pioneer Press": "#0187e0",
-     "Petaluma Argus-Courier": "#a8681a",
-     "The Press Democrat": "#d10f14",
-     "The Sonoma Index-Tribune": "#149de6",
-     "Morning Call": "#5399c4",
-     "21C Michigan Sites (Combined)": "#3e7cb2",
-     "NEPA-PMP": "#717fd1",
-     "Boston Herald": "#3c81c7",
-     "Hartford Courant": "#5796bd",
-     "GrowthSpotter": "#529950"
-    },
-    "description": "Theme primary ramp — lighter step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/tributes/primary-lighter (#F15F87) — the prior UI Style Guide value (#A39C8A) was a row-misalignment error that actually matched the Tan swatch, not this ramp step.",
-    "scopes": [
-     "ALL_SCOPES"
-    ]
-   },
-   {
     "name": "color/gray/max",
     "type": "COLOR",
     "values": {
@@ -326,6 +296,36 @@
      "GrowthSpotter": "#ffffff"
     },
     "description": "",
+    "scopes": [
+     "ALL_SCOPES"
+    ]
+   },
+   {
+    "name": "color/theme/primary-lighter",
+    "type": "COLOR",
+    "values": {
+     "MeasuredVibrant": "#717fd1",
+     "ModernEarthy": "#fe521e",
+     "BoldCoastal": "#1799a5",
+     "DenverPost": "#c81632",
+     "Endless Tributes": "#f15f87",
+     "Chicago Tribune": "#1583db",
+     "South Florida Sun Sentinel": "#4a92af",
+     "Orlando Sentinel": "#5c95dd",
+     "Daily Herald": "#3b97dc",
+     "The Mercury News + East Bay Times": "#a0d0ed",
+     "St. Paul Pioneer Press": "#0187e0",
+     "Petaluma Argus-Courier": "#a8681a",
+     "The Press Democrat": "#d10f14",
+     "The Sonoma Index-Tribune": "#149de6",
+     "Morning Call": "#5399c4",
+     "21C Michigan Sites (Combined)": "#3e7cb2",
+     "NEPA-PMP": "#717fd1",
+     "Boston Herald": "#3c81c7",
+     "Hartford Courant": "#5796bd",
+     "GrowthSpotter": "#529950"
+    },
+    "description": "Theme primary ramp — lighter step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/tributes/primary-lighter (#F15F87) — the prior UI Style Guide value (#A39C8A) was a row-misalignment error that actually matched the Tan swatch, not this ramp step.",
     "scopes": [
      "ALL_SCOPES"
     ]
@@ -2700,40 +2700,40 @@
     ]
    },
    {
-    "name": "font/theme/eyebrow-size",
+    "name": "font/theme/section-title-size",
     "type": "FLOAT",
     "values": {
      "Bold Coastal": 20,
      "Modern Earthy": 21,
      "Measured Vibrant": 17
     },
-    "description": "Eyebrow/module-header label size, per brand theme. Added 2026-09-09 during cross-file font-token audit, replacing the old flat font/size/17 vs font/size/20 split. See per-mode notes.\nBold Coastal: 20px / 400 / Noto Sans -- Confirmed live 2026-09-09 on ocregister.com and denverpost.com (\"Latest Headlines\" eyebrow).\nModern Earthy: 17px / 700 / Noto Sans -- UNCONFIRMED — no site in the current 6-site repertoire runs the Modern Earthy theme, so this value could not be live-checked. Placeholder copied from Measured Vibrant; verify against a real Modern Earthy production site before relying on it.\nMeasured Vibrant: 17px / 700 / Noto Sans -- Confirmed live 2026-09-09 on chicagotribune.com and orlandosentinel.com (\"Latest Headlines\" eyebrow).\nMorning Call: 21px / 400 / Noto Serif -- Confirmed live 2026-09-09 on mcall.com (\"Latest Headlines\" eyebrow). canoncitydailyrecord.com measured identically (21/400/Noto Serif) but is not currently modeled under any theme mode in MNG Design System’s Brand collection — flagged separately.\nUpdated 2026-09-09 (Karl): Modern Earthy and Morning Call share identical typography (colors aside), so this now matches Morning Call's confirmed live value (21px / 400 / Noto Serif) instead of the earlier Measured Vibrant placeholder.",
+    "description": "Section Title (homepage module header) label size, per brand theme. Added 2026-09-09 during cross-file font-token audit, replacing the old flat font/size/17 vs font/size/20 split. See per-mode notes.\nBold Coastal: 20px / 400 / Noto Sans -- Confirmed live 2026-09-09 on ocregister.com and denverpost.com (\"Latest Headlines\" section title).\nModern Earthy: 17px / 700 / Noto Sans -- UNCONFIRMED — no site in the current 6-site repertoire runs the Modern Earthy theme, so this value could not be live-checked. Placeholder copied from Measured Vibrant; verify against a real Modern Earthy production site before relying on it.\nMeasured Vibrant: 17px / 700 / Noto Sans -- Confirmed live 2026-09-09 on chicagotribune.com and orlandosentinel.com (\"Latest Headlines\" section title).\nMorning Call: 21px / 400 / Noto Serif -- Confirmed live 2026-09-09 on mcall.com (\"Latest Headlines\" section title). canoncitydailyrecord.com measured identically (21/400/Noto Serif) but is not currently modeled under any theme mode in MNG Design System’s Brand collection — flagged separately.\nUpdated 2026-09-09 (Karl): Modern Earthy and Morning Call share identical typography (colors aside), so this now matches Morning Call's confirmed live value (21px / 400 / Noto Serif) instead of the earlier Measured Vibrant placeholder.\nRenamed 2026-12-21 (Karl): was font/theme/eyebrow-size; the component is Section Title, not an eyebrow.",
     "scopes": [
      "ALL_SCOPES"
     ]
    },
    {
-    "name": "font/theme/eyebrow-weight",
+    "name": "font/theme/section-title-weight",
     "type": "FLOAT",
     "values": {
      "Bold Coastal": 400,
      "Modern Earthy": 400,
      "Measured Vibrant": 700
     },
-    "description": "Eyebrow/module-header label weight, per brand theme. Added 2026-09-09.\nBold Coastal: 20px / 400 / Noto Sans -- Confirmed live 2026-09-09 on ocregister.com and denverpost.com (\"Latest Headlines\" eyebrow).\nModern Earthy: 17px / 700 / Noto Sans -- UNCONFIRMED — no site in the current 6-site repertoire runs the Modern Earthy theme, so this value could not be live-checked. Placeholder copied from Measured Vibrant; verify against a real Modern Earthy production site before relying on it.\nMeasured Vibrant: 17px / 700 / Noto Sans -- Confirmed live 2026-09-09 on chicagotribune.com and orlandosentinel.com (\"Latest Headlines\" eyebrow).\nMorning Call: 21px / 400 / Noto Serif -- Confirmed live 2026-09-09 on mcall.com (\"Latest Headlines\" eyebrow). canoncitydailyrecord.com measured identically (21/400/Noto Serif) but is not currently modeled under any theme mode in MNG Design System’s Brand collection — flagged separately.\nUpdated 2026-09-09 (Karl): Modern Earthy and Morning Call share identical typography (colors aside), so this now matches Morning Call's confirmed live value (21px / 400 / Noto Serif) instead of the earlier Measured Vibrant placeholder.",
+    "description": "Section Title (homepage module header) label weight, per brand theme. Added 2026-09-09.\nBold Coastal: 20px / 400 / Noto Sans -- Confirmed live 2026-09-09 on ocregister.com and denverpost.com (\"Latest Headlines\" section title).\nModern Earthy: 17px / 700 / Noto Sans -- UNCONFIRMED — no site in the current 6-site repertoire runs the Modern Earthy theme, so this value could not be live-checked. Placeholder copied from Measured Vibrant; verify against a real Modern Earthy production site before relying on it.\nMeasured Vibrant: 17px / 700 / Noto Sans -- Confirmed live 2026-09-09 on chicagotribune.com and orlandosentinel.com (\"Latest Headlines\" section title).\nMorning Call: 21px / 400 / Noto Serif -- Confirmed live 2026-09-09 on mcall.com (\"Latest Headlines\" section title). canoncitydailyrecord.com measured identically (21/400/Noto Serif) but is not currently modeled under any theme mode in MNG Design System’s Brand collection — flagged separately.\nUpdated 2026-09-09 (Karl): Modern Earthy and Morning Call share identical typography (colors aside), so this now matches Morning Call's confirmed live value (21px / 400 / Noto Serif) instead of the earlier Measured Vibrant placeholder.\nRenamed 2026-12-21 (Karl): was font/theme/eyebrow-weight; the component is Section Title, not an eyebrow.",
     "scopes": [
      "ALL_SCOPES"
     ]
    },
    {
-    "name": "font/theme/eyebrow-family",
+    "name": "font/theme/section-title-family",
     "type": "STRING",
     "values": {
      "Bold Coastal": "Noto Sans",
      "Modern Earthy": "Noto Serif",
      "Measured Vibrant": "Noto Sans"
     },
-    "description": "Eyebrow/module-header label font family, per brand theme. Added 2026-09-09. Note this does NOT always follow font/theme/heading-family (e.g. Morning Call heading-family is Noto Sans, but its eyebrow is Noto Serif).\nBold Coastal: 20px / 400 / Noto Sans -- Confirmed live 2026-09-09 on ocregister.com and denverpost.com (\"Latest Headlines\" eyebrow).\nModern Earthy: 17px / 700 / Noto Sans -- UNCONFIRMED — no site in the current 6-site repertoire runs the Modern Earthy theme, so this value could not be live-checked. Placeholder copied from Measured Vibrant; verify against a real Modern Earthy production site before relying on it.\nMeasured Vibrant: 17px / 700 / Noto Sans -- Confirmed live 2026-09-09 on chicagotribune.com and orlandosentinel.com (\"Latest Headlines\" eyebrow).\nMorning Call: 21px / 400 / Noto Serif -- Confirmed live 2026-09-09 on mcall.com (\"Latest Headlines\" eyebrow). canoncitydailyrecord.com measured identically (21/400/Noto Serif) but is not currently modeled under any theme mode in MNG Design System’s Brand collection — flagged separately.\nUpdated 2026-09-09 (Karl): Modern Earthy and Morning Call share identical typography (colors aside), so this now matches Morning Call's confirmed live value (21px / 400 / Noto Serif) instead of the earlier Measured Vibrant placeholder.",
+    "description": "Section Title (homepage module header) label font family, per brand theme. Added 2026-09-09. Note this does NOT always follow font/theme/heading-family (e.g. Morning Call heading-family is Noto Sans, but its section title is Noto Serif).\nBold Coastal: 20px / 400 / Noto Sans -- Confirmed live 2026-09-09 on ocregister.com and denverpost.com (\"Latest Headlines\" section title).\nModern Earthy: 17px / 700 / Noto Sans -- UNCONFIRMED — no site in the current 6-site repertoire runs the Modern Earthy theme, so this value could not be live-checked. Placeholder copied from Measured Vibrant; verify against a real Modern Earthy production site before relying on it.\nMeasured Vibrant: 17px / 700 / Noto Sans -- Confirmed live 2026-09-09 on chicagotribune.com and orlandosentinel.com (\"Latest Headlines\" section title).\nMorning Call: 21px / 400 / Noto Serif -- Confirmed live 2026-09-09 on mcall.com (\"Latest Headlines\" section title). canoncitydailyrecord.com measured identically (21/400/Noto Serif) but is not currently modeled under any theme mode in MNG Design System’s Brand collection — flagged separately.\nUpdated 2026-09-09 (Karl): Modern Earthy and Morning Call share identical typography (colors aside), so this now matches Morning Call's confirmed live value (21px / 400 / Noto Serif) instead of the earlier Measured Vibrant placeholder.\nRenamed 2026-12-21 (Karl): was font/theme/eyebrow-family; the component is Section Title, not an eyebrow.",
     "scopes": [
      "ALL_SCOPES"
     ]
@@ -2752,14 +2752,14 @@
     ]
    },
    {
-    "name": "font/theme/eyebrow-style",
+    "name": "font/theme/section-title-style",
     "type": "STRING",
     "values": {
      "Bold Coastal": "{font/style/regular}",
      "Modern Earthy": "{font/style/regular}",
      "Measured Vibrant": "{font/style/bold}"
     },
-    "description": "Per-theme eyebrow font style for Figma; pairs with font/theme/eyebrow-weight (see font/style/*).",
+    "description": "Per-theme Section Title font style for Figma; pairs with font/theme/section-title-weight (see font/style/*).\nRenamed 2026-12-21 (Karl): was font/theme/eyebrow-style; the component is Section Title, not an eyebrow.",
     "scopes": [
      "ALL_SCOPES"
     ]

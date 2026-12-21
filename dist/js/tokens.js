@@ -345,9 +345,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "body-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
-        "eyebrow-size": "20px",
-        "eyebrow-weight": 400,
-        "eyebrow-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
+        "section-title-size": "20px",
+        "section-title-weight": 400,
+        "section-title-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "small-headline-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
       }
     }
@@ -371,9 +371,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "body-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
-        "eyebrow-size": "21px",
-        "eyebrow-weight": 400,
-        "eyebrow-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
+        "section-title-size": "21px",
+        "section-title-weight": 400,
+        "section-title-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "small-headline-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
       }
     }
@@ -397,9 +397,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "body-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
-        "eyebrow-size": "17px",
-        "eyebrow-weight": 700,
-        "eyebrow-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
+        "section-title-size": "17px",
+        "section-title-weight": 700,
+        "section-title-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "small-headline-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif"
       }
     }
@@ -424,9 +424,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "body-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
-        "eyebrow-size": "20px",
-        "eyebrow-weight": 400,
-        "eyebrow-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
+        "section-title-size": "20px",
+        "section-title-weight": 400,
+        "section-title-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "small-headline-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
       }
     }
@@ -451,9 +451,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "body-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
-        "eyebrow-size": "20px",
-        "eyebrow-weight": 400,
-        "eyebrow-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
+        "section-title-size": "20px",
+        "section-title-weight": 400,
+        "section-title-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "small-headline-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
       }
     }
@@ -478,9 +478,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "body-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
-        "eyebrow-size": "20px",
-        "eyebrow-weight": 400,
-        "eyebrow-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
+        "section-title-size": "20px",
+        "section-title-weight": 400,
+        "section-title-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "small-headline-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
       }
     }
@@ -505,9 +505,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "body-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
-        "eyebrow-size": "20px",
-        "eyebrow-weight": 400,
-        "eyebrow-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
+        "section-title-size": "20px",
+        "section-title-weight": 400,
+        "section-title-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "small-headline-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
       }
     }
@@ -532,9 +532,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "body-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
-        "eyebrow-size": "20px",
-        "eyebrow-weight": 400,
-        "eyebrow-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
+        "section-title-size": "20px",
+        "section-title-weight": 400,
+        "section-title-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "small-headline-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
       }
     }
@@ -559,9 +559,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "body-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
-        "eyebrow-size": "20px",
-        "eyebrow-weight": 400,
-        "eyebrow-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
+        "section-title-size": "20px",
+        "section-title-weight": 400,
+        "section-title-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "small-headline-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
       }
     }
@@ -586,9 +586,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "body-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
-        "eyebrow-size": "20px",
-        "eyebrow-weight": 400,
-        "eyebrow-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
+        "section-title-size": "20px",
+        "section-title-weight": 400,
+        "section-title-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "small-headline-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
       }
     }
@@ -613,9 +613,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "body-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
-        "eyebrow-size": "20px",
-        "eyebrow-weight": 400,
-        "eyebrow-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
+        "section-title-size": "20px",
+        "section-title-weight": 400,
+        "section-title-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "small-headline-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
       }
     }
@@ -639,9 +639,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "body-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
-        "eyebrow-size": "21px",
-        "eyebrow-weight": 400,
-        "eyebrow-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
+        "section-title-size": "21px",
+        "section-title-weight": 400,
+        "section-title-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "small-headline-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
       }
     }
@@ -665,9 +665,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "body-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
-        "eyebrow-size": "21px",
-        "eyebrow-weight": 400,
-        "eyebrow-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
+        "section-title-size": "21px",
+        "section-title-weight": 400,
+        "section-title-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "small-headline-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
       }
     }
@@ -691,9 +691,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "body-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
-        "eyebrow-size": "21px",
-        "eyebrow-weight": 400,
-        "eyebrow-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
+        "section-title-size": "21px",
+        "section-title-weight": 400,
+        "section-title-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "small-headline-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
       }
     }
@@ -717,9 +717,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "body-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
-        "eyebrow-size": "21px",
-        "eyebrow-weight": 400,
-        "eyebrow-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
+        "section-title-size": "21px",
+        "section-title-weight": 400,
+        "section-title-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "small-headline-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
       }
     }
@@ -743,9 +743,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "body-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
-        "eyebrow-size": "21px",
-        "eyebrow-weight": 400,
-        "eyebrow-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
+        "section-title-size": "21px",
+        "section-title-weight": 400,
+        "section-title-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "small-headline-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
       }
     }
@@ -769,9 +769,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "body-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
-        "eyebrow-size": "17px",
-        "eyebrow-weight": 700,
-        "eyebrow-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
+        "section-title-size": "17px",
+        "section-title-weight": 700,
+        "section-title-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "small-headline-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif"
       }
     }
@@ -796,9 +796,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "body-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
-        "eyebrow-size": "17px",
-        "eyebrow-weight": 700,
-        "eyebrow-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
+        "section-title-size": "17px",
+        "section-title-weight": 700,
+        "section-title-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "small-headline-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif"
       }
     }
@@ -822,9 +822,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "body-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
-        "eyebrow-size": "17px",
-        "eyebrow-weight": 700,
-        "eyebrow-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
+        "section-title-size": "17px",
+        "section-title-weight": 700,
+        "section-title-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "small-headline-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif"
       }
     }
@@ -848,9 +848,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "body-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
-        "eyebrow-size": "17px",
-        "eyebrow-weight": 700,
-        "eyebrow-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
+        "section-title-size": "17px",
+        "section-title-weight": 700,
+        "section-title-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "small-headline-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif"
       }
     }
@@ -874,9 +874,9 @@ export const themes = {
       "theme": {
         "heading-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif",
         "body-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
-        "eyebrow-size": "17px",
-        "eyebrow-weight": 700,
-        "eyebrow-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
+        "section-title-size": "17px",
+        "section-title-weight": 700,
+        "section-title-family": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif",
         "small-headline-family": "\"Noto Serif\", \"Georgia\", \"Times New Roman\", serif"
       }
     }
@@ -2096,10 +2096,10 @@ export const cssVars = {
   "color.theme.tertiary": "var(--mng-color-theme-tertiary)",
   "color.theme.white": "var(--mng-color-theme-white)",
   "font.theme.body-family": "var(--mng-font-theme-body-family)",
-  "font.theme.eyebrow-family": "var(--mng-font-theme-eyebrow-family)",
-  "font.theme.eyebrow-size": "var(--mng-font-theme-eyebrow-size)",
-  "font.theme.eyebrow-weight": "var(--mng-font-theme-eyebrow-weight)",
   "font.theme.heading-family": "var(--mng-font-theme-heading-family)",
+  "font.theme.section-title-family": "var(--mng-font-theme-section-title-family)",
+  "font.theme.section-title-size": "var(--mng-font-theme-section-title-size)",
+  "font.theme.section-title-weight": "var(--mng-font-theme-section-title-weight)",
   "font.theme.small-headline-family": "var(--mng-font-theme-small-headline-family)"
 };
 

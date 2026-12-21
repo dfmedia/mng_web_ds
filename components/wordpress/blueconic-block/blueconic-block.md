@@ -9,12 +9,12 @@ component_key: 82f5635bacf305c14f58abc48d2f3eadf4a3258f
 variants: 3
 tokens: blueconic-block.tokens.json
 skeleton: blueconic-block.html
-exported: 2026-11-25
+exported: 2026-12-21
 ---
 
 # Blueconic Block
 
-> The Blueconic Block (homepage Zone 2; production `.dfm-most-popular-flex-container`): the theme eyebrow title, a primary rule and 10 numbered Blueconic List Items in one column below 640px and two from 640px. Was "Blueconic Block (Most Popular)" (renamed 2026-11-02, Karl). Device values are production's breakpoints.
+> The Blueconic Block (homepage Zone 2; production `.dfm-most-popular-flex-container`): the theme's Section Title, a primary rule and 10 numbered Blueconic List Items in one column below 640px and two from 640px. Was "Blueconic Block (Most Popular)" (renamed 2026-11-02, Karl). Device values are production's breakpoints.
 
 ## Figma
 
@@ -66,9 +66,9 @@ From `blueconic-block.tokens.json`. References point at system tokens (`tokens/c
 | `blueconic-block.base.content-container.background` | `{color.gray.max}` |
 | `blueconic-block.base.content-container.header.background` | `{color.gray.max}` |
 | `blueconic-block.base.content-container.header.title.color` | `{color.theme.primary}` |
-| `blueconic-block.base.content-container.header.title.font-family` | `{font.theme.eyebrow-family}` |
-| `blueconic-block.base.content-container.header.title.font-size` | `{font.theme.eyebrow-size}` |
-| `blueconic-block.base.content-container.header.title.font-weight` | `{font.theme.eyebrow-weight}` |
+| `blueconic-block.base.content-container.header.title.font-family` | `{font.theme.section-title-family}` |
+| `blueconic-block.base.content-container.header.title.font-size` | `{font.theme.section-title-size}` |
+| `blueconic-block.base.content-container.header.title.font-weight` | `{font.theme.section-title-weight}` |
 | `blueconic-block.base.content-container.header.title.letter-spacing` | 0.7px |
 | `blueconic-block.base.content-container.header.title.line-height` | 1.1 |
 | `blueconic-block.base.content-container.list.background` | `{color.gray.max}` |
@@ -91,7 +91,7 @@ From `blueconic-block.tokens.json`. References point at system tokens (`tokens/c
 | `blueconic-block.device-1040px.content-container.list.padding-top` | 13.28px |
 | `blueconic-block.device-1040px.content-container.list.1st-column.blueconic-list-item.height` | 60px |
 | `blueconic-block.device-1040px.content-container.list.1st-column.blueconic-list-item.width` | 459.38px |
-| `blueconic-block.device-1040px.content-container.list.2nd-column.blueconic-list-item.height` | 60px |
+| `blueconic-block.device-1040px.content-container.list.2nd-column.blueconic-list-item.height` | 53px |
 | `blueconic-block.device-1040px.content-container.list.2nd-column.blueconic-list-item.width` | 459.38px |
 | `blueconic-block.device-1040px.root.width` | 940px |
 | `blueconic-block.device-xs-639px.content-container.list.padding-bottom` | 11.72px |
@@ -110,10 +110,10 @@ From `blueconic-block.tokens.json`. References point at system tokens (`tokens/c
 
 - **Built raw, as production renders it** (Karl, 2026-11-02): this block is built in Blueconic, a third-party platform we don't control like our WordPress themes, so its values stay as production has them (not rounded to the 4 / 8 grid), with tokens only where a value matches one exactly.
 - **Breakpoints are production's:** `XS (≤639px)` one column (built 340; full width, 340 at a 360px window), `(640–1039px)` two CSS columns (built 748), `(≥1040px)` two columns with the larger list metrics (built 940; 459 + 21.25 + 459 at 1280px). The 1024, 1100 and unused Desktop variants were removed and their template instances moved to the range variants (Karl, 2026-11-02). The block fills its column.
-- **Title:** the theme eyebrow (`font/theme/eyebrow-family`, `-size`, `-weight`: Noto Sans 20 / 400 Bold Coastal, Noto Sans 17 / 700 Measured Vibrant, Noto Serif 21 / 400 Modern Earthy, as production), uppercase, 3.5% letter spacing, 110% line height, `color/theme/primary` (5.5:1 / 6.9:1 / 5.2:1 on `color/gray/max`). Blueconic sets the text ("Most Popular", "Recommended For You").
-- **List:** 2px `color/theme/primary` rule on top (production `border-top`; none on Measured Vibrant). Padding above and below 11.72px below 1040px and 13.28px from 1040px; columns 18.75px / 21.25px apart. These are Bold Coastal's values: production sets them in em of the list's font size (`0.625em` padding, `1em` column gap), which follows the theme's eyebrow size.
+- **Title:** the theme's Section Title tokens (`font/theme/section-title-family`, `-size`, `-weight`: Noto Sans 20 / 400 Bold Coastal, Noto Sans 17 / 700 Measured Vibrant, Noto Serif 21 / 400 Modern Earthy, as production), uppercase, 3.5% letter spacing, 110% line height, `color/theme/primary` (5.5:1 / 6.9:1 / 5.2:1 on `color/gray/max`). Blueconic sets the text ("Most Popular", "Recommended For You").
+- **List:** 2px `color/theme/primary` rule on top (production `border-top`; none on Measured Vibrant). Padding above and below 11.72px below 1040px and 13.28px from 1040px; columns 18.75px / 21.25px apart. These are Bold Coastal's values: production sets them in em of the list's font size (`0.625em` padding, `1em` column gap), which follows the theme's Section Title size.
 - **Items:** 10 Blueconic List Items, 5 per column from 640px, with no gap between them. From 1040px the items are `Device=(≥1040px)`.
-- **Outer space:** production gives the block a top margin of the eyebrow size (20 / 17 / 21px) and, on Bold Coastal, 15px below; the block that holds it sets that space, so it isn't drawn.
+- **Outer space:** production gives the block a top margin of the Section Title size (20 / 17 / 21px) and, on Bold Coastal, 15px below; the block that holds it sets that space, so it isn't drawn.
 
 ## Accessibility
 
@@ -135,7 +135,7 @@ Production Blueconic list (`.landing-three-one .dfm-most-popular-flex-container`
 
 ## Known issues
 
-1. Per theme in production: no rule on Measured Vibrant; list padding and column gap scale with the eyebrow size (Measured Vibrant 9.96 / 15.94px, Modern Earthy 12.30 / 19.69px below 1040px). Figma draws Bold Coastal.
+1. Per theme in production: no rule on Measured Vibrant; list padding and column gap scale with the Section Title size (Measured Vibrant 9.96 / 15.94px, Modern Earthy 12.30 / 19.69px below 1040px). Figma draws Bold Coastal.
 2. CSS columns balance by height in production, so the split isn't always 5 / 5; Figma draws 5 / 5.
 3. Blueconic serves a second template on some sites (orlandosentinel and mcall on 2026-11-02: 14 items in 300×136 cards). It isn't in Figma yet (to-do, Karl).
 4. **Values not bound to a token** (literal in the component tokens): `device-640-1039px` content-container.list gap = 18.75px; `device-1040px` content-container.list gap = 21.25px; `device-xs-639px` content-container.list padding-bottom = 11.72px; `device-640-1039px` content-container.list padding-bottom = 11.72px; `device-1040px` content-container.list padding-bottom = 13.28px; `device-xs-639px` content-container.list padding-top = 11.72px; `device-640-1039px` content-container.list padding-top = 11.72px; `device-1040px` content-container.list padding-top = 13.28px.
@@ -146,4 +146,4 @@ Production Blueconic list (`.landing-three-one .dfm-most-popular-flex-container`
 - `blueconic-block.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-21 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
