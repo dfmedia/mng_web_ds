@@ -9,12 +9,12 @@ component_key: 2b968c2bc17a88146e8c8d8ef37db3dad272e064
 variants: 4
 tokens: section-rail-card-wide.tokens.json
 skeleton: section-rail-card-wide.html
-exported: 2026-11-25
+exported: 2026-12-21
 ---
 
 # Section Rail Card Wide
 
-> A wide section rail (production `.landing-three-one .section-highlight`): Section Title / Eyebrow and Feature + List Content Block. Split from Section Rail Card (Layout = Wide) 2026-11-02 (Karl). Device values are production's breakpoints.
+> A wide section rail (production `.landing-three-one .section-highlight`): Section Title and Feature + List Content Block. Split from Section Rail Card (Layout = Wide) 2026-11-02 (Karl). Device values are production's breakpoints.
 
 ## Figma
 
@@ -43,7 +43,7 @@ Default variant `(≤799px)` (hidden layers marked):
 
 - **Device=(≤799px)** `COMPONENT`: 748×882.75, vertical, gap 20, padding 0/0/0/0, fixed×hug
   - **Header** `FRAME`: 748×32, vertical, gap 4, padding 0/0/0/0, fill×hug
-    - **Section Title / Eyebrow** `INSTANCE`: 748×32, vertical, gap 8, padding 0/0/0/0, fill×hug, instance of Section Title / Eyebrow (Style=Underline)
+    - **Section Title** `INSTANCE`: 748×32, vertical, gap 8, padding 0/0/0/0, fill×hug, instance of Section Title (Style=Underline, Case=All Caps)
   - **Feature + List Content Block** `INSTANCE`: 748×830.75, vertical, gap 16, padding 0/0/0/0, fill×hug, instance of Feature + List Content Block (Device=(≤799px))
 
 ## Component tokens
@@ -54,24 +54,24 @@ From `section-rail-card-wide.tokens.json`. References point at system tokens (`t
 |---|---|
 | `section-rail-card-wide.device-799px.feature-list-content-block.height` | 830.75px |
 | `section-rail-card-wide.device-799px.feature-list-content-block.width` | 748px |
-| `section-rail-card-wide.device-799px.header.section-title-eyebrow.width` | 748px |
+| `section-rail-card-wide.device-799px.header.section-title.width` | 748px |
 | `section-rail-card-wide.device-799px.root.width` | 748px |
 | `section-rail-card-wide.device-m-800-1039px.feature-list-content-block.height` | 478.75px |
 | `section-rail-card-wide.device-m-800-1039px.feature-list-content-block.width` | 520px |
-| `section-rail-card-wide.device-m-800-1039px.header.section-title-eyebrow.width` | 520px |
+| `section-rail-card-wide.device-m-800-1039px.header.section-title.width` | 520px |
 | `section-rail-card-wide.device-m-800-1039px.root.width` | 520px |
 | `section-rail-card-wide.device-l-1040-1279px.feature-list-content-block.height` | 229.75px |
 | `section-rail-card-wide.device-l-1040-1279px.feature-list-content-block.width` | 741.4px |
-| `section-rail-card-wide.device-l-1040-1279px.header.section-title-eyebrow.width` | 741.4px |
+| `section-rail-card-wide.device-l-1040-1279px.header.section-title.width` | 741.4px |
 | `section-rail-card-wide.device-l-1040-1279px.root.width` | 741.4px |
 | `section-rail-card-wide.device-xl-1280px.feature-list-content-block.height` | 229px |
 | `section-rail-card-wide.device-xl-1280px.feature-list-content-block.width` | 940px |
-| `section-rail-card-wide.device-xl-1280px.header.section-title-eyebrow.width` | 940px |
+| `section-rail-card-wide.device-xl-1280px.header.section-title.width` | 940px |
 | `section-rail-card-wide.device-xl-1280px.root.width` | 940px |
 | `section-rail-card-wide.base.feature-list-content-block.icon-color` | #e1a1ff |
 | `section-rail-card-wide.base.header.background` | `{color.gray.max}` |
-| `section-rail-card-wide.base.header.section-title-eyebrow.height` | 32px |
-| `section-rail-card-wide.base.header.section-title-eyebrow.icon-color` | `{color.gray.100}` |
+| `section-rail-card-wide.base.header.section-title.height` | 32px |
+| `section-rail-card-wide.base.header.section-title.icon-color` | `{color.gray.100}` |
 | `section-rail-card-wide.base.root.background` | `{color.gray.max}` |
 | `section-rail-card-wide.base.root.gap` | `{spacing.250}` |
 | `section-rail-card-wide.base.root.padding-bottom` | `{spacing.400}` |
@@ -87,7 +87,7 @@ From `section-rail-card-wide.tokens.json`. References point at system tokens (`t
 
 - **Built raw, as production renders it** (Karl, 2026-11-02, for the Section Rail Cards and Horizontal Feature Card only): the Figma values match production (CSS `.section-highlight`, identical on all 6 review sites; measured on ocregister.com at 1280, 1100, 900 and 700px, fonts checked on chicagotribune.com and mcall.com). Where no token matches a production value, the value stays raw (not rounded to the 4 / 8 grid).
 - **Breakpoints are production's:** `(≤799px)` stacked (built 748; 680 at a 700px window), `M (800–1039px)` (built 520: 60% of the row less 8px), `L (1040–1279px)` (built 741.4: 69.2% less 6px), `XL (≥1280px)` (built 940: 75% less 5px). The card fills its column.
-- **Title:** Section Title / Eyebrow (Style = Underline, with the chevron), 20px (`spacing/250`) to the content.
+- **Title:** Section Title (Style = Underline, with the chevron), 20px (`spacing/250`) to the content.
 - **Bottom space:** from 800px the rail has 32px (`spacing/400`) padding below it (production `padding-bottom: 2em`; the last rail has none); below 800px none (production uses a 32px margin outside).
 - **Content:** Feature + List Content Block with the same Device.
 
@@ -103,7 +103,7 @@ Scope: instances in the Figma file **WordPress Elements** only (other files that
 
 Placed on pages: Homepage ×24.
 
-**Built from:** Section Title / Eyebrow ×4, Feature + List Content Block ×4
+**Built from:** Section Title ×4, Feature + List Content Block ×4
 
 ## Production
 
@@ -111,7 +111,7 @@ Production `.landing-three-one .section-highlight` (homepage section rail beside
 
 ## Known issues
 
-1. The title-to-content gap is 1em of the theme's eyebrow size in production (20 / 17 / 21px); Figma draws Bold Coastal's 20.
+1. The title-to-content gap is 1em of the theme's Section Title size in production (20 / 17 / 21px); Figma draws Bold Coastal's 20.
 2. Per theme in production: the rule colors differ (design-vs-production 16.7).
 3. **Values not bound to a token** (literal in the component tokens): `base` feature-list-content-block icon-color = #e1a1ff.
 
@@ -121,4 +121,4 @@ Production `.landing-three-one .section-highlight` (homepage section rail beside
 - `section-rail-card-wide.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-11-25 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-21 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

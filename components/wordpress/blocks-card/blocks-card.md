@@ -9,7 +9,7 @@ component_key: 12f9d565a5107bd87fbbb91de42b3985cd934ed6
 variants: 3
 tokens: blocks-card.tokens.json
 skeleton: blocks-card.html
-exported: 2026-12-10
+exported: 2026-12-21
 ---
 
 # Blocks Card
@@ -50,7 +50,7 @@ Default variant `Default` (hidden layers marked):
   - **Card Body** `FRAME`: 296×165, vertical, gap 12, padding 16/16/16/16, fill×hug
     - **Headline Container** `FRAME`: 264×78, vertical, gap 8, padding 0/0/0/0, fill×hug
       - **Article Status Badge** `INSTANCE`: 122×23, horizontal, gap 8, padding 0/4/0/4, hug×hug, instance of Article Status Badge (Type=Subscriber), **hidden**
-      - **Article Section Kicker** `INSTANCE`: 135×13, horizontal, gap 0, padding 0/0/0/0, hug×hug, instance of Article Section Kicker ()
+      - **Eyebrow** `INSTANCE`: 135×13, horizontal, gap 0, padding 0/0/0/0, hug×hug, instance of Eyebrow (Style=Kicker 10)
       - **Headline** `TEXT`: 264×57, fill×hug, "Norte fire that destroyed homes in South", Noto Serif Bold 16px
     - **Card Footer** `FRAME`: 264×43, vertical, gap 0, padding 8/0/0/0, fill×hug
       - **Article Author** `INSTANCE`: 84×16, horizontal, gap 0, padding 0/0/0/0, hug×hug, instance of Article Author ()
@@ -81,9 +81,9 @@ From `blocks-card.tokens.json`. References point at system tokens (`tokens/core/
 | `blocks-card.base.card-body.card-footer.article-timestamp.height` | 18px |
 | `blocks-card.base.card-body.card-footer.article-timestamp.width` | 90px |
 | `blocks-card.base.card-body.headline-container.gap` | `{spacing.100}` |
-| `blocks-card.base.card-body.headline-container.article-section-kicker.height` | 13px |
-| `blocks-card.base.card-body.headline-container.article-section-kicker.icon-color` | `{color.theme.primary}` |
-| `blocks-card.base.card-body.headline-container.article-section-kicker.width` | 135px |
+| `blocks-card.base.card-body.headline-container.eyebrow.height` | 13px |
+| `blocks-card.base.card-body.headline-container.eyebrow.icon-color` | `{color.theme.primary}` |
+| `blocks-card.base.card-body.headline-container.eyebrow.width` | 135px |
 | `blocks-card.base.card-body.headline-container.headline.font-family` | `{font.theme.heading-family}` |
 | `blocks-card.base.card-body.headline-container.headline.font-size` | `{font.size.16}` |
 | `blocks-card.base.card-body.headline-container.headline.font-weight` | `{font.weight.bold}` |
@@ -107,7 +107,7 @@ From `blocks-card.tokens.json`. References point at system tokens (`tokens/core/
 No Breakpoint property: one size at every width.
 
 - **Container:** `color/gray/max` fill, 1px `color/gray/500` border, `radius/lg` (8px), clips its content. No shadow at rest.
-- **Content:** 16:9 Article Image Placeholder; Article Section Kicker; headline `Editorial/Titles/CardTertiaryCompact` (Noto Serif Bold 16/18.88, `color/gray/min`), max 5 lines; footer with a 1px `color/gray/500` top border, Article Author with Article Timestamp under it.
+- **Content:** 16:9 Article Image Placeholder; Eyebrow (Kicker 10); headline `Editorial/Titles/CardTertiaryCompact` (Noto Serif Bold 16/18.88, `color/gray/min`), max 5 lines; footer with a 1px `color/gray/500` top border, Article Author with Article Timestamp under it.
 - **Spacing:** 16px (`spacing/200`) body padding; 8px (`spacing/100`) kicker to headline; 12px (`spacing/150`) headline group to footer; 8px (`spacing/100`) above the author.
 - **Width:** fills its column; 16px gaps; 3-up from 800px, 2-up at 640–799px, 1-up below 640px. Built at 296px.
 - **Hover** (the whole card is one link; For You prototype `.card:hover`): border and a 1px outside ring in `color/theme/primary` (CSS `border-color` plus `box-shadow: 0 0 0 1px`), headline `color/theme/primary`. Contrast: theme primary on white passes AA on every site (lowest 4.75:1). Plus `shadow/md` under it (0 4px 8px, `color/gray/black` at 20%; Karl, 2026-11-04): in Figma the Hover variant carries the `shadow/md` effect style, and because a layer takes one effect style the ring is drawn in a detached Hover Sample (ring + `shadow/md`) in the Specifications; in code `box-shadow: 0 0 0 1px <primary>, var(--mng-shadow-md)`.
@@ -127,7 +127,7 @@ No Breakpoint property: one size at every width.
 Scope: instances in the Figma file **WordPress Elements** only (other files that use the library are not counted). Total: **0**.
 
 
-**Built from:** Article Image Placeholder ×3, Article Section Kicker ×3, Article Author ×3, Article Timestamp ×3, Gallery Icon Badge ×3
+**Built from:** Article Image Placeholder ×3, Eyebrow ×3, Article Author ×3, Article Timestamp ×3, Gallery Icon Badge ×3
 
 ## Production
 
@@ -144,4 +144,4 @@ New: the For You tab (prototype `.card`). Production's homepage card hover only 
 - `blocks-card.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-10 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-21 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

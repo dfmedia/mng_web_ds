@@ -76,8 +76,8 @@ def figma_ref(v):
     p = name.split('/')
     if col == 'Type Primitives' and p[:2] == ['font', 'style']:
         p = ['font', 'weight', p[2]]
-    if col == 'Typography Theme' and p[-1] == 'eyebrow-style':
-        p[-1] = 'eyebrow-weight'
+    if col == 'Typography Theme' and p[-1] == 'section-title-style':
+        p[-1] = 'section-title-weight'
     if col == 'Typeography Tokens' and p[0] == 'Shared':
         p = [slug(x) for x in p]
     if col == 'Typeography Tokens' and p[0] == 'Editorial' and len(p) == 4:

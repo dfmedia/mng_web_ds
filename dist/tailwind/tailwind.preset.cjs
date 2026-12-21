@@ -80,11 +80,11 @@ module.exports = {
         "theme-body": [
           "var(--mng-font-theme-body-family)"
         ],
-        "theme-eyebrow": [
-          "var(--mng-font-theme-eyebrow-family)"
-        ],
         "theme-heading": [
           "var(--mng-font-theme-heading-family)"
+        ],
+        "theme-section-title": [
+          "var(--mng-font-theme-section-title-family)"
         ],
         "theme-small-headline": [
           "var(--mng-font-theme-small-headline-family)"

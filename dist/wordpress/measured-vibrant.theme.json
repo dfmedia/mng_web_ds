@@ -210,8 +210,8 @@
           "fontFamily": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
         },
         {
-          "slug": "eyebrow",
-          "name": "Eyebrow",
+          "slug": "section-title",
+          "name": "Section Title",
           "fontFamily": "\"Noto Sans\", \"Helvetica Neue\", \"Arial\", sans-serif"
         },
         {
@@ -434,8 +434,8 @@
         "extrabold": "800"
       },
       "font-theme": {
-        "eyebrow-size": "17px",
-        "eyebrow-weight": "700"
+        "section-title-size": "17px",
+        "section-title-weight": "700"
       }
     }
   }

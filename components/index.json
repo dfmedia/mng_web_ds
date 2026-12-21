@@ -93,9 +93,9 @@
         "set": "Button Linkstyle"
       },
       "variants": 30,
-      "instances": 349,
+      "instances": 353,
       "knownIssues": 1,
-      "exported": "2026-12-18"
+      "exported": "2026-12-21"
     },
     {
       "slug": "button-primary",
@@ -594,6 +594,22 @@
       "exported": "2026-11-25"
     },
     {
+      "slug": "eyebrow",
+      "name": "Eyebrow",
+      "group": "in-line-content",
+      "layer": "core",
+      "path": "components/core/eyebrow/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7977:33886",
+        "set": "Eyebrow"
+      },
+      "variants": 4,
+      "instances": 7,
+      "knownIssues": 1,
+      "exported": "2026-12-21"
+    },
+    {
       "slug": "inline-message-dashsubsnonsub",
       "name": "InLineMessage: DashSubsNonSub (non-subscriber CTA panel)",
       "group": "in-line-content",
@@ -738,22 +754,6 @@
       "exported": "2026-11-25"
     },
     {
-      "slug": "article-section-kicker",
-      "name": "Article Section Kicker",
-      "group": "article-parts",
-      "layer": "wordpress",
-      "path": "components/wordpress/article-section-kicker/",
-      "figma": {
-        "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
-        "node": "3609:39112",
-        "set": "Article Section Kicker"
-      },
-      "variants": 1,
-      "instances": 44,
-      "knownIssues": 1,
-      "exported": "2026-11-25"
-    },
-    {
       "slug": "article-status-badge",
       "name": "Article Status Badge",
       "group": "article-parts",
@@ -847,7 +847,7 @@
       "variants": 9,
       "instances": 0,
       "knownIssues": 1,
-      "exported": "2026-12-10"
+      "exported": "2026-12-21"
     },
     {
       "slug": "blocks-card",
@@ -863,7 +863,7 @@
       "variants": 3,
       "instances": 0,
       "knownIssues": 2,
-      "exported": "2026-12-10"
+      "exported": "2026-12-21"
     },
     {
       "slug": "blocks-footer",
@@ -895,7 +895,7 @@
       "variants": 12,
       "instances": 0,
       "knownIssues": 2,
-      "exported": "2026-12-10"
+      "exported": "2026-12-21"
     },
     {
       "slug": "button-save",
@@ -1071,7 +1071,7 @@
       "variants": 3,
       "instances": 6,
       "knownIssues": 4,
-      "exported": "2026-11-25"
+      "exported": "2026-12-21"
     },
     {
       "slug": "blueconic-list-item",
@@ -1151,7 +1151,7 @@
       "variants": 3,
       "instances": 11,
       "knownIssues": 4,
-      "exported": "2026-11-25"
+      "exported": "2026-12-21"
     },
     {
       "slug": "latest-headlines-list-item",
@@ -1199,7 +1199,7 @@
       "variants": 5,
       "instances": 6,
       "knownIssues": 4,
-      "exported": "2026-11-25"
+      "exported": "2026-12-21"
     },
     {
       "slug": "section-rail-card-narrow",
@@ -1215,7 +1215,7 @@
       "variants": 2,
       "instances": 30,
       "knownIssues": 4,
-      "exported": "2026-11-25"
+      "exported": "2026-12-21"
     },
     {
       "slug": "section-rail-card-wide",
@@ -1231,23 +1231,23 @@
       "variants": 4,
       "instances": 24,
       "knownIssues": 3,
-      "exported": "2026-11-25"
+      "exported": "2026-12-21"
     },
     {
-      "slug": "section-title-eyebrow",
-      "name": "Section Title / Eyebrow",
+      "slug": "section-title",
+      "name": "Section Title",
       "group": "homepage",
       "layer": "wordpress",
-      "path": "components/wordpress/section-title-eyebrow/",
+      "path": "components/wordpress/section-title/",
       "figma": {
         "fileKey": "b1iZxkFwtAYq9rElmnCAzd",
         "node": "3333:42278",
-        "set": "Section Title / Eyebrow"
+        "set": "Section Title"
       },
-      "variants": 2,
+      "variants": 4,
       "instances": 96,
       "knownIssues": 2,
-      "exported": "2026-11-25"
+      "exported": "2026-12-21"
     },
     {
       "slug": "show-more-affordance",
