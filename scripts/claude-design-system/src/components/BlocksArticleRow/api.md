@@ -24,4 +24,4 @@ h('div', { style: { display: 'flex', flexDirection: 'column', gap: 'var(--mng-sp
 | `headingLevel` | 1–6 | `3` |
 | `galleryLabel` | badge's accessible name; `null` = decorative | `'Photo gallery'` |
 
-Nested components: `ArticleSectionKicker`, `ArticleAuthor`, `ArticleTimestamp` (side by side, 12px apart), `GalleryIconBadge` (Large on the 220px image, 5px in; Small on the 90px image, 3.75px right / 5px bottom) and the runtime `ArticleImage`.
+Nested components: `Eyebrow` (Kicker 10), `ArticleAuthor`, `ArticleTimestamp` (side by side, 12px apart), `GalleryIconBadge` (Large on the 220px image, 5px in; Small on the 90px image, 3.75px right / 5px bottom) and the runtime `ArticleImage`.

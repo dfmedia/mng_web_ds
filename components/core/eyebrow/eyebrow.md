@@ -46,7 +46,7 @@ exported: 2026-12-21
 Default variant `Kicker 10` (hidden layers marked):
 
 - **Style=Kicker 10** `COMPONENT`: 135×13, horizontal, gap 0, padding 0/0/0/0, hug×hug
-  - **Section** `TEXT`: 135×13, hug×hug, "Crime and Public Safety", Noto Sans Bold 10px
+  - **Text** `TEXT`: 135×13, hug×hug, "Crime and Public Safety", Noto Sans Bold 10px
 
 ## Component tokens
 
@@ -60,20 +60,20 @@ From `eyebrow.tokens.json`. References point at system tokens (`tokens/core/`, `
 | `eyebrow.style-band.root.padding-right` | `{spacing.050}` |
 | `eyebrow.style-band.root.padding-top` | `{spacing.050}` |
 | `eyebrow.style-band.root.width` | 308px |
-| `eyebrow.style-band.section.color` | `{color.gray.min}` |
-| `eyebrow.style-band.section.font-size` | `{font.size.12}` |
-| `eyebrow.style-band.section.line-height` | 16px |
-| `eyebrow.style-kicker-10.section.color` | `{color.theme.primary}` |
-| `eyebrow.style-kicker-10.section.font-size` | `{font.size.10}` |
-| `eyebrow.style-kicker-10.section.line-height` | 12.5px |
-| `eyebrow.style-kicker-12.section.color` | `{color.theme.primary}` |
-| `eyebrow.style-kicker-12.section.font-size` | `{font.size.12}` |
-| `eyebrow.style-kicker-12.section.line-height` | 12.5px |
-| `eyebrow.style-label.section.color` | `{color.gray.200}` |
-| `eyebrow.style-label.section.font-size` | `{font.size.15}` |
-| `eyebrow.style-label.section.line-height` | 24px |
-| `eyebrow.base.section.font-family` | `{font.family.noto-sans}` |
-| `eyebrow.base.section.font-weight` | `{font.weight.bold}` |
+| `eyebrow.style-band.text.color` | `{color.gray.min}` |
+| `eyebrow.style-band.text.font-size` | `{font.size.12}` |
+| `eyebrow.style-band.text.line-height` | 16px |
+| `eyebrow.style-kicker-10.text.color` | `{color.theme.primary}` |
+| `eyebrow.style-kicker-10.text.font-size` | `{font.size.10}` |
+| `eyebrow.style-kicker-10.text.line-height` | 12.5px |
+| `eyebrow.style-kicker-12.text.color` | `{color.theme.primary}` |
+| `eyebrow.style-kicker-12.text.font-size` | `{font.size.12}` |
+| `eyebrow.style-kicker-12.text.line-height` | 12.5px |
+| `eyebrow.style-label.text.color` | `{color.gray.200}` |
+| `eyebrow.style-label.text.font-size` | `{font.size.15}` |
+| `eyebrow.style-label.text.line-height` | 24px |
+| `eyebrow.base.text.font-family` | `{font.family.noto-sans}` |
+| `eyebrow.base.text.font-weight` | `{font.weight.bold}` |
 
 ## Behavior and breakpoints
 

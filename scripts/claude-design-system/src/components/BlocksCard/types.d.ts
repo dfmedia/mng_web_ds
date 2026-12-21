@@ -3,7 +3,7 @@ export interface BlocksCardProps extends React.HTMLAttributes<HTMLElement> {
   state?: 'Default' | 'Hover' | 'Focus';
   /** Figma "Show Gallery Icon": Gallery Icon Badge (Size=Large) on the image's bottom-right corner. Default true. */
   showGalleryIcon?: boolean;
-  /** Article Section Kicker text. Default 'Crime and Public Safety'. */
+  /** Eyebrow (Kicker 10) text. Default 'Crime and Public Safety'. */
   section?: React.ReactNode;
   /** Headline (max 5 lines). Default 'Norte fire that destroyed homes in South Orange County is at 80% containment'. */
   headline?: React.ReactNode;

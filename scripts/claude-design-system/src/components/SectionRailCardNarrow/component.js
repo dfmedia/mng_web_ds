@@ -1,5 +1,5 @@
 /* Section Rail Card Narrow (WordPress Elements, Homepage, 3352:22067): a narrow section rail (production
-   `.landing-four-up .section-highlight`), built raw in production's values (Karl, 2026-11-02): Section Title / Eyebrow
+   `.landing-four-up .section-highlight`), built raw in production's values (Karl, 2026-11-02): Section Title
    (Underline, with the chevron), the 1Col Article Card lead and Headline List Items 16px apart, the last with Rule = None.
    Device values are production's breakpoint: (≤799px) the lead has a rule under it, (≥800px) it doesn't. */
 var SECTION_RAIL_NARROW_SAMPLE = [
@@ -17,7 +17,7 @@ function SectionRailCardNarrow(props) {
   });
   return h('div', root,
     h('div', { className: 'mngds-section-rail-card-narrow__header' },
-      h(SectionTitleEyebrow, { chevron: true, title: props.title != null ? props.title : 'Section Title', href: props.href,
+      h(SectionTitle, { chevron: true, title: props.title != null ? props.title : 'Section Title', href: props.href,
         className: 'mngds-section-rail-card-narrow__title' })),
     h(OneColArticleCard, Object.assign({ headingLevel: props.headingLevel }, props.lead, { style: 'Standard',
       className: cx('mngds-section-rail-card-narrow__lead', props.lead && props.lead.className) })),

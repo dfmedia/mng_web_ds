@@ -1,6 +1,6 @@
 /* Blocks Card (WordPress Elements, Homepage, 3663:31072). State = Default / Hover / Focus; Show Gallery Icon.
    The whole card is one link (root <a> when `href` is given). 16:9 image (ArticleImage placeholder when no `image`),
-   then the body: Article Section Kicker + headline (Editorial/Titles/CardTertiaryCompact, max 5 lines), and a footer
+   then the body: Eyebrow (Kicker 10) + headline (Editorial/Titles/CardTertiaryCompact, max 5 lines), and a footer
    with Article Author over Article Timestamp. Body is space-between so footers line up in a row of cards. */
 function BlocksCard(props) {
   /* Figma Show Subscriber Badge (2026-12-10, Karl, option A): the Article Status Badge above the kicker. Off by default. */
@@ -21,7 +21,7 @@ function BlocksCard(props) {
     h('div', { className: 'mngds-blocks-card__body' },
       h('div', { className: 'mngds-blocks-card__headline-container' },
         badgeType ? h(ArticleStatusBadge, { type: badgeType, label: props.badgeLabel, className: 'mngds-blocks-card__status-badge' }) : null,
-        h(ArticleSectionKicker, { section: props.section != null ? props.section : 'Crime and Public Safety' }),
+        h(Eyebrow, { text: props.section != null ? props.section : 'Crime and Public Safety' }),
         h(HL, { className: 'mngds-blocks-card__headline' },
           props.headline != null ? props.headline : 'Norte fire that destroyed homes in South Orange County is at 80% containment')),
       h('div', { className: 'mngds-blocks-card__footer' },

@@ -16,7 +16,7 @@ function BlocksLeadArticleCard(props) {
 
   var headlineGroup = h('div', { className: 'mngds-blocks-lead-article-card__headline-group' },
     badgeType ? h(ArticleStatusBadge, { type: badgeType, label: props.badgeLabel, className: 'mngds-blocks-lead-article-card__status-badge' }) : null,
-    h(ArticleSectionKicker, { section: props.section != null ? props.section : 'Crime and Public Safety' }),
+    h(Eyebrow, { text: props.section != null ? props.section : 'Crime and Public Safety' }),
     h(HL, { className: 'mngds-blocks-lead-article-card__headline' }, link));
   var excerpt = h('p', { className: 'mngds-blocks-lead-article-card__excerpt' },
     props.excerpt != null ? props.excerpt : 'The Norte Fire broke out in the area of Portico Del Norte in San Clemente shortly after 11:30 a.m. on Friday. Oct. 16.');

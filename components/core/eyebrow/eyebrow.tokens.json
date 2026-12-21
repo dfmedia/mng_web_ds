@@ -80,7 +80,7 @@
           }
         }
       },
-      "section": {
+      "text": {
         "color": {
           "$type": "color",
           "$value": "{color.gray.min}",
@@ -113,7 +113,7 @@
       }
     },
     "style-kicker-10": {
-      "section": {
+      "text": {
         "color": {
           "$type": "color",
           "$value": "{color.theme.primary}",
@@ -146,7 +146,7 @@
       }
     },
     "style-kicker-12": {
-      "section": {
+      "text": {
         "color": {
           "$type": "color",
           "$value": "{color.theme.primary}",
@@ -179,7 +179,7 @@
       }
     },
     "style-label": {
-      "section": {
+      "text": {
         "color": {
           "$type": "color",
           "$value": "{color.gray.200}",
@@ -212,7 +212,7 @@
       }
     },
     "base": {
-      "section": {
+      "text": {
         "font-family": {
           "$type": "fontFamily",
           "$value": "{font.family.noto-sans}",

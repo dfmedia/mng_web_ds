@@ -1,6 +1,6 @@
 /* Blueconic Block (WordPress Elements, Homepage, 3352:20526): the homepage Zone 2 Blueconic list ("Most Popular",
    "Recommended For You"), built raw in production's values (a Blueconic block; Karl 2026-11-02). Was "Blueconic Block
-   (Most Popular)". The theme eyebrow title in color/theme/primary, a 2px primary rule, then 10 numbered Blueconic List
+   (Most Popular)". The theme's Section Title type in color/theme/primary, a 2px primary rule, then 10 numbered Blueconic List
    Items: one column at XS (639px and below), two CSS columns from 640px, larger list metrics from 1040px. Fills its column. */
 var BLUECONIC_SAMPLE = [
   'Dear Abby: My clothes make her cry, and I feel like I can’t win',

@@ -21,4 +21,4 @@ h(LatestHeadlines, {
 | `showNewsletter`, `newsletter` | Newsletter Signup at the end (anonymous view), or your own node in its place | `true` |
 | `headingLevel` | heading level of the item headlines | `3` |
 
-Renders a `div`: the title (`h2`, Section Title / Eyebrow) and a `ul` with one `li` per item.
+Renders a `div`: the title (`h2`, Section Title) and a `ul` with one `li` per item.

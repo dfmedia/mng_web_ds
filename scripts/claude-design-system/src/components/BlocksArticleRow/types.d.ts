@@ -6,7 +6,7 @@ export interface BlocksArticleRowProps extends React.HTMLAttributes<HTMLElement>
   device?: 'Mobile' | 'Tablet' | 'Desktop';
   /** Figma "Show Gallery Icon": Gallery Icon Badge on the image's bottom-right corner. Default true. */
   showGalleryIcon?: boolean;
-  /** Article Section Kicker text. Default 'Transportation'. */
+  /** Eyebrow (Kicker 10) text. Default 'Transportation'. */
   section?: React.ReactNode;
   /** Headline (not clamped). Default 'Plans to address cracks, compromised cliff along PCH at Crystal Cove outlined'. */
   headline?: React.ReactNode;

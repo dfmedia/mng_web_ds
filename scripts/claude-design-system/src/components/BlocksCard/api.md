@@ -22,4 +22,4 @@ h('div', { style: { display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap:
 | `headingLevel` | 1–6 | `3` |
 | `galleryLabel` | badge's accessible name; `null` = decorative | `'Photo gallery'` |
 
-Nested components: `ArticleSectionKicker`, `ArticleAuthor`, `ArticleTimestamp`, `GalleryIconBadge` (Large, 5px in from the image's bottom-right corner) and the runtime `ArticleImage`. The body is space-between, so cards stretched to the same height in a grid row keep their footers aligned.
+Nested components: `Eyebrow` (Kicker 10), `ArticleAuthor`, `ArticleTimestamp`, `GalleryIconBadge` (Large, 5px in from the image's bottom-right corner) and the runtime `ArticleImage`. The body is space-between, so cards stretched to the same height in a grid row keep their footers aligned.

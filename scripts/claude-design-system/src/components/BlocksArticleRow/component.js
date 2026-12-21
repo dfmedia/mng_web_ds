@@ -1,6 +1,6 @@
 /* Blocks Article Row (WordPress Elements, Homepage, 3663:31214). State = Default / Hover / Focus x Device = Mobile / Tablet / Desktop;
    Show Gallery Icon. The whole row is one link (root <a> when `href` is given). Image pinned top-left (Tablet/Desktop: 220px wide,
-   filling the row height, min 132; Mobile: 90x54), then the body: Article Section Kicker + headline
+   filling the row height, min 132; Mobile: 90x54), then the body: Eyebrow (Kicker 10) + headline
    (Editorial/Titles/CardTertiaryCompact, not clamped) and a footer with Article Author and Article Timestamp side by side. */
 function BlocksArticleRow(props) {
   /* Figma Show Subscriber Badge (2026-12-10, Karl, option A): the Article Status Badge above the kicker. Off by default. */
@@ -22,7 +22,7 @@ function BlocksArticleRow(props) {
     h('div', { className: 'mngds-blocks-article-row__body' },
       h('div', { className: 'mngds-blocks-article-row__headline-container' },
         badgeType ? h(ArticleStatusBadge, { type: badgeType, label: props.badgeLabel, className: 'mngds-blocks-article-row__status-badge' }) : null,
-        h(ArticleSectionKicker, { section: props.section != null ? props.section : 'Transportation' }),
+        h(Eyebrow, { text: props.section != null ? props.section : 'Transportation' }),
         h(HL, { className: 'mngds-blocks-article-row__headline' },
           props.headline != null ? props.headline : 'Plans to address cracks, compromised cliff along PCH at Crystal Cove outlined')),
       h('div', { className: 'mngds-blocks-article-row__footer' },

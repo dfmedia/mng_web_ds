@@ -1,5 +1,5 @@
 /* Section Rail Card Wide (WordPress Elements, Homepage, 3709:43975): a wide section rail (production
-   `.landing-three-one .section-highlight`), built raw in production's values (Karl, 2026-11-02): Section Title / Eyebrow
+   `.landing-three-one .section-highlight`), built raw in production's values (Karl, 2026-11-02): Section Title
    (Underline, with the chevron), 20px (spacing/250), then Feature + List Content Block with the same Device.
    From 800px the rail has 32px (spacing/400) below it. Device values are production's breakpoints. */
 function SectionRailCardWide(props) {
@@ -12,7 +12,7 @@ function SectionRailCardWide(props) {
   });
   return h('div', root,
     h('div', { className: 'mngds-section-rail-card-wide__header' },
-      h(SectionTitleEyebrow, { chevron: true, title: props.title != null ? props.title : 'Section Title', href: props.href,
+      h(SectionTitle, { chevron: true, title: props.title != null ? props.title : 'Section Title', href: props.href,
         className: 'mngds-section-rail-card-wide__title' })),
     h(FeatureListContentBlock, { device: figmaDevice, feature: props.feature, items: props.items, headingLevel: props.headingLevel }));
 }

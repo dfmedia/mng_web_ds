@@ -21,4 +21,4 @@ h(SectionRailCardNarrow, {
 | `items` | `[{ headline, href, target }]`; the last has no rule | 3 Figma samples |
 | `headingLevel` | heading level of the lead and list headlines | `3` |
 
-Renders a `div`: the title (`h2`, Section Title / Eyebrow), the lead `article` and a `ul` of Headline List Items.
+Renders a `div`: the title (`h2`, Section Title), the lead `article` and a `ul` of Headline List Items.

@@ -20,4 +20,4 @@ h(PhotosBlock, {
 | `showMoreLabel`, `showMoreHref`, `onShowMore` | the Show More Affordance | `'Show More Photos'` |
 | `headingLevel` | heading level of the lead and thumbnail headlines | `3` |
 
-Renders a `section`: the title (`h2`, Section Title / Eyebrow), the lead and a `ul` of thumbnails, then Show More Affordance.
+Renders a `section`: the title (`h2`, Section Title), the lead and a `ul` of thumbnails, then Show More Affordance.

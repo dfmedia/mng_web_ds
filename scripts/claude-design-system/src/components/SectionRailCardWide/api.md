@@ -18,4 +18,4 @@ h(SectionRailCardWide, {
 | `items` | `[{ headline, href, target }]` | 3 Figma samples |
 | `headingLevel` | heading level of the feature and list headlines | `3` |
 
-Renders a `div`: the title (`h2`, Section Title / Eyebrow), then Feature + List Content Block.
+Renders a `div`: the title (`h2`, Section Title), then Feature + List Content Block.

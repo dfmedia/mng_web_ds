@@ -1,5 +1,5 @@
 /* Latest Headlines (WordPress Elements, Homepage, 3476:62396): the Zone 1 Latest Headlines rail, built to match production
-   (`.busy .headline-list`, Karl 2026-10-30). Section Title / Eyebrow (Underline, no chevron), then a ul of Latest Headlines
+   (`.busy .headline-list`, Karl 2026-10-30). Section Title (Underline, no chevron), then a ul of Latest Headlines
    List Items (First, Standard..., Sponsored) and Newsletter Signup, 12px (spacing/150) apart. Title to the first item is
    16px (spacing/200). One column at every width; Device only sets production's XS cap (540px, centered).
    Device values are production's breakpoints for this list: XS (639px and below), S (640-799px), (≥800px) (the side column
@@ -37,7 +37,7 @@ function LatestHeadlines(props) {
   }
   return h('div', root,
     h('div', { className: 'mngds-latest-headlines__header' },
-      h(SectionTitleEyebrow, { chevron: false, title: props.title != null ? props.title : 'Latest Headlines', href: props.href,
+      h(SectionTitle, { chevron: false, title: props.title != null ? props.title : 'Latest Headlines', href: props.href,
         className: 'mngds-latest-headlines__title' })),
     h('ul', { className: 'mngds-latest-headlines__list' }, lis));
 }

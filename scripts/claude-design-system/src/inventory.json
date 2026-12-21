@@ -33,7 +33,7 @@
      "note": "Its colors are already here as the Tributes colors (mng-color-tributes-*); the obituary pages aren't a theme here yet."
     },
     {
-     "name": "Typography: families, sizes, weights, Editorial styles, per-theme roles and eyebrow",
+     "name": "Typography: families, sizes, weights, Editorial styles, per-theme roles and Section Title type",
      "where": "Main file, Type Primitives, Typography Tokens, Typography Theme",
      "status": "In system",
      "note": "No italics and no Black weight.",
@@ -359,6 +359,14 @@
      "component": "StatusNotice"
     },
     {
+     "name": "Eyebrow (was Article Section Kicker)",
+     "where": "Eyebrow (proposal) | 2026.12.21, 7977:33886",
+     "status": "In system",
+     "note": "Moved from WordPress Elements to the main library 2026-12-21 (Karl). Style: Kicker 10 (the old kicker), Kicker 12, Band, Label.",
+     "updated": "2026-12-21",
+     "component": "Eyebrow"
+    },
+    {
      "name": "Error banner",
      "where": "In-Line Content Containers, 7654:792 (16 variants; retired in Figma 2026-12-09)",
      "status": "In system",
@@ -622,11 +630,12 @@
      "component": "TabNavItem"
     },
     {
-     "name": "Section Title / Eyebrow",
+     "name": "Section Title (was Section Title / Eyebrow)",
      "where": "Homepage, 3333:42278",
      "status": "In system",
-     "updated": "2026-12-10",
-     "component": "SectionTitleEyebrow"
+     "updated": "2026-12-21",
+     "component": "SectionTitle",
+     "note": "Renamed 2026-12-21 (Karl): Title text property and Case (All Caps, Title Case) added; the type tokens are font/theme/section-title-*."
     },
     {
      "name": "Blocks Card",
@@ -663,13 +672,6 @@
      "status": "In system",
      "updated": "2026-10-29",
      "component": "GalleryIconBadge"
-    },
-    {
-     "name": "Article Section Kicker",
-     "where": "Homepage, 3609:39112",
-     "status": "In system",
-     "updated": "2026-10-29",
-     "component": "ArticleSectionKicker"
     },
     {
      "name": "Article Author",

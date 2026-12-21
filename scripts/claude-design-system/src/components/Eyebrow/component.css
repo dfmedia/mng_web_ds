@@ -1,0 +1,32 @@
+.mngds-eyebrow {
+  display: block; box-sizing: border-box; margin: 0; padding: 0; width: max-content; max-width: 100%;
+  font-family: var(--mng-eyebrow-base-text-font-family);
+  font-weight: var(--mng-eyebrow-base-text-font-weight);
+  letter-spacing: 0; text-transform: uppercase; text-align: left;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.mngds-eyebrow--kicker-10 {
+  font-size: var(--mng-eyebrow-style-kicker-10-text-font-size);
+  line-height: var(--mng-eyebrow-style-kicker-10-text-line-height);
+  color: var(--mng-eyebrow-style-kicker-10-text-color);
+}
+.mngds-eyebrow--kicker-12 {
+  font-size: var(--mng-eyebrow-style-kicker-12-text-font-size);
+  line-height: var(--mng-eyebrow-style-kicker-12-text-line-height);
+  color: var(--mng-eyebrow-style-kicker-12-text-color);
+}
+/* Band fills its container (Figma draws it 308px wide, eyebrow.style-band.root.width; the spec says it fills). */
+.mngds-eyebrow--band {
+  width: 100%; max-width: none;
+  padding: var(--mng-eyebrow-style-band-root-padding-top) var(--mng-eyebrow-style-band-root-padding-right)
+           var(--mng-eyebrow-style-band-root-padding-bottom) var(--mng-eyebrow-style-band-root-padding-left);
+  background: var(--mng-eyebrow-style-band-root-background);
+  font-size: var(--mng-eyebrow-style-band-text-font-size);
+  line-height: var(--mng-eyebrow-style-band-text-line-height);
+  color: var(--mng-eyebrow-style-band-text-color);
+}
+.mngds-eyebrow--label {
+  font-size: var(--mng-eyebrow-style-label-text-font-size);
+  line-height: var(--mng-eyebrow-style-label-text-line-height);
+  color: var(--mng-eyebrow-style-label-text-color);
+}

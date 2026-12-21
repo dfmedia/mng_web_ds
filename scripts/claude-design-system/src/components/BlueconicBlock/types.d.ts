@@ -17,5 +17,5 @@ export interface BlueconicBlockProps extends React.HTMLAttributes<HTMLElement> {
   /** Title element. Default 'h2'. */
   headingLevel?: 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6';
 }
-/** The homepage Zone 2 Blueconic list: eyebrow title, primary rule and 10 numbered headlines. Fills its column. */
+/** The homepage Zone 2 Blueconic list: Section Title type, primary rule and 10 numbered headlines. Fills its column. */
 export declare function BlueconicBlock(props: BlueconicBlockProps): React.ReactElement;

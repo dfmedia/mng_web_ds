@@ -7,7 +7,7 @@ export interface BlocksLeadArticleCardProps extends React.HTMLAttributes<HTMLDiv
   device?: 'Mobile' | 'Tablet' | 'Desktop';
   /** Figma Gallery. Image (default) or Slideshow (the Zone 1 Slideshow replaces the image). */
   gallery?: 'Image' | 'Slideshow';
-  /** Article Section Kicker text. Default 'Crime and Public Safety'. */
+  /** Eyebrow (Kicker 10) text. Default 'Crime and Public Safety'. */
   section?: React.ReactNode;
   /** Headline. Default 'Norte fire that destroyed homes in South Orange County is at 80% containment'. */
   headline?: React.ReactNode;

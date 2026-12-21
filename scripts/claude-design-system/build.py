@@ -25,6 +25,9 @@ SRC = HERE / "src"
 
 TITLE = "MNG Web Design System"
 NAMESPACE = "mng_web_design_system"   # README "Names": code identifiers use mng_web_design_system
+# Components renamed in Figma: the old identifier stays on the namespace as an alias (2026-12-21, Karl:
+# Section Title / Eyebrow -> Section Title; Article Section Kicker -> Eyebrow, its `section` prop -> `text`).
+RENAMED = {"SectionTitleEyebrow": "SectionTitle", "ArticleSectionKicker": "Eyebrow"}
 
 THEMES = [  # first = default (Bold Coastal); per-site themes come later (max 8 themes in the type)
     ("bold-coastal", "Bold Coastal"),
@@ -59,6 +62,7 @@ COMPONENTS = [
     ("message-box", "MessageBox", "Message box", "Core"),
     ("inline-panel", "InLinePanel", "InLine Panel", "Core"),
     ("status-notice", "StatusNotice", "Status Notice", "Core"),
+    ("eyebrow", "Eyebrow", "Eyebrow", "Core"),
     ("error-banner", "ErrorBanner", "Error banner", "Core"),
     ("scroll-indicator", "ScrollIndicator", "Scroll indicator", "Core"),
     ("regiwall", "Regiwall", "Regiwall", "Core"),
@@ -86,13 +90,12 @@ COMPONENTS = [
     # WordPress Elements
     ("tab-nav", "TabNav", "Tab Nav", "WordPress Elements"),
     ("tab-nav-item", "TabNavItem", "Tab Nav Item", "WordPress Elements"),
-    ("section-title-eyebrow", "SectionTitleEyebrow", "Section Title / Eyebrow", "WordPress Elements"),
+    ("section-title", "SectionTitle", "Section Title", "WordPress Elements"),
     ("blocks-card", "BlocksCard", "Blocks Card", "WordPress Elements"),
     ("blocks-article-row", "BlocksArticleRow", "Blocks Article Row", "WordPress Elements"),
     ("blocks-lead-article-card", "BlocksLeadArticleCard", "Blocks Lead Article Card", "WordPress Elements"),
     ("zone-1-slideshow", "Zone1Slideshow", "Zone 1 Slideshow", "WordPress Elements"),
     ("gallery-icon-badge", "GalleryIconBadge", "Gallery Icon Badge", "WordPress Elements"),
-    ("article-section-kicker", "ArticleSectionKicker", "Article Section Kicker", "WordPress Elements"),
     ("article-author", "ArticleAuthor", "Article Author", "WordPress Elements"),
     ("article-timestamp", "ArticleTimestamp", "Article Timestamp", "WordPress Elements"),
     ("show-more-affordance", "ShowMoreAffordance", "Show More Affordance", "WordPress Elements"),
@@ -338,7 +341,7 @@ def build_tokens(notes):
             return re.fullmatch(r"\{font\.family\.([a-z\-]+)\}", inner).group(1)
         m = re.fullmatch(r"\{font\.family\.([a-z\-]+)\}", ref)
         return m.group(1)
-    roles = ["heading-family", "body-family", "small-headline-family", "eyebrow-family"]
+    roles = ["heading-family", "body-family", "small-headline-family", "section-title-family"]
     families = dict(fam)  # noto-sans, noto-serif
     role_map = {}
     for r in roles:
@@ -474,10 +477,10 @@ def tokens_css(tokens):
 
 # ---------------------------------------------------------------- bundle.css pieces
 def theme_css(role_map, type_theme):
-    """Per-theme font roles and eyebrow, the dist/ aliases components use, and the editorial variables."""
+    """Per-theme font roles and Section Title type, the dist/ aliases components use, and the editorial variables."""
     first = THEMES[0][0]
     out = ["/* ---- Fonts and per-theme type (tokens/wordpress/type-theme/). The page can theme only colors,",
-           "   so the font roles and eyebrow switch here, on the same [data-theme] the page sets. */",
+           "   so the font roles and Section Title type switch here, on the same [data-theme] the page sets. */",
            "/* Variables that reference theme values are declared on :root AND on every [data-theme] wrapper,",
            "   so a nested data-theme (two themes side by side on one canvas) recomputes them. */",
            ":root, [data-theme] {",
@@ -513,17 +516,17 @@ def theme_css(role_map, type_theme):
     out.append("}")
     # theme looks (2026-12-10): src/theme-looks.json says which look each theme's components use
     looks = json.loads((SRC / "theme-looks.json").read_text())
-    st = looks["sectionTitleEyebrow"]
-    out.append("/* ---- Theme looks (src/theme-looks.json): Section Title / Eyebrow, Underline or Bold per theme. */")
+    st = looks["sectionTitle"]
+    out.append("/* ---- Theme looks (src/theme-looks.json): Section Title, Underline or Bold per theme. */")
     for tid, name in THEMES:
         look = st[tid]
         if look not in ("Underline", "Bold"):
-            sys.exit(f"theme-looks.json: sectionTitleEyebrow.{tid} must be Underline or Bold, not {look!r}")
+            sys.exit(f"theme-looks.json: sectionTitle.{tid} must be Underline or Bold, not {look!r}")
         sel = f':root, [data-theme="{tid}"]' if tid == first else f'[data-theme="{tid}"]'
         k = look.lower()
         out.append(f"{sel} {{ /* {name}: {look} */")
-        out.append(f"  --mngds-section-title-look-color: var(--mng-section-title-eyebrow-style-{k}-title-row-latest-headlines-color);")
-        out.append("  --mngds-section-title-look-line-height: " + ("var(--mng-section-title-eyebrow-style-underline-title-row-latest-headlines-line-height);" if k == "underline" else "normal;"))
+        out.append(f"  --mngds-section-title-look-color: var(--mng-section-title-style-{k}-title-row-title-color);")
+        out.append("  --mngds-section-title-look-line-height: " + ("var(--mng-section-title-style-underline-title-row-title-line-height);" if k == "underline" else "normal;"))
         out.append("  --mngds-section-title-look-underline: " + ("block;" if k == "underline" else "none;"))
         out.append("}")
     # editorial composites, as dist/css/wordpress.css names them
@@ -826,7 +829,9 @@ def main():
                                              "components": [{"name": n} for n, _ in order]}, separators=(",", ":")) + " */\n"
     bundle = header + "(function () {\n'use strict';\n" + "\n".join(js) + \
         f"\nvar api = {{ {exports} }};\nvar ns = window.{NAMESPACE} = window.{NAMESPACE} || {{}};\n" \
-        "for (var k in api) ns[k] = api[k];\nns._internal = internal;\n})();\n"
+        "for (var k in api) ns[k] = api[k];\n" + \
+        "".join(f"ns.{a} = {b}; /* former name, kept so older canvases work */\n" for a, b in RENAMED.items()) + \
+        "ns._internal = internal;\n})();\n"
     for bad in ("</script", "<!--"):
         if bad in bundle.lower():
             raise SystemExit(f"bundle.js contains {bad!r}")

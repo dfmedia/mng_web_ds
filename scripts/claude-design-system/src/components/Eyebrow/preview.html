@@ -1,0 +1,26 @@
+<!-- @dsCard group="Core" height=420 subtitle="Figma: Eyebrow · 4 variants" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Eyebrow</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal, E = NS.Eyebrow;
+  var items = [
+    { label: 'Style=Kicker 10', node: h(E, { text: 'Crime and Public Safety' }) },
+    { label: 'Style=Kicker 12', node: h(E, { style: 'Kicker 12', text: 'Baby, Kids, And Toys' }) },
+    { label: 'Style=Band (fills its container)', node: h('div', { style: { width: 308 } }, h(E, { style: 'Band', text: 'Subscription Details' })) },
+    { label: 'Style=Label', node: h(E, { style: 'Label', text: 'Offer Summary' }) }
+  ];
+  var themes = [['bold-coastal', 'Bold Coastal'], ['measured-vibrant', 'Measured Vibrant'], ['modern-earthy', 'Modern Earthy']].map(function (t) {
+    return { label: 'Kicker 10 · ' + t[1], node: h('div', { 'data-theme': t[0] }, h(E, { text: 'Transportation' })) };
+  });
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(I.SpecimenSection, { title: 'Style', note: 'Noto Sans Bold, uppercase, one line. Kicker 10 / 12: color/theme/primary, 12.5px line height. Band: 12/16 color/gray/min on color/gray/600, 4px padding. Label: 15/24 color/gray/200.' },
+      h(I.Specimen, { items: items })),
+    h(I.SpecimenSection, { title: 'Kicker color per theme', note: 'Kickers use color/theme/primary, so they follow the page theme.' },
+      h(I.Specimen, { items: themes }))));
+</script>
+</body>
+</html>

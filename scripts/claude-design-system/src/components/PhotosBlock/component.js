@@ -1,5 +1,5 @@
 /* Photos Block (WordPress Elements, Homepage, 3352:20865): the homepage Photos block (production `.feature-media`, Zone 7,
-   in the left column of `.landing-three-one`). Matches production on the 4 / 8 grid (2026-11-02): Section Title / Eyebrow
+   in the left column of `.landing-three-one`). Matches production on the 4 / 8 grid (2026-11-02): Section Title
    (Underline, with the chevron), 20px (spacing/250), then the lead (1Col Article Card, Style = Media Lead, no rule) and
    6 Horizontal Thumbnail Cards (Device = Mobile), then Show More Affordance ("Show More Photos") 8px below; 32px below the
    block. Device values are production's breakpoints: XS one column, S and M thumbnails 2 per row (M adds the excerpt),
@@ -18,7 +18,7 @@ function PhotosBlock(props) {
   return h('section', root,
     h('div', { className: 'mngds-photos-block__content' },
       h('div', { className: 'mngds-photos-block__header' },
-        h(SectionTitleEyebrow, { chevron: true, title: props.title != null ? props.title : 'Photos', href: props.href,
+        h(SectionTitle, { chevron: true, title: props.title != null ? props.title : 'Photos', href: props.href,
           className: 'mngds-photos-block__title' })),
       h('div', { className: 'mngds-photos-block__body' },
         h(OneColArticleCard, Object.assign({ showSubscriberBadge: false, showMeta: false, headingLevel: props.headingLevel }, lead,

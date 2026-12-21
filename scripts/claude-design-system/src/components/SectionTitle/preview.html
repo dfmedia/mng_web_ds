@@ -1,19 +1,23 @@
-<!-- @dsCard group="WordPress Elements" height=780 subtitle="Figma: Section Title / Eyebrow · 2 variants" -->
+<!-- @dsCard group="WordPress Elements" height=900 subtitle="Figma: Section Title · 4 variants" -->
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><title>SectionTitleEyebrow</title>
+<head><meta charset="utf-8"><title>SectionTitle</title>
 <style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}</style></head>
 <body>
 <div id="root"></div>
 <script>
   var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
-  var S = NS.SectionTitleEyebrow;
-  var variants = ['Underline', 'Bold'].map(function (st) {
-    return { label: 'Style=' + st, white: true, node: h(S, { style: st, title: 'Latest Headlines' }) };
+  var S = NS.SectionTitle;
+  var variants = [];
+  ['Underline', 'Bold'].forEach(function (st) {
+    ['All Caps', 'Title Case'].forEach(function (c) {
+      variants.push({ label: 'Style=' + st + ', Case=' + c, white: true, node: h(S, { style: st, case: c, title: 'Latest Headlines' }) });
+    });
   });
   var options = [
     { label: 'Underline / Chevron off', white: true, node: h(S, { style: 'Underline', chevron: false, title: 'Latest Headlines' }) },
     { label: 'Bold / Chevron off', white: true, node: h(S, { style: 'Bold', chevron: false, title: 'Latest Headlines' }) },
+    { label: 'Title = "Best Reviews", Case=Title Case', white: true, node: h(S, { case: 'Title Case', title: 'Best Reviews' }) },
     { label: 'Underline / Show Subhead + Show Info (For You feed)', white: true, node: h(S, { style: 'Underline', chevron: false, showSubhead: true, title: 'While You Were Away', subhead: 'Based on what you read.', infoExpanded: false }) },
     { label: 'Underline / Show Subhead, Show Info off', white: true, node: h(S, { style: 'Underline', chevron: false, showSubhead: true, showInfo: false, title: 'While You Were Away' }) }
   ];
@@ -21,10 +25,10 @@
     return { label: t[1] + ' · look from the theme', white: true, node: h('div', { 'data-theme': t[0] }, h(S, { chevron: false, showSubhead: true, title: 'While You Were Away' })) };
   });
   ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
-    h(I.SpecimenSection, { title: 'Style', note: 'Defaults: Chevron on, Show Subhead off. Underline: color/gray/100 title, 22px line height, 2px color/theme/primary underline as wide as the title. Bold: color/theme/primary title, no underline.' },
+    h(I.SpecimenSection, { title: 'Style × Case', note: 'Defaults: Case All Caps, Chevron on, Show Subhead off. Underline: color/gray/100 title, 22px line height, 2px color/theme/primary underline as wide as the title. Bold: color/theme/primary title, no underline. Title Case shows the title as typed.' },
       h(I.Specimen, { items: variants })),
     h(I.SpecimenSection, { title: 'Boolean and text properties' }, h(I.Specimen, { items: options })),
-    h(I.SpecimenSection, { title: 'Theme eyebrow type and look (no style passed)', note: 'Each sample is forced to its theme with data-theme. The look (Underline or Bold) comes from the theme too: src/theme-looks.json, Underline in all three today (Figma WordPress Elements 3634:49477).' },
+    h(I.SpecimenSection, { title: 'Theme Section Title type and look (no style passed)', note: 'Each sample is forced to its theme with data-theme. Family, size and weight: font/theme/section-title-*. The look (Underline or Bold) comes from the theme too: src/theme-looks.json, Underline in all three today (Figma WordPress Elements 3634:49477).' },
       h(I.Specimen, { items: themes }))));
 </script>
 </body>

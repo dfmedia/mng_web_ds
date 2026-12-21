@@ -89,13 +89,13 @@ The "Name in Claude" column is the name to use when you ask Claude for a compone
 
 Every site uses one of three shared themes, and many sites have their own colors on top. This system has the three themes; each site's own colors come later. The color guides are on the [Color Pallets page in Figma](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=2321-5).
 
-| Theme | Example sites | Headlines / body text | Section label (eyebrow) |
+| Theme | Example sites | Headlines / body text | Section Title |
 |---|---|---|---|
 | Bold Coastal (the default) | ocregister.com, denverpost.com (its own colors) | Noto Serif / Noto Sans | Noto Sans 20, Regular |
 | Measured Vibrant | chicagotribune.com (its own colors), orlandosentinel.com (its own colors) | Noto Serif / Noto Sans | Noto Sans 17, Bold |
 | Modern Earthy | canoncitydailyrecord.com, mcall.com (its own colors) | Noto Sans / Noto Serif | Noto Serif 21, Regular |
 
-- Sizes, weights and spacing are the same in every theme; only the fonts and the section label change.
+- Sizes, weights and spacing are the same in every theme; only the fonts and the Section Title type change.
 - Sites with their own colors (Denver Post, Chicago Tribune, The Baltimore Sun and others) look like their theme here until their colors are added. Their color guides are already in Figma, for example the [Chicago Tribune style guide](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7632-22566).
 - Obituaries (Endless Tributes) look the same on every site: use the Tributes colors (`mng-color-tributes-*`), whatever the theme.
 
@@ -174,7 +174,7 @@ Everything here is generated from the exports in [dfmedia/mng_web_ds](https://gi
 
 - **Namespace:** every component is on the global `window.{{NAMESPACE}}` (the bundle `components/bundle.js`, a classic script that needs React 18 and ReactDOM 18 on the page first). Example: `const { ButtonPrimary, BlocksCard, Icon } = window.{{NAMESPACE}};`
 - **Load order on a canvas or page:** `tokens.css`, then `components/bundle.css`, then React 18, ReactDOM 18, then `components/bundle.js`.
-- **Theme:** set `data-theme` on `<html>` (or any wrapper): `bold-coastal` (default), `measured-vibrant` or `modern-earthy`. Colors, the font roles and the eyebrow all switch from that one attribute.
+- **Theme:** set `data-theme` on `<html>` (or any wrapper): `bold-coastal` (default), `measured-vibrant` or `modern-earthy`. Colors, the font roles and the Section Title type all switch from that one attribute.
 - **CSS variables** keep the repo's `dist/` names: `--mng-` + the token path (`--mng-color-theme-primary`, `--mng-spacing-200`, `--mng-radius-lg`, `--mng-shadow-lg`, `--mng-font-size-16`, `--mng-editorial-titles-title-font-size`). Component tokens follow the same rule (`--mng-blocks-card-state-hover-root-border-color`). Code written against `dist/css/` works here unchanged. Editorial styles are also CSS classes of the same name.
 - **Per-site colors:** `color/theme/subsite-custom` isn't in the themes yet (only Bold Coastal has a value, `#0097a7`); the sub-theme values (Denver Post `#000000`, The Press Democrat `#eeeeee`, St. Paul Pioneer Press `#ffffff`, The Baltimore Sun `#1c2551`, South Florida Sun Sentinel `#000000`) and Chicago Tribune's own ramp (primary `#1063a5`, 2026-11-18) come with the per-site themes.
 - **Props mirror Figma.** Each Figma variant property is a prop with the Figma values, camel-cased: `breakpoint: 'Desktop' | 'Mobile'`, `icon: 'None' | 'Left' | 'Right'`, `state: 'Default' | 'Hover' | …`. `state` forces a state for documentation and mock-ups; leave it unset in real layouts so hover, pressed and keyboard focus happen on their own.
