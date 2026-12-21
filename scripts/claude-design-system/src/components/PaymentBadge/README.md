@@ -37,16 +37,16 @@ From the Icons page's **Payment Options** (Karl, 2026-12-09: the Figma Icons set
 
 The artwork is Figma's, as Figma exports it (`tokens/icons/payment-badges/source/figma/`); card versions get the card badges' white card and 1px #D6DCE5 inside border. Default size only; every mark keeps the badge size the Figma variants already had (Karl, 2026-12-09). In a row of marks, Apple Pay goes last (Apple's rule).
 
-## Sizes (the Figma sizes, unchanged)
+## Sizes (the Figma sizes; small = an exact 0.6 scale-down of default, Karl 2026-12-21)
 
 | Brand | Default | Small |
 |---|---|---|
 | American Express | 62.51 × 40 | 37.5 × 24 |
-| Mastercard | 63 × 40 | 36.32 × 24 |
+| Mastercard | 63 × 40 | 37.8 × 24 |
 | Visa | 62.89 × 40 | 37.73 × 24 |
-| Discover | 58 × 40 | 35 × 24 |
+| Discover | 58 × 40 | 34.8 × 24 |
 
-The Figma variants add 2px of padding around the badge (66.48 × 44, 42 × 28, 40.32 × 28), and so does this component.
+The Figma variants add 2px of padding around the badge (66.48 × 44 and 42 × 28), and so does this component.
 
 ## Artwork and rules
 
