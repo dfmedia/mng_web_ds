@@ -1,0 +1,27 @@
+<!-- @dsCard group="Core" height=900 subtitle="Figma: Form Field Assembly / Choice Group · 4 variants (Type × Size)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Choice Group</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  function Demo() {
+    var a = React.useState([]), b = React.useState(null), t = React.useState(false);
+    return h('div', { style: { padding: '16px', background: 'var(--mng-color-gray-max)' } },
+      h(NS.ChoiceGroup, { groupLabel: 'Alerts to Get', choices: ['Breaking news', 'Weather', 'Sports'], value: a[0], onChange: a[1],
+        showError: t[0] && !a[0].length, errorMessage: 'Please choose at least one alert.' }),
+      h(NS.ChoiceGroup, { style: { marginTop: 'var(--mng-spacing-200)' }, type: 'Radio', groupLabel: 'How Often', choices: ['As it happens', 'Once a day'], value: b[0], onChange: b[1],
+        showError: t[0] && !b[0], errorMessage: 'Please choose how often.' }),
+      h('div', { style: { marginTop: '16px' } }, h(NS.ButtonPrimary, { label: 'Submit', onClick: function () { t[1](true); } })));
+  }
+  var V = [['Checkbox', 'Desktop'], ['Radio', 'Desktop'], ['Checkbox', 'Mobile'], ['Radio', 'Mobile']];
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(I.SpecimenSection, { title: 'Type × Size', note: '16px controls in 40x40 touch areas, 16px labels, one reserved error row under the list.' },
+      h(I.Specimen, { items: V.map(function (v) { return { label: v[0] + ' / ' + v[1], width: v[1] === 'Mobile' ? 294 : 388, node: h(NS.ChoiceGroup, { type: v[0], size: v[1] }) }; }) })),
+    h(I.SpecimenSection, { title: 'Try it', note: 'Submit with nothing chosen to see the messages; choose to clear them.' },
+      h(I.Specimen, { items: [{ label: 'Text alerts sign-up', width: 420, node: h(Demo) }] }))));
+</script>
+</body>
+</html>

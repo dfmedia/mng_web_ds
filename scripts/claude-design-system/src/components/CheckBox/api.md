@@ -1,8 +1,8 @@
-The check box control on its own. For a check box with its text and error row use `CheckboxTerms`; anywhere else, wrap it in a `<label>` with its text or give it an `aria-label`. The consumer supplies the checked state.
+The check box control on its own. For one check box with its text and error row use `CheckboxTerms`; for a list use `ChoiceGroup`; anywhere else, wrap it in a `<label>` with its text or give it an `aria-label`. The consumer supplies the checked state.
 
 ```js
 const { CheckBox } = window.mng_web_design_system;
-h('label', { style: { display: 'flex', alignItems: 'center' } },
+h('label', { style: { display: 'flex', alignItems: 'center', fontSize: 'var(--mng-font-size-16)', lineHeight: '24px' } },
   h(CheckBox, { status: on ? 'selected' : 'unselected', onChange: e => setOn(e.target.checked) }),
   'Email me the newsletter')
 h(CheckBox, { status: 'partial', 'aria-label': 'Select all' })   // some, not all, selected

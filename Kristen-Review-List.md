@@ -29,7 +29,7 @@ Figma files: MNG Web Design System (main library) `jFHYqhZbJjvWQmDI4myCsd` · Wo
 
 - [ ] **7. Secure checkout badge** ([Custom Checkout, 11532:49844](https://www.figma.com/design/2ATKWXpviAmbYUhREEq2Mc/?node-id=11532-49844)). Two sizes: Small (11px green text on white, under "Select your payment method") and Large (13px gray text in the footer, green lock). The lock is 14px everywhere (8 screens had 16px).
   **Question:** two sizes, or one? Gray text in the footer, or a darker green (item 1)?
-- [ ] **8. Larger checkbox** ([main library, CheckBox 4693:690](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=4693-690)). CheckBox has a new size property: 14 (default) and 24 (24px box, 2px border, 16px check), for the checkout's terms checkboxes (Karl, 2026-12-16/17).
+- [ ] **8. Larger checkbox** ([main library, CheckBox 4693:690](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=4693-690)). CheckBox has a new size property: 16 (default; 14 until 2026-12-22) and 24 (24px box, 2px border, 16px check), for the checkout's terms checkboxes (Karl, 2026-12-16/17).
   **Question:** is 24 the right second size, and where else should it be used?
 
 ## Copy (Kristen owns copy)
@@ -41,3 +41,8 @@ Figma files: MNG Web Design System (main library) `jFHYqhZbJjvWQmDI4myCsd` · Wo
 
 - [ ] **10. Button Primary's Mobile version on mobile screens**. 32 Button Primary buttons on 29 mobile screens used the Desktop version (Breakpoint = Desktop), stretched to the 308px column with their own label styling. Karl, 2026-12-21: switched to Breakpoint = Mobile (fills the column, 40px tall, standard label); 6 Button Secondary on mobile screens too. All 32 were hidden on the screens; Karl then had every hidden Button Primary deleted from the POC page (66, mobile and desktop: "Continue" and "Start subscription").
   **Question:** agree that mobile screens always use the Mobile version (full width)? Should the Desktop version ever stretch to full width?
+
+## Added 2026-12-22
+
+- [ ] **11. Error messages for check box and radio button groups** ([main library, Choice Group 8022:25519](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=8022-25519)). New: one message row under the whole list. The wording is sample copy: "Please choose an option.", "Please choose at least one alert.", "Please choose how often."
+  **Question:** what should these messages say, and should the choices themselves stay in sentence case ("Breaking news") under a Title Case question ("Alerts to Get")?

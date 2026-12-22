@@ -1,4 +1,4 @@
-One radio button, with or without its label. Put every choice for one question in a `<fieldset>` with a `<legend>`, give them the same `name`, and keep the selected value in state. The consumer supplies the checked state.
+One radio button, with or without its label. For a question with its choices and error row use `ChoiceGroup`. If you build the group yourself, put every choice for one question in a `<fieldset>` with a `<legend>`, give them the same `name`, and keep the selected value in state. The consumer supplies the checked state.
 
 ```js
 const { RadioButton } = window.mng_web_design_system;

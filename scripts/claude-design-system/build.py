@@ -79,6 +79,7 @@ COMPONENTS = [
     ("password", "Password", "Form Field Assembly / Password", "Core"),
     ("verification-code", "VerificationCode", "Form Field Assembly / Verification Code", "Core"),
     ("checkbox-terms", "CheckboxTerms", "Form Field Assembly / Checkbox + Terms", "Core"),
+    ("choice-group", "ChoiceGroup", "Form Field Assembly / Choice Group", "Core"),
     ("toggle-switch", "ToggleSwitch", "Toggle Switch", "Core"),
     ("radio-button", "RadioButton", "Radio Button", "Core"),
     ("dropdown-menu-item", "DropdownMenuItem", "Dropdown Menu Item", "Core"),

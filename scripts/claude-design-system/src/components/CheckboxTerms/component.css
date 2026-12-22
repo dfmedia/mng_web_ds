@@ -1,22 +1,21 @@
-/* Check box + text row (8px gap, spacing/100), centered on the box; shared error row below. */
-.mngds-checkbox-terms { display: flex; flex-direction: column; gap: var(--mng-checkbox-terms-size-desktop-root-gap); min-width: 0; max-width: 100%; }
-.mngds-checkbox-terms--mobile { gap: var(--mng-checkbox-terms-size-mobile-root-gap); }
-.mngds-checkbox-terms__fields { display: flex; align-items: center; gap: var(--mng-checkbox-terms-base-fields-gap); cursor: pointer; }
-.mngds-checkbox-terms--mobile .mngds-checkbox-terms__checkbox {
-  width: var(--mng-checkbox-terms-size-mobile-fields-checkbox-width); height: var(--mng-checkbox-terms-size-mobile-fields-checkbox-height);
-}
+/* Check box + text row, lined up on the first line of text; the text starts where the 40px touch area ends (12px after
+   the box). The error row below is always reserved, so nothing moves when the message shows. */
+.mngds-checkbox-terms { display: flex; flex-direction: column; min-width: 0; max-width: 100%; }
+.mngds-checkbox-terms__fields { display: flex; align-items: flex-start; cursor: pointer; }
 .mngds-checkbox-terms__text {
-  font-family: var(--mng-checkbox-terms-base-fields-i-agree-to-the-terms-of-service-and-privacy-policy-font-family);
-  font-weight: var(--mng-checkbox-terms-base-fields-i-agree-to-the-terms-of-service-and-privacy-policy-font-weight);
-  font-size: var(--mng-checkbox-terms-size-desktop-fields-i-agree-to-the-terms-of-service-and-privacy-policy-font-size);
-  line-height: normal; color: var(--mng-checkbox-terms-base-fields-i-agree-to-the-terms-of-service-and-privacy-policy-color);
+  min-width: 0;
+  padding: var(--mng-checkbox-terms-base-fields-label-container-padding-top) 0 var(--mng-checkbox-terms-base-fields-label-container-padding-bottom);
+  font-family: var(--mng-checkbox-terms-base-fields-label-container-i-agree-to-the-terms-of-service-and-privacy-policy-font-family);
+  font-weight: var(--mng-checkbox-terms-base-fields-label-container-i-agree-to-the-terms-of-service-and-privacy-policy-font-weight);
+  font-size: var(--mng-checkbox-terms-base-fields-label-container-i-agree-to-the-terms-of-service-and-privacy-policy-font-size);
+  line-height: var(--mng-checkbox-terms-base-fields-label-container-i-agree-to-the-terms-of-service-and-privacy-policy-line-height);
+  color: var(--mng-checkbox-terms-base-fields-label-container-i-agree-to-the-terms-of-service-and-privacy-policy-color);
 }
-.mngds-checkbox-terms--mobile .mngds-checkbox-terms__text { font-size: var(--mng-checkbox-terms-size-mobile-fields-i-agree-to-the-terms-of-service-and-privacy-policy-font-size); }
 .mngds-checkbox-terms__error {
-  margin: 0; min-height: var(--mng-checkbox-terms-size-desktop-error-message-container-shared-height);
+  margin: 0; min-height: var(--mng-checkbox-terms-size-desktop-error-message-container-shared-min-height);
   font-family: var(--mng-font-family-noto-sans); font-weight: var(--mng-font-weight-regular);
   font-size: var(--mng-font-size-18); line-height: normal; color: var(--mng-color-feedback-high-error);
 }
 .mngds-checkbox-terms--mobile .mngds-checkbox-terms__error {
-  min-height: var(--mng-checkbox-terms-size-mobile-error-message-container-shared-height); font-size: var(--mng-font-size-16);
+  min-height: var(--mng-checkbox-terms-size-mobile-error-message-container-shared-min-height); font-size: var(--mng-font-size-16);
 }
