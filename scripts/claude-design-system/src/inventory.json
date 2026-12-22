@@ -414,9 +414,9 @@
     },
     {
      "name": "CheckBox",
-     "where": "Check Boxes | 2026.11.04, 4693:690",
+     "where": "Check Boxes | 2026.12.22, 4693:690",
      "status": "In system",
-     "updated": "2026-11-24",
+     "updated": "2026-12-22",
      "component": "CheckBox"
     },
     {
@@ -444,9 +444,9 @@
     },
     {
      "name": "Radio Button",
-     "where": "Radio Buttons | 2026.11.12, 7589:29335",
+     "where": "Radio Buttons | 2026.12.22, 7589:29335",
      "status": "In system",
-     "updated": "2026-11-24",
+     "updated": "2026-12-22",
      "component": "RadioButton"
     },
     {
@@ -518,10 +518,17 @@
     },
     {
      "name": "Form Field Assembly / Checkbox + Terms",
-     "where": "Form Fields | 2026.11.04, 7003:29236",
+     "where": "Form Fields | 2026.12.22, 7003:29236",
      "status": "In system",
-     "updated": "2026-11-04",
+     "updated": "2026-12-22",
      "component": "CheckboxTerms"
+    },
+    {
+     "name": "Form Field Assembly / Choice Group",
+     "where": "Form Fields | 2026.12.22, 8022:25519",
+     "status": "In system",
+     "updated": "2026-12-22",
+     "component": "ChoiceGroup"
     },
     {
      "name": "Code Box",

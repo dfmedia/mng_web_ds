@@ -1,4 +1,4 @@
 - The row is a `<label>`, so a click on the text toggles the check box too. Links inside the text still work as links.
-- Mobile scales the check box to 28x28 (as in Figma); its 14px box stays 14px, only the touch area is smaller. 28px still clears the 24px minimum target size.
-- Text color is `color/gray/black` in Figma (the CheckBox spec says `color/gray/min` for labels); kept as the token file has it.
+- 40x40 touch area, 16px box and 16px text at both sizes (Karl, 2026-12-22; Mobile was 28px and 13px). The box stays on the first line when the text wraps.
+- Text color is `color/gray/min`, the same as every check box and radio button label (was `color/gray/black`).
 - Error message sizes (18px Desktop, 16px Mobile, `color/feedback/high-error`) as in Form Field; row heights from the token file.

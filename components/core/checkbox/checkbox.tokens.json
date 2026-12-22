@@ -7,11 +7,11 @@
         "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
         "node": "4693:690",
         "componentSet": "CheckBox",
-        "page": "Check Boxes | 2026.11.05"
+        "page": "Check Boxes | 2026.12.22"
       },
       "production": "Not checked against production for this export (Karl, 2026-11-04).",
       "layer": "core",
-      "exported": "2026-11-25"
+      "exported": "2026-12-22"
     }
   },
   "checkbox": {
@@ -235,36 +235,6 @@
               }
             }
           }
-        },
-        "height": {
-          "$type": "dimension",
-          "$value": {
-            "value": 14,
-            "unit": "px"
-          }
-        },
-        "width": {
-          "$type": "dimension",
-          "$value": {
-            "value": 14,
-            "unit": "px"
-          }
-        },
-        "icon": {
-          "height": {
-            "$type": "dimension",
-            "$value": {
-              "value": 12,
-              "unit": "px"
-            }
-          },
-          "width": {
-            "$type": "dimension",
-            "$value": {
-              "value": 12,
-              "unit": "px"
-            }
-          }
         }
       },
       "root": {
@@ -295,6 +265,120 @@
         }
       }
     },
+    "size-16": {
+      "box": {
+        "height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          }
+        },
+        "width": {
+          "$type": "dimension",
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          }
+        },
+        "icon": {
+          "height": {
+            "$type": "dimension",
+            "$value": {
+              "value": 12,
+              "unit": "px"
+            }
+          },
+          "width": {
+            "$type": "dimension",
+            "$value": {
+              "value": 12,
+              "unit": "px"
+            }
+          }
+        },
+        "square": {
+          "border-width": {
+            "$type": "dimension",
+            "$value": {
+              "value": 1,
+              "unit": "px"
+            }
+          },
+          "height": {
+            "$type": "dimension",
+            "$value": {
+              "value": 16,
+              "unit": "px"
+            }
+          },
+          "width": {
+            "$type": "dimension",
+            "$value": {
+              "value": 16,
+              "unit": "px"
+            }
+          }
+        }
+      }
+    },
+    "size-24": {
+      "box": {
+        "height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 24,
+            "unit": "px"
+          }
+        },
+        "width": {
+          "$type": "dimension",
+          "$value": {
+            "value": 24,
+            "unit": "px"
+          }
+        },
+        "icon": {
+          "height": {
+            "$type": "dimension",
+            "$value": {
+              "value": 16,
+              "unit": "px"
+            }
+          },
+          "width": {
+            "$type": "dimension",
+            "$value": {
+              "value": 16,
+              "unit": "px"
+            }
+          }
+        },
+        "square": {
+          "border-width": {
+            "$type": "dimension",
+            "$value": {
+              "value": 2,
+              "unit": "px"
+            }
+          },
+          "height": {
+            "$type": "dimension",
+            "$value": {
+              "value": 24,
+              "unit": "px"
+            }
+          },
+          "width": {
+            "$type": "dimension",
+            "$value": {
+              "value": 24,
+              "unit": "px"
+            }
+          }
+        }
+      }
+    },
     "status-unselected": {
       "box": {
         "square": {
@@ -312,27 +396,6 @@
           "border-style": {
             "$type": "strokeStyle",
             "$value": "solid"
-          },
-          "border-width": {
-            "$type": "dimension",
-            "$value": {
-              "value": 1,
-              "unit": "px"
-            }
-          },
-          "height": {
-            "$type": "dimension",
-            "$value": {
-              "value": 14,
-              "unit": "px"
-            }
-          },
-          "width": {
-            "$type": "dimension",
-            "$value": {
-              "value": 14,
-              "unit": "px"
-            }
           }
         }
       }

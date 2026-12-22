@@ -1334,7 +1334,7 @@ Check after the change: the subscribe CTA keeps its 44px min height and its fill
 
 **Containers keep 5px (`radius/utility`):** InLineMessage containers, ModalsCenter parts, the check box's 40x40 hover / focus ring, the status badge and the account dropdown. In Figma their 5px corners are bound to `radius/utility`.
 
-**Form fields are 3px (`radius/field`)** (Karl, 2026-11-04; was listed above as 5px, which the Figma fields never were): the outline of Form Field, Code Box and Search Field / Obituaries, the outer corners of a field's icon frame, and the 14x14 check box square. Bound to the new `radius/field` token in Figma. Production's input radius hasn't been checked on the 6 review sites yet.
+**Form fields are 3px (`radius/field`)** (Karl, 2026-11-04; was listed above as 5px, which the Figma fields never were): the outline of Form Field, Code Box and Search Field / Obituaries, the outer corners of a field's icon frame, and the check box square (16x16 since 2026-12-22, was 14x14). Bound to the new `radius/field` token in Figma. Production's input radius hasn't been checked on the 6 review sites yet.
 
 **Engineering patch (ready to apply):**
 
@@ -2727,15 +2727,15 @@ The obituary page's share buttons (Facebook, Email, Copy link; denverpost.com, c
 
 **Found:** 2026-11-12, while building the **Radio Button** component (main file, Radio Buttons page, `7589:29335`). The only radio buttons in production are on the subscription checkouts: the payment-method choice ("Credit/Debit Card", "Google Pay"). Our WordPress themes have no radio styles. Same rules on all 6 review sites (checked in Chrome, 2026-11-12): `checkout.<site>.com` for ocregister, denverpost and canoncitydailyrecord (`style_simple*.css`), `subscription.<site>.com` for chicagotribune, orlandosentinel and mcall (`style_tribunecustom*.css`).
 
-**Design (Figma):** a 16px circle in a 40x40 touch area (12px around it); a label starts 8px after the circle, inside the touch area, and the control stays 40px tall. Unselected: `color/gray/max` fill, 1px inside `color/gray/200` border (6.6:1 on white). Selected: `color/theme/primary` circle with an 8px `color/gray/max` dot; hover and pressed `color/theme/primary-lighter`. Label Noto Sans SemiBold 18 / 24, `color/gray/100`, 8px from the circle. Disabled: `color/gray/600` circle, `color/gray/500` border or dot, `color/gray/300` label. Focus: a 2px `color/gray/black` ring outside the 40x40 touch area around the circle, not the label (Karl, 2026-11-12).
+**Design (Figma):** a 16px circle in a 40x40 touch area (12px around it); a label starts 12px after the circle, where the touch area ends, and the whole 40px row is clickable. Unselected: `color/gray/max` fill, 1px inside `color/gray/200` border (6.6:1 on white). Selected: `color/theme/primary` circle with an 8px `color/gray/max` dot; hover and pressed `color/theme/primary-lighter`. Label Noto Sans Regular 16 / 24, `color/gray/min`, 12px from the circle, the same as CheckBox (Karl, 2026-12-22; was SemiBold 18, `color/gray/100`, 8px). Disabled: `color/gray/600` circle, `color/gray/500` border or dot, `color/gray/300` label. Focus: a 2px `color/gray/black` ring outside the 40x40 touch area around the circle, not the label (Karl, 2026-11-12).
 
 | | Production | Design |
 |---|---|---|
 | Border | 1px `#d6d6d6` (**1.4:1 on white, fails 3:1**) | 1px `color/gray/200` (6.6:1) |
 | Fill | `#f8f8f8` | `color/gray/max` |
 | Selected | 5px black dot on the light circle | `color/theme/primary` circle, 8px white dot |
-| Label gap | 10px (`margin-right`) | 8px (`spacing/100`; Karl, 2026-11-12: a tie, 8 chosen) |
-| Label | Lato (MNG checkouts) 18px / 600, line height 25.71px, `#333` | Noto Sans SemiBold 18, 24px line height, `color/gray/100` |
+| Label gap | 10px (`margin-right`) | 12px (`spacing/150`; Karl, 2026-12-22, to match CheckBox; was 8px) |
+| Label | Lato (MNG checkouts) 18px / 600, line height 25.71px, `#333` | Noto Sans Regular 16, 24px line height, `color/gray/min` (Karl, 2026-12-22) |
 | Hover, pressed, disabled | none | see Design |
 | Focus | **none: the input is `display: none`**, so it can't be reached or chosen with the keyboard | 2px `color/gray/black` ring |
 

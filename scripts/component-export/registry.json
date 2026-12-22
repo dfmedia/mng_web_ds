@@ -1660,16 +1660,17 @@
       "file": "jFHYqhZbJjvWQmDI4myCsd",
       "node": "4693:690",
       "documentationFrame": "7501:27496",
-      "description": "Check box: a 14x14 box inside a 40x40 touch area. status = unselected, selected, partial; interaction = Default, hover, pressed, disabled; inFocus adds the focus ring. The label, terms text and error row come from Form Field Assembly / Checkbox + Terms.",
+      "description": "Check box: a 16x16 box (size = 16, the default) or a 24x24 box (size = 24, custom checkout only) inside a 40x40 touch area. status = unselected, selected, partial; interaction = Default, hover, pressed, disabled; inFocus adds the focus ring. The label and error row come from Form Field Assembly / Checkbox + Terms (one check box) or Form Field Assembly / Choice Group (a list).",
       "rules": [
-        "**Box:** 14x14px, `color/gray/max` fill, 1px inside `color/gray/200` border (6.5:1 on white), 3px corners (`radius/field`).",
-        "**Touch area:** 40x40px around the box, 5px corners (`radius/utility`). Focus (inFocus) shows a 2px `color/gray/black` ring outside it and can apply to any status and interaction; hover and pressed have no ring (Karl, 2026-11-11).",
-        "**Selected / partial:** `checkmark3` / `minus`, 12x12px, `color/gray/max` (white) on a `color/theme/primary` box; on hover and pressed the box is `color/theme/primary-lighter`.",
+        "**Box:** 16x16px at size 16 (was 14x14 until 2026-12-22; now the same as Radio Button's circle), 1px inside `color/gray/200` border (6.5:1 on white); 24x24px at size 24, 2px border (custom checkout only). `color/gray/max` fill, 3px corners (`radius/field`).",
+        "**Touch area:** 40x40px around the box at every width (12px `spacing/150` around 16, 8px `spacing/100` around 24), 5px corners (`radius/utility`). Focus (inFocus) shows a 2px `color/gray/black` ring outside it and can apply to any status and interaction; hover and pressed have no ring (Karl, 2026-11-11).",
+        "**Selected / partial:** `checkmark3` / `minus`, 12x12px at size 16, 16x16px at size 24, `color/gray/max` (white) on a `color/theme/primary` box; on hover and pressed the box is `color/theme/primary-lighter`.",
         "**Disabled:** the empty box stays; selected and partial show the same icon in `color/gray/500` on a `color/gray/600` box.",
-        "**Label** (from the assembly): Noto Sans Regular 14px, `color/gray/min`; the box and the first line of text are center-aligned, no padding between the touch area and the text. **Error message:** Noto Sans Regular 18px, `color/feedback/high-error`, directly under, no padding.",
-        "**Pointer:** changes from an arrow to a pointing hand inside the 40x40 touch area."
+        "**Label:** Noto Sans Regular 16px, 24px line height, `color/gray/min` (18.4:1 on white), the same at every width and the same as Radio Button. It starts 12px (`spacing/150`) after the box, where the touch area ends, with 8px (`spacing/100`) above and below, so the whole 40px row is clickable. When it wraps, the box stays on the first line (Karl, 2026-12-22).",
+        "**Error:** none on the box. One message row, always reserved so nothing moves, under a single check box (Checkbox + Terms) or under the whole list (Choice Group): Noto Sans Regular 18px (Mobile 16px), `color/feedback/high-error` (5.3:1).",
+        "**Pointer:** changes from an arrow to a pointing hand on the 40x40 touch area or the label."
       ],
-      "breakpoints": null,
+      "breakpoints": "No Breakpoint property: each size is the same at every width.",
       "knownIssues": [
         "White icon on `color/theme/primary-lighter` (hover / pressed) is 1.6:1 on The Mercury News + East Bay Times and 3.0:1 on The Sonoma Index-Tribune (design-vs-production entry 37). The Mercury News + East Bay Times need a different solution (Karl, 2026-11-05); not being worked on yet.",
         "Not checked against production for this export (Karl, 2026-11-04)."
@@ -1857,11 +1858,12 @@
       "file": "jFHYqhZbJjvWQmDI4myCsd",
       "node": "7003:29236",
       "documentationFrame": "6977:25689",
-      "description": "A CheckBox and the terms text in a row, centered on the box (8px gap), with a shared error row below. Desktop: 40px check box, 16px text; Mobile: the check box scaled to 28px, 13px text.",
+      "description": "One check box with its text (usually the terms agreement) and an error row under it. The 40x40 touch area, 16px box and 16px text are the same at every width; Size changes only the width and the error text.",
       "rules": [
-        "A CheckBox and the terms text in a row, centered on the box (8px gap), with a shared error row below. Desktop: 40px check box, 16px text; Mobile: the check box scaled to 28px, 13px text.",
+        "The CheckBox (size 16) and the text sit in a row, lined up on the first line of text; the text starts 12px (`spacing/150`) after the box, where the touch area ends, with 8px (`spacing/100`) above and below.",
+        "**Text:** Noto Sans Regular 16px, 24px line height, `color/gray/min` (18.4:1 on white) at both sizes (Mobile was a 28px touch area and 13px text until 2026-12-22; Karl).",
         "\"Terms of Service\" and \"Privacy Policy\" are links in product use. Use the CheckBox's own variants for selected, focus, hover, pressed and disabled.",
-        "Error: Show error with the message (\"Please accept terms and conditions.\"), Noto Sans Regular 18 (Mobile 16), `color/feedback/high-error`."
+        "**Error row:** always reserved (25px Desktop, 22px Mobile) and taller if the message wraps. Show error shows the message (\"Please accept terms and conditions.\"), Noto Sans Regular 18px (Mobile 16px), `color/feedback/high-error` (5.3:1)."
       ],
       "breakpoints": "| Size value | Viewport |\n|---|---|\n| Desktop | Desktop, TabletH, TabletV |\n| Mobile | Mobile, Fold |\n\n*Same switch as Form Field (production breakpoint not re-checked for this export, Karl 2026-11-04).*",
       "knownIssues": [
@@ -1964,13 +1966,15 @@
       "description": "Radio button: a 16px circle in a 40x40 touch area, with or without its label. status = unselected, selected; interaction = Default, hover, pressed, disabled; inFocus adds the focus ring (around the touch area, not the label); label = True, False (the text is the Label property). For one choice from a short list.",
       "rules": [
         "**Circle:** 16x16px, fully round. Unselected: `color/gray/max` fill, 1px inside `color/gray/200` border (6.6:1 on white).",
-        "**Touch area:** 40x40px, 12px (`spacing/150`) around the circle, 5px corners (`radius/utility`). With a label the control stays 40px tall: the label starts 8px (`spacing/100`) after the circle, inside the touch area, with 8px (`spacing/100`) above and below.",
-        "**Label:** Noto Sans SemiBold 18px (`font/size/18`, `font/style/semibold`), 24px line height, `color/gray/100` (11.6:1 on white), 8px (`spacing/100`) from the circle (production 10px; Karl, 2026-11-12).",
+        "**Touch area:** 40x40px at every width, 12px (`spacing/150`) around the circle, 5px corners (`radius/utility`). With a label the control is 40px tall and all of it is clickable.",
+        "**Label:** Noto Sans Regular 16px, 24px line height, `color/gray/min` (18.4:1 on white), the same at every width and the same as CheckBox. It starts 12px (`spacing/150`) after the circle, where the touch area ends, with 8px (`spacing/100`) above and below, so the whole 40px row is clickable. When it wraps, the circle stays on the first line (Karl, 2026-12-22). Was SemiBold 18px, `color/gray/100`, 8px from the circle.",
         "**Selected:** `color/theme/primary` circle with an 8px `color/gray/max` dot (like CheckBox's selected box; Karl, 2026-11-12); hover and pressed `color/theme/primary-lighter`. Review sites: dot 4.8–9.3:1 on primary, 3.1–5.8:1 on primary-lighter.",
         "**Unselected hover / pressed:** the border turns `color/gray/min`.",
         "**Disabled:** `color/gray/600` circle; unselected keeps a 1px `color/gray/500` border, selected shows a `color/gray/500` dot; label `color/gray/300` (disabled text is exempt from contrast).",
-        "**Focus (inFocus):** a 2px `color/gray/black` ring outside the 40x40 touch area around the circle, not the label, 5px corners; it overlaps the start of the label, which is fine (Karl, 2026-11-12). Any status; hover and pressed have no ring.",
-        "**Pointer:** changes from an arrow to a pointing hand on the circle's touch area or the label."
+        "**Focus (inFocus):** a 2px `color/gray/black` ring outside the 40x40 touch area around the circle, not the label, 5px corners; it touches the start of the label, which is fine (Karl, 2026-11-12). Any status; hover and pressed have no ring.",
+        "**Pointer:** changes from an arrow to a pointing hand on the circle's touch area or the label.",
+        "**Error:** none on the circle. One message row under the whole group (Form Field Assembly / Choice Group), always reserved so nothing moves.",
+        "**Size:** 16px only; there is no larger radio button (Karl, 2026-12-22)."
       ],
       "breakpoints": null,
       "knownIssues": [
@@ -1982,6 +1986,34 @@
         "A real `input type=\"radio\"` for each choice, grouped by `name` inside a `fieldset` with a `legend`; the label is a `label` tied to its input.",
         "Keyboard: Tab moves into and out of the group (to the selected choice, or the first); arrow keys move the choice within the group; Space selects the focused choice.",
         "Focus is the 2px `color/gray/black` ring around the circle's 40x40 touch area (WCAG 2.4.7); the circle's border is 6.6:1 (WCAG 1.4.11)."
+      ]
+    },
+    {
+      "slug": "choice-group",
+      "name": "Form Field Assembly / Choice Group",
+      "group": "forms",
+      "layer": "core",
+      "order": 17,
+      "file": "jFHYqhZbJjvWQmDI4myCsd",
+      "node": "8022:25519",
+      "documentationFrame": "8022:25520",
+      "description": "One question with a short list of check boxes (choose any) or radio buttons (choose one), and one error row under the whole list.",
+      "rules": [
+        "**Group label:** Noto Sans Bold 16px, 24px line height, `color/gray/min` (18.4:1 on white), directly above the first row.",
+        "**Rows:** 40px tall with no gap between them, so targets never overlap. Each is a 16px CheckBox or Radio Button in its 40x40 touch area, then the label.",
+        "**Label:** Noto Sans Regular 16px, 24px line height, `color/gray/min`, 12px (`spacing/150`) from the box or circle, 8px (`spacing/100`) above and below. When it wraps, the row grows and the control stays on the first line.",
+        "**Error row:** one per group, under the last choice, always reserved (25px Desktop, 22px Mobile) and taller if the message wraps. Noto Sans Regular 18px (Mobile 16px), `color/feedback/high-error` (5.3:1).",
+        "**Choices:** up to 5 in Figma (Show choice 3, 4 and 5); in code, any number."
+      ],
+      "breakpoints": "| Size value | Viewport |\n|---|---|\n| Desktop | Desktop, TabletH, TabletV |\n| Mobile | Mobile, Fold |\n\n*Same switch as Form Field (production breakpoint not re-checked for this export, Karl 2026-11-04).*",
+      "knownIssues": [
+        "Not in production yet: new 2026-12-22 (Karl)."
+      ],
+      "production": "Not in production yet: new 2026-12-22 (Karl).",
+      "accessibility": [
+        "A `fieldset` with a `legend` (the group label); each choice is a real `input` tied to its `label`; radio buttons in a group share one `name`.",
+        "The error row is linked to the `fieldset` with `aria-describedby`; on submit, focus moves to the first field with an error.",
+        "Targets are 40x40px or larger, above WCAG 2.2 AA's 24px (2.5.8)."
       ]
     },
     {

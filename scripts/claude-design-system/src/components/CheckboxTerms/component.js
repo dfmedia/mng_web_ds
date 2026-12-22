@@ -1,6 +1,6 @@
 /* Form Field Assembly / Checkbox + Terms (MNG Web Design System, Form Fields page, 7003:29236).
-   A CheckBox and the terms text in a <label> row, centered on the box, with a shared error row below.
-   Desktop: 40px check box, 16px text. Mobile: the check box at 28px, 13px text. */
+   A CheckBox and the terms text in a <label> row, lined up on the first line of text, with a shared error row below.
+   40px touch area, 16px box and 16px text at both sizes; Size changes the error text (Karl, 2026-12-22). */
 function CheckboxTerms(props) {
   var size = props.size || 'Desktop';
   var autoId = React.useId();

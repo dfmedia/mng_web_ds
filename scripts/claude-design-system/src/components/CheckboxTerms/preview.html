@@ -15,7 +15,7 @@
       h('button', { type: 'button', onClick: function () { t[1](true); }, style: { marginTop: '8px' } }, 'Submit'));
   }
   ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
-    h(I.SpecimenSection, { title: 'Size', note: 'Desktop: 40px check box, 16px text. Mobile: 28px check box, 13px text. The error row is shared under the row.' },
+    h(I.SpecimenSection, { title: 'Size', note: '40px touch area, 16px box and 16px text at both sizes. The error row under it is always reserved.' },
       h(I.Specimen, { items: [
         { label: 'Desktop', width: 420, node: h(NS.CheckboxTerms, null) },
         { label: 'Mobile', width: 326, node: h(NS.CheckboxTerms, { size: 'Mobile' }) },

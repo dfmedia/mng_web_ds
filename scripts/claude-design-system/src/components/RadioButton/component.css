@@ -1,6 +1,7 @@
 /* The 40x40 touch area (12px around the 16px circle, radius/utility) carries the focus ring: a 2px gray/black outline
-   outside it, around the circle and not the label; it may overlap the start of the label (Karl, 2026-11-12). With a label,
-   the label starts 8px after the circle, inside the touch area, and the control stays 40px tall. Hover and pressed have no ring. */
+   outside it, around the circle and not the label; it touches the start of the label (Karl, 2026-11-12). With a label,
+   the label starts 12px after the circle, where the touch area ends, and the control is 40px tall; a wrapped
+   label makes it taller and the circle stays on the first line (Karl, 2026-12-22). Hover and pressed have no ring. */
 .mngds-radio-button {
   position: relative; display: inline-flex; align-items: center; box-sizing: border-box; vertical-align: middle; cursor: pointer;
   gap: var(--mng-radio-button-label-true-root-gap);
@@ -8,6 +9,7 @@
     var(--mng-radio-button-label-false-root-padding-bottom) var(--mng-radio-button-base-root-padding-left);
 }
 .mngds-radio-button--label {
+  align-items: flex-start;
   padding-top: var(--mng-radio-button-label-true-root-padding-top); padding-right: 0;
   padding-bottom: var(--mng-radio-button-label-true-root-padding-bottom);
 }
@@ -26,6 +28,10 @@
   border-radius: var(--mng-radio-button-base-circle-border-radius);
   background: var(--mng-radio-button-status-unselected-interaction-default-circle-background);
   box-shadow: inset 0 0 0 var(--mng-radio-button-status-unselected-circle-border-width) var(--mng-radio-button-interaction-default-circle-border-color);
+}
+/* With a label: the circle is centered on the first text line. */
+.mngds-radio-button--label .mngds-radio-button__circle {
+  margin-top: calc((var(--mng-radio-button-label-true-label-line-height) - var(--mng-radio-button-base-circle-height)) / 2);
 }
 /* Selected: color/theme/primary circle with an 8px white dot, no border. */
 .mngds-radio-button--selected .mngds-radio-button__circle {

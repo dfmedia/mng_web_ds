@@ -1,0 +1,25 @@
+/* A question, its rows (each at least 40px tall, no gap) and one reserved error row. */
+.mngds-choice-group { display: block; min-width: 0; max-width: 100%; margin: 0; padding: 0; border: 0; }
+.mngds-choice-group__label {
+  display: block; padding: 0;
+  font-family: var(--mng-choice-group-base-group-label-font-family); font-size: var(--mng-choice-group-base-group-label-font-size);
+  font-weight: var(--mng-choice-group-base-group-label-font-weight); line-height: var(--mng-choice-group-base-group-label-line-height);
+  color: var(--mng-choice-group-base-group-label-color);
+}
+.mngds-choice-group__choice { display: flex; align-items: flex-start; width: 100%; cursor: pointer; }
+.mngds-choice-group__choice--disabled { cursor: default; }
+.mngds-choice-group__text {
+  flex: 1; min-width: 0; padding: var(--mng-choice-group-base-choices-choice-1-label-container-padding-top) 0 var(--mng-choice-group-base-choices-choice-1-label-container-padding-bottom);
+  font-family: var(--mng-choice-group-base-choices-choice-1-label-container-label-font-family); font-size: var(--mng-choice-group-base-choices-choice-1-label-container-label-font-size);
+  font-weight: var(--mng-choice-group-base-choices-choice-1-label-container-label-font-weight); line-height: var(--mng-choice-group-base-choices-choice-1-label-container-label-line-height);
+  color: var(--mng-choice-group-base-choices-choice-1-label-container-label-color);
+}
+.mngds-choice-group__choice--disabled .mngds-choice-group__text { color: var(--mng-color-gray-300); }
+.mngds-choice-group__error {
+  margin: 0; min-height: var(--mng-choice-group-size-desktop-error-message-container-shared-min-height);
+  font-family: var(--mng-font-family-noto-sans); font-weight: var(--mng-font-weight-regular);
+  font-size: var(--mng-font-size-18); line-height: normal; color: var(--mng-color-feedback-high-error);
+}
+.mngds-choice-group--mobile .mngds-choice-group__error {
+  min-height: var(--mng-choice-group-size-mobile-error-message-container-shared-min-height); font-size: var(--mng-font-size-16);
+}

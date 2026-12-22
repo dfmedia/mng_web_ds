@@ -1,4 +1,4 @@
-/* CheckBox (MNG Web Design System, Check Boxes page, 4693:690). A 14x14 box in a 40x40 touch area; a real
+/* CheckBox (MNG Web Design System, Check Boxes page, 4693:690). A 16x16 box in a 40x40 touch area; a real
    <input type="checkbox"> covers the touch area. `status` is the checked state (partial = indeterminate);
    `interaction` and `inFocus` force documentation states; real :hover, :active and :focus-visible apply the same. */
 function CheckBox(props) {
