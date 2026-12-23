@@ -19,6 +19,7 @@
 | Repo (tokens, exports, docs) | https://github.com/dfmedia/mng_web_ds |
 | Claude design system (React components built from the exports) | https://claude.ai/artifact/RKJ37zyXP7Wcvm1SDU7nzz, source in `mng_web_ds/scripts/claude-design-system/` |
 | Component exports (spec, tokens, previews) | `mng_web_ds/components/<layer>/<slug>/` |
+| Figma: Newspaper Logos, Favicons, User Pics (the `Logo` component) | file key `oXaN4tEoa4GsH4x7kWpAFZ` |
 
 ## References
 
@@ -156,6 +157,35 @@ Every element Blocks Footer is built from, as found in all 5 Figma variants on 2
 **Left to do** (once the questions are answered)
 - [ ] Put the lengths (and the "Still working…" step, if chosen) in the Spinner and Newspaper Pulse spec lines and Gherkin, and in the Embedded Login panel loading screen.
 - [ ] Re-export the Spinner, update the Claude design system's `Spinner` notes, and republish.
+
+### 4. Newspaper logos (`Logo`)
+
+**What it is:** every market's newspaper logo as one Figma component, so any design can drop in the right logo for any site. Added 2026-12-23 (Karl), from the logo work of 2026-10-08 to 2026-10-30.
+
+**Where it lives today**
+- Figma: Newspaper Logos, Favicons, User Pics (file key `oXaN4tEoa4GsH4x7kWpAFZ`), page `339:2`, section "Logo | 2026.10.08", component set `389:385`. Properties: `Publication` (the 97 color-token markets plus Fakeville Daily News, the mock-up brand) × `Layout` (Horizontal, Stacked, Lettermark; Fakeville also has Stacked Tall) × `Color` (Light = black ink, Dark = white ink, Color = brand color). 885 variants: 538 official logos, 347 placeholders. Default: Fakeville Daily News, Horizontal, Light.
+- Source artwork: Marketing's Google Drive folder "Completed Market Logos" (owner Kristen Althoff). The Drive connector can't read it; Karl downloads it as a zip.
+- Repo: `mng_web_ds/logos/` holds horizontal black and white SVGs only (124 publications, built by `scripts/logos-export/build-logos.py`), plus `logos/missing-logos.md`, the per-publication list of what's missing and why.
+- History: status open item 10 in `mng_web_ds/MNG-Web-Design-System-Status.md`.
+
+**Decided (Karl, 2026-10-30)**
+- **Official artwork only.** Every logo is the Drive artboard imported as is: its "Art" layer, the paste-board background removed, cropped to the logo, scaled to 64px tall (Horizontal) or 128px (Stacked, Lettermark). Never redrawn, recolored, or copied from art already in Figma. Nothing is invented.
+- **Which file:** Horizontal comes from `<ABBR>_PageSuite.ai` (artboard 2), in whatever ink it's drawn in. Its other ink and its Color version come from `<ABBR>_LogosMaster.ai` (artboards 3 / 6 / 9) only when the LogosMaster Main Logo matches the PageSuite logo (a #000 vs #141414 ink difference counts as the same). Stacked and Lettermark come from LogosMaster: black 4 / 5, white 7 / 8, color 10 / 11 (The Baltimore Sun: 5 / 6 and 8 / 9). Dark is always the official white artboard.
+- **No file = magenta box:** an empty rectangle with an 8px inside stroke in `#ff00ff`, the size of that market's logo in the same layout (or the column's typical size); its variant description starts with "PLACEHOLDER". Unusual official art (embedded photos, image traces, alternate lockups) goes to Karl before it's used. Longmont Times-Call, Woodland Daily Democrat and St. Paul Pioneer Press color art: not used for now.
+- **Figma only for now:** the stacked, lettermark, white and color logos come to the repo and the Claude design system once more of the missing artwork arrives.
+- Each variant's description names its source file and artboard. The component nodes are kept when artwork is swapped, so instances stay linked.
+
+**Left to do**
+- [ ] Ask Marketing (Kristen Althoff) for the missing files, using `logos/missing-logos.md` (343 market slots): everything for 14 publications; a LogosMaster file for Akron News-Reporter, Julesburg Advocate, San Gabriel Valley Tribune and Monterey Herald; color artboards for about 57 LogosMaster files that stop at artboard 8, the empty color artboards (Chico Enterprise-Record, Orlando Sentinel, The Press Democrat, Sentinel & Enterprise) and the missing color layouts (Hartford Courant, New York Daily News, Mount Pleasant Morning Sun, Lowell Sun, Eureka Times-Standard, Delaware County Times); clean vector color logos for Longmont, Woodland and St. Paul.
+- [ ] When files arrive: download the Drive folder again, import each new artboard as is into its variant (keep the node), check it against the artboard, and update `logos/missing-logos.md` and the status doc.
+- [ ] Make the import repeatable: the Drive-to-Figma import used on 2026-10-30 ran from temporary session files and isn't in the repo. Add it to `scripts/logos-export/` (pdftocairo on the "Art" layer, crop, Figma SVG import, render check) before the next round.
+- [ ] Bring the stacked, lettermark, white and color logos into `logos/` and the Claude design system (after more artwork arrives).
+- [ ] Confirm the name for mainlinemedianews.com: the color tokens say "Main Line Media News", the artwork reads "Main Line Times & Suburban".
+- [ ] Usage rules: clear space, minimum size, and header logo heights per breakpoint (measure on the 6 review sites, then tokens).
+- [ ] Favicon and app icon, and the print masthead, from the LogosMaster files.
+- [ ] Decide whether the component gets a copy in the main library (components are never moved between files) and add the 41 non-token publications in `logos/` if they're needed.
+- [ ] Compare the WordPress Elements Masthead's logo artwork (`456:2572`) with the official files.
+- [ ] Blocks Footer uses loose Fakeville vectors instead of this component; see 1.4.
 
 ## Done
 
