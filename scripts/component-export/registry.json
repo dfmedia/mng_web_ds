@@ -1665,7 +1665,7 @@
         "**How many:** in a list of check boxes the reader can select none, one, several or all. Each box is its own choice; selecting one never changes another. When only one answer is allowed, use radio buttons (Karl, 2026-12-23).",
         "**Box:** 16x16px at size 16 (was 14x14 until 2026-12-22; now the same as Radio Button's circle), 1px inside `color/gray/200` border (6.5:1 on white); 24x24px at size 24, 2px border (custom checkout only). `color/gray/max` fill, 3px corners (`radius/field`).",
         "**Touch area:** 40x40px around the box at every width (12px `spacing/150` around 16, 8px `spacing/100` around 24), 5px corners (`radius/utility`). Focus (inFocus) shows a 2px `color/gray/black` ring outside it and can apply to any status and interaction; hover and pressed have no ring (Karl, 2026-11-11).",
-        "**Selected / partial:** `checkmark3` / `minus`, 12x12px at size 16, 16x16px at size 24, `color/gray/max` (white) on a `color/theme/primary` box; on hover and pressed the box is `color/theme/primary-lighter`.",
+        "**Selected / partial:** `checkmark3` / `minus`, 12x12px at size 16, 16x16px at size 24, `color/gray/max` (white) on a `color/theme/primary` box; on hover and pressed the box is `color/theme/primary-light`, the same as Button Primary (Karl, 2026-12-23; was `primary-lighter`). White on it is 4.5:1 or more in every theme.",
         "**Disabled:** the empty box stays; selected and partial show the same icon in `color/gray/500` on a `color/gray/600` box.",
         "**Label:** Noto Sans Regular 16px, 24px line height, `color/gray/min` (18.4:1 on white), the same at every width and the same as Radio Button. It starts 12px (`spacing/150`) after the box, where the touch area ends, with 8px (`spacing/100`) above and below, so the whole 40px row is clickable. When it wraps, the box stays on the first line (Karl, 2026-12-22).",
         "**Error:** none on the box. One message row, always reserved so nothing moves, under a single check box (Checkbox + Terms) or under the whole list (Choice Group): Noto Sans Regular 18px (Mobile 16px), `color/feedback/high-error` (5.3:1).",
@@ -1673,7 +1673,6 @@
       ],
       "breakpoints": "No Breakpoint property: each size is the same at every width.",
       "knownIssues": [
-        "White icon on `color/theme/primary-lighter` (hover / pressed) is 1.6:1 on The Mercury News + East Bay Times and 3.0:1 on The Sonoma Index-Tribune (design-vs-production entry 37). The Mercury News + East Bay Times need a different solution (Karl, 2026-11-05); not being worked on yet.",
         "Not checked against production for this export (Karl, 2026-11-04)."
       ],
       "production": "Not checked against production for this export (Karl, 2026-11-04)."
@@ -1970,7 +1969,7 @@
         "**Circle:** 16x16px, fully round. Unselected: `color/gray/max` fill, 1px inside `color/gray/200` border (6.6:1 on white).",
         "**Touch area:** 40x40px at every width, 12px (`spacing/150`) around the circle, 5px corners (`radius/utility`). With a label the control is 40px tall and all of it is clickable.",
         "**Label:** Noto Sans Regular 16px, 24px line height, `color/gray/min` (18.4:1 on white), the same at every width and the same as CheckBox. It starts 12px (`spacing/150`) after the circle, where the touch area ends, with 8px (`spacing/100`) above and below, so the whole 40px row is clickable. When it wraps, the circle stays on the first line (Karl, 2026-12-22). Was SemiBold 18px, `color/gray/100`, 8px from the circle.",
-        "**Selected:** `color/theme/primary` circle with an 8px `color/gray/max` dot (like CheckBox's selected box; Karl, 2026-11-12); hover and pressed `color/theme/primary-lighter`. Review sites: dot 4.8–9.3:1 on primary, 3.1–5.8:1 on primary-lighter.",
+        "**Selected:** `color/theme/primary` circle with an 8px `color/gray/max` dot (like CheckBox's selected box; Karl, 2026-11-12); hover and pressed `color/theme/primary-light`, the same as CheckBox (Karl, 2026-12-23; was `primary-lighter`). The dot is 4.7:1 or more on primary and 4.5:1 or more on primary-light in every theme.",
         "**Unselected hover / pressed:** the border turns `color/gray/min`.",
         "**Disabled:** `color/gray/600` circle; unselected keeps a 1px `color/gray/500` border, selected shows a `color/gray/500` dot; label `color/gray/300` (disabled text is exempt from contrast).",
         "**Focus (inFocus):** a 2px `color/gray/black` ring outside the 40x40 touch area around the circle, not the label, 5px corners; it touches the start of the label, which is fine (Karl, 2026-11-12). Any status; hover and pressed have no ring.",
@@ -1980,7 +1979,6 @@
       ],
       "breakpoints": null,
       "knownIssues": [
-        "White dot on `color/theme/primary-lighter` (hover / pressed) is 1.6:1 on The Mercury News + East Bay Times, as on the check box (design-vs-production entries 37 and 40.3).",
         "Production (the checkout's payment-method choice) differs: border, states, focus and keyboard (design-vs-production entry 40)."
       ],
       "production": "Only on the subscription checkouts (payment-method choice): the same Naviga CSS on all 6 review sites, checked 2026-11-12. 16px circle, 1px #d6d6d6 border on #f8f8f8, 5px black dot when selected, label 10px away (18px / 600, #333); no hover, pressed, disabled or focus styles, and the input is `display: none`. Differences: design-vs-production entry 40.",

@@ -94,11 +94,11 @@
       "circle": {
         "background": {
           "$type": "color",
-          "$value": "{color.theme.primary-lighter}",
+          "$value": "{color.theme.primary-light}",
           "$extensions": {
             "com.mng": {
               "figma": {
-                "variable": "Colors/color/theme/primary-lighter"
+                "variable": "Colors/color/theme/primary-light"
               }
             }
           }
@@ -109,11 +109,11 @@
       "circle": {
         "background": {
           "$type": "color",
-          "$value": "{color.theme.primary-lighter}",
+          "$value": "{color.theme.primary-light}",
           "$extensions": {
             "com.mng": {
               "figma": {
-                "variable": "Colors/color/theme/primary-lighter"
+                "variable": "Colors/color/theme/primary-light"
               }
             }
           }

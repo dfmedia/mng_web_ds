@@ -84,11 +84,11 @@ From `checkbox.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `checkbox.interaction-default.box.icon.icon-color` | `{color.gray.max}` |
 | `checkbox.interaction-default.box.square.background` | `{color.gray.max}` |
 | `checkbox.interaction-default.box.square.border-color` | `{color.gray.200}` |
-| `checkbox.interaction-hover.box.background` | `{color.theme.primary-lighter}` |
+| `checkbox.interaction-hover.box.background` | `{color.theme.primary-light}` |
 | `checkbox.interaction-hover.box.icon.icon-color` | `{color.gray.max}` |
 | `checkbox.interaction-hover.box.square.background` | `{color.gray.max}` |
 | `checkbox.interaction-hover.box.square.border-color` | `{color.gray.min}` |
-| `checkbox.interaction-pressed.box.background` | `{color.theme.primary-lighter}` |
+| `checkbox.interaction-pressed.box.background` | `{color.theme.primary-light}` |
 | `checkbox.interaction-pressed.box.icon.icon-color` | `{color.gray.max}` |
 | `checkbox.interaction-pressed.box.square.background` | `{color.gray.max}` |
 | `checkbox.interaction-pressed.box.square.border-color` | `{color.gray.min}` |
@@ -127,7 +127,7 @@ No Breakpoint property: each size is the same at every width.
 - **How many:** in a list of check boxes the reader can select none, one, several or all. Each box is its own choice; selecting one never changes another. When only one answer is allowed, use radio buttons (Karl, 2026-12-23).
 - **Box:** 16x16px at size 16 (was 14x14 until 2026-12-22; now the same as Radio Button's circle), 1px inside `color/gray/200` border (6.5:1 on white); 24x24px at size 24, 2px border (custom checkout only). `color/gray/max` fill, 3px corners (`radius/field`).
 - **Touch area:** 40x40px around the box at every width (12px `spacing/150` around 16, 8px `spacing/100` around 24), 5px corners (`radius/utility`). Focus (inFocus) shows a 2px `color/gray/black` ring outside it and can apply to any status and interaction; hover and pressed have no ring (Karl, 2026-11-11).
-- **Selected / partial:** `checkmark3` / `minus`, 12x12px at size 16, 16x16px at size 24, `color/gray/max` (white) on a `color/theme/primary` box; on hover and pressed the box is `color/theme/primary-lighter`.
+- **Selected / partial:** `checkmark3` / `minus`, 12x12px at size 16, 16x16px at size 24, `color/gray/max` (white) on a `color/theme/primary` box; on hover and pressed the box is `color/theme/primary-light`, the same as Button Primary (Karl, 2026-12-23; was `primary-lighter`). White on it is 4.5:1 or more in every theme.
 - **Disabled:** the empty box stays; selected and partial show the same icon in `color/gray/500` on a `color/gray/600` box.
 - **Label:** Noto Sans Regular 16px, 24px line height, `color/gray/min` (18.4:1 on white), the same at every width and the same as Radio Button. It starts 12px (`spacing/150`) after the box, where the touch area ends, with 8px (`spacing/100`) above and below, so the whole 40px row is clickable. When it wraps, the box stays on the first line (Karl, 2026-12-22).
 - **Error:** none on the box. One message row, always reserved so nothing moves, under a single check box (Checkbox + Terms) or under the whole list (Choice Group): Noto Sans Regular 18px (Mobile 16px), `color/feedback/high-error` (5.3:1).
@@ -155,8 +155,7 @@ Not checked against production for this export (Karl, 2026-11-04).
 
 ## Known issues
 
-1. White icon on `color/theme/primary-lighter` (hover / pressed) is 1.6:1 on The Mercury News + East Bay Times and 3.0:1 on The Sonoma Index-Tribune (design-vs-production entry 37). The Mercury News + East Bay Times need a different solution (Karl, 2026-11-05); not being worked on yet.
-2. Not checked against production for this export (Karl, 2026-11-04).
+1. Not checked against production for this export (Karl, 2026-11-04).
 
 ## Files
 

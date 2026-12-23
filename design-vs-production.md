@@ -2625,9 +2625,9 @@ Every other mode is 3.2:1 or more on `primary-lighter`, and every mode passes on
 
 **Production:** live check boxes not checked (Karl, 2026-11-04); this is about the design's hover and pressed look. The colors were rechecked live 2026-12-23: mercurynews.com and eastbaytimes.com both set `--primary` #006DA3 and `--primary-lighter` #A0D0ED, the same as the design tokens.
 
-**To decide (Karl):** (a) keep the box `theme/primary` on hover and pressed (the ring alone shows the state); (b) use a `color/gray/min` checkmark wherever `primary-lighter` is too light; or (c) darken Mercury News's `primary-lighter` (a color change, on a `review/...` branch).
+**Decision (Karl, 2026-12-23):** hover and pressed use `color/theme/primary-light`, the same as Button Primary, on CheckBox (selected and partial, both sizes) and Radio Button (selected). White on it is 4.5:1 or more in every theme: 4.7:1 on The Mercury News + East Bay Times, 4.5:1 on The Sonoma Index-Tribune. No color token changed. The table above is the old look.
 
-**Status:** Open. The Mercury News + East Bay Times need a different solution (Karl, 2026-11-05); not being worked on yet. Noted on the Figma Check Boxes page and in the Claude design system.
+**Status:** Resolved 2026-12-23 in the design. Nothing to fix in production.
 
 ---
 
@@ -2727,7 +2727,7 @@ The obituary page's share buttons (Facebook, Email, Copy link; denverpost.com, c
 
 **Found:** 2026-11-12, while building the **Radio Button** component (main file, Radio Buttons page, `7589:29335`). The only radio buttons in production are on the subscription checkouts: the payment-method choice ("Credit/Debit Card", "Google Pay"). Our WordPress themes have no radio styles. Same rules on all 6 review sites (checked in Chrome, 2026-11-12): `checkout.<site>.com` for ocregister, denverpost and canoncitydailyrecord (`style_simple*.css`), `subscription.<site>.com` for chicagotribune, orlandosentinel and mcall (`style_tribunecustom*.css`).
 
-**Design (Figma):** a 16px circle in a 40x40 touch area (12px around it); a label starts 12px after the circle, where the touch area ends, and the whole 40px row is clickable. Unselected: `color/gray/max` fill, 1px inside `color/gray/200` border (6.6:1 on white). Selected: `color/theme/primary` circle with an 8px `color/gray/max` dot; hover and pressed `color/theme/primary-lighter`. Label Noto Sans Regular 16 / 24, `color/gray/min`, 12px from the circle, the same as CheckBox (Karl, 2026-12-22; was SemiBold 18, `color/gray/100`, 8px). Disabled: `color/gray/600` circle, `color/gray/500` border or dot, `color/gray/300` label. Focus: a 2px `color/gray/black` ring outside the 40x40 touch area around the circle, not the label (Karl, 2026-11-12).
+**Design (Figma):** a 16px circle in a 40x40 touch area (12px around it); a label starts 12px after the circle, where the touch area ends, and the whole 40px row is clickable. Unselected: `color/gray/max` fill, 1px inside `color/gray/200` border (6.6:1 on white). Selected: `color/theme/primary` circle with an 8px `color/gray/max` dot; hover and pressed `color/theme/primary-light`. Label Noto Sans Regular 16 / 24, `color/gray/min`, 12px from the circle, the same as CheckBox (Karl, 2026-12-22; was SemiBold 18, `color/gray/100`, 8px). Disabled: `color/gray/600` circle, `color/gray/500` border or dot, `color/gray/300` label. Focus: a 2px `color/gray/black` ring outside the 40x40 touch area around the circle, not the label (Karl, 2026-11-12).
 
 | | Production | Design |
 |---|---|---|
@@ -2753,7 +2753,7 @@ The obituary page's share buttons (Facebook, Email, Copy link; denverpost.com, c
 
 ### 40.3 Selected, hover, pressed and disabled states
 
-Production has no hover, pressed or disabled styles, and shows selected as a 5px black dot. Use the design's states (above). The Mercury News + East Bay Times have the same light `primary-lighter` as the check box (entry 37): a white dot on it is 1.6:1.
+Production has no hover, pressed or disabled styles, and shows selected as a 5px black dot. Use the design's states (above). Hover and pressed are `color/theme/primary-light` (Karl, 2026-12-23; entry 37).
 
 **Status:** Open.
 
