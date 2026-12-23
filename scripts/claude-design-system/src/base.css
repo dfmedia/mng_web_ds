@@ -78,8 +78,8 @@
 .mngds-specimen__label, .mngds-specimen-section__title, .mngds-specimen-section__note { hyphens: manual; overflow-wrap: normal; }
 
 /* ---- DRAFT COMPONENT label (runtime DraftLabel; Karl, 2026-12-17): centered over a draft variant, Noto Sans ExtraBold,
-   one line, 32px or as large as fits (the script sets the size), #ff00ff hard-coded until the token Karl mentioned is in the
-   repo, a heavy drop shadow. Hidden from screen readers (aria-hidden) and never in the way: everything in the component under it
+   one line, 32px or as large as fits (the script sets the size), #ff00ff (Figma's note/fullMagenta value; never a token here:
+   the Notes colors are notes for where components aren't ready, Karl 2026-12-23), a heavy drop shadow. Hidden from screen readers (aria-hidden) and never in the way: everything in the component under it
    works (pointer-events: none). Karl, 2026-12-17: the label only tells anyone seeing it that the design is incomplete. */
 .mngds-draft-label {
   position: absolute; inset: 0; z-index: 20; display: flex; align-items: center; justify-content: center;
@@ -89,6 +89,6 @@
   display: block; flex: none; margin: 0; padding: 0; white-space: nowrap; line-height: 1;
   font-family: var(--mng-font-family-noto-sans); font-weight: var(--mng-font-weight-extrabold); font-style: normal;
   letter-spacing: 0; text-transform: uppercase; text-decoration: none;
-  color: #ff00ff; /* hard-coded for now (Karl, 2026-12-17); swap in the new token when it's in the repo */
+  color: #ff00ff; /* Karl, 2026-12-17; stays a raw value: the Notes colors never go into this design system (Karl, 2026-12-23) */
   text-shadow: 3px 3px 0 rgba(0, 0, 0, .85), 4px 6px 12px rgba(0, 0, 0, .6);
 }

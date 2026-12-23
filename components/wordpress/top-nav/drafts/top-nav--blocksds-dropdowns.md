@@ -22,7 +22,7 @@
 
 - The words **DRAFT COMPONENT**, all caps, centered over the component's box (the bar; an open dropdown hangs below it).
 - Noto Sans ExtraBold 800 (`font/weight/extrabold`), one line, **32px or as large as fits** the box's width and height (it shrinks in half-pixel steps; the words are 322px wide at 32px, so they stay 32px from 340px up).
-- Color **`#ff00ff`, hard-coded for now.** Karl mentioned a new token for it; it isn't in the repo yet (2026-12-17). **Swap in the token when it's added** (`base.css`, `.mngds-draft-label__text`).
+- Color **`#ff00ff`, a raw value on purpose.** It's Figma's `note/fullMagenta`, and the Notes colors (`note/fullMagenta`) never go into the Claude design system: they're notes for where components aren't ready for it (Karl, 2026-12-23), so the label never reads a token (`base.css`, `.mngds-draft-label__text`).
 - A heavy drop shadow: `text-shadow: 3px 3px 0 rgba(0,0,0,.85), 4px 6px 12px rgba(0,0,0,.6)`.
 - **Hidden from screen readers** (`aria-hidden="true"`) and **never in the way** (`pointer-events: none`): everything in the menu works under it (Karl, 2026-12-17). The label only tells anyone seeing it that the component design is incomplete.
 - Code: the runtime's `DraftLabel` (`scripts/claude-design-system/src/runtime.js`, styles in `base.css`), shared by every draft variant.

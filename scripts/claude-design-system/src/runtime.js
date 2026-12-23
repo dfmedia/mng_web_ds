@@ -115,8 +115,8 @@ function useDevice(forced) {
 
 /* DRAFT COMPONENT label (Karl, 2026-12-17): every draft variant draws it, right in the center of the component and over it,
    wherever it renders (previews, canvases, the Masthead). Noto Sans ExtraBold 800, one line, 32px or as large as fits the
-   component's box (shrinks until it fits the width and the height), #ff00ff hard-coded for now (the token Karl mentioned
-   isn't in the repo yet; swap it in when it is), a heavy drop shadow. aria-hidden, so screen readers don't read it, and pointer-events: none, so
+   component's box (shrinks until it fits the width and the height), #ff00ff (the same value as Figma's note/fullMagenta, on
+   purpose not a token: the Notes colors never go into this design system; Karl, 2026-12-23), a heavy drop shadow. aria-hidden, so screen readers don't read it, and pointer-events: none, so
    everything in the component under it works (Karl, 2026-12-17: the label only tells anyone seeing it that the design is
    incomplete). The parent must be
    positioned (position: relative); the label covers its padding box. */

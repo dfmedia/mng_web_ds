@@ -20,7 +20,7 @@
 
 ## The DRAFT COMPONENT label (Karl, 2026-12-17)
 
-As on the Top Nav draft (see `top-nav--blocksds-dropdowns.md`): centered over the whole component (both rows when Stacked), Noto Sans ExtraBold 800, one line, 32px or as large as fits, `#ff00ff` **hard-coded until the token Karl mentioned is in the repo**, the heavy drop shadow, hidden from screen readers (`aria-hidden`) and never in the way (`pointer-events: none`): everything works under it (Karl, 2026-12-17).
+As on the Top Nav draft (see `top-nav--blocksds-dropdowns.md`): centered over the whole component (both rows when Stacked), Noto Sans ExtraBold 800, one line, 32px or as large as fits, `#ff00ff` (a raw value on purpose: the Notes colors never go into the Claude design system; Karl, 2026-12-23), the heavy drop shadow, hidden from screen readers (`aria-hidden`) and never in the way (`pointer-events: none`): everything works under it (Karl, 2026-12-17).
 
 ## Checked 2026-12-17 (headless Chrome, Bold Coastal; Measured Vibrant and Modern Earthy render without errors)
 
