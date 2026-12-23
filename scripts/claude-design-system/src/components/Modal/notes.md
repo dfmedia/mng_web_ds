@@ -27,6 +27,11 @@ Feature: Pop-up modal (Modal)
       And focus moves to the title, so a screen reader announces it
       And a phone does not open the on-screen keyboard yet
 
+    Scenario: The close button
+      Given the modal is open
+      Then its close button is named "Close"
+      And it stays inside the card's top-right corner
+
     Scenario Outline: The reader closes the modal
       Given the modal is open
       When the reader <action>

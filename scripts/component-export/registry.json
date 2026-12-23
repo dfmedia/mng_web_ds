@@ -253,7 +253,7 @@
       "rules": [
         "Single size at every breakpoint (40×40 hit area). No Breakpoint property.",
         "Every state has the same layers (`Button` › `Box` › `Icon`); the `Box` has no fill or border in Default and InFocus.",
-        "Usually placed top-right of an InLineMessage panel, with the hit area aligned to the panel padding.",
+        "**Placement** (Karl, 2026-12-23): in its container's top-right corner (modals, panels, the Login Panel header). It must stay inside the container: no part of the button sits outside it. Accessible name \"Close\".",
         "**Focus ring:** InFocus adds one `Focus Ring` frame, absolutely positioned 1px outside the element, with a 2px OUTSIDE stroke bound to `color/gray/black`. It draws outside the component and never changes its size or moves anything inside or around it (the ring surrounds the 40px hit area with 4px corners, matching the Hover/Pressed box). In CSS: `outline: 2px solid var(--mng-color-gray-black); outline-offset: 1px;` or an absolutely positioned pseudo-element; never a border or padding change.",
         "**Disabled** (Karl, 2026-11-24, option C2): the 12px icon is `color/gray/400`, with no box on hover or press; not focusable. Used on a modal's close button while the modal is busy (for example while logging in), so the reader can't close it halfway."
       ],
@@ -800,7 +800,7 @@
         "**Height:** hugs the content up to the screen less 24px top and bottom; then the card fills that height and only the body scrolls.",
         "**Card:** `color/gray/max`, 1px `color/gray/400` outline (inside), `radius/lg` (8px), `shadow/lg`. Overlay: `color/surface/overlay` (black 33%) over the page.",
         "**Header** (sticky): padding 16px (`spacing/200`) top and bottom, 24px (`spacing/300`) left; on the right a 40px close space (`spacing/500`) and 16px (`spacing/200`) padding, so the title and subtitle wrap before the close; icon box one text line tall (20 × 28, 16px icon centered; Show icon, Icon), 8px (`spacing/100`) to the text; title Noto Sans Bold 20 / 28 (`font/size/20`); optional subtitle (Show subtitle, Subtitle) Noto Sans Regular 16 / 24 (`font/size/16`); both `color/gray/min`.",
-        "**Close:** Button In-Line Close (40×40 target) in the card's top-right corner, inside the card.",
+        "**Close:** Button In-Line Close (40×40 target) in the card's top-right corner, inside the card. Its accessible name is \"Close\". It must stay inside the card: no part of the button sits outside it (Karl, 2026-12-23).",
         "**Body:** padding 16px top and bottom, 24px each side; 16px between its contents; Noto Sans Regular 16 / 24, `color/gray/min`. Body = Panel: the content sits in the InLine Panel look (1px `color/gray/500`, `radius/utility`, 16px padding). Optional Message box (Show message: Priority=High, Placement=Modal, matching Size) first in the body, for errors and warnings (replaces the old InLineMessage ModalError); optional Form Field (Show form field, matching Size) after the text, filling the body width.",
         "**Footer** (sticky): padding 16px top, 24px each side and bottom; 8px between items, centered: Link above (Button Linkstyle, off by default), Button Primary, Link below (Button Linkstyle). The order is the design's: links can come before or after the button, and a modal can have links only (Karl, 2026-12-14).",
         "**Sticky shadows:** `shadow/sticky` (0 0 8px 0, black 25%) on the header once the body has scrolled, and on the footer while content is cut off below. No lines between the header, body and footer.",
