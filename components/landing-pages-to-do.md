@@ -4,15 +4,16 @@
 
 ## Next (2026-12-23, after the first round)
 
-1. **Waiting on Karl:** one instance of **Message box details / Customer Service** placed in Single Use Landing Pages (importing it from the library hangs the Figma plugin). Then:
-   - the 2 "second try" subscription-not-found messages in `DigiSubActivation` (Activate Subscription v3, `2852:38666`, `2852:38873`): Message box (Low, Page) + Customer Service details;
-   - `PaymentMethodUpdates`' **Body: Error** section (both variants): Message box (High, Page) "We’ve encountered an error" + Customer Service details, Show intro off. Its old hours still read "6:30am to 5pm" (19 places) until then.
+1. **Main library (InLineMessage migration, not this file):** the 22 remaining old `InLineMessage` instances on the working pages are all the "Payment Issue" header alert built into `Page Body Templates`; migrate it there as was done for `ReaderDash Tempates` (2026-12-21), then the landing pages follow.
 2. Templates: compare every screen's content column and propose one template, or as few as possible. Includes the side margins (D-12).
 3. Activate Subscription v3: bring in the useful pieces from the 2026.08.12 version (and the v2 page's "Old Flow", deleted from v3 as a hidden panel) and simplify its three flows.
 4. Email Opt-Out Page v2 (`995:427242`): compare with S1's opt-out flow, bring in E5's pause idea, swap components.
 5. For Karl's review: "To change your email address, please log in." is a whole sentence in a Button Linkstyle (Newsletter); the copy rules say a link inside a sentence is a Hyperlink. "Don’t have this information? Use a different method" is a question with a Hyperlink; the rules make that a Button Linkstyle ("Use A Different Method"). The sample newsletter text in the Reader Dashboard components says "out city councils’" (should be "our"); it's library sample text, not page copy.
 
 ## Done 2026-12-23
+
+- The 2 "second try" subscription-not-found messages (Activate Subscription v3, `DigiSubActivation`): Message box (Low, Page) with Details = Message box details / Customer Service (Karl placed one instance so it could be used; removed afterwards).
+- `PaymentMethodUpdates` **Body: Error** (both variants): Message box (High, Page) "We’ve encountered an error" + Customer Service details with Show intro off (the message already says "please call us"); the old border around the Desktop section removed, so the message spans the 626px column like the payment card below; Fold keeps 8px sides. No old hours ("6:30am") left on the working pages; no Form Field OLD or ModalsCenter left.
 
 - Hidden panels deleted (Karl: "if there is a hidden panel you can delete it"), working copies only: Update CreditCard v2 "Frame 12653" (held the two rebuilt "Information updated successfully." modals) and "Error MODAL - depreciated"; Activate Subscription v3 "Old Flow" and two hidden "Row" frames in the Email Message w/ Link comparison. The originals keep them.
 - Activate Subscription v3: 56 screens (inside the hidden "Old Flow") had pointed at the old v2 page's `DigiSubActivation`; re-linked to the working copy before the panel was deleted. No working page points at an old page's components now.
