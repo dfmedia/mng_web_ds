@@ -1,5 +1,5 @@
 export interface ChoiceGroupProps extends Omit<React.FieldsetHTMLAttributes<HTMLFieldSetElement>, 'onChange'> {
-  /** Figma Type. Checkbox: choose any. Radio: choose one. Default 'Checkbox'. */
+  /** Figma Type. Checkbox: several can be selected. Radio: only one, ever. Default 'Checkbox'. */
   type?: 'Checkbox' | 'Radio';
   /** Figma Size. Changes only the error text (18px Desktop, 16px Mobile). Default 'Desktop'. */
   size?: 'Desktop' | 'Mobile';

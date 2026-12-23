@@ -44,8 +44,8 @@ Figma files: MNG Web Design System (main library) `jFHYqhZbJjvWQmDI4myCsd` · Wo
 
 ## Added 2026-12-22
 
-- [ ] **11. Error messages for check box and radio button groups** ([main library, Choice Group 8022:25519](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=8022-25519)). New: one message row under the whole list. The wording is sample copy: "Please choose an option.", "Please choose at least one alert.", "Please choose how often."
-  **Question:** what should these messages say, and should the choices themselves stay in sentence case ("Breaking news") under a Title Case question ("Alerts to Get")?
+- [ ] **11. Case of the choices in a check box or radio button list** ([main library, Choice Group 8022:25519](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=8022-25519)). The question is in Title Case ("Alerts to Get"), the choices in sentence case ("Breaking news"). (Error wording isn't a question here: it depends on each use; Karl, 2026-12-23.)
+  **Question:** should the choices stay in sentence case?
 
 ## Added 2026-12-23
 

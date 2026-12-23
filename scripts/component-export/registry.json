@@ -1662,6 +1662,7 @@
       "documentationFrame": "7501:27496",
       "description": "Check box: a 16x16 box (size = 16, the default) or a 24x24 box (size = 24, custom checkout only) inside a 40x40 touch area. status = unselected, selected, partial; interaction = Default, hover, pressed, disabled; inFocus adds the focus ring. The label and error row come from Form Field Assembly / Checkbox + Terms (one check box) or Form Field Assembly / Choice Group (a list).",
       "rules": [
+        "**How many:** in a list of check boxes the reader can select none, one, several or all. Each box is its own choice; selecting one never changes another. When only one answer is allowed, use radio buttons (Karl, 2026-12-23).",
         "**Box:** 16x16px at size 16 (was 14x14 until 2026-12-22; now the same as Radio Button's circle), 1px inside `color/gray/200` border (6.5:1 on white); 24x24px at size 24, 2px border (custom checkout only). `color/gray/max` fill, 3px corners (`radius/field`).",
         "**Touch area:** 40x40px around the box at every width (12px `spacing/150` around 16, 8px `spacing/100` around 24), 5px corners (`radius/utility`). Focus (inFocus) shows a 2px `color/gray/black` ring outside it and can apply to any status and interaction; hover and pressed have no ring (Karl, 2026-11-11).",
         "**Selected / partial:** `checkmark3` / `minus`, 12x12px at size 16, 16x16px at size 24, `color/gray/max` (white) on a `color/theme/primary` box; on hover and pressed the box is `color/theme/primary-lighter`.",
@@ -1965,6 +1966,7 @@
       "documentationFrame": "7589:29336",
       "description": "Radio button: a 16px circle in a 40x40 touch area, with or without its label. status = unselected, selected; interaction = Default, hover, pressed, disabled; inFocus adds the focus ring (around the touch area, not the label); label = True, False (the text is the Label property). For one choice from a short list.",
       "rules": [
+        "**How many:** only one choice in a group can ever be selected. Selecting another clears the first, and clicking the selected one leaves it selected. When more than one answer is allowed, use check boxes (Karl, 2026-12-23).",
         "**Circle:** 16x16px, fully round. Unselected: `color/gray/max` fill, 1px inside `color/gray/200` border (6.6:1 on white).",
         "**Touch area:** 40x40px at every width, 12px (`spacing/150`) around the circle, 5px corners (`radius/utility`). With a label the control is 40px tall and all of it is clickable.",
         "**Label:** Noto Sans Regular 16px, 24px line height, `color/gray/min` (18.4:1 on white), the same at every width and the same as CheckBox. It starts 12px (`spacing/150`) after the circle, where the touch area ends, with 8px (`spacing/100`) above and below, so the whole 40px row is clickable. When it wraps, the circle stays on the first line (Karl, 2026-12-22). Was SemiBold 18px, `color/gray/100`, 8px from the circle.",
@@ -1997,12 +1999,13 @@
       "file": "jFHYqhZbJjvWQmDI4myCsd",
       "node": "8022:25519",
       "documentationFrame": "8022:25520",
-      "description": "One question with a short list of check boxes (choose any) or radio buttons (choose one), and one error row under the whole list.",
+      "description": "One question with a short list of check boxes (several can be selected) or radio buttons (only one can ever be selected), and one error row under the whole list.",
       "rules": [
+        "**How many:** Type=Checkbox lets the reader select none, one, several or all. Type=Radio allows only one, ever; selecting another clears the first (Karl, 2026-12-23).",
         "**Group label:** Noto Sans Bold 16px, 24px line height, `color/gray/min` (18.4:1 on white), directly above the first row.",
         "**Rows:** 40px tall with no gap between them, so targets never overlap. Each is a 16px CheckBox or Radio Button in its 40x40 touch area, then the label.",
         "**Label:** Noto Sans Regular 16px, 24px line height, `color/gray/min`, 12px (`spacing/150`) from the box or circle, 8px (`spacing/100`) above and below. When it wraps, the row grows and the control stays on the first line.",
-        "**Error row:** one per group, under the last choice, always reserved (25px Desktop, 22px Mobile) and taller if the message wraps. Noto Sans Regular 18px (Mobile 16px), `color/feedback/high-error` (5.3:1).",
+        "**Error row:** one per group, under the last choice, always reserved (25px Desktop, 22px Mobile) and taller if the message wraps. Noto Sans Regular 18px (Mobile 16px), `color/feedback/high-error` (5.3:1). The message wording depends on each use; the text here is a sample (Karl, 2026-12-23).",
         "**Choices:** up to 5 in Figma (Show choice 3, 4 and 5); in code, any number."
       ],
       "breakpoints": "| Size value | Viewport |\n|---|---|\n| Desktop | Desktop, TabletH, TabletV |\n| Mobile | Mobile, Fold |\n\n*Same switch as Form Field (production breakpoint not re-checked for this export, Karl 2026-11-04).*",

@@ -5,7 +5,7 @@
 
 ### Behavior (Gherkin)
 
-The same Gherkin as the Figma spec (2026-12-22). Behavior only; sizes, colors and tokens are in the spec above.
+The same Gherkin as the Figma spec (2026-12-23). Behavior only; sizes, colors and tokens are in the spec above.
 
 ```gherkin
 Feature: Choice Group
@@ -15,12 +15,17 @@ Feature: Choice Group
   Scenario: The reader chooses from check boxes
     When the reader clicks a box or its label, or presses Space on it
     Then that box changes
-    And the other boxes stay as they are
+    And the other boxes stay as they are, so several can be selected
 
   Scenario: The reader chooses from radio buttons
     When the reader clicks a circle or its label
     Then that choice is selected
-    And the other choices in the group are unselected
+    And the other choices in the group are unselected, so only one is ever selected
+
+  Scenario: The reader clicks the radio button that is already selected
+    Given a radio button is selected
+    When the reader clicks it again
+    Then it stays selected
 
   Scenario: A required group is left empty
     Given the group is required and nothing is chosen

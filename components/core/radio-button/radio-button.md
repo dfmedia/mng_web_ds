@@ -9,7 +9,7 @@ component_key: 7aec8a4dc71cfe9ac387a1b741052ca6cf5b85ad
 variants: 20
 tokens: radio-button.tokens.json
 skeleton: radio-button.html
-exported: 2026-12-22
+exported: 2026-12-23
 ---
 
 # Radio Button
@@ -122,6 +122,7 @@ From `radio-button.tokens.json`. References point at system tokens (`tokens/core
 
 No Breakpoint property: one size at every width.
 
+- **How many:** only one choice in a group can ever be selected. Selecting another clears the first, and clicking the selected one leaves it selected. When more than one answer is allowed, use check boxes (Karl, 2026-12-23).
 - **Circle:** 16x16px, fully round. Unselected: `color/gray/max` fill, 1px inside `color/gray/200` border (6.6:1 on white).
 - **Touch area:** 40x40px at every width, 12px (`spacing/150`) around the circle, 5px corners (`radius/utility`). With a label the control is 40px tall and all of it is clickable.
 - **Label:** Noto Sans Regular 16px, 24px line height, `color/gray/min` (18.4:1 on white), the same at every width and the same as CheckBox. It starts 12px (`spacing/150`) after the circle, where the touch area ends, with 8px (`spacing/100`) above and below, so the whole 40px row is clickable. When it wraps, the circle stays on the first line (Karl, 2026-12-22). Was SemiBold 18px, `color/gray/100`, 8px from the circle.
@@ -167,4 +168,4 @@ Only on the subscription checkouts (payment-method choice): the same Naviga CSS 
 - `radio-button.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-22 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-23 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

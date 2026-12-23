@@ -1,4 +1,4 @@
-A question with a short list of check boxes (choose any) or radio buttons (choose one), and one error row under the whole list. The consumer supplies the question, the choices, the chosen value and the error. For one check box use `CheckboxTerms`.
+A question with a short list of check boxes (several can be selected) or radio buttons (only one can ever be selected), and one error row under the whole list. The consumer supplies the question, the choices, the chosen value and the error. For one check box use `CheckboxTerms`.
 
 ```js
 const { ChoiceGroup } = window.mng_web_design_system;
@@ -19,4 +19,4 @@ h(ChoiceGroup, { type: 'Radio', groupLabel: 'How Often', name: 'frequency',
 | `value` / `defaultValue` / `onChange(value)` | an array for Checkbox, one value for Radio | nothing chosen |
 | `showError` / `errorMessage` | one message under the list, linked to the group | `false` / 'Please choose an option.' |
 
-Put 16px (`mng-spacing-200`) between two groups. On submit, move focus to the first field with an error.
+Write the error message for the question it belongs to; the default is a sample. Put 16px (`mng-spacing-200`) between two groups. On submit, move focus to the first field with an error.

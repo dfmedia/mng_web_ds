@@ -2623,7 +2623,7 @@ Only one instance of the disclosure pattern (Login Methods on Profile) was found
 
 Every other mode is 3.2:1 or more on `primary-lighter`, and every mode passes on `primary`. The light `primary-lighter` box is also only 1.6:1 against the white page on Mercury News, but the 2px black hover / pressed ring marks the control there.
 
-**Production:** not checked (Karl, 2026-11-04).
+**Production:** live check boxes not checked (Karl, 2026-11-04); this is about the design's hover and pressed look. The colors were rechecked live 2026-12-23: mercurynews.com and eastbaytimes.com both set `--primary` #006DA3 and `--primary-lighter` #A0D0ED, the same as the design tokens.
 
 **To decide (Karl):** (a) keep the box `theme/primary` on hover and pressed (the ring alone shows the state); (b) use a `color/gray/min` checkmark wherever `primary-lighter` is too light; or (c) darken Mercury News's `primary-lighter` (a color change, on a `review/...` branch).
 

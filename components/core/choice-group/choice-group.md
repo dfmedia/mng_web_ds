@@ -9,12 +9,12 @@ component_key: 608dfec954e62d9ef4a8817d06be7d8808539d9f
 variants: 4
 tokens: choice-group.tokens.json
 skeleton: choice-group.html
-exported: 2026-12-22
+exported: 2026-12-23
 ---
 
 # Form Field Assembly / Choice Group
 
-> One question with a short list of check boxes (choose any) or radio buttons (choose one), and one error row under the whole list.
+> One question with a short list of check boxes (several can be selected) or radio buttons (only one can ever be selected), and one error row under the whole list.
 
 ## Figma
 
@@ -137,10 +137,11 @@ From `choice-group.tokens.json`. References point at system tokens (`tokens/core
 
 *Same switch as Form Field (production breakpoint not re-checked for this export, Karl 2026-11-04).*
 
+- **How many:** Type=Checkbox lets the reader select none, one, several or all. Type=Radio allows only one, ever; selecting another clears the first (Karl, 2026-12-23).
 - **Group label:** Noto Sans Bold 16px, 24px line height, `color/gray/min` (18.4:1 on white), directly above the first row.
 - **Rows:** 40px tall with no gap between them, so targets never overlap. Each is a 16px CheckBox or Radio Button in its 40x40 touch area, then the label.
 - **Label:** Noto Sans Regular 16px, 24px line height, `color/gray/min`, 12px (`spacing/150`) from the box or circle, 8px (`spacing/100`) above and below. When it wraps, the row grows and the control stays on the first line.
-- **Error row:** one per group, under the last choice, always reserved (25px Desktop, 22px Mobile) and taller if the message wraps. Noto Sans Regular 18px (Mobile 16px), `color/feedback/high-error` (5.3:1).
+- **Error row:** one per group, under the last choice, always reserved (25px Desktop, 22px Mobile) and taller if the message wraps. Noto Sans Regular 18px (Mobile 16px), `color/feedback/high-error` (5.3:1). The message wording depends on each use; the text here is a sample (Karl, 2026-12-23).
 - **Choices:** up to 5 in Figma (Show choice 3, 4 and 5); in code, any number.
 
 ## Accessibility
@@ -173,4 +174,4 @@ Not in production yet: new 2026-12-22 (Karl).
 - `choice-group.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-22 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-23 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

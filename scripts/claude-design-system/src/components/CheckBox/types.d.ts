@@ -1,6 +1,8 @@
 export interface CheckBoxProps extends React.HTMLAttributes<HTMLSpanElement> {
   /** Figma status. partial = indeterminate (aria-checked="mixed"). Controlled when `onChange` is given. Default 'unselected'. */
   status?: 'unselected' | 'selected' | 'partial';
+  /** Figma size: the box, 16 (default) or 24 (custom checkout only). The 40x40 touch area is the same. */
+  size?: '16' | '24' | 16 | 24;
   /** Figma interaction; forces a documentation state (real hover / press apply the same look). Default 'Default'. */
   interaction?: 'Default' | 'hover' | 'pressed' | 'disabled';
   /** Figma inFocus: forces the focus ring (real keyboard focus shows it too). Default 'False'. */

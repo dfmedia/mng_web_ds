@@ -9,7 +9,7 @@ component_key: e32ad97473603da98a47d63eca30342e498b2ab2
 variants: 30
 tokens: checkbox.tokens.json
 skeleton: checkbox.html
-exported: 2026-12-22
+exported: 2026-12-23
 ---
 
 # CheckBox
@@ -124,6 +124,7 @@ From `checkbox.tokens.json`. References point at system tokens (`tokens/core/`, 
 
 No Breakpoint property: each size is the same at every width.
 
+- **How many:** in a list of check boxes the reader can select none, one, several or all. Each box is its own choice; selecting one never changes another. When only one answer is allowed, use radio buttons (Karl, 2026-12-23).
 - **Box:** 16x16px at size 16 (was 14x14 until 2026-12-22; now the same as Radio Button's circle), 1px inside `color/gray/200` border (6.5:1 on white); 24x24px at size 24, 2px border (custom checkout only). `color/gray/max` fill, 3px corners (`radius/field`).
 - **Touch area:** 40x40px around the box at every width (12px `spacing/150` around 16, 8px `spacing/100` around 24), 5px corners (`radius/utility`). Focus (inFocus) shows a 2px `color/gray/black` ring outside it and can apply to any status and interaction; hover and pressed have no ring (Karl, 2026-11-11).
 - **Selected / partial:** `checkmark3` / `minus`, 12x12px at size 16, 16x16px at size 24, `color/gray/max` (white) on a `color/theme/primary` box; on hover and pressed the box is `color/theme/primary-lighter`.
@@ -163,4 +164,4 @@ Not checked against production for this export (Karl, 2026-11-04).
 - `checkbox.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-22 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-23 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

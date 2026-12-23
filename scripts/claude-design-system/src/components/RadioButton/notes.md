@@ -8,16 +8,22 @@
 
 ### Behavior (Gherkin)
 
-The same Gherkin as the Figma spec (2026-12-22). Behavior only; sizes, colors and tokens are in the spec above.
+The same Gherkin as the Figma spec (2026-12-23). Behavior only; sizes, colors and tokens are in the spec above.
 
 ```gherkin
 Feature: Radio Button
   # A real input type="radio" per choice, grouped by name inside a fieldset with a legend; the label is a label element tied to its input.
 
   Scenario: The reader picks a choice
+    # Only one choice in a group can ever be selected.
     When the reader clicks a circle or its label
     Then that choice is selected
     And the other choices in the group are unselected
+
+  Scenario: The reader clicks the choice that is already selected
+    Given a choice is selected
+    When the reader clicks it again
+    Then it stays selected
 
   Scenario: The reader moves the choice with the keyboard
     Given a choice in the group has focus

@@ -1,5 +1,5 @@
 - Box 16x16px, label 16px on a 24px line, 12px apart: the same as Radio Button (Karl, 2026-12-22; the box was 14x14, the label 14px).
-- Figma also has size 24 (a 24x24 box, custom checkout only). It isn't built here yet (Karl, 2026-12-17).
+- Figma also has size 24 (a 24x24 box, custom checkout only). Built 2026-12-23 (Karl) as `size: '24'`: 2px border, 16px icon, the same touch area and colors. `CheckboxTerms` and `ChoiceGroup` keep size 16.
 - A native `<input type="checkbox">` sits invisibly over the 40x40 touch area, so keyboard, form and screen-reader behavior are the browser's; `partial` sets `indeterminate` and `aria-checked="mixed"`.
 - The ring (2px `color/gray/black` outside the 40x40 area, `radius/utility` corners) is drawn as an outer `box-shadow`. It's the focus ring only (inFocus, or keyboard `:focus-visible`), on any status and interaction; hover and pressed show no ring (Karl, 2026-11-11; the Figma spec text had said they did).
 - Token names: the Figma layers were renamed (Karl, 2026-11-04: Group 248 / Frame 248 / Frame 249 → Box, Rectangle 8 → Square, Icons → Icon), so the variables read `--mng-checkbox-…-box-square-…`, `--mng-checkbox-…-box-background`, `--mng-checkbox-…-box-icon-icon-color`.
@@ -9,7 +9,7 @@
 
 ### Behavior (Gherkin)
 
-The same Gherkin as the Figma spec (2026-12-22). Behavior only; sizes, colors and tokens are in the spec above.
+The same Gherkin as the Figma spec (2026-12-23). Behavior only; sizes, colors and tokens are in the spec above.
 
 ```gherkin
 Feature: CheckBox
@@ -25,6 +25,11 @@ Feature: CheckBox
     Given the box is selected
     When the reader clicks the box or its label, or presses Space on it
     Then the box is unselected
+
+  Scenario: The reader checks more than one box in a list
+    Given one box in the list is selected
+    When the reader clicks another box
+    Then both boxes are selected
 
   Scenario: Keyboard focus doesn't move anything
     When the reader tabs to the control
