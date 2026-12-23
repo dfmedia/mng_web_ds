@@ -69,6 +69,7 @@ Also:
 | Drift: inconsistencies between pages, and between the pages and the design system | `components/landing-pages-drift.md` |
 | Bugs: broken, detached or missing instances, wrong links, broken prototype connections | `components/landing-pages-bugs.md` |
 | Gaps between design and the live sites | `design-vs-production.md` (repo rule), with a pointer from the drift list |
+| Page template proposal | `components/landing-pages-templates.md` |
 | Project status | One line in `MNG-Web-Design-System-Status.md` when status changes |
 
 ## Standing repo rules that matter most here
