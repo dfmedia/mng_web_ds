@@ -131,6 +131,32 @@ Every element Blocks Footer is built from, as found in all 5 Figma variants on 2
 - [ ] Check it live, logged in, on the 6 review sites; log differences in the drift doc.
 - [ ] Spec with Gherkin, export, and build it in the Claude design system.
 
+### 3. Loading timeouts: how long, and a "Still working…" step
+
+**What it is:** how long a loading animation waits before it gives up and shows an error. What happens on a timeout is decided; how long each kind of wait gets isn't. Added 2026-12-23 (Karl), from the 2026-11-25 Password Requirement / Loading Animation session.
+
+**Where it lives today**
+- Figma: MNG Web Design System (main library, file key `jFHYqhZbJjvWQmDI4myCsd`) ▸ **Loading Animation | 2026.11.25** ▸ Spinner Container (`7682:25714`) and Newspaper Pulse Container (`7715:26486`): a "Timeout" spec line and a "The wait times out" Gherkin scenario in each.
+- Figma: same file ▸ Embedded Login | 2026.11.20 ▸ "Panel loading screen" block (`7686:25926`): the same spec line and scenario for the panel version.
+- Repo: `components/core/spinner/` (registry rule "Timeout"); Claude design system `Spinner` notes (the Spinner has no timer of its own; the page that shows it handles the timeout).
+
+**Decided** (Karl, 2026-11-25)
+- On a timeout, an error message (InLineMessage, Priority=High) replaces the spinner or the newspaper. The reader can try again or go back to something else (in a panel: close it), and the message suggests reloading the page if it keeps happening.
+- The spinner shows as soon as loading starts, with no delay.
+- The specs say the timeout length "is set per request" for now.
+
+**Open questions**
+- [ ] **How long before a timeout?** Suggested (Claude, 2026-11-25; common practice, not checked against production or with engineering):
+  - **15s** for the Spinner: content areas and buttons (articles, saved items, form submits). People's attention holds for about 10 seconds (Nielsen's response-time limits); 15s gives slow mobile connections a chance.
+  - **20s** for the panel loading screen: subscription status after log in, checkout offers (outside systems, often slower).
+  - **60s** for purchases, new starts and Apple Pay. The charge may still go through after a timeout, so the error should say something like "We're still confirming your payment. Check your email or account before trying again", and engineering must make sure a retry can't charge twice.
+- [ ] **Add a "Still working…" step?** After about 8–10 seconds, change the message to "Still working…" (or similar) before the error appears. It reassures people during slow-but-fine waits. Not decided (Karl chose "decide later" on 2026-11-25).
+- [ ] **Check with engineering** that the lengths work for the systems behind each wait, especially checkout and payments.
+
+**Left to do** (once the questions are answered)
+- [ ] Put the lengths (and the "Still working…" step, if chosen) in the Spinner and Newspaper Pulse spec lines and Gherkin, and in the Embedded Login panel loading screen.
+- [ ] Re-export the Spinner, update the Claude design system's `Spinner` notes, and republish.
+
 ## Done
 
 _Nothing yet._
