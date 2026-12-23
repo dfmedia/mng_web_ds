@@ -1,6 +1,17 @@
 # Single-Use Landing Pages: to-do
 
-> **Started 2026-12-14** (Karl). Rules: `components/landing-pages-project-rules.md`. Newest items at the bottom of each phase. When an item is done, move it to **Done** with the date and one line.
+> **Started 2026-12-14** (Karl). **Updated 2026-12-23:** the main library has been published since (2026-12-18 and after), so the Customer Service details and Button Pay Vendor Type=Pay are available to the landing pages; the next steps are at the top. Rules: `components/landing-pages-project-rules.md`. Newest items at the bottom of each phase. When an item is done, move it to **Done** with the date and one line.
+
+## Next (2026-12-23)
+
+1. Karl opens Single Use Landing Pages in Figma with Desktop Bridge running (it wasn't open on 2026-12-23).
+2. Delete the hidden panel "Frame 12653" on Update CreditCard v2 (Karl, 2026-12-23: "if there is a hidden panel you can delete it"; working copy only). It holds one of the rebuilt success modals.
+3. Swap the 2 PrintSubError2 messages (Activate Subscription v3) to Message box + Customer Service details; switch the 4 pay buttons on COMPONENTS v2 to Type=Pay.
+4. Rebuild `PaymentMethodUpdates` (Update CreditCard v2) as inline messages.
+5. Copy pass under the UI copy rules (`CLAUDE.md`, "UI copy", 2026-12-16 to 18): field labels in Title Case ("Create A Password", "Re-Enter Password"), curly apostrophes, "Log In", in-sentence links as Hyperlink ("Or log in to an existing account"), times as "6:30 a.m. to 5 p.m.".
+6. Templates: compare every screen's content column and propose one template, or as few as possible.
+7. Activate Subscription v3: bring in the useful pieces from the 2026.08.12 version and simplify its three flows.
+8. Email Opt-Out Page v2 (`995:427242`): compare with S1's opt-out flow, bring in E5's pause idea, swap components.
 
 ## Phase 0: set up
 
