@@ -22,4 +22,6 @@ Each entry: **D-n. Title.** Where (file, page, node id) · What's different · P
 - **D-10. Main library `Icons`: the small Mastercard is 40 × 28; the other small marks are 42 × 28.** Status: fixed 2026-12-21 in the custom checkout work (every small frame 42 × 28, the marks exact 0.6 scale-downs of the standard badges).
 - **D-11. Update CreditCard: "Update Failed." uses two different icons.** Desktop uses `notification-filled`, Fold uses `notification2`. Carried over as they were onto the new Modals. Fix: one icon (a High message uses `yield-filled`). Status: open, with the inline-messaging review.
 
+- **D-12. Side margins differ section to section.** `PaymentMethodUpdates`: 16 / 8 / 8 / 16 / 8px on Fold and 32 / 40 / 0 / 32 / 40px on Desktop, depending on the section. Fix: one content column per template (Phase 3). Status: open.
+
 ## Fixed

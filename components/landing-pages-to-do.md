@@ -2,16 +2,24 @@
 
 > **Started 2026-12-14** (Karl). **Updated 2026-12-23:** the main library has been published since (2026-12-18 and after), so the Customer Service details and Button Pay Vendor Type=Pay are available to the landing pages; the next steps are at the top. Rules: `components/landing-pages-project-rules.md`. Newest items at the bottom of each phase. When an item is done, move it to **Done** with the date and one line.
 
-## Next (2026-12-23)
+## Next (2026-12-23, after the first round)
 
-1. Karl opens Single Use Landing Pages in Figma with Desktop Bridge running (it wasn't open on 2026-12-23).
-2. Delete the hidden panel "Frame 12653" on Update CreditCard v2 (Karl, 2026-12-23: "if there is a hidden panel you can delete it"; working copy only). It holds one of the rebuilt success modals.
-3. Swap the 2 PrintSubError2 messages (Activate Subscription v3) to Message box + Customer Service details; switch the 4 pay buttons on COMPONENTS v2 to Type=Pay.
-4. Rebuild `PaymentMethodUpdates` (Update CreditCard v2) as inline messages.
-5. Copy pass under the UI copy rules (`CLAUDE.md`, "UI copy", 2026-12-16 to 18): field labels in Title Case ("Create A Password", "Re-Enter Password"), curly apostrophes, "Log In", in-sentence links as Hyperlink ("Or log in to an existing account"), times as "6:30 a.m. to 5 p.m.".
-6. Templates: compare every screen's content column and propose one template, or as few as possible.
-7. Activate Subscription v3: bring in the useful pieces from the 2026.08.12 version and simplify its three flows.
-8. Email Opt-Out Page v2 (`995:427242`): compare with S1's opt-out flow, bring in E5's pause idea, swap components.
+1. **Waiting on Karl:** one instance of **Message box details / Customer Service** placed in Single Use Landing Pages (importing it from the library hangs the Figma plugin). Then:
+   - the 2 "second try" subscription-not-found messages in `DigiSubActivation` (Activate Subscription v3, `2852:38666`, `2852:38873`): Message box (Low, Page) + Customer Service details;
+   - `PaymentMethodUpdates`' **Body: Error** section (both variants): Message box (High, Page) "We’ve encountered an error" + Customer Service details, Show intro off. Its old hours still read "6:30am to 5pm" (19 places) until then.
+2. Templates: compare every screen's content column and propose one template, or as few as possible. Includes the side margins (D-12).
+3. Activate Subscription v3: bring in the useful pieces from the 2026.08.12 version (and the v2 page's "Old Flow", deleted from v3 as a hidden panel) and simplify its three flows.
+4. Email Opt-Out Page v2 (`995:427242`): compare with S1's opt-out flow, bring in E5's pause idea, swap components.
+5. For Karl's review: "To change your email address, please log in." is a whole sentence in a Button Linkstyle (Newsletter); the copy rules say a link inside a sentence is a Hyperlink. "Don’t have this information? Use a different method" is a question with a Hyperlink; the rules make that a Button Linkstyle ("Use A Different Method"). The sample newsletter text in the Reader Dashboard components says "out city councils’" (should be "our"); it's library sample text, not page copy.
+
+## Done 2026-12-23
+
+- Hidden panels deleted (Karl: "if there is a hidden panel you can delete it"), working copies only: Update CreditCard v2 "Frame 12653" (held the two rebuilt "Information updated successfully." modals) and "Error MODAL - depreciated"; Activate Subscription v3 "Old Flow" and two hidden "Row" frames in the Email Message w/ Link comparison. The originals keep them.
+- Activate Subscription v3: 56 screens (inside the hidden "Old Flow") had pointed at the old v2 page's `DigiSubActivation`; re-linked to the working copy before the panel was deleted. No working page points at an old page's components now.
+- Pay buttons: the 4 on COMPONENTS v2 are now Type=Pay ("Pay with G Pay", "Pay with PayPal").
+- `PaymentMethodUpdates` **Header: Success Message** (both variants): now a Message box (Confirmation, Page) "Your payment method has been updated." / "This may take up to 72 hours to be reflected on your account." and a Button Linkstyle "Return To Homepage" (copy rule), 8px sides on Fold and 40px on Desktop, like the form above it. All 17 uses update.
+- Copy pass on the 6 working pages (UI copy rules): Title Case buttons ("Manage A Different Account", "Submit Changes", "Send Email", "Reset Cookies And Reload Page"), "Return To Homepage" / "Return To Article" / "Return To Reader Dashboard", "Create A Password", "Email Address:", "Privacy Policy", "Or pay by credit card", "Redirecting…", "Email preferences", one double space; typos "Newsletter Management", "lets users know". No straight apostrophes left.
+- Page names dated 2026.12.23 for every working page changed today; Overview v2 updated to match.
 
 ## Phase 0: set up
 
