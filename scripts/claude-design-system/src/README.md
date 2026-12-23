@@ -49,7 +49,7 @@ Kristen owns our copy: her **2025 Copy Style Guide** sets the voice and the word
 - **Names:** "Customer Service" for support in general; the Account Menu row is "Contact Us". "e-Edition" and "Ad-Free" as the copy guide writes them. Each market's e-Edition name stays its own ("eNewspaper", "Digital Edition", "Digital Replica Edition").
 - **Subscribe:** "Subscribe" in the masthead and the logged-out account panel, "Subscribe Now" in the section menu and the footer, "Subscribe for access" on the Account Menu's locked rows, "Start Subscription" at checkout.
 
-Questions about wording go to Kristen; a new rule that touches components is added here.
+The same rules are on the main library’s Voice, Copy, Naming page in Figma. Questions about wording go to Kristen; a new rule that touches components is added in both places.
 
 ## Where things are in Figma
 
