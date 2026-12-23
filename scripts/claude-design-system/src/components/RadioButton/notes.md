@@ -4,7 +4,7 @@
 - The touch area's 40x40 isn't a token: it's 12 + 16 + 12 (`spacing/150` around the 16px circle). With a label the control is 8 + 24 + 8 = 40px tall.
 - The dot's `border-radius: 50%` and the circle's 8px radius are the round shape; Figma draws the dot as an ellipse.
 - Production differs (the checkout's payment-method choice): a `#d6d6d6` border (1.4:1), a 5px black dot, no hover, focus or disabled styles, and the input is `display: none`. See design-vs-production entry 40.
-- Contrast: the white dot on `color/theme/primary-lighter` (hover / pressed) is 1.6:1 on The Mercury News + East Bay Times, as on the check box (entry 37).
+- Contrast: hover and pressed use `color/theme/primary-light` (Karl, 2026-12-23; was `primary-lighter`, 1.6:1 on The Mercury News + East Bay Times). White on it is 4.5:1 or more in every theme.
 
 ### Behavior (Gherkin)
 

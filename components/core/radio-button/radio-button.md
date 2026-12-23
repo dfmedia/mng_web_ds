@@ -80,8 +80,8 @@ From `radio-button.tokens.json`. References point at system tokens (`tokens/core
 | `radio-button.status-unselected.interaction-pressed.circle.background` | `{color.gray.max}` |
 | `radio-button.status-unselected.interaction-disabled.circle.background` | `{color.gray.600}` |
 | `radio-button.status-selected.interaction-default.circle.background` | `{color.theme.primary}` |
-| `radio-button.status-selected.interaction-hover.circle.background` | `{color.theme.primary-lighter}` |
-| `radio-button.status-selected.interaction-pressed.circle.background` | `{color.theme.primary-lighter}` |
+| `radio-button.status-selected.interaction-hover.circle.background` | `{color.theme.primary-light}` |
+| `radio-button.status-selected.interaction-pressed.circle.background` | `{color.theme.primary-light}` |
 | `radio-button.status-selected.interaction-disabled.circle.background` | `{color.gray.600}` |
 | `radio-button.interaction-default.circle.border-color` | `{color.gray.200}` |
 | `radio-button.interaction-default.circle.dot.background` | `{color.gray.max}` |
@@ -126,7 +126,7 @@ No Breakpoint property: one size at every width.
 - **Circle:** 16x16px, fully round. Unselected: `color/gray/max` fill, 1px inside `color/gray/200` border (6.6:1 on white).
 - **Touch area:** 40x40px at every width, 12px (`spacing/150`) around the circle, 5px corners (`radius/utility`). With a label the control is 40px tall and all of it is clickable.
 - **Label:** Noto Sans Regular 16px, 24px line height, `color/gray/min` (18.4:1 on white), the same at every width and the same as CheckBox. It starts 12px (`spacing/150`) after the circle, where the touch area ends, with 8px (`spacing/100`) above and below, so the whole 40px row is clickable. When it wraps, the circle stays on the first line (Karl, 2026-12-22). Was SemiBold 18px, `color/gray/100`, 8px from the circle.
-- **Selected:** `color/theme/primary` circle with an 8px `color/gray/max` dot (like CheckBox's selected box; Karl, 2026-11-12); hover and pressed `color/theme/primary-lighter`. Review sites: dot 4.8–9.3:1 on primary, 3.1–5.8:1 on primary-lighter.
+- **Selected:** `color/theme/primary` circle with an 8px `color/gray/max` dot (like CheckBox's selected box; Karl, 2026-11-12); hover and pressed `color/theme/primary-light`, the same as CheckBox (Karl, 2026-12-23; was `primary-lighter`). The dot is 4.7:1 or more on primary and 4.5:1 or more on primary-light in every theme.
 - **Unselected hover / pressed:** the border turns `color/gray/min`.
 - **Disabled:** `color/gray/600` circle; unselected keeps a 1px `color/gray/500` border, selected shows a `color/gray/500` dot; label `color/gray/300` (disabled text is exempt from contrast).
 - **Focus (inFocus):** a 2px `color/gray/black` ring outside the 40x40 touch area around the circle, not the label, 5px corners; it touches the start of the label, which is fine (Karl, 2026-11-12). Any status; hover and pressed have no ring.
@@ -158,9 +158,8 @@ Only on the subscription checkouts (payment-method choice): the same Naviga CSS 
 
 ## Known issues
 
-1. White dot on `color/theme/primary-lighter` (hover / pressed) is 1.6:1 on The Mercury News + East Bay Times, as on the check box (design-vs-production entries 37 and 40.3).
-2. Production (the checkout's payment-method choice) differs: border, states, focus and keyboard (design-vs-production entry 40).
-3. **Values not bound to a token** (literal in the component tokens): `base` circle border-radius = 8px.
+1. Production (the checkout's payment-method choice) differs: border, states, focus and keyboard (design-vs-production entry 40).
+2. **Values not bound to a token** (literal in the component tokens): `base` circle border-radius = 8px.
 
 ## Files
 

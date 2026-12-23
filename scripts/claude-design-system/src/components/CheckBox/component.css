@@ -30,7 +30,7 @@
 .mngds-checkbox.is-infocus, .mngds-checkbox:has(.mngds-checkbox__input:focus-visible) {
   box-shadow: 0 0 0 var(--mng-checkbox-infocus-true-root-border-width) var(--mng-checkbox-infocus-true-root-border-color);
 }
-/* Hover and pressed (forced or real): a gray/min border on the empty box, primary-lighter on a checked one. No ring. */
+/* Hover and pressed (forced or real): a gray/min border on the empty box, primary-light on a checked one. No ring. */
 .mngds-checkbox--unselected.is-hover .mngds-checkbox__box, .mngds-checkbox--unselected.is-pressed .mngds-checkbox__box,
 .mngds-checkbox--unselected:not(.mngds-checkbox--disabled):hover .mngds-checkbox__box,
 .mngds-checkbox--unselected:not(.mngds-checkbox--disabled):active .mngds-checkbox__box {

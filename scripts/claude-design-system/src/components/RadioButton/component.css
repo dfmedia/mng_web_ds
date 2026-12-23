@@ -53,7 +53,7 @@
 .mngds-radio-button.is-infocus::before, .mngds-radio-button:has(.mngds-radio-button__input:focus-visible)::before {
   box-shadow: 0 0 0 var(--mng-radio-button-infocus-true-touch-area-border-width) var(--mng-radio-button-infocus-true-touch-area-border-color);
 }
-/* Hover and pressed (forced or real): gray/min border when empty, primary-lighter when selected. No ring. */
+/* Hover and pressed (forced or real): gray/min border when empty, primary-light when selected. No ring. */
 .mngds-radio-button--unselected.is-hover .mngds-radio-button__circle, .mngds-radio-button--unselected.is-pressed .mngds-radio-button__circle,
 .mngds-radio-button--unselected:not(.mngds-radio-button--disabled):hover .mngds-radio-button__circle,
 .mngds-radio-button--unselected:not(.mngds-radio-button--disabled):active .mngds-radio-button__circle {
