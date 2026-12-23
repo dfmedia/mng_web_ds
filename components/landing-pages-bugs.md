@@ -11,4 +11,6 @@ Each entry: **B-n. Title.** Where (file, page, node id) · What happens · Expec
 
 ## Fixed
 
+- **B-4. Missing space before a Hyperlink.** "Or log in to an existing account" showed as "Orlog in": Figma drops the trailing space at the end of an auto-width text layer, so a text layer that ends in a space before a Hyperlink instance loses it. Fixed 2026-12-23 on the working pages (14 places): the space is a non-breaking space. Use a non-breaking space whenever a text layer ends right before a Hyperlink (or starts right after one) in an auto-layout row.
+
 - **B-1. Email Options for Non-Registered Users might have held broken `InLineMessage` instances** (it was left out of the `InLineMessage` migration). Checked 2026-12-14: all 71 outermost instances are linked, no detached copies, and no instance in the file has a missing main component. Not a bug. The instances still move to the new components in Phase 2.
