@@ -4,11 +4,11 @@
 
 ## Next (2026-12-23, after the first round)
 
-1. **Karl:** publish the main library (the `Page Body Templates` alert, below) and accept it in Single Use Landing Pages; then the 22 "Payment Issue" alerts there are Message boxes.
+1. ~~Publish and accept~~ Done 2026-12-23: Karl published; Claude accepted every update in Single Use Landing Pages (Figma in Chrome, "Show updates for all pages", Update all: Page Body Templates, Modal, ReaderDash Tempates, ModalsCenter (OLD), UserImage, and Reader Dashboard v2.0). The working pages have no old `InLineMessage` left, and the Modal close button follows the right edge.
 2. Templates: compare every screen's content column and propose one template, or as few as possible. Includes the side margins (D-12).
 3. Activate Subscription v3: Karl reviews the proposal "one flow, three ways in" (`2894:396970`, with its Gherkin `2894:397091`); once approved, rebuild the comparison rows to match (add the not-found rows to the paywall and Reader Dashboard flows, the email check, the auto-checked PIN, "Or log in to an existing account").
 4. Email Opt-Out Page v2 (`995:427242`): compare with S1's opt-out flow, bring in E5's pause idea, swap components.
-5. Decisions A, B and C: all decided 2026-12-23 (see Done); the Decisions page is deleted. Still to do from A: after Karl publishes the main library, set the Update CreditCard v2 phone modal (`2856:222747`) back to 292px.
+5. Decisions A, B and C: all decided 2026-12-23 (see Done); the Decisions page is deleted. From A: the Update CreditCard v2 phone modal (`2856:222747`) is back to 292px with 24px sides (2026-12-23).
 
 ## Done 2026-12-23
 
