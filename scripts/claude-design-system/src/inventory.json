@@ -368,10 +368,10 @@
     },
     {
      "name": "Error banner",
-     "where": "In-Line Content Containers, 7654:792 (16 variants; retired in Figma 2026-12-09)",
+     "where": "In-Line Content Containers, 7654:792 (16 variants; retired 2026-12-09, deleted from Figma 2026-12-23)",
      "status": "In system",
-     "note": "The Embedded Login panel's single error slot. Since 2026-12-09 the Embedded Login screens use Message box (High, Modal, Mobile) instances directly and the Figma set is retired; here ErrorBanner is drawn with MessageBox and keeps the 16 messages' copy and links. Social sign-in failed comes per provider for Log In and Register, and as a One Tap version.",
-     "updated": "2026-12-18",
+     "note": "The Embedded Login panel's single error slot. Since 2026-12-09 the Embedded Login screens use Message box (High, Modal, Mobile) instances directly and the Figma set was retired, then deleted on 2026-12-23 (nothing used it); here ErrorBanner is drawn with MessageBox and keeps the 16 messages' copy and links. Social sign-in failed comes per provider for Log In and Register, and as a One Tap version.",
+     "updated": "2026-12-23",
      "component": "ErrorBanner"
     },
     {

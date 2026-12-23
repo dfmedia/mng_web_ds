@@ -251,7 +251,7 @@ Not checked against production for this export (Karl, 2026-11-04).
 
 ## Known issues
 
-1. The older Form Field set (`2832:766`, Device x Flavor) is still used by Embedded Login; it isn't exported and wasn't changed. Embedded Login is moving to this set.
+1. The older Form Field set ("Form Field OLD", `2832:766`, Device x Flavor) is still in the main library (19 instances there) and isn't exported. Embedded Login doesn't use it: every field there is this set (292 instances, checked 2026-12-23).
 2. Not checked against production for this export (Karl, 2026-11-04).
 
 ## Files
