@@ -2517,7 +2517,7 @@ Already inside: the change-display-name modal (`#changeUserName`) puts the conta
 
 Keep the headline clear of the button (reserve 40px on its right, as the Modal's header does), and keep the hover and pressed box from `components/core/in-line-close/`.
 
-**Not checked yet:** the new log-in modal (`mng-auth`, `.mng-modal-close`) only opens while logged out; its stylesheet draws the focus ring 3px outside the button (`outline: 2px solid black; outline-offset: 3px`), so check its placement logged out. The Reader Dashboard `react-modal` close (needs preprod). The obituary modal puts its close on its own row inside the card (a 40px circle in the obituary primary color), so it isn't off the corner; Obits aren't audited yet.
+**Not checked, and not needed** (Karl, 2026-12-23): the new log-in modal (`mng-auth`, `.mng-modal-close`; its stylesheet draws the focus ring 3px outside the button, `outline: 2px solid black; outline-offset: 3px`) and the Reader Dashboard `react-modal` close. The fix above applies to them too. The obituary modal puts its close on its own row inside the card (a 40px circle in the obituary primary color), so it isn't off the corner; Obits aren't audited yet.
 
 **Status:** Open. Added 2026-12-23.
 
