@@ -22,11 +22,12 @@
   background: var(--mng-in-line-close-base-button-box-background);
   box-shadow: inset 0 0 0 var(--mng-in-line-close-base-button-box-border-width) var(--mng-in-line-close-base-button-box-border-color);
 }
-/* InFocus: no box; a 2px ring with 4px corners 1px outside the 40px hit area (pseudo-element, since the
-   hit area itself is a 40px-radius circle). */
+/* InFocus (Karl, 2026-12-23): no box; a 2px ring with 6px corners drawn inside the 40px hit area: a 32px
+   pseudo-element 4px in from each edge, its outline reaching 2px inside the edge (36px), so a container that
+   clips its content (the Modal card) never cuts it off. Pseudo-element, since the hit area is a 40px-radius circle. */
 .mngds-in-line-close.is-infocus .mngds-in-line-close__box { background: none; box-shadow: none; }
 .mngds-in-line-close:focus-visible::after, .mngds-in-line-close.is-infocus::after {
-  content: ""; position: absolute; inset: -1px; pointer-events: none;
+  content: ""; position: absolute; inset: 4px; pointer-events: none;
   border-radius: var(--mng-in-line-close-state-infocus-focus-ring-border-radius);
   outline: var(--mng-in-line-close-state-infocus-focus-ring-border-width) var(--mng-in-line-close-state-infocus-focus-ring-border-style) var(--mng-in-line-close-state-infocus-focus-ring-border-color);
 }

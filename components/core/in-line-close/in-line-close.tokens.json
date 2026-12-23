@@ -11,7 +11,7 @@
       },
       "production": null,
       "layer": "core",
-      "exported": "2026-12-18"
+      "exported": "2026-12-23"
     }
   },
   "in-line-close": {
@@ -240,12 +240,13 @@
         },
         "border-radius": {
           "$type": "dimension",
-          "$value": "{radius.sm}",
+          "$value": {
+            "value": 6,
+            "unit": "px"
+          },
           "$extensions": {
             "com.mng": {
-              "figma": {
-                "variable": "Spacing & Radius/radius/sm"
-              }
+              "unbound": true
             }
           }
         },

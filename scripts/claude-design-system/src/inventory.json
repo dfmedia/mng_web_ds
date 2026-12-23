@@ -174,7 +174,7 @@
      "where": "Buttons, 5335:16200",
      "status": "In system",
      "note": "Called \"In-Line Close\" in older files.",
-     "updated": "2026-11-24",
+     "updated": "2026-12-23",
      "component": "ButtonInLineClose"
     },
     {
@@ -283,7 +283,7 @@
      "name": "Modal",
      "where": "Modal Panels | 2026.11.10, 7913:16851",
      "status": "In system",
-     "updated": "2026-12-14",
+     "updated": "2026-12-23",
      "component": "Modal",
      "note": "The pop-up modal (built 2026-12-14 from the refined modal); replaces ModalsCenter (OLD in Figma; removed from the design system 2026-12-14). Subtitle, Message box and Form Field options; keyboard and compact-mode rules."
     },
