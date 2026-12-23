@@ -2487,6 +2487,40 @@ The design (Modal, Karl 2026-12-14) has a sticky header (16px top and bottom, 24
 
 **Status:** Open.
 
+
+### 31.7 Close button: half outside the card, 32px, browser focus ring
+
+**Design** (Karl, 2026-12-23): every modal's close button is Button In-Line Close in the card's top-right corner, inside the card: no part of the button or its focus ring sits outside it. Its accessible name is "Close"; Esc closes the modal and focus returns to whatever opened it (Modal Gherkin).
+
+**Production:** every review site loads the same modal from `mng-digisubs.styles.css`, with the same close rules on all six (ocregister, denverpost, chicagotribune, orlandosentinel, canoncitydailyrecord, mcall; checked 2026-12-23):
+
+| | Production | Design |
+|---|---|---|
+| Where | `#digisubs-modal-button-container` (40 × 40) is `position: absolute; top: -20px; right: -20px` on `.digisubs-modal-skin`: centered on the card's corner, half outside it. The second close, `.digisubs-modal-closer` (32 × 32), sits at `top: -15px; right: -10px`, also off the corner | inside the card's top-right corner, flush with its edges |
+| Button | `#digisubs-modalClose`: a 32 × 32 circle, `rgb(157, 154, 152)` fill, 1px black 15% border | 40 × 40 target with no fill at rest; on hover and press a 28px white box with a 1px `color/gray/min` border, `radius/sm`; 12px `close` icon |
+| Name | `<button aria-label="Close">` (in the articleSave bundle, seen on ocregister, denverpost and canoncitydailyrecord) | "Close": already matches |
+| Keyboard focus | no focus rule of its own: the browser's default ring, drawn outside the button | a 2px `color/gray/black` ring with 4px corners (`radius/sm`) drawn inside the 40 × 40 target (32 × 32, 4px in from each edge) |
+
+Already inside: the change-display-name modal (`#changeUserName`) puts the container at `top: 0; right: 0` with a transparent button.
+
+**Fix:** move the close inside the card and give it the Button In-Line Close look and focus ring:
+
+```css
+#digisubs-modal-button-container, .digisubs-modal-closer { top: 0; right: 0; width: 40px; height: 40px; }
+#digisubs-modalClose, .digisubs-modal-closer .digisubs-close-button {
+  width: 40px; height: 40px; background: none; border: 0; border-radius: 0;
+}
+#digisubs-modalClose:focus-visible, .digisubs-close-button:focus-visible {
+  outline: 2px solid #000; outline-offset: -4px; border-radius: 4px;
+}
+```
+
+Keep the headline clear of the button (reserve 40px on its right, as the Modal's header does), and keep the hover and pressed box from `components/core/in-line-close/`.
+
+**Not checked yet:** the new log-in modal (`mng-auth`, `.mng-modal-close`) only opens while logged out; its stylesheet draws the focus ring 3px outside the button (`outline: 2px solid black; outline-offset: 3px`), so check its placement logged out. The Reader Dashboard `react-modal` close (needs preprod). The obituary modal puts its close on its own row inside the card (a 40px circle in the obituary primary color), so it isn't off the corner; Obits aren't audited yet.
+
+**Status:** Open. Added 2026-12-23.
+
 ---
 
 ## 32. Reader Dashboard — Disclosure
