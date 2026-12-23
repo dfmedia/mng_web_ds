@@ -9,7 +9,7 @@ component_key: cb924511379c5efb199f611969c38c87a12f7091
 variants: 16
 tokens: modal.tokens.json
 skeleton: modal.html
-exported: 2026-12-18
+exported: 2026-12-23
 ---
 
 # Modal
@@ -214,7 +214,7 @@ From `modal.tokens.json`. References point at system tokens (`tokens/core/`, `to
 - **Height:** hugs the content up to the screen less 24px top and bottom; then the card fills that height and only the body scrolls.
 - **Card:** `color/gray/max`, 1px `color/gray/400` outline (inside), `radius/lg` (8px), `shadow/lg`. Overlay: `color/surface/overlay` (black 33%) over the page.
 - **Header** (sticky): padding 16px (`spacing/200`) top and bottom, 24px (`spacing/300`) left; on the right a 40px close space (`spacing/500`) and 16px (`spacing/200`) padding, so the title and subtitle wrap before the close; icon box one text line tall (20 × 28, 16px icon centered; Show icon, Icon), 8px (`spacing/100`) to the text; title Noto Sans Bold 20 / 28 (`font/size/20`); optional subtitle (Show subtitle, Subtitle) Noto Sans Regular 16 / 24 (`font/size/16`); both `color/gray/min`.
-- **Close:** Button In-Line Close (40×40 target) in the card's top-right corner, inside the card.
+- **Close:** Button In-Line Close (40×40 target) in the card's top-right corner, inside the card. Its accessible name is "Close". It must stay inside the card: no part of the button or its focus ring sits outside it (Karl, 2026-12-23).
 - **Body:** padding 16px top and bottom, 24px each side; 16px between its contents; Noto Sans Regular 16 / 24, `color/gray/min`. Body = Panel: the content sits in the InLine Panel look (1px `color/gray/500`, `radius/utility`, 16px padding). Optional Message box (Show message: Priority=High, Placement=Modal, matching Size) first in the body, for errors and warnings (replaces the old InLineMessage ModalError); optional Form Field (Show form field, matching Size) after the text, filling the body width.
 - **Footer** (sticky): padding 16px top, 24px each side and bottom; 8px between items, centered: Link above (Button Linkstyle, off by default), Button Primary, Link below (Button Linkstyle). The order is the design's: links can come before or after the button, and a modal can have links only (Karl, 2026-12-14).
 - **Sticky shadows:** `shadow/sticky` (0 0 8px 0, black 25%) on the header once the body has scrolled, and on the footer while content is cut off below. No lines between the header, body and footer.
@@ -263,4 +263,4 @@ Reader Dashboard modal (`react-modal`, `.ReactModal__Content`); today it still m
 - `modal.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-18 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-23 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
