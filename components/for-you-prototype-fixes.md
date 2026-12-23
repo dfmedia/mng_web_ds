@@ -17,7 +17,7 @@ Which design-system component each part of the page matches (all in WordPress El
 - Gallery badge: **Gallery Icon Badge** (`gallery-icon-badge`).
 - Kicker, author and timestamp: **Article Section Kicker**, **Article Author**, **Article Timestamp**.
 - Tab bar: **Tab Nav** / **Tab Nav Item**. Feed header: **Section Title / Eyebrow**. Load More: **Show More Affordance**.
-- Toggletip: **Tooltip** (MNG Web Design System, `components/core/tooltip/`). CTA panel: **InLineMessage DashSubsNonSub** (`components/core/inline-message-dashsubsnonsub/`). Welcome modal: **ModalsCenter** (`components/core/modals-center/`).
+- Toggletip: **Tooltip** (MNG Web Design System, `components/core/tooltip/`). CTA panel: **InLineMessage DashSubsNonSub** (`components/core/inline-message-dashsubsnonsub/`). *(Retired 2026-12-23, Karl: now `MessageBox`, Low, Page; `components/core/inline-message-dashsubsnonsub/` is deleted, and the old name still works in the Claude design system as an alias.)* Welcome modal: **ModalsCenter** (`components/core/modals-center/`).
 
 The card and row hover (`border-color` and a 1px `box-shadow` ring in #007580, headline #007580) and their focus outline (2px solid #000000, offset 1px) already match Blocks Card and Blocks Article Row: keep them.
 

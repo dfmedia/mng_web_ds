@@ -407,10 +407,9 @@
     {
      "name": "InLineMessage",
      "where": "In-Line Content Containers | 2026.01.02, 2776:2 (114 variants)",
-     "status": "Partial",
-     "note": "Only the subscription message panel is built here. The old InLineMessage set is replaced by the Message box, InLine Panel and Status Notice (2026-12-09); it moves to Reader Dashboard v2.0 and its instances move over (status open item 6), then this panel is rebuilt on MessageBox.",
-     "updated": "2026-12-10",
-     "component": "InLineMessageDashSubsNonSub"
+     "status": "Removed",
+     "note": "Replaced by the Message box, InLine Panel and Status Notice (2026-12-09); the set moved to Reader Dashboard v2.0 (2026-12-21) and its instances are moving over. The subscription message panel (InLineMessage DashSubsNonSub) is now MessageBox, Low, Page (retired 2026-12-23, Karl); its old name still works in code for older canvases.",
+     "updated": "2026-12-23"
     },
     {
      "name": "CheckBox",

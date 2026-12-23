@@ -27,7 +27,9 @@ TITLE = "MNG Web Design System"
 NAMESPACE = "mng_web_design_system"   # README "Names": code identifiers use mng_web_design_system
 # Components renamed in Figma: the old identifier stays on the namespace as an alias (2026-12-21, Karl:
 # Section Title / Eyebrow -> Section Title; Article Section Kicker -> Eyebrow, its `section` prop -> `text`).
-RENAMED = {"SectionTitleEyebrow": "SectionTitle", "ArticleSectionKicker": "Eyebrow"}
+RENAMED = {"SectionTitleEyebrow": "SectionTitle", "ArticleSectionKicker": "Eyebrow",
+           # retired 2026-12-23 (Karl): now MessageBox, Low, Page; the alias keeps the For You prototype working
+           "InLineMessageDashSubsNonSub": "MessageBoxDashSubsNonSub"}
 
 THEMES = [  # first = default (Bold Coastal); per-site themes come later (max 8 themes in the type)
     ("bold-coastal", "Bold Coastal"),
@@ -66,7 +68,6 @@ COMPONENTS = [
     ("error-banner", "ErrorBanner", "Error banner", "Core"),
     ("scroll-indicator", "ScrollIndicator", "Scroll indicator", "Core"),
     ("regiwall", "Regiwall", "Regiwall", "Core"),
-    ("inline-message-dashsubsnonsub", "InLineMessageDashSubsNonSub", "InLineMessage DashSubsNonSub", "Core"),
     ("form-field", "FormField", "Form Field", "Core"),
     ("code-box", "CodeBox", "Code Box", "Core"),
     ("checkbox", "CheckBox", "CheckBox", "Core"),

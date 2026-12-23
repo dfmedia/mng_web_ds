@@ -40,3 +40,20 @@ function MessageBox(props) {
 }
 MessageBox.priorities = ['Neutral', 'Confirmation', 'Low', 'High'];
 MessageBox.placements = ['Header', 'Menu', 'Page', 'Modal'];
+
+/* Former InLineMessageDashSubsNonSub (the non-subscriber CTA panel), retired 2026-12-23 (Karl): it is the Message box,
+   Priority=Low, Placement=Page. Exported under its old name only so canvases that use it (the For You prototype) keep
+   working; new work uses MessageBox. Maps the old props: device ('Desktop' | 'Mobile' | 'FOLD'), title, description /
+   children, buttonLabel, buttonHref, onButtonClick, linkLabel, linkHref, onLinkClick, headingLevel. */
+function MessageBoxDashSubsNonSub(props) {
+  props = props || {};
+  return h(MessageBox, Object.assign(rest(props, ['device', 'title', 'description', 'buttonLabel', 'onButtonClick', 'buttonHref',
+      'linkLabel', 'linkHref', 'onLinkClick', 'headingLevel', 'children']), {
+    priority: 'Low', placement: 'Page', size: props.device && props.device !== 'Desktop' ? 'Mobile' : 'Desktop',
+    title: props.title != null ? props.title : 'Subscribe to the news.',
+    titleAs: props.headingLevel ? 'h' + props.headingLevel : 'p',
+    message: props.description != null ? props.description : props.children != null ? props.children : 'Get access to the news and other exclusive features.',
+    button: { label: props.buttonLabel || 'Subscribe Now', href: props.buttonHref, onClick: props.onButtonClick },
+    link: props.linkLabel ? { label: props.linkLabel, href: props.linkHref, onClick: props.onLinkClick } : undefined
+  }));
+}
