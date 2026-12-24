@@ -12,6 +12,8 @@
 
 ## Done 2026-12-24
 
+- **Maintenance Pages rebuilt on the Single-Use Page template, for review** (Karl: "go"): Maintenance Pages v2, new frame "Rebuilt on the Single-Use Page template | 2026.12.24 (Claude)" (`2913:90730`) under today's screens (unchanged): 8 screens × Fold and Desktop, each a Page Body Templates with its slot padding set to 0 and a Single-Use Page inside (Fold 40 / 104, Desktop 40 / 40). Mapping: page title = the screen's title (+ intro on the two redirect screens); the old card's bold line = the card heading; the rest of the card (text, the email field and Send Email, the Linkstyle actions) in the card's Content slot, actions centered; the maintenance illustration above its card, centered; the redirect screens have no card. Open for Karl: the ochre "!" status titles (Loading Timed Out, Internal Error, Having Trouble?) are plain page titles now; the error actions stay Button Linkstyle; titles are left-aligned (they were centered).
+
 - **Button 7, Log In** (Karl: 1): stays Button Primary, Width = Fill, Mobile on Fold (was Desktop); NewsletterManagement and PaymentMethodUpdates. The button review is done.
 
 - **Button 6, Get Started** (Karl: 1): stays Button Primary, Width = Fill, the Mobile version on Compact / Fold (was Desktop); Activate Subscription v3 and COMPONENTS v2. Button 7 (Log In, NewsletterManagement and PaymentMethodUpdates) set up on the Button Review page.
