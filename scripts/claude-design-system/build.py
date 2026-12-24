@@ -826,6 +826,7 @@ def main():
         js.append(f"/* ---- {ident} ({name}) */\n" + (d / "component.js").read_text())
         css.append(f"/* ---- {ident} ({name}) */\n" + (d / "component.css").read_text())
         dts.append((d / "types.d.ts").read_text())
+    css.append((SRC / "blocks-type-set-trial.css").read_text())  # TRIAL (Karl, 2026-12-24): delete with the file to undo
     exports = ", ".join(["Icon", "PaymentBadge"] + [c[1] for c in comps] + [x[0] for x in hand])
     header = "/* @ds-bundle: " + json.dumps({"format": 4, "namespace": NAMESPACE,
                                              "components": [{"name": n} for n, _ in order]}, separators=(",", ":")) + " */\n"

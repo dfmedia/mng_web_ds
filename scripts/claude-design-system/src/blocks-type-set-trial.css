@@ -1,0 +1,27 @@
+/* ==== TRIAL (Karl, 2026-12-24): the Blocks type set's line heights, on the Blocks components only, until Karl and Kristen
+   review the proposal together (about 2026-12-31). To undo: delete this file and its line in build.py.
+   Proposal and what each value was before: tokens/typography/blocks-type-set.md.
+   1.2 and 1.15 are the proposed headline ratios (no tokens yet); everything else is the UI ratio. ==== */
+/* Headline/Compact */
+.mngds-blocks-card .mngds-blocks-card__headline,
+.mngds-blocks-article-row .mngds-blocks-article-row__headline { line-height: 1.2; }
+/* Headline/Lead */
+.mngds-blocks-lead-article-card .mngds-blocks-lead-article-card__headline { line-height: 1.15; }
+/* Text/Excerpt */
+.mngds-blocks-lead-article-card .mngds-blocks-lead-article-card__excerpt,
+/* Label/Kicker, Meta/Byline, Meta/Time: the shared parts, only inside the Blocks cards */
+.mngds-blocks-card .mngds-eyebrow, .mngds-blocks-article-row .mngds-eyebrow, .mngds-blocks-lead-article-card .mngds-eyebrow,
+.mngds-blocks-card .mngds-article-author, .mngds-blocks-article-row .mngds-article-author, .mngds-blocks-lead-article-card .mngds-article-author,
+.mngds-blocks-card .mngds-article-timestamp__time, .mngds-blocks-article-row .mngds-article-timestamp__time, .mngds-blocks-lead-article-card .mngds-article-timestamp__time,
+/* Text/Caption, Number/Count */
+.mngds-blocks-lead-article-card .mngds-zone-1-slideshow__credit,
+.mngds-blocks-lead-article-card .mngds-zone-1-slideshow__slide-count,
+.mngds-blocks-lead-article-card .mngds-zone-1-slideshow__caption,
+/* UI/GroupHeading, UI/Link, UI/FieldLabel, UI/Input, UI/Error, UI/Button */
+.mngds-blocks-footer .mngds-footer__heading, .mngds-blocks-footer .mngds-footer__toggle, .mngds-blocks-footer .mngds-footer__link,
+.mngds-blocks-footer .mngds-footer__legal-link, .mngds-blocks-footer .mngds-footer__copyright,
+.mngds-blocks-footer .mngds-form-field__label, .mngds-blocks-footer .mngds-form-field__input, .mngds-blocks-footer .mngds-form-field__error,
+.mngds-blocks-footer .mngds-button-primary__label,
+/* UI/NavItem, UI/Tab, UI/Breadcrumb: the draft BlocksDS variants of TopNav and TabNav */
+.mngds-blocksds-nav .mngds-blocksds-nav__item, .mngds-blocksds-nav .mngds-top-nav__row,
+.mngds-tab-nav__crumbs-list .mngds-tab-nav__crumb { line-height: 1.33; }
