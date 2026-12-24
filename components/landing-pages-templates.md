@@ -43,7 +43,10 @@ The parts, in this order; each is optional except the page header.
 
 Findings: the page title is smaller than the card headings today (20 vs 24), so the hierarchy is upside down. On Fold the content sits 8px from the screen edge while the header sits at 16px. The card corners are 5px, off the 4 / 8 grid.
 
-## Decided (Karl, 2026-12-23)
+## Decided
+
+- **Line heights** (Karl, 2026-12-24): 133% on every text, as the design system's UI text; line heights follow web typesetting, not the 4 / 8 grid.
+- **Column padding** (Karl, 2026-12-24): Mobile 40 above, 104 below (`spacing/1300`); Desktop 40 / 40. (Karl, 2026-12-23)
 
 1. **One template** for all eight screen sets: yes.
 2. **Spacing:** design system components and tokens as much as possible, then look at the differences.
@@ -60,11 +63,11 @@ Findings: the page title is smaller than the card headings today (20 vs 24), so 
 | Single-Use Page / Card | `2902:346769` | Size; Heading, Show heading; Content (slot) |
 | Single-Use Page / Bottom | `2902:346843` | Size; Content (slot) |
 
-Every value is bound to a design system variable: padding and gaps `spacing/100`, `/200`, `/300`, `/500`; card corners `radius/utility` (5px, as today: the design system already has it, so the 4px proposal is dropped); colors `color/gray/min` (text), `/200` (legal line), `/500` (card border), `/max` (fill); type `font/family/noto-sans`, `font/style/bold` / `regular`, `font/size/14`, `/16`, `/20`, `/24`. Card heading Bold 20 / 28 (as the Modal and InLine Panel titles). Contrast on `color/gray/max`: text 18.42:1, legal line 6.57:1. Slots are made with `createSlot()` (as `Page Body Templates`).
+Every value is bound to a design system variable: padding and gaps `spacing/100`, `/200`, `/300`, `/500`; card corners `radius/utility` (5px, as today: the design system already has it, so the 4px proposal is dropped); colors `color/gray/min` (text), `/200` (legal line), `/500` (card border), `/max` (fill); type `font/family/noto-sans`, `font/style/bold` / `regular`, `font/size/14`, `/16`, `/20`, `/24`. Card heading Bold 20, line height 133% (as the Modal and InLine Panel titles). Contrast on `color/gray/max`: text 18.42:1, legal line 6.57:1. Slots are made with `createSlot()` (as `Page Body Templates`).
 
 ## Still open after using the design system values
 
-- **Page title:** no design system component has a page-level title. The template uses Bold 24 / 32 (`font/size/24` exists, unused for titles); the pages use Bold 20 today.
+- **Page title:** no design system component has a page-level title. The template uses Bold 24, line height 133% (`font/size/24` exists, unused for titles); the pages use Bold 20 today.
 - **Line heights:** no line-height tokens; raw 32 / 28 / 24 / 20 (the Modal title also uses a raw 28).
 - **Changes the tokens don't decide:** Fold content 8 → 16px from the screen edge (as the headers already are); 24 / 40px above and below the column (today 0 or 104); Email Opt-Out's Fold column is 344 (template 340).
 - **Main-action buttons:** 7 to review: Search, Continue, Connect Accounts, Send Email, Submit Changes (the payment form shows both a Secondary and a Primary "Submit Changes"), Get Started, Log In.
