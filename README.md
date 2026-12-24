@@ -54,7 +54,7 @@ mng_web_ds/
 │   │                                         scripts/colors-docs/), decision
 │   │                                         log, README (color fixes: entry 5).
 │   │                                         Replaced by core/ + themes/; retired in open item 14, step 3
-│   ├── typography/                         ← typography tokens + decision log
+│   ├── typography/                         ← typography tokens + decision log; blocks-type-set.md (the Blocks type set's one home)
 │   ├── breakpoint-inventory.json           ← production breakpoints in MNG code, classified (official /
 │   │                                         component / drift), from scripts/breakpoint-inventory/
 │   └── icons/                              ← production icon font (icomoon .ttf/.woff/.woff2), glyph map,
@@ -105,6 +105,7 @@ mng_web_ds/
 | Token values (color, type, spacing, radius, shadows, breakpoints) | Change Figma (shadows are the `shadow/*` effect styles), rerun `scripts/build-tokens/extract.js` and save it with `scripts/build-tokens/save-snapshot.py` (never by hand; CLAUDE.md, Exports), then `npm run build` and `npm run validate`. Writes `tokens/core/`, `tokens/themes/`, `tokens/wordpress/` and `dist/`. On a `review/...` branch with a pull request. |
 | Color decisions, sites CSV | Decisions: `tokens/colors/color-tokens-decision-log.md`. Color values: change Figma (as for token values). Publications, sites, production audits and mismatches: `scripts/build-tokens/publications.json`, then run `scripts/colors-docs/build-color-docs.py` (rewrites the sites CSV, `mng-colors.css` and the per-site part of entry 5; notes per theme in `scripts/colors-docs/notes.json`) and `npm run build`. |
 | Typography tokens or decisions | `tokens/typography/` |
+| Blocks type set (brief, decisions, open questions, proposal, where it's applied) | `tokens/typography/blocks-type-set.md` only; other projects link to it |
 | Icon font, glyph map, icon previews | `tokens/icons/` (edit `icons.json`, then run `scripts/icon-font/build.py` to rebuild `icomoon.css` and `preview.html`) |
 | Credit card payment badges | `tokens/icons/payment-badges/` (brand files in `source/`, never edited; sizes and sources in `payment-badges.json`; run `scripts/payment-badges/build.py` to rebuild `badges/` and `preview.html`) |
 | Newspaper logo SVGs, manifest, preview | `logos/` (rebuilt by `scripts/logos-export/build-logos.py`; don't hand-edit the SVGs) |

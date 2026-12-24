@@ -53,7 +53,7 @@ In Figma the variables hold bare family names. In code (`tokens/core/typography.
 
 ### Line height (added 2026-12-24)
 
-Line heights for UI text, as ratios. Editorial styles keep their own production-measured line heights inside each composite (§2) until the Blocks type set (prompt in `best_reviews_ui` `docs/prompts/2026-12-24-kristen-blocks-type-set.md`).
+Line heights for UI text, as ratios. Editorial styles keep their own production-measured line heights inside each composite (§2) until the Blocks type set (`tokens/typography/blocks-type-set.md`).
 
 **Rule (Karl, 2026-12-24): line heights follow web typesetting practice, not the 4 / 8 grid.** A line height is a ratio of the font size (CSS `line-height: 1.33`; 133% in Figma), never px rounded to a multiple of 4. The grid is for spacing, padding, boxes and icon sizes only.
 

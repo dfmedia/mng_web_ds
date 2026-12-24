@@ -80,3 +80,7 @@ Also:
 - Icons beside text sit centered on the first line.
 - Screen size, kind of device and input are separate properties.
 - When a live check is needed, it covers all 6 review sites. Claude never resizes the window and never enters credentials.
+
+## Type (2026-12-24)
+
+- Type for these pages comes from the design system. **The Blocks type set** (styles, line heights, and the rule that line heights are ratios, not on the 4 / 8 grid) lives in one place: `tokens/typography/blocks-type-set.md`. This project applies it; questions and gaps go into that file's "Open questions", and only a MNGWebDesignSystem session changes the set.
