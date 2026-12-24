@@ -398,6 +398,7 @@ Build a Figma design system for MediaNews Group (90+ properties), based on what'
 
 **Main file page cleanup (2026-08-27).** The file's 27 pages were reviewed one by one. Its own maturity labels (`IN PRODUCTION`, `READY FOR PRODUCTION`, `NEEDS REVIEW`, `JUNK YARD` dividers and `***` priority names) aren't reliable, so don't trust them.
 
+- **2026-12-24, Single Use Landing Pages:** pull request #36 (`spacing/1000` = 80, the single-use page's Desktop top space) merged, branch deleted; publish the main library so the template can bind to it. Single-Use Page / Header gained Show icon / Icon, Tone (Default / Warning ochre / Success) and Align (Left / Center). Single-use masthead proposal drawn in the Single Use Landing Pages file (logo, All Sections, account menu; options A two rows and B one row), waiting on Karl's pick (`components/landing-pages-to-do.md`).
 - **Left alone on purpose:** Modal Panels' "DO NOT USE; NEEDS REVIEW" nodes (intentional), the Icons placeholders (no icon designs exist yet), "Elements to be detailed still", Junk Yard and the divider pages (never meant for import), and Style Guide | Reader Dashboard things (covered by Reader Dashboard v2.0).  
 - **Generic "Frame 11523" frames** (31 across 9 pages) were each renamed to what they are (e.g. "Sample Basic Form Field", "Focus Field", "Primary CTA Button Sample", "State and Sample") or deleted. None remain.  
 - The old Color Pallets page (2025.12.17) was superseded by the rebuilt 2026.09.10 page.
