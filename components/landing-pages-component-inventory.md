@@ -174,3 +174,5 @@ No component stays defined in the two work files. Karl moves each set with cut a
 | Local copies of Reader Dashboard atoms (`Item Tile`, `First Row Section`, `1stSec Left` / `Right`, `LeftSubTitle`, `2ndSection Content`) | S1, E1–E3 | **don't move**: swap to the Reader Dashboard v2.0 components | — |
 
 **Karl, 2026-12-14:** COMPONENTS v2 will become irrelevant once each working page is rebuilt from design system components, so most of these sets get replaced rather than moved. Claude names the destination for each component as the work reaches it. These sets are mostly whole screens, one variant per screen. Many may not survive the template work as components. Moving them as they are is fine, but whether each should stay a component is part of the template review.
+
+- 2026-12-24: DigiSubActivation's "Action: Confirm Info" (local gray box) replaced by the main library's Message box (Low, Page, title only, Button Secondary).
