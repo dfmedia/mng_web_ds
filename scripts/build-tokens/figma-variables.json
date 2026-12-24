@@ -8,7 +8,7 @@
    "Type Primitives": 38,
    "Typeography Tokens": 110,
    "Typography Theme": 7,
-   "Spacing & Radius": 15,
+   "Spacing & Radius": 16,
    "Opacity": 3,
    "Motion": 10
   },
@@ -21,7 +21,7 @@
    "Type Primitives": "101f5ab0c439c9",
    "Typeography Tokens": "0b5b4326362dd5",
    "Typography Theme": "07eb27b110067b",
-   "Spacing & Radius": "167a61a7f3488f",
+   "Spacing & Radius": "10d11d07625b55",
    "Opacity": "1057b2c72e8f70",
    "Motion": "1a3bdf60bf46b6"
   },
@@ -2936,6 +2936,17 @@
      "Value": 104
     },
     "description": "104px. Space below the single-use page column on Mobile (Karl, 2026-12-24), as the Maintenance pages have today.",
+    "scopes": [
+     "GAP"
+    ]
+   },
+   {
+    "name": "spacing/1000",
+    "type": "FLOAT",
+    "values": {
+     "Value": 80
+    },
+    "description": "80px. Space above the single-use page column on Desktop (Karl, 2026-12-24: \"we need to double it\").",
     "scopes": [
      "GAP"
     ]

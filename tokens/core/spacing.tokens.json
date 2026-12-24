@@ -34,6 +34,22 @@
         }
       }
     },
+    "1000": {
+      "$value": {
+        "value": 80,
+        "unit": "px"
+      },
+      "$description": "80px. Space above the single-use page column on Desktop (Karl, 2026-12-24: \"we need to double it\").",
+      "$extensions": {
+        "com.mng": {
+          "figma": {
+            "file": "MNG Web Design System",
+            "collection": "Spacing & Radius",
+            "variable": "spacing/1000"
+          }
+        }
+      }
+    },
     "1300": {
       "$value": {
         "value": 104,
