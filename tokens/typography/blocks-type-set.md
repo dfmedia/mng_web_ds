@@ -11,7 +11,7 @@
 
 ## Status
 
-**2026-12-24:** steps 1 and 5 of the brief are done. No Blocks type set existed; the proposal (38 styles) is below, under "Proposal". **Karl had it applied temporarily** ("apply the proposal temporarily to all of our blocks components", the BestReviews lo-fi landing page too) so it can be looked at in place: see "The trial". Nothing is decided yet: no tokens, no Editorial composites and no exports have changed.
+**2026-12-24:** steps 1 and 5 of the brief are done. No Blocks type set existed; the proposal (38 styles) is below, under "Proposal". **Karl had it applied temporarily**, first to the Blocks components and the BestReviews lo-fi, then to everything that uses the Blocks, the single-use pages and the BestReviews hi-fi ("with the expectation that we would make changes and update those designs after we do the trial"): see "The trial". Nothing is decided yet: no tokens, no Editorial composites and no exports have changed.
 
 **Next:** Karl and Kristen review the proposal together when she's back, about 2026-12-31 (Karl, 2026-12-24). Step 6 of the brief starts after that.
 
@@ -35,16 +35,20 @@ For **Karl and Kristen together**, about 2026-12-31 (Karl, 2026-12-24: "have her
 7. **Where the styles live: Figma text styles in the main library?** Recommended: yes. A Figma variable binds a line height only in px, but a text style can hold 115% and still bind its family, weight and size to variables. Sizes that step would go in a small new collection with one mode per WordPress breakpoint. The Editorial composites would keep their names and paths and take the new values, which CRUX imports.
 8. **Blocks Footer copyright: 16 or 12px?** The Blocks Footer shows it at 16; the Editorial composite says 12. Left at 16.
 
+9. **Single-use pages: sizes with no style.** The account name is Bold 18 and the page title Bold 24 at 133%. Should they get styles, or move to a size the set has?
+
 ## Applied in
 
 | Where | What | State |
 |---|---|---|
-| Main library, non-editorial components | UI line height 133% | Done 2026-12-24; Karl to publish |
-| Single Use Landing Pages, Single-Use Page parts | UI line height 133% | Done 2026-12-24 |
-| WordPress Elements, Blocks components (all 9 sets) | The proposal's line heights | **Trial** since 2026-12-24, not published (see "The trial") |
-| BestReviews lo-fi landing page | The proposal's line heights | **Trial** in the repo since 2026-12-24; Kristen's canvas shows it once her session publishes (Karl has no edit access to it) |
-| BestReviews hi-fi landing page and dropdown drawer | The type set and the line-height rule | Not started, not in the trial |
-| Claude design system | Tokens, Overview "Type set", components | **Trial** on the Blocks components since 2026-12-24; the line-height rule is in the Overview source (Type); the rest after the set is decided |
+| Main library, non-editorial components | UI line height 133% | Done and published 2026-12-24 (Karl) |
+| WordPress Elements, Blocks components (all 9 sets) | The proposal's line heights | **Trial**, published 2026-12-24 (Karl) |
+| Single Use Landing Pages, working pages | UI line height 133% | Done 2026-12-24; library updates accepted |
+| Email Opt-Out Page v2 | UI line height 133%; Blocks Footer | **Partly**, 2026-12-24: its screens' email lists come from local sets on an older page (see "The trial") |
+| Claude design system | The proposal's line heights on the Blocks | **Trial** since 2026-12-24; the rest after the set is decided |
+| BestReviews landing page, lo-fi and hi-fi | The proposal's line heights | **Trial** in the repo since 2026-12-24; on the canvases once Kristen's session puts it there |
+| BestReviews dropdown drawer, hi-fi, and the nav explorations | UI line height 1.33; Blocks | **Trial**, live 2026-12-24 |
+| For You Tab MVP, hi-fi v4 | The proposal's line heights on the Blocks | **Trial**, live 2026-12-24 |
 
 ## The brief
 
@@ -215,7 +219,7 @@ Size / line height in px, read from Figma 2026-12-24 before the trial. "Auto" is
 
 Two pairs become one style each: Title and TitleMedia, and Excerpt and ExcerptCompact.
 
-### BestReviews hi-fi landing page, today → new (not in the trial)
+### BestReviews hi-fi landing page, today → new (in the trial)
 
 | Text | Today | New style | New |
 |---|---|---|---|
@@ -258,7 +262,7 @@ No text color changes. Every pair passes AA (4.5:1). Theme colors show the lowes
 
 ## The trial (temporary, since 2026-12-24)
 
-**Don't publish WordPress Elements, re-export the Blocks components or log drift from these values until the review.** Publishing would send the trial to every file that uses the Blocks.
+**Don't re-export the Blocks components or log drift from these values until the review.** Karl published WordPress Elements with the trial on 2026-12-24, on purpose, so any file that accepts its update shows it.
 
 **Figma, WordPress Elements › Homepage › Blocks.** The percents are set on the text layers of the 9 Blocks sets. On shared parts inside them (Eyebrow, Article Author, Article Timestamp, Zone 1 Slideshow, Form Field, Button Primary, breadcrumbs, dropdown rows) they're overrides, so the shared components and the homepage Zone cards didn't change. Also changed: the Blocks Footer's button is in Title Case (was uppercase), the dropdown rows' capitals are as typed (was a Figma setting; "Place an obituary" keeps the setting), and the hidden Type of Work text is 14px (was 15.2).
 
@@ -274,44 +278,65 @@ No text color changes. Every pair passes AA (4.5:1). Theme colors show the lowes
 
 **Claude design system.** One file, `scripts/claude-design-system/src/blocks-type-set-trial.css`, added to the bundle by one line in `build.py`. It covers Blocks Card, Article Row, Lead Article Card and Footer, and the draft BlocksDS variants of TopNav and TabNav. Other components don't change. Live since version `1798131284-1bbb`, which holds only the trial and the new date: `main` also has design system changes from earlier today that aren't in the live version yet, and the next full republish brings both.
 
-**BestReviews lo-fi landing page.** `best_reviews_ui` `lofi/landing-page/Main.dc.html`, line heights only: headlines 1.15 from 25px, 1.2 at 16 to 24px, 1.25 at 15px and under; all other page text 1.33. Text sizes, the prototype controls, review tags, Karl's hi-fi menus, Masthead and Footer are as they were. The nav explorations' own files are unchanged; the page overrides them. All 15 artboards rendered without errors and are 0.2 to 1.2% shorter.
+**BestReviews lo-fi landing page.** `best_reviews_ui` `lofi/landing-page/Main.dc.html`, line heights only: headlines 1.15 from 25px, 1.2 at 16 to 24px, 1.25 at 15px and under; all other page text 1.33. Text sizes, the prototype controls, review tags, Karl's hi-fi menus, Masthead and Footer are as they were. All 15 artboards rendered without errors and are 0.2 to 1.2% shorter.
+
+**BestReviews hi-fi landing page.** `hifi/landing-page/Main.dc.html`, the same ratios, line heights only. It also repeats the Blocks rules, so they hold with the canvas's older design system copy. The 10 page artboards rendered without errors, clipped buttons or sideways scroll; heights moved by 0.4% or less.
+
+**Nav explorations.** Source `explorations/nav/nav-explorations.css` and its 3 copies: nav items (were 26px), stacked labels (1.2), panel rows (19px) and breadcrumbs (22px) are 1.33.
+
+**Karl's canvases.** Dropdown Drawer hi-fi (version `1798133576-8cf4`, was `1798046541-a4ff`): the nav file, and the Blocks rules added to its design system copy. For You Tab MVP hi-fi v4 (`1798133577-5e10`, was `1797976868-0564`): the Blocks rules, written for its older names (Article Section Kicker). For You v3 is unchanged.
+
+**Single Use Landing Pages (Figma).** Own text at 133% in the 7 local sets: NewsletterManagement, PaymentMethodUpdates, DigiSubActivation, PageMaintenance, PWReset, Authentication Modes and DigiSubActivation v3; screens are 3 to 32px shorter. Before, everything was Auto except: 24 / 33px (2 texts) and 16 / 24px (2) in PaymentMethodUpdates, and 12 / 18px (2) in each DigiSubActivation. Library updates were accepted on all pages. Not on the type set, because the parts come from elsewhere: the Reader Dashboard v2.0 panels (the newsletter list, the app download panel), the site Masthead and its Footer, and the vendor buttons.
+
+**Email Opt-Out Page v2 (Figma, Email Options file).** Own text at 133% (125% for the 14px serif headlines) in Title-SubLevel, EmailOptions and EmailPreferenceItem; all were Auto. Library updates were accepted on this page only; every Blocks Footer has the trial. **Open:** the page's screens use an older copy of the email lists (`403:26959`, `403:26863`, `403:26605`) from the 2026.04.28 page, still Auto. That's an original page, so it wasn't changed.
 
 **To undo:**
 1. Figma: on the shared parts, reset the line-height override. On the Blocks' own text, set "Today" from the mapping table; bind the Card and Article Row headline to `Editorial/Titles/CardTertiaryCompact/LineHeight`, and the Lead excerpt to `Editorial/Body/ExcerptCompact/LineHeight`.
 2. Claude design system: delete the trial file, its line in `build.py` and the trial line in the Overview; republish.
-3. Lo-fi: revert the change to `Main.dc.html` in the commit "Trial: Blocks type set line heights on the lo-fi landing page (temporary, Karl 12/24)" in `best_reviews_ui`.
+   After either Figma change, WordPress Elements needs publishing again and the files that use it need to accept the update.
+3. BestReviews: in `best_reviews_ui`, revert the two trial commits ("Trial: Blocks type set line heights on the lo-fi landing page…" and "Trial: Blocks type set line heights on the hi-fi, the nav explorations…").
+4. Karl's canvases: restore the versions named above, if nothing else has changed since; otherwise take out the trial rules.
+5. Single-use pages and Email Opt-Out Page v2: 133% is the library's UI rule, so they follow question 1.
 
 ## Prompt for Kristen
 
-Final, 2026-12-24. Karl takes it to the BestReviews UI project, where it replaces `docs/prompts/2026-12-24-kristen-blocks-type-set.md` (same file). Once it's there, that file is the current copy and this section can go.
+Final, 2026-12-24 (updated the same day for the wider trial). Karl takes it to the BestReviews UI project, where it replaces `docs/prompts/2026-12-24-kristen-blocks-type-set.md` (same file). Once it's there, that file is the current copy and this section can go.
 
 > # Kristen: review the Blocks type set with Karl (written December 24, 2026)
 >
 > **Status:** To do
 >
-> Karl would like to go through the proposed Blocks type set with you the week you're back (about December 31). It's one consistent set of text styles for the Blocks components, UI text and, later, your landing page. Nothing is final: he wants your eye on it first.
+> Karl would like to go through the proposed Blocks type set with you the week you're back (about December 31). It's one consistent set of text styles for the Blocks components and UI text. While you were away he had it put on everything that uses the Blocks, both of your landing page canvases' files included, so you can judge it in place. It's a trial: nothing is final, and the designs will change again after the two of you decide.
 >
 > ## Where everything is
 >
 > - **The proposal, the questions and the trial notes:** [`tokens/typography/blocks-type-set.md`](https://github.com/dfmedia/mng_web_ds/blob/main/tokens/typography/blocks-type-set.md) in `dfmedia/mng_web_ds`. It's the only copy; Claude can attach that repo and open it for you.
-> - **The trial in Figma:** [WordPress Elements › Homepage › Blocks](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3663-31072).
-> - **The trial in the Claude design system:** [Blocks Card, Blocks Article Row, Blocks Lead Article Card, Blocks Footer](https://claude.ai/artifact/RKJ37zyXP7Wcvm1SDU7nzz).
-> - **The trial on your lo-fi landing page:** in this repo, `lofi/landing-page/Main.dc.html`. It isn't on your canvas yet (step 1).
+> - **In Figma:** [WordPress Elements › Homepage › Blocks](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3663-31072), and the [Single Use Landing Pages](https://www.figma.com/design/5slzjnFAnyGRi0UXS8xbIW/) working pages.
+> - **In the Claude design system:** [Blocks Card, Blocks Article Row, Blocks Lead Article Card, Blocks Footer](https://claude.ai/artifact/RKJ37zyXP7Wcvm1SDU7nzz).
+> - **On Karl's canvases:** [BestReviews Dropdown Drawer, hi-fi](https://claude.ai/artifact/5G3rUmVgj2Dntb5nn9VqMb) and [For You Tab MVP, hi-fi v4](https://claude.ai/artifact/8C2rMAtGVyfqhtByzStWrr).
+> - **On your landing page, lo-fi and hi-fi:** in this repo only, until step 1.
 >
-> ## What changed on your lo-fi page
+> ## What changed on your pages
 >
-> Line heights only. No text sizes, spacing, copy or layout. Headlines are 1.15 from 25px up, 1.2 from 16 to 24px, and 1.25 at 15px and under; other page text is 1.33. The hi-fi canvases and `explorations/nav/` aren't in the trial. (Decisions log, Karl, 12/24.)
+> Line heights only. No text sizes, spacing, copy or layout.
+>
+> - **Headlines:** 1.15 from 25px up, 1.2 from 16 to 24px, 1.25 at 15px and under.
+> - **All other page text, and the new Top Nav and breadcrumbs:** 1.33.
+> - **Where you'll notice it most, on the hi-fi:** the 12px kickers get more room (12.5px lines are now 16px), the sub-section H1 goes from 1.1 to 1.15, and summaries that were 1.55 or 1.6 get tighter.
 >
 > ## Steps
 >
-> 1. **Put the trial on your canvas, if you're happy to.** Only you can publish it. Claude compares the canvas with this repo first: on 12/24 they were identical apart from the trial (canvas version `1798040653-fe6b`). If you've edited the canvas since, keep your edits and add the trial on top. Then publish `Main.dc.html`. That earlier version is the "before", and what to go back to.
-> 2. **Look at it at 1280 and 360**: headlines, summaries, kickers, the disclosure line and the nav. Note anything that feels too tight or too loose.
-> 3. **Go through the 8 questions with Karl.** They're under "Open questions" in the file, each with a recommendation. These need you most:
->    - Is **1.33** the right line height for UI text?
+> 1. **Put the trial on both canvases, if you're happy to.** Only you can publish them. For each, Claude compares the canvas with this repo first. If you've edited a canvas since, keep your edits and add the trial on top.
+>    - **Lo-fi** (`lofi/landing-page/`): `Main.dc.html` and `explorations/nav/nav-explorations.css`. On 12/24 the canvas (version `1798040653-fe6b`) matched the repo apart from the trial.
+>    - **Hi-fi** (`hifi/landing-page/`): the same two files. Karl's session couldn't open this canvas, so the comparison matters more here.
+>    - Note each canvas's version number before you publish: it's your "before", and what to go back to.
+> 2. **Look at both at 1280 and 360**, the landing page and a sub-section: headlines, summaries, kickers, the disclosure line and the nav. Note anything that feels too tight or too loose.
+> 3. **Go through the questions with Karl.** They're under "Open questions" in the file, each with a recommendation. These need you most:
+>    - Is **1.33** the right line height for UI text, and for the summaries?
 >    - Are **1.15, 1.2 and 1.25** right for headlines?
->    - Is the kicker **10 or 12px**?
+>    - Is the kicker **10 or 12px**? Your hi-fi uses 12, the Blocks use 10.
 >    - Does the status badge keep production's **22.65px** line height?
 >
 > ## When you've decided
 >
-> Claude records each answer under "Decided" in `blocks-type-set.md`, with your names and the date, and ticks `Kristen-Review-List.md` item 13 (both in `mng_web_ds`). Then it marks this prompt Done. A MNGWebDesignSystem session makes the final changes or takes the trial out. Your hi-fi landing page gets its own prompt after that.
+> Claude records each answer under "Decided" in `blocks-type-set.md`, with your names and the date, and ticks `Kristen-Review-List.md` item 13 (both in `mng_web_ds`). Then it marks this prompt Done. A MNGWebDesignSystem session updates the type set and the design system, or takes the trial out; your two canvases are then updated to match.
