@@ -11,7 +11,9 @@
 
 ## Status
 
-**2026-12-24:** brief written; UI line height set to 1.33 to start; no Blocks type set exists yet. **Next:** a WebDS session does step 1 of the brief and shows Karl the proposal.
+**2026-12-24:** steps 1 and 5 of the brief are done. No Blocks type set existed; the proposal (38 styles) is below, under "Proposal". **Karl had it applied temporarily** ("apply the proposal temporarily to all of our blocks components", the BestReviews lo-fi landing page too) so it can be looked at in place: see "The trial". Nothing is decided yet: no tokens, no Editorial composites and no exports have changed.
+
+**Next:** Karl and Kristen review the proposal together when she's back, about 2026-12-31 (Karl, 2026-12-24). Step 6 of the brief starts after that.
 
 ## Decided
 
@@ -22,7 +24,16 @@
 
 ## Open questions
 
-- **Kristen: what line height should UI text use?** (Karl started it at 1.33.) Asked in `best_reviews_ui` `docs/prompts/2026-12-24-kristen-blocks-type-set.md`; also `Kristen-Review-List.md` item 13.
+For **Karl and Kristen together**, about 2026-12-31 (Karl, 2026-12-24: "have her review this proposal along with me"). The trial already uses each recommended answer.
+
+1. **UI text: is 1.33 right?** Karl started it there. It also sets captions, bylines, kickers, summaries and the deck. (`Kristen-Review-List.md` item 13.)
+2. **Headlines: 1.15, 1.2 and 1.25?** Recommended: 1.15 from 25px up, 1.2 for bold headlines of 16 to 24px, 1.25 for the 15 and 19px list and card headlines. Each is the clean ratio nearest to production. The section front name stays at 1.
+3. **Article body: 1.6 or 1.5?** Recommended: 1.6 (26.4px; production is 27). At 1.5 every line loses about 2px. Not in the trial, because no Blocks component has article body text.
+4. **Article deck: Regular instead of Medium?** Recommended: Regular. CI-14848 loads no Noto Serif 500, so serif themes would show Regular anyway; on Modern Earthy (Noto Sans) the deck gets lighter. Not in the trial, because no Blocks component has a deck.
+5. **Kicker: 10 or 12px?** The Blocks use 10; Kristen's landing page uses 12 (`Kristen-Review-List.md` item 2). Both are in the set for now.
+6. **Status badge: keep production's 22.65px line height?** Unchanged for now, on the 13px badge in the Blocks and the 10px "Subscriber Exclusive" badge in the form fields.
+7. **Where the styles live: Figma text styles in the main library?** Recommended: yes. A Figma variable binds a line height only in px, but a text style can hold 115% and still bind its family, weight and size to variables. Sizes that step would go in a small new collection with one mode per WordPress breakpoint. The Editorial composites would keep their names and paths and take the new values, which CRUX imports.
+8. **Blocks Footer copyright: 16 or 12px?** The Blocks Footer shows it at 16; the Editorial composite says 12. Left at 16.
 
 ## Applied in
 
@@ -30,9 +41,10 @@
 |---|---|---|
 | Main library, non-editorial components | UI line height 133% | Done 2026-12-24; Karl to publish |
 | Single Use Landing Pages, Single-Use Page parts | UI line height 133% | Done 2026-12-24 |
-| Main library and WordPress Elements, Blocks components | The type set | Not started (brief, step 6) |
-| BestReviews hi-fi and lo-fi landing pages | The type set and the line-height rule | Not started: a prompt for Kristen once the set is decided (brief, step 6) |
-| Claude design system | Tokens, Overview "Type set", components | Line-height rule in the Overview source (Type); the rest after the set is decided |
+| WordPress Elements, Blocks components (all 9 sets) | The proposal's line heights | **Trial** since 2026-12-24, not published (see "The trial") |
+| BestReviews lo-fi landing page | The proposal's line heights | **Trial** in the repo since 2026-12-24; Kristen's canvas shows it once her session publishes (Karl has no edit access to it) |
+| BestReviews hi-fi landing page and dropdown drawer | The type set and the line-height rule | Not started, not in the trial |
+| Claude design system | Tokens, Overview "Type set", components | **Trial** on the Blocks components since 2026-12-24; the line-height rule is in the Overview source (Type); the rest after the set is decided |
 
 ## The brief
 
@@ -89,4 +101,200 @@
 
 ## Proposal
 
-None yet (brief, step 5).
+Made 2026-12-24 by Claude for Karl. **38 styles: 22 for typesetting, 16 for UI text.** No headline or body size changes, and headline, deck and body line heights move by about 1px or less.
+
+**Step 1, what exists:** no Blocks type set in Figma, `tokens/` or the Claude design system. The nearest thing is 15 local text styles in WordPress Elements (Zone1Headline, BreakingNews/Title, Byline/Date and others). They cover some headlines, module headers, breaking news and bylines, and 10 of them have Auto line heights. Besides the four components the brief names, the Blocks also include the Top Nav, Top Nav Item, Nav Dropdown Panel, Tab Nav Item and Tab Nav With Breadcrumbs.
+
+"Theme" families follow the Typography Theme collection. Breakpoints are the WordPress grid; a single size applies at every width.
+
+### Typesetting styles
+
+| Style | Use | Family | Size (px) | Line height | Weight | Letter spacing (em) | Case |
+|---|---|---|---|---|---|---|---|
+| **Headline/Display** | Article page H1 | Heading (theme) | Below 640: 31 · From 640: 32 · From 1040: 36 | 1.15 | 700 | −0.03 | None |
+| **Headline/SectionFront** | Section front page name | Heading (theme) | 40 | 1 | 700 | 0 | None |
+| **Headline/Lead** | Lead story: Blocks Lead, Top Zone lead, Photos lead | Heading (theme) | Below 640: 25 · From 640: 29 | 1.15 | 700 | −0.03 | None |
+| **Headline/Feature** | Second-tier card | Heading (theme) | 26 | 1.15 | 700 | −0.035 | None |
+| **Headline/Card** | Top Zone small card, which changes size with the layout | Heading (theme) | Below 640: 18 · From 640: 16 · From 1040: 18 · From 1280: 20 | 1.2 | 700 | 0; −0.02 from 1280 | None |
+| **Headline/Compact** | Blocks Card, Blocks Article Row | Heading (theme) | 16 | 1.2 | 700 | 0 | None |
+| **Headline/CardSmall** | Fourth-tier card | Small headline (theme) | 19 | 1.25 | 600 | −0.035 | None |
+| **Headline/List** | Headline-only lists | Small headline (theme) | 15 | 1.25 | 600 | −0.01 | None |
+| **Headline/Related** | More News on article pages | Heading (theme) | 18 | 1.2 | 600 | 0 | None |
+| **Headline/Module** | Homepage module header | Heading (theme) | 20 | 1.33 | 600 | 0 | None |
+| **Text/Deck** | Deck under an article headline | Heading (theme) | 23 | 1.33 | 400 | −0.02 | None |
+| **Text/Body** | Article body | Body (theme) | 16.5 | 1.6 | 400 | −0.01 | None |
+| **Text/Excerpt** | Card summary | Body (theme) | 15 | 1.33 | 400 | 0 | None |
+| **Text/Caption** | Photo and slideshow captions | Noto Sans | Below 800: 11 · From 800: 13 | 1.33 | 400 | 0 | None |
+| **Meta/Byline** | Author name | Noto Sans | 12 | 1.33 | 500 | 0 | None |
+| **Meta/Time** | Timestamp | Noto Sans | 13 | 1.33 | 400 | 0 | None |
+| **Label/Kicker** | Eyebrow, Kicker 10 | Noto Sans | 10 | 1.33 | 700 | 0 | Uppercase |
+| **Label/KickerLarge** | Eyebrow, Kicker 12 and Band | Noto Sans | 12 | 1.33 | 700 | 0 | Uppercase |
+| **Label/SectionTitle** | Section Title | Section title (theme) | 17, 20 or 21 by theme | 1.2 | 400 or 700 by theme | 0.035 | Uppercase or Title Case typed |
+| **Number/Rank** | Numbered lists | Small headline (theme) | 21 | 1.33 | 600 | 0 | None |
+| **Number/Count** | Slide count | Noto Sans | Below 800: 11 · From 800: 13 | 1.33 | 700 | 0 | None |
+| **Number/Price** | Prices on Kristen’s landing page | Noto Sans | 14 | 1.33 | 700 | 0 | None |
+
+### UI styles
+
+| Style | Use | Family | Size (px) | Line height | Weight | Letter spacing (em) | Case |
+|---|---|---|---|---|---|---|---|
+| **UI/Button** | Primary, Secondary, Tertiary | Noto Sans | 16 | 1.33 | 600 Primary; 700 others | 0 | Title Case typed or CSS |
+| **UI/ButtonSmall** | Button Action, Dropdown Menu | Noto Sans | 12 | 1.33 | 700 | 0 | Title Case typed |
+| **UI/Link** | Button Linkstyle, footer links | Noto Sans | 16 | 1.33 | 400 | 0 | Title Case typed |
+| **UI/NavItem** | Nav items, dropdown rows | Noto Sans | Blocks nav: 14 · Top Nav: 15 | 1.33 | 600 | 0 | Title Case typed |
+| **UI/Tab** | Tab nav items | Noto Sans | 14 | 1.33 | 400; 600 active | 0 | Title Case typed |
+| **UI/Breadcrumb** | Section and sub-section crumbs | Noto Sans | 14 | 1.33 | 700 | 0 | Uppercase |
+| **UI/FieldLabel** | Field and group labels | Noto Sans | Mobile: 14 · Desktop: 16 | 1.33 | 400; 700 group | 0 | Title Case typed |
+| **UI/Input** | Value and placeholder | Noto Sans | Mobile: 16 · Desktop: 18 | 1.33 | 400 | 0 | None |
+| **UI/Error** | Error line under a field | Noto Sans | Mobile: 16 · Desktop: 18 | 1.33 | 400 | 0 | None |
+| **UI/Help** | Password requirements, tooltips | Noto Sans | Mobile: 14 · Desktop: 13 | 1.33 | 400 | 0 | None |
+| **UI/Badge** | Subscriber Only, Sponsored | Noto Sans | 13 | 22.65px, unchanged | 400 | 0 | Uppercase |
+| **UI/PanelTitle** | Modal and InLine Panel title | Noto Sans | 20 | 1.33 | 700 | 0 | Title Case typed |
+| **UI/MessageTitle** | Message box, Status Notice title | Noto Sans | 16 | 1.33 | 700 | 0 | None |
+| **UI/Message** | Message and modal text | Noto Sans | Mobile: 14 · Desktop: 16 | 1.33 | 400 | 0 | None |
+| **UI/GroupHeading** | Footer column headings | Noto Sans | 16 | 1.33 | 700 | 0 | Uppercase |
+| **UI/Legal** | Copyright and legal lines | Noto Sans | 12 | 1.33 | 400 | 0 | None |
+
+No style uses Noto Sans Mono: nothing in these components needs it today.
+
+### Blocks components, today → new
+
+Size / line height in px, read from Figma 2026-12-24 before the trial. "Auto" is about 1.36 × the size.
+
+| Component | Text | Today (px) | New style | New (px) | Line-height change (px) |
+|---|---|---|---|---|---|
+| Blocks Card, Blocks Article Row | Headline | 16 / 18.88 | Headline/Compact | 16 / 19.2 | +0.3 |
+| Blocks Lead Article Card | Headline, below 640 | 25 / 29 | Headline/Lead | 25 / 28.75 | −0.2 |
+| Blocks Lead Article Card | Headline, from 640 | 29 / 33 | Headline/Lead | 29 / 33.35 | +0.4 |
+| Blocks Lead Article Card | Excerpt | 15 / 19 | Text/Excerpt | 15 / 19.95 | +0.9 |
+| All three cards | Kicker | 10 / 12.5 | Label/Kicker | 10 / 13.3 | +0.8 |
+| All three cards | Author | 12 / 16 | Meta/Byline | 12 / 15.96 | 0 |
+| All three cards | Timestamp | 13 / Auto (≈17.7) | Meta/Time | 13 / 17.29 | −0.4 |
+| Blocks Lead Article Card | Slideshow caption, small | 11 / Auto (≈15) | Text/Caption | 11 / 14.63 | −0.4 |
+| Blocks Lead Article Card | Slideshow caption, large | 13 / Auto (≈17.7) | Text/Caption | 13 / 17.29 | −0.4 |
+| Blocks Lead Article Card | Slide count, small | 11 / Auto (≈15) | Number/Count | 11 / 14.63 | −0.4 |
+| Blocks Lead Article Card | Slide count, large | 13 / Auto (≈17.7) | Number/Count | 13 / 17.29 | −0.4 |
+| Blocks Footer | Column headings | 16 / Auto (≈21.8) | UI/GroupHeading | 16 / 21.28 | −0.5 |
+| Blocks Footer | Links, legal links, copyright | 16 / Auto (≈21.8) | UI/Link | 16 / 21.28 | −0.5 |
+| Blocks Footer | Two long links (Digital Subscription FAQ, Get in Touch…) | 16 / 18 | UI/Link | 16 / 21.28 | +3.3 |
+| Blocks Footer | Field label, mobile | 14 / Auto (≈19.1) | UI/FieldLabel | 14 / 18.62 | −0.4 |
+| Blocks Footer | Field label, desktop | 16 / Auto (≈21.8) | UI/FieldLabel | 16 / 21.28 | −0.5 |
+| Blocks Footer | Placeholder and error, mobile | 16 / Auto (≈21.8) | UI/Input, UI/Error | 16 / 21.28 | −0.5 |
+| Blocks Footer | Placeholder and error, desktop | 18 / Auto (≈24.5) | UI/Input, UI/Error | 18 / 23.94 | −0.6 |
+| Blocks Footer | Button label | 16 / Auto (≈21.8) | UI/Button | 16 / 21.28 | −0.5 |
+| Blocks Top Nav, Blocks Top Nav Item | Label | 14 / 26 | UI/NavItem | 14 / 18.62 | −7.4 |
+| Blocks Top Nav | Label on two lines | 14 / 16.8 | UI/NavItem | 14 / 18.62 | +1.8 |
+| Blocks Nav Dropdown Panel | Row | 14 / Auto (≈19.1) | UI/NavItem | 14 / 18.62 | −0.4 |
+| Blocks Tab Nav Item, Blocks Tab Nav With Breadcrumbs | Tab label | 14 / 26 | UI/Tab | 14 / 18.62 | −7.4 |
+| Blocks Tab Nav With Breadcrumbs | Crumbs | 14 / 22 | UI/Breadcrumb | 14 / 18.62 | −3.4 |
+| All three cards | Status badge (off by default) | 13 / 22.65 | UI/Badge | 13 / 22.65 | 0 |
+| Blocks Tab Nav With Breadcrumbs | Type of Work and its bullet (hidden) | 15.2 / 15.2 | UI/Tab | 14 / 18.62 | +3.4; size −1.2 |
+
+### Editorial composites, today → new (not in the trial)
+
+| Editorial composite | Today (px) | New style | New (px) | Line-height change (px) | Letter-spacing change (px) |
+|---|---|---|---|---|---|
+| Titles/Display | 36 / 41.4 | Headline/Display | 36 / 41.4 | 0 | 0 |
+| Titles/Title | 29 / 32.8 | Headline/Lead | 29 / 33.35 | +0.6 | 0 |
+| Titles/TitleMedia | 29 / 33 | Headline/Lead | 29 / 33.35 | +0.4 | +0.29 |
+| Titles/CardSecondary | 26 / 30.3 | Headline/Feature | 26 / 29.9 | −0.4 | 0 |
+| Titles/CardTertiary | 20 / 23.6 | Headline/Card | 20 / 24 | +0.4 | 0 |
+| Titles/CardTertiaryRow | 18 / 21.6 | Headline/Card | 18 / 21.6 | 0 | 0 |
+| Titles/CardTertiaryCompact | 16 / 18.88 | Headline/Compact | 16 / 19.2 | +0.3 | 0 |
+| Titles/CardQuaternary | 19 / 24 | Headline/CardSmall | 19 / 23.75 | −0.2 | 0 |
+| Titles/HeadlineList | 15 / 19 | Headline/List | 15 / 18.75 | −0.2 | 0 |
+| Titles/RelatedHeadline | 18 / 21 | Headline/Related | 18 / 21.6 | +0.6 | 0 |
+| Titles/Subtitle (weight 500 → 400) | 23 / 29.9 | Text/Deck | 23 / 30.59 | +0.7 | +0.07 |
+| Titles/SectionHeader | 40 / 40 | Headline/SectionFront | 40 / 40 | 0 | 0 |
+| ModuleHeader | 20 / not set (Auto ≈27.2) | Headline/Module | 20 / 26.6 | −0.6 | 0 |
+| Body/Default | 16.5 / 27 | Text/Body | 16.5 / 26.4 | −0.6 | 0 |
+| Body/Excerpt | 15 / 21 | Text/Excerpt | 15 / 19.95 | −1.1 | 0 |
+| Body/ExcerptCompact | 15 / 19 | Text/Excerpt | 15 / 19.95 | +0.9 | 0 |
+| Navigation/PrimaryLabel | 15 / 26 | UI/NavItem | 15 / 19.95 | −6.1 | 0 |
+| Footer/Copyright | 12 / 18 | UI/Legal | 12 / 15.96 | −2 | 0 |
+
+Two pairs become one style each: Title and TitleMedia, and Excerpt and ExcerptCompact.
+
+### BestReviews hi-fi landing page, today → new (not in the trial)
+
+| Text | Today | New style | New |
+|---|---|---|---|
+| Kicker (Eyebrow) | 12 / 12.5px | Label/KickerLarge | 12 / 15.96 (+3.5) |
+| Sub-section H1 (26, 30, 36) | 1.1 | Headline ratio from 25px up | 1.15 |
+| Disclosure | 14 / 20px | UI/Message, small | 14 / 18.62 (−1.4) |
+
+The H1 value is from the source, `hifi/landing-page/Main.dc.html`; 1.05 was the lo-fi's.
+
+### New tokens it needs (step 6, not made yet)
+
+- `font/line-height/100`, `/115`, `/120`, `/125` and `/160`, beside today's `/133`.
+- `font/size/17` and `font/size/32`.
+- Letter spacing: −0.035, −0.03, −0.02, −0.01, 0 and 0.035em. Figma binds letter spacing only in px, so the px equivalents stay in Figma and the em values in code.
+
+### Contrast
+
+No text color changes. Every pair passes AA (4.5:1). Theme colors show the lowest result across the 96 site token files that carry them.
+
+| Text | On | Ratio |
+|---|---|---|
+| Headlines, author, nav and tab labels (`gray/min`) | White | 18.42:1 |
+| Excerpt (`gray/100`) | White | 11.56:1 |
+| Timestamp, caption, placeholder (`gray/200`) | White | 6.57:1 |
+| Slide count (`gray/black`) | White | 21:1 |
+| Kicker, hovered headline, active tab (`theme/primary`) | White | 4.75:1 or more |
+| Badge (white) | `theme/primary-dark` | 5.47:1 or more |
+| Footer button label (white) | `theme/primary` | 4.75:1 or more |
+| Dropdown rows (`theme/nav-text`) | `surface/nav-panel` | 16.1:1 or more (3 themes) |
+| Footer headings and links (`gray/min`) | `gray/600` | 16.04:1 |
+| Footer legal links, copyright (`gray/200`) | `gray/600` | 5.72:1 |
+| Footer field error (`feedback/high-error`) | `gray/600` | 4.64:1 |
+
+**WCAG 1.4.12** (readers can raise line height to 1.5): by calculation, the fixed-height nav items (48px) and dropdown rows (36px) still fit 14px text at 1.5, two-line nav labels included. Not tested in a browser.
+
+### Not covered
+
+- Left as they are, already exceptions: Blueconic, the Weather Bug, the vendor sign-in and pay buttons.
+- A second round: other WordPress components with their own line heights, such as the Breaking News Banner, Latest Headlines, Related Articles and Newsletter Signup.
+
+## The trial (temporary, since 2026-12-24)
+
+**Don't publish WordPress Elements, re-export the Blocks components or log drift from these values until the review.** Publishing would send the trial to every file that uses the Blocks.
+
+**Figma, WordPress Elements › Homepage › Blocks.** The percents are set on the text layers of the 9 Blocks sets. On shared parts inside them (Eyebrow, Article Author, Article Timestamp, Zone 1 Slideshow, Form Field, Button Primary, breadcrumbs, dropdown rows) they're overrides, so the shared components and the homepage Zone cards didn't change. Also changed: the Blocks Footer's button is in Title Case (was uppercase), the dropdown rows' capitals are as typed (was a Figma setting; "Place an obituary" keeps the setting), and the hidden Type of Work text is 14px (was 15.2).
+
+| Component | Height before (px) | Height in the trial (px) |
+|---|---|---|
+| Blocks Card | 331.5 | 330.5 |
+| Blocks Article Row, Mobile | 162 | 161 |
+| Blocks Article Row, Tablet and Desktop | 134 | 134 |
+| Blocks Lead Article Card with image: Mobile, Tablet, Desktop | 499, 259, 289 | 501, 259, 291 |
+| Blocks Lead Article Card with slideshow: Mobile, Tablet, Desktop | 581, 335, 375 | 583, 335, 369 |
+| Blocks Footer: 340, 360, 768, 1024, 1280 | 1197, 1197, 1225, 957, 743 | 1174, 1174, 1202, 948, 731 |
+| Top nav, tab nav, dropdown panel | 48; 48 and 88; 163 and 343 | The same |
+
+**Claude design system.** One file, `scripts/claude-design-system/src/blocks-type-set-trial.css`, added to the bundle by one line in `build.py`. It covers Blocks Card, Article Row, Lead Article Card and Footer, and the draft BlocksDS variants of TopNav and TabNav. Other components don't change.
+
+**BestReviews lo-fi landing page.** `best_reviews_ui` `lofi/landing-page/Main.dc.html`, line heights only: headlines 1.15 from 25px, 1.2 at 16 to 24px, 1.25 at 15px and under; all other page text 1.33. Text sizes, the prototype controls, review tags, Karl's hi-fi menus, Masthead and Footer are as they were. The nav explorations' own files are unchanged; the page overrides them. All 15 artboards rendered without errors and are 0.2 to 1.2% shorter.
+
+**To undo:**
+1. Figma: on the shared parts, reset the line-height override. On the Blocks' own text, set "Today" from the mapping table; bind the Card and Article Row headline to `Editorial/Titles/CardTertiaryCompact/LineHeight`, and the Lead excerpt to `Editorial/Body/ExcerptCompact/LineHeight`.
+2. Claude design system: delete the trial file, its line in `build.py` and the trial line in the Overview; republish.
+3. Lo-fi: revert the change to `Main.dc.html` in the commit "Trial: Blocks type set line heights on the lo-fi landing page (temporary, Karl 12/24)" in `best_reviews_ui`.
+
+## Prompt for Kristen (draft)
+
+Karl takes this to the BestReviews conversation, where it replaces `docs/prompts/2026-12-24-kristen-blocks-type-set.md` (same file, Status: To do). It waits for the other prompt Karl is adding.
+
+> # Kristen: review the Blocks type set with Karl
+>
+> **Status:** To do
+>
+> Karl would like you two to review the proposed Blocks type set together the week you're back (about 12/31). Everything is in one file: `dfmedia/mng_web_ds`, `tokens/typography/blocks-type-set.md`. Start with "Open questions" (8 of them, each with a recommendation), then look at the two style tables under "Proposal".
+>
+> So you can judge it in place, the proposal's line heights are on your lo-fi landing page as a trial. Only line heights changed, no text sizes. It's in the repo and not on your canvas yet.
+>
+> 1. Pull, then compare `lofi/landing-page/` with the canvas. If they match apart from the trial, publish `Main.dc.html` to the canvas. If the canvas has newer edits, keep them and add the trial on top.
+> 2. Look at the headlines, summaries, kickers and nav at 1280 and 360. Note what feels too tight or too loose.
+> 3. Go through the open questions with Karl. Claude records your answers under "Decided" in that file, with the date, and ticks `Kristen-Review-List.md` item 13.
+>
+> Your hi-fi landing page isn't in the trial. It gets its own prompt once the set is decided.
