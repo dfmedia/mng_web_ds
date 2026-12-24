@@ -228,7 +228,7 @@ fam_map = {}
 core_type = {'$description': 'MNG Web Design System core type primitives. Generated from Figma (Type Primitives and the '
                              'Shared/Buttons sizes); never edit by hand.',
              'font': {'family': {'$type': 'fontFamily'}, 'size': {'$type': 'dimension'},
-                      'line-height': {'$type': 'dimension'},  # UI line heights in px (Karl, 2026-12-24)
+                      'line-height': {'$type': 'number'},  # UI line heights as ratios; Figma stores the percent, 133 -> 1.33 (Karl, 2026-12-24)
                       'weight': {'$type': 'fontWeight'}}}
 # Font stacks from the main file's Fonts page, "Font Styles and Fallbacks" frame (2768:1051), Font Stacks block:
 #   $body:    Noto Sans, Helvetica Neue, Arial, sans-serif
@@ -266,7 +266,8 @@ for v in fig['Type Primitives']:
         size_by_px[px] = '{font.size.%s}' % parts[2]
         t = {'$value': {'value': px, 'unit': 'px'}}
     elif parts[1] == 'line-height':
-        t = {'$value': {'value': num(val, 3), 'unit': 'px'}}
+        # A ratio, as web typesetting does it (CSS line-height: 1.33); not px, not on the 4 / 8 grid (Karl, 2026-12-24).
+        t = {'$value': num(val / 100, 4)}
     elif parts[1] == 'weight':
         t = {'$value': num(val)}
     else:

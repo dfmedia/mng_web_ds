@@ -53,24 +53,19 @@ In Figma the variables hold bare family names. In code (`tokens/core/typography.
 
 ### Line height (added 2026-12-24)
 
-UI line heights in px, for components; editorial styles keep their own production-measured line heights inside each composite (§2). Karl, 2026-12-24: "We built line height tokens in the font system … Why aren't they here too? And in the Modal designs." and, for the scale, "let's ask Kristen what this should be, but start at 1.33 for now" (`Kristen-Review-List.md` item 13).
+Line heights for UI text, as ratios. Editorial styles keep their own production-measured line heights inside each composite (§2) until the Blocks type set (prompt in `best_reviews_ui` `docs/prompts/2026-12-24-kristen-blocks-type-set.md`).
 
-**Rule:** font size × 1.33, rounded up to a multiple of 4 (Kristen's 12/18 grid rule: line heights are multiples of 4). Nothing is tighter than 1.33.
+**Rule (Karl, 2026-12-24): line heights follow web typesetting practice, not the 4 / 8 grid.** A line height is a ratio of the font size (CSS `line-height: 1.33`; 133% in Figma), never px rounded to a multiple of 4. The grid is for spacing, padding, boxes and icon sizes only.
 
-| Token | Value | Font sizes |
-|---|---|---|
-| `font/line-height/16` | 16px | 10, 12 |
-| `font/line-height/20` | 20px | 13, 14, 15 |
-| `font/line-height/24` | 24px | 16, 16.5, 17, 18 |
-| `font/line-height/28` | 28px | 20 |
-| `font/line-height/32` | 32px | 24 |
-| `font/line-height/36` | 36px | 26 |
-| `font/line-height/40` | 40px | 28 |
-| `font/line-height/48` | 48px | 36 |
+| Token | Figma | Code | Used by |
+|---|---|---|---|
+| `font/line-height/133` | 133 (percent; no scopes) | `--mng-font-line-height-133: 1.33` (DTCG `number`) | All UI text: every non-editorial component (Karl: "start at 1.33"; Kristen decides, `Kristen-Review-List.md` item 13) |
 
-**Where they're bound** (2026-12-24): every non-editorial component in the main library (1,124 text layers on the Tooltips, Form Fields, Buttons, Radio Buttons, User Avatars and Status, Modal Panels, Embedded Login, In-Line Content Containers, Dropdown Menus and Breakpoints and Page Templates pages); icon boxes beside text follow the line height (46 boxes, 22 → 24). **Not bound:** editorial styles, the Eyebrow (proposal, Kristen's review), icon-font glyphs (Icons page), the vendor-drawn sign-in buttons (Brand = Apple, Google, Facebook) and pay buttons, and the "Subscriber Exclusive" badge in the check box fields (10 / 22.65, production's article status badge). Effects: buttons stay 40px tall; Button Linkstyle 40 / 64 (was 38 / 60); text from Auto (≈1.36×) to the scale moves rows by 0–2px.
+Named by value, like `opacity/80` (Figma 80, DTCG 0.8). **Figma binds line-height variables only as pixels** (a bound 133 gives 133px), so each text layer's line height is set to 133% by hand; the variable has no scopes and is there for the token build and as the reference.
 
-In Figma the variables are scoped to line height only. In code: `--mng-font-line-height-24` (also `-rem`). Component token files pick the new values up at their next export.
+**Where it's applied** (2026-12-24): every non-editorial component in the main library (Tooltips, Form Fields, Buttons, Radio Buttons, User Avatars and Status, Modal Panels, Embedded Login, In-Line Content Containers, Dropdown Menus, Breakpoints and Page Templates pages; 2,965 text layers counting the copies inside components and examples); icon boxes beside text are one line tall (16px text: 21.28px). Effects: buttons stay 40px tall (their min height); Button Linkstyle 37 / 58 (was 38 / 60); messages and modals change by a pixel or two. 631 instance copies that had other overrides keep 133% as an override (same value; they won't follow a later change on their main). **Not applied:** editorial styles, the Eyebrow (proposal, Kristen's review), icon-font glyphs (Icons page), the vendor-drawn sign-in buttons (Brand = Apple, Google, Facebook) and pay buttons, and the "Subscriber Exclusive" badge in the check box fields (10 / 22.65, production's article status badge).
+
+**Replaced the same day:** `font/line-height/16`, `20`, `24`, `28`, `32`, `36`, `40`, `48` (px, font size × 1.33 rounded up to a multiple of 4; pull requests #31 and #33) were removed when Karl ruled that line heights aren't grid values.
 
 ### Font weight
 
