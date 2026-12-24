@@ -120,6 +120,7 @@ The fonts are on the [Fonts page in Figma](https://www.figma.com/design/jFHYqhZb
 - **News text uses the text styles** on the Typography page. The main ones: article headline (`mng-editorial-titles-display`, 36px), large card headlines (`…-title`, 29; `…-card-secondary`, 26), smaller card headlines (`…-card-tertiary`, 20; `…-card-tertiary-row`, 18; `…-card-tertiary-compact`, 16; `…-card-quaternary`, 19), headline lists (`…-headline-list`, 15), the deck under a headline (`…-subtitle`, 23), section names (`…-section-header`, 40), article body text (`mng-editorial-body-default`, 16.5px on 27px lines) and story summaries (`…-body-excerpt`, 15 on 21; `…-excerpt-compact`, 15 on 19).
 - **Sizes and weights** come only from the Font size and Font weight lists. The weights are Regular (400), Medium (500), SemiBold (600) and Bold (700). No decorative fonts and no italics.
 - **Story summaries (excerpts)** are always 15px Regular; the card sets the line spacing (21px, or 19px when compact).
+- **Line spacing (line height) follows web typesetting, not the spacing grid** (Karl, 2026-12-24). It's a ratio of the font size (`line-height: 1.33`), never a px value rounded to 4 or 8; the 4 / 8 steps below are for spacing, padding and boxes only. Text in components (buttons, fields, menus, messages, pop-ups) uses `mng-font-line-height-133` (1.33) to start; Kristen decides the final value. News text keeps the line spacing of its text style.
 
 ## Spacing, corners and shadows
 
