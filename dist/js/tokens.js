@@ -97,6 +97,7 @@ export const core = {
   "spacing": {
     "050": "4px",
     "100": "8px",
+    "1000": "80px",
     "1300": "104px",
     "150": "12px",
     "200": "16px",
@@ -2032,6 +2033,7 @@ export const cssVars = {
   "shared.buttons.large.size": "var(--mng-shared-buttons-large-size)",
   "spacing.050": "var(--mng-spacing-050)",
   "spacing.100": "var(--mng-spacing-100)",
+  "spacing.1000": "var(--mng-spacing-1000)",
   "spacing.1300": "var(--mng-spacing-1300)",
   "spacing.150": "var(--mng-spacing-150)",
   "spacing.200": "var(--mng-spacing-200)",
