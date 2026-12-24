@@ -279,7 +279,7 @@ No text color changes. Every pair passes AA (4.5:1). Theme colors show the lowes
 **To undo:**
 1. Figma: on the shared parts, reset the line-height override. On the Blocks' own text, set "Today" from the mapping table; bind the Card and Article Row headline to `Editorial/Titles/CardTertiaryCompact/LineHeight`, and the Lead excerpt to `Editorial/Body/ExcerptCompact/LineHeight`.
 2. Claude design system: delete the trial file, its line in `build.py` and the trial line in the Overview; republish.
-3. Lo-fi: revert the commit "Trial: Blocks type set line heights on the lo-fi landing page" in `best_reviews_ui`.
+3. Lo-fi: revert the change to `Main.dc.html` in the commit "Trial: Blocks type set line heights on the lo-fi landing page (temporary, Karl 12/24)" in `best_reviews_ui`.
 
 ## Prompt for Kristen (draft)
 
