@@ -10,6 +10,7 @@ h(ButtonTertiary, { label: 'Continue', breakpoint: 'Mobile' })   // below 640px:
 | Prop | Values | Default |
 |---|---|---|
 | `breakpoint` | `'Desktop'`, `'Mobile'` | `'Desktop'` |
+| `width` | `'Hug'`, `'Fill'`: Fill stretches the button to its container (inside the 8px margin), on Desktop too; Mobile always fills | `'Hug'` |
 | `icon` | `'None'`, `'Left'`, `'Right'` | `'None'` |
 | `iconName` | an `Icon` name | `'new-tab'` |
 | `state` | `'Default'`, `'Hover'`, `'Pressed'`, `'InFocus'`, `'Loading'`, `'Disabled'` (documentation only; use `loading` / `disabled` in layouts) | unset |

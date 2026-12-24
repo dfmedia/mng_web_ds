@@ -6,7 +6,7 @@ figma_file: jFHYqhZbJjvWQmDI4myCsd
 figma_set: "Button Secondary"
 figma_node: "5333:16013"
 component_key: 6c4643d371207bf81cebfc174a02d4dac31de080
-variants: 24
+variants: 36
 tokens: button-secondary.tokens.json
 skeleton: button-secondary.html
 exported: 2026-11-25
@@ -27,6 +27,7 @@ exported: 2026-11-25
 | Property | Default | Options |
 |---|---|---|
 | Breakpoint | Desktop | Desktop, Mobile |
+| Width | Hug | Hug (Desktop), Fill (Desktop and Mobile): Fill stretches the button to its instance’s width; Mobile is always Fill (added 2026-12-24, Karl) |
 | Icon | None | None, Left, Right |
 | State | Default | Default, Hover, Pressed, InFocus |
 

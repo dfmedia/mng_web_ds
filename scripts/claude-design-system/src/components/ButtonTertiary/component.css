@@ -9,7 +9,7 @@
   background: var(--mng-button-tertiary-state-default-button-background);
   text-decoration: none; cursor: pointer; font: inherit; outline: none;
 }
-.mngds-button-tertiary--mobile .mngds-button-tertiary__button { width: 100%; }
+.mngds-button-tertiary--fill .mngds-button-tertiary__button { width: 100%; } /* Width=Fill, and every Mobile button */
 .mngds-button-tertiary__content { display: inline-flex; align-items: center; justify-content: center; gap: var(--mng-button-tertiary-state-default-button-content-gap); }
 .mngds-button-tertiary__label {
   font-family: var(--mng-button-tertiary-base-button-content-label-font-family);

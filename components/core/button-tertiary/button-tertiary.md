@@ -6,7 +6,7 @@ figma_file: jFHYqhZbJjvWQmDI4myCsd
 figma_set: "Button Tertiary"
 figma_node: "5333:16089"
 component_key: 164caf15375e75c0f1e1bd938426a3d796c32115
-variants: 36
+variants: 54
 tokens: button-tertiary.tokens.json
 skeleton: button-tertiary.html
 exported: 2026-12-01
@@ -27,6 +27,7 @@ exported: 2026-12-01
 | Property | Default | Options |
 |---|---|---|
 | Breakpoint | Desktop | Desktop, Mobile |
+| Width | Hug | Hug (Desktop), Fill (Desktop and Mobile): Fill stretches the button to its instance’s width; Mobile is always Fill (added 2026-12-24, Karl) |
 | Icon | None | None, Left, Right |
 | State | Default | Default, Hover, Pressed, InFocus, Loading, Disabled |
 

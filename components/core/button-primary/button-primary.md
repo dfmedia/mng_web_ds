@@ -6,7 +6,7 @@ figma_file: jFHYqhZbJjvWQmDI4myCsd
 figma_set: "Button Primary"
 figma_node: "5328:15928"
 component_key: 6bd2bc0fe1532df6beb4cd56593b624012dbe8c4
-variants: 36
+variants: 54
 tokens: button-primary.tokens.json
 skeleton: button-primary.html
 exported: 2026-12-15
@@ -27,6 +27,7 @@ exported: 2026-12-15
 | Property | Default | Options |
 |---|---|---|
 | Breakpoint | Desktop | Desktop, Mobile |
+| Width | Hug | Hug (Desktop), Fill (Desktop and Mobile): Fill stretches the button to its instance’s width; Mobile is always Fill (added 2026-12-24, Karl) |
 | Icon | None | None, Left, Right |
 | State | Default | Default, Hover, Pressed, InFocus, Loading, Disabled |
 

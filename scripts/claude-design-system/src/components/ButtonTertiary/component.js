@@ -1,8 +1,10 @@
 /* Button Tertiary (MNG Web Design System, Buttons page, 5333:16089).
-   Root = the variant frame (8px side margin, Desktop hugs / Mobile fills); Button = the 40px control
+   Root = the variant frame (8px side margin, Desktop hugs unless width='Fill' / Mobile fills); Button = the 40px control
    with a 1px gray inside stroke that changes color by state (an inset shadow, so it adds no width, as in Figma). */
 function ButtonTertiary(props) {
   var bp = props.breakpoint || 'Desktop';
+  /* Figma Width (Karl, 2026-12-24): Hug (Desktop default) or Fill (stretches to its container). Mobile always fills. */
+  var fill = bp === 'Mobile' || props.width === 'Fill';
   var icon = props.icon || 'None';
   var iconName = props.iconName || 'new-tab';
   var Tag = props.href ? 'a' : 'button';
@@ -22,8 +24,8 @@ function ButtonTertiary(props) {
   }
   else ctl.type = props.type || 'button';
   if (props['aria-label']) ctl['aria-label'] = props['aria-label'];
-  return h('div', Object.assign(rest(props, ['breakpoint', 'icon', 'iconName', 'state', 'label', 'href', 'target', 'onClick', 'disabled', 'loading', 'loadingLabel', 'type', 'aria-label', 'className']), {
-      className: cx('mngds-button-tertiary', 'mngds-button-tertiary--' + slug(bp), props.className)
+  return h('div', Object.assign(rest(props, ['breakpoint', 'width', 'icon', 'iconName', 'state', 'label', 'href', 'target', 'onClick', 'disabled', 'loading', 'loadingLabel', 'type', 'aria-label', 'className']), {
+      className: cx('mngds-button-tertiary', 'mngds-button-tertiary--' + slug(bp), fill && 'mngds-button-tertiary--fill', props.className)
     }),
     h(Tag, ctl,
       h('span', { className: 'mngds-button-tertiary__content' },

@@ -8,7 +8,7 @@
   background: var(--mng-button-primary-state-default-button-background);
   text-decoration: none; cursor: pointer; font: inherit; outline: none;
 }
-.mngds-button-primary--mobile .mngds-button-primary__button { width: 100%; }
+.mngds-button-primary--fill .mngds-button-primary__button { width: 100%; } /* Width=Fill, and every Mobile button */
 .mngds-button-primary__content { display: inline-flex; align-items: center; justify-content: center; gap: var(--mng-button-primary-state-default-button-content-gap); }
 .mngds-button-primary__label {
   font-family: var(--mng-button-primary-base-button-content-label-font-family);

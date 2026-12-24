@@ -1,14 +1,19 @@
 # Single-Use Landing Pages: to-do
 
-> **Started 2026-12-14** (Karl). **Updated 2026-12-23:** the main library has been published since (2026-12-18 and after), so the Customer Service details and Button Pay Vendor Type=Pay are available to the landing pages; the next steps are at the top. Rules: `components/landing-pages-project-rules.md`. Newest items at the bottom of each phase. When an item is done, move it to **Done** with the date and one line.
+> **Started 2026-12-14** (Karl). **Updated 2026-12-24** for button 1 (Search) decided and the new Width property. **Earlier, 2026-12-23:** the main library has been published since (2026-12-18 and after), so the Customer Service details and Button Pay Vendor Type=Pay are available to the landing pages; the next steps are at the top. Rules: `components/landing-pages-project-rules.md`. Newest items at the bottom of each phase. When an item is done, move it to **Done** with the date and one line.
 
 ## Next (2026-12-23, after the first round)
 
 1. ~~Publish and accept~~ Done 2026-12-23: Karl published; Claude accepted every update in Single Use Landing Pages (Figma in Chrome, "Show updates for all pages", Update all: Page Body Templates, Modal, ReaderDash Tempates, ModalsCenter (OLD), UserImage, and Reader Dashboard v2.0). The working pages have no old `InLineMessage` left, and the Modal close button follows the right edge.
-2. Templates: **decided** (Karl, 2026-12-23: one template; DS tokens and values; local components). Built: "Single-Use Page Components | 2026.12.23" (4 sets, all DS variables; `components/landing-pages-templates.md`). **Button review** in progress, one at a time (page "Button Review | 2026.12.23 (Claude)"): 1 Search (shown), then Continue, Connect Accounts, Send Email, Submit Changes, Get Started, Log In. Then: page title size and the other open items, then rebuild each screen set on the template.
+2. Templates: **decided** (Karl, 2026-12-23: one template; DS tokens and values; local components). Built: "Single-Use Page Components | 2026.12.23" (4 sets, all DS variables; `components/landing-pages-templates.md`). **Button review** in progress, one at a time (page "Button Review | 2026.12.23 (Claude)"): 1 Search **decided 2026-12-24** (Karl: the Secondary layout, as a Button Tertiary that fills the row and is centered; done in all 4 places), then 2 Continue, Connect Accounts, Send Email, Submit Changes, Get Started, Log In. Then: page title size and the other open items, then rebuild each screen set on the template.
 3. Activate Subscription v3: Karl reviews the proposal "one flow, three ways in" (`2894:396970`, with its Gherkin `2894:397091`); once approved, rebuild the comparison rows to match (add the not-found rows to the paywall and Reader Dashboard flows, the email check, the auto-checked PIN, "Or log in to an existing account").
 4. Email Opt-Out Page v2 (`995:427242`): compare with S1's opt-out flow, bring in E5's pause idea, swap components.
 5. Decisions A, B and C: all decided 2026-12-23 (see Done); the Decisions page is deleted. From A: the Update CreditCard v2 phone modal (`2856:222747`) is back to 292px with 24px sides (2026-12-23).
+
+## Done 2026-12-24
+
+- **Button 1, Search** (Karl): Button Tertiary, Width = Fill, centered (8px margin each side, label centered), in Activate Subscription v3 (3) and COMPONENTS v2 (1); Button Review page option 3 marked decided. Instances use the fill override until the library's Width property is published and accepted, then switch to Width = Fill.
+- **Main library: Width property** on Button Primary, Secondary and Tertiary (Karl: "they should be able to fill space when we want them to"): Width = Hug (Desktop, as before) / Fill (Desktop Fill rows added, inner Button set to Fill; Mobile variants are Fill). Primary 54 variants, Secondary 36, Tertiary 54; row labels, spec line and dates updated. Claude design system source: `width: 'Hug' | 'Fill'` prop on all three. Needs a publish.
 
 ## Done 2026-12-23
 
