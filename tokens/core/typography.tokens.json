@@ -418,12 +418,28 @@
     },
     "line-height": {
       "$type": "dimension",
+      "16": {
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$description": "Line height 16px for UI text. Added 2026-12-24 (Karl). UI scale: font size × 1.33, rounded up to a multiple of 4 (Karl, 2026-12-24: start at 1.33; Kristen to confirm).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Type Primitives",
+              "variable": "font/line-height/16"
+            }
+          }
+        }
+      },
       "20": {
         "$value": {
           "value": 20,
           "unit": "px"
         },
-        "$description": "Line height 20px for UI text (single-line and short-paragraph components). Added 2026-12-24 (Karl).",
+        "$description": "Line height 20px for UI text. Added 2026-12-24 (Karl). UI scale: font size × 1.33, rounded up to a multiple of 4 (Karl, 2026-12-24: start at 1.33; Kristen to confirm).",
         "$extensions": {
           "com.mng": {
             "figma": {
@@ -439,7 +455,7 @@
           "value": 24,
           "unit": "px"
         },
-        "$description": "Line height 24px for UI text (single-line and short-paragraph components). Added 2026-12-24 (Karl).",
+        "$description": "Line height 24px for UI text. Added 2026-12-24 (Karl). UI scale: font size × 1.33, rounded up to a multiple of 4 (Karl, 2026-12-24: start at 1.33; Kristen to confirm).",
         "$extensions": {
           "com.mng": {
             "figma": {
@@ -455,7 +471,7 @@
           "value": 28,
           "unit": "px"
         },
-        "$description": "Line height 28px for UI text (single-line and short-paragraph components). Added 2026-12-24 (Karl).",
+        "$description": "Line height 28px for UI text. Added 2026-12-24 (Karl). UI scale: font size × 1.33, rounded up to a multiple of 4 (Karl, 2026-12-24: start at 1.33; Kristen to confirm).",
         "$extensions": {
           "com.mng": {
             "figma": {
@@ -471,13 +487,61 @@
           "value": 32,
           "unit": "px"
         },
-        "$description": "Line height 32px for UI text (single-line and short-paragraph components). Added 2026-12-24 (Karl).",
+        "$description": "Line height 32px for UI text. Added 2026-12-24 (Karl). UI scale: font size × 1.33, rounded up to a multiple of 4 (Karl, 2026-12-24: start at 1.33; Kristen to confirm).",
         "$extensions": {
           "com.mng": {
             "figma": {
               "file": "MNG Web Design System",
               "collection": "Type Primitives",
               "variable": "font/line-height/32"
+            }
+          }
+        }
+      },
+      "36": {
+        "$value": {
+          "value": 36,
+          "unit": "px"
+        },
+        "$description": "Line height 36px for UI text. Added 2026-12-24 (Karl). UI scale: font size × 1.33, rounded up to a multiple of 4 (Karl, 2026-12-24: start at 1.33; Kristen to confirm).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Type Primitives",
+              "variable": "font/line-height/36"
+            }
+          }
+        }
+      },
+      "40": {
+        "$value": {
+          "value": 40,
+          "unit": "px"
+        },
+        "$description": "Line height 40px for UI text. Added 2026-12-24 (Karl). UI scale: font size × 1.33, rounded up to a multiple of 4 (Karl, 2026-12-24: start at 1.33; Kristen to confirm).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Type Primitives",
+              "variable": "font/line-height/40"
+            }
+          }
+        }
+      },
+      "48": {
+        "$value": {
+          "value": 48,
+          "unit": "px"
+        },
+        "$description": "Line height 48px for UI text. Added 2026-12-24 (Karl). UI scale: font size × 1.33, rounded up to a multiple of 4 (Karl, 2026-12-24: start at 1.33; Kristen to confirm).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Type Primitives",
+              "variable": "font/line-height/48"
             }
           }
         }

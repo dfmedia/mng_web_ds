@@ -15,3 +15,5 @@ h(ButtonAction, { label: 'Share', iconName: 'share-alt', onClick: share })   // 
 | `onClick`, `disabled`, `type` | button attributes | |
 
 One size at every breakpoint: 32px tall, hugging icon + label (12px bold). The icon is decorative (`aria-hidden`); the label is the accessible name.
+
+**Alignment** (Karl, 2026-12-24): center buttons in their container, whether they hug or fill; a row or stack of buttons is centered as a group (`justify-content: center` / `align-items: center` on the layout). Close buttons are the exception: they stay pinned to their corner.

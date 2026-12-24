@@ -15,3 +15,5 @@ h(SocialLoginButtons, { disabled: waiting })                                    
 | `disabled` / `state` | disable all, or force a Button Social-Login state | |
 
 Figma calls it "Social Login Buttons" (Buttons page; "Social buttons" until 2026-12-09); the identifier is `SocialLoginButtons` because `SocialButtons` is the article share bar.
+
+**Alignment** (Karl, 2026-12-24): center buttons in their container, whether they hug or fill; a row or stack of buttons is centered as a group (`justify-content: center` / `align-items: center` on the layout). Close buttons are the exception: they stay pinned to their corner.

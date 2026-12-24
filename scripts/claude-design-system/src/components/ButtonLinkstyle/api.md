@@ -18,3 +18,5 @@ h(ButtonLinkstyle, { label: 'Privacy policy', icon: 'Right', iconName: 'new-tab'
 | `onClick`, `type` | button attributes | |
 
 The button always hugs its label (`display: inline-flex; max-width: 100%`) and wraps only when its container is narrower. `Style=Stacked` is the documented wrapped case; real layouts normally keep `'1 Row'` and let the container constrain it. When wrapped, `Icon=Left` is left-justified, `None` and `Right` right-justified. One size at every breakpoint (38px tall on one line).
+
+**Alignment** (Karl, 2026-12-24): center buttons in their container, whether they hug or fill; a row or stack of buttons is centered as a group (`justify-content: center` / `align-items: center` on the layout). Close buttons are the exception: they stay pinned to their corner.

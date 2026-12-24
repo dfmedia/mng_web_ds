@@ -24,3 +24,5 @@ h(ButtonSocialLogin, { brand: 'Apple', fill: true, disabled: true })   // while 
 | `onClick`, `type`, `aria-label` | passed to the control | |
 
 Facebook's blue (#1877F2) with white 16px text is 4.2:1 and fails WCAG AA; accepted by Karl (2026-11-17). The blue Facebook circle isn't allowed by Facebook; kept at Karl's request. Not checked against production; used in the Embedded Login designs. `interaction` and `inFocus` (Figma's properties before 2026-12-07) still work but are deprecated.
+
+**Alignment** (Karl, 2026-12-24): center buttons in their container, whether they hug or fill; a row or stack of buttons is centered as a group (`justify-content: center` / `align-items: center` on the layout). Close buttons are the exception: they stay pinned to their corner.

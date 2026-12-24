@@ -202,3 +202,7 @@ None open.
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
 *Generated 2026-12-15 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+
+## Alignment
+
+**Center buttons in their container** (Karl, 2026-12-24), whether the button hugs its label or fills (Width = Fill): a lone button sits in the middle of its column, and a row or stack of buttons is centered as a group. In code: the container centers its buttons (`display: flex; justify-content: center` for a row, `align-items: center` for a stack). Exception: the close buttons (Button Modal Close, Button In-Line Close) stay pinned to their corner.
