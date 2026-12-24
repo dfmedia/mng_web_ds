@@ -51,7 +51,8 @@ Sites checked live: ocregister.com, denverpost.com, chicagotribune.com, orlandos
   - `Editorial/Titles/TitleMedia` (media block): 33 / -1.16.
   - Title's old averaged -1.0 letter spacing was replaced.
 
-- **UI line heights** (Karl, 2026-12-24): line heights existed only inside the Editorial composites (production-measured, per style) and one Dashboard style, so UI components (the Modal, the single-use pages) set raw values. New Type Primitives `font/line-height/20`, `/24`, `/28`, `/32` (px, scoped to line height); the Modal's titles (28) and body (24) are bound to them. Pull request on `review/line-height-primitives`.
+- **UI line heights** (Karl, 2026-12-24): line heights existed only inside the Editorial composites (production-measured, per style) and one Dashboard style, so UI components (the Modal, the single-use pages) set raw values. New Type Primitives `font/line-height/20`, `/24`, `/28`, `/32` (px, scoped to line height); the Modal's titles (28) and body (24) are bound to them. Pull request #31 (merged).
+- **UI line-height scale: 1.33 to start** (Karl, 2026-12-24: "let's ask Kristen what this should be, but start at 1.33 for now"): font size × 1.33 rounded up to a multiple of 4; new `font/line-height/16`, `/36`, `/40`, `/48`; bound in every non-editorial component in the main library (1,124 text layers). Kristen to confirm (`Kristen-Review-List.md` item 13).
 
 ## Still open
 

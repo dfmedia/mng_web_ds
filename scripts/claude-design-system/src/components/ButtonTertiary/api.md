@@ -24,3 +24,5 @@ h(ButtonTertiary, { label: 'Continue', breakpoint: 'Mobile' })   // below 640px:
 The root keeps the Figma variant's 8px side margin (`spacing/100`). Buttons in a row or stack keep a 16px gap on Desktop, 8px stacked on Mobile (the consumer's layout sets it). The label is capitalized by style (`text-transform: capitalize`, from the Figma text case).
 
 Loading and Disabled (Karl, 2026-11-24): prefer a 48px `Spinner` in the content area where the wait belongs to the content; use `loading` when the wait belongs to this button. Disabled text is 3.3:1 on purpose (WCAG 1.4.3 exempts disabled controls).
+
+**Alignment** (Karl, 2026-12-24): center buttons in their container, whether they hug or fill; a row or stack of buttons is centered as a group (`justify-content: center` / `align-items: center` on the layout). Close buttons are the exception: they stay pinned to their corner.

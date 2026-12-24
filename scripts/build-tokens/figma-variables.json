@@ -5,7 +5,7 @@
  "counts": {
   "collections": {
    "Colors": 34,
-   "Type Primitives": 41,
+   "Type Primitives": 45,
    "Typeography Tokens": 110,
    "Typography Theme": 7,
    "Spacing & Radius": 15,
@@ -18,7 +18,7 @@
  "hashes": {
   "collections": {
    "Colors": "17556b19310b00",
-   "Type Primitives": "02db1261ce3dfb",
+   "Type Primitives": "15c8a0be95983b",
    "Typeography Tokens": "0b5b4326362dd5",
    "Typography Theme": "07eb27b110067b",
    "Spacing & Radius": "167a61a7f3488f",
@@ -1465,7 +1465,7 @@
     "values": {
      "Mode 1": 20
     },
-    "description": "Line height 20px for UI text (single-line and short-paragraph components). Added 2026-12-24 (Karl).",
+    "description": "Line height 20px for UI text. Added 2026-12-24 (Karl). UI scale: font size × 1.33, rounded up to a multiple of 4 (Karl, 2026-12-24: start at 1.33; Kristen to confirm).",
     "scopes": [
      "LINE_HEIGHT"
     ]
@@ -1476,7 +1476,7 @@
     "values": {
      "Mode 1": 24
     },
-    "description": "Line height 24px for UI text (single-line and short-paragraph components). Added 2026-12-24 (Karl).",
+    "description": "Line height 24px for UI text. Added 2026-12-24 (Karl). UI scale: font size × 1.33, rounded up to a multiple of 4 (Karl, 2026-12-24: start at 1.33; Kristen to confirm).",
     "scopes": [
      "LINE_HEIGHT"
     ]
@@ -1487,7 +1487,7 @@
     "values": {
      "Mode 1": 28
     },
-    "description": "Line height 28px for UI text (single-line and short-paragraph components). Added 2026-12-24 (Karl).",
+    "description": "Line height 28px for UI text. Added 2026-12-24 (Karl). UI scale: font size × 1.33, rounded up to a multiple of 4 (Karl, 2026-12-24: start at 1.33; Kristen to confirm).",
     "scopes": [
      "LINE_HEIGHT"
     ]
@@ -1498,7 +1498,51 @@
     "values": {
      "Mode 1": 32
     },
-    "description": "Line height 32px for UI text (single-line and short-paragraph components). Added 2026-12-24 (Karl).",
+    "description": "Line height 32px for UI text. Added 2026-12-24 (Karl). UI scale: font size × 1.33, rounded up to a multiple of 4 (Karl, 2026-12-24: start at 1.33; Kristen to confirm).",
+    "scopes": [
+     "LINE_HEIGHT"
+    ]
+   },
+   {
+    "name": "font/line-height/16",
+    "type": "FLOAT",
+    "values": {
+     "Mode 1": 16
+    },
+    "description": "Line height 16px for UI text. Added 2026-12-24 (Karl). UI scale: font size × 1.33, rounded up to a multiple of 4 (Karl, 2026-12-24: start at 1.33; Kristen to confirm).",
+    "scopes": [
+     "LINE_HEIGHT"
+    ]
+   },
+   {
+    "name": "font/line-height/36",
+    "type": "FLOAT",
+    "values": {
+     "Mode 1": 36
+    },
+    "description": "Line height 36px for UI text. Added 2026-12-24 (Karl). UI scale: font size × 1.33, rounded up to a multiple of 4 (Karl, 2026-12-24: start at 1.33; Kristen to confirm).",
+    "scopes": [
+     "LINE_HEIGHT"
+    ]
+   },
+   {
+    "name": "font/line-height/40",
+    "type": "FLOAT",
+    "values": {
+     "Mode 1": 40
+    },
+    "description": "Line height 40px for UI text. Added 2026-12-24 (Karl). UI scale: font size × 1.33, rounded up to a multiple of 4 (Karl, 2026-12-24: start at 1.33; Kristen to confirm).",
+    "scopes": [
+     "LINE_HEIGHT"
+    ]
+   },
+   {
+    "name": "font/line-height/48",
+    "type": "FLOAT",
+    "values": {
+     "Mode 1": 48
+    },
+    "description": "Line height 48px for UI text. Added 2026-12-24 (Karl). UI scale: font size × 1.33, rounded up to a multiple of 4 (Karl, 2026-12-24: start at 1.33; Kristen to confirm).",
     "scopes": [
      "LINE_HEIGHT"
     ]

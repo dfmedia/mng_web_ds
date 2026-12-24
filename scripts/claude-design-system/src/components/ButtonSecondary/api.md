@@ -19,3 +19,5 @@ h(ButtonSecondary, { label: 'Continue', breakpoint: 'Mobile' })   // below 640px
 | `onClick`, `disabled`, `type` | button attributes | |
 
 The root keeps the Figma variant's 8px side margin (`spacing/100`). Buttons in a row or stack keep a 16px gap on Desktop, 8px stacked on Mobile (the consumer's layout sets it). The label is capitalized by style (`text-transform: capitalize`, from the Figma text case).
+
+**Alignment** (Karl, 2026-12-24): center buttons in their container, whether they hug or fill; a row or stack of buttons is centered as a group (`justify-content: center` / `align-items: center` on the layout). Close buttons are the exception: they stay pinned to their corner.

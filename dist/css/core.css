@@ -94,6 +94,8 @@
   --mng-font-size-36-rem: 2.25rem;
   --mng-font-size-40: 40px;
   --mng-font-size-40-rem: 2.5rem;
+  --mng-font-line-height-16: 16px;
+  --mng-font-line-height-16-rem: 1rem;
   --mng-font-line-height-20: 20px;
   --mng-font-line-height-20-rem: 1.25rem;
   --mng-font-line-height-24: 24px;
@@ -102,6 +104,12 @@
   --mng-font-line-height-28-rem: 1.75rem;
   --mng-font-line-height-32: 32px;
   --mng-font-line-height-32-rem: 2rem;
+  --mng-font-line-height-36: 36px;
+  --mng-font-line-height-36-rem: 2.25rem;
+  --mng-font-line-height-40: 40px;
+  --mng-font-line-height-40-rem: 2.5rem;
+  --mng-font-line-height-48: 48px;
+  --mng-font-line-height-48-rem: 3rem;
   --mng-font-weight-regular: 400;
   --mng-font-weight-bold: 700;
   --mng-font-weight-medium: 500;

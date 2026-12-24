@@ -53,16 +53,24 @@ In Figma the variables hold bare family names. In code (`tokens/core/typography.
 
 ### Line height (added 2026-12-24)
 
-UI line heights in px, for components (Modal, the single-use page parts and the like). Editorial styles keep their own production-measured line heights inside each composite (§2). Karl, 2026-12-24: "We built line height tokens in the font system … Why aren't they here too? And in the Modal designs."
+UI line heights in px, for components; editorial styles keep their own production-measured line heights inside each composite (§2). Karl, 2026-12-24: "We built line height tokens in the font system … Why aren't they here too? And in the Modal designs." and, for the scale, "let's ask Kristen what this should be, but start at 1.33 for now" (`Kristen-Review-List.md` item 13).
 
-| Token | Value | Used by |
+**Rule:** font size × 1.33, rounded up to a multiple of 4 (Kristen's 12/18 grid rule: line heights are multiples of 4). Nothing is tighter than 1.33.
+
+| Token | Value | Font sizes |
 |---|---|---|
-| `font/line-height/20` | 20px | 14px text (legal and helper lines). |
-| `font/line-height/24` | 24px | 16px body text: Modal body, single-use page intro. |
-| `font/line-height/28` | 28px | 20px titles: Modal title, single-use card heading. |
-| `font/line-height/32` | 32px | 24px titles: single-use page title. |
+| `font/line-height/16` | 16px | 10, 12 |
+| `font/line-height/20` | 20px | 13, 14, 15 |
+| `font/line-height/24` | 24px | 16, 16.5, 17, 18 |
+| `font/line-height/28` | 28px | 20 |
+| `font/line-height/32` | 32px | 24 |
+| `font/line-height/36` | 36px | 26 |
+| `font/line-height/40` | 40px | 28 |
+| `font/line-height/48` | 48px | 36 |
 
-In Figma the variables are scoped to line height only (bind them to a text layer's Line height). In code: `--mng-font-line-height-24` (also `-rem`).
+**Where they're bound** (2026-12-24): every non-editorial component in the main library (1,124 text layers on the Tooltips, Form Fields, Buttons, Radio Buttons, User Avatars and Status, Modal Panels, Embedded Login, In-Line Content Containers, Dropdown Menus and Breakpoints and Page Templates pages); icon boxes beside text follow the line height (46 boxes, 22 → 24). **Not bound:** editorial styles, the Eyebrow (proposal, Kristen's review), icon-font glyphs (Icons page), the vendor-drawn sign-in buttons (Brand = Apple, Google, Facebook) and pay buttons, and the "Subscriber Exclusive" badge in the check box fields (10 / 22.65, production's article status badge). Effects: buttons stay 40px tall; Button Linkstyle 40 / 64 (was 38 / 60); text from Auto (≈1.36×) to the scale moves rows by 0–2px.
+
+In Figma the variables are scoped to line height only. In code: `--mng-font-line-height-24` (also `-rem`). Component token files pick the new values up at their next export.
 
 ### Font weight
 
