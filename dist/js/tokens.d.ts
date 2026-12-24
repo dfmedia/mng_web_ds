@@ -66,6 +66,12 @@ export declare const core: {
       "36": string;
       "40": string;
     };
+    "line-height": {
+      "20": string;
+      "24": string;
+      "28": string;
+      "32": string;
+    };
     weight: {
       regular: number;
       bold: number;

@@ -1,11 +1,11 @@
 {
  "$description": "Snapshot of the MNG Web Design System Figma variables and shadow/* effect styles (file jFHYqhZbJjvWQmDI4myCsd), from one full read with scripts/build-tokens/extract.js through the Desktop Bridge plugin, saved by scripts/build-tokens/save-snapshot.py; never edit by hand. \"read\" is the date of that read; \"counts\" and \"hashes\" are what the read reported, and the saved data matches them. wordpressEffectStyles: the WordPress Elements shadow/* effect styles (shadow/masthead), read the same way in that file. Input for make-tokens.py. Dashboard Typography is not included yet (Reader Dashboard tokens are added to core when ready).",
  "file": "jFHYqhZbJjvWQmDI4myCsd",
- "read": "2026-12-21",
+ "read": "2026-12-24",
  "counts": {
   "collections": {
    "Colors": 34,
-   "Type Primitives": 37,
+   "Type Primitives": 41,
    "Typeography Tokens": 110,
    "Typography Theme": 7,
    "Spacing & Radius": 14,
@@ -18,7 +18,7 @@
  "hashes": {
   "collections": {
    "Colors": "17556b19310b00",
-   "Type Primitives": "1b247630f87178",
+   "Type Primitives": "02db1261ce3dfb",
    "Typeography Tokens": "0b5b4326362dd5",
    "Typography Theme": "07eb27b110067b",
    "Spacing & Radius": "1ee232b556ebf5",
@@ -1457,6 +1457,50 @@
     "description": "\"Bold Italic\" (weight 700, italic). Figma companion for Noto Serif Bold Italic, the only bold italic face loaded (Jira CI-14848; Karl, 2026-12-18). In code: font-style: italic with font/weight/bold. Noto Sans has no Bold Italic face loaded.",
     "scopes": [
      "FONT_STYLE"
+    ]
+   },
+   {
+    "name": "font/line-height/20",
+    "type": "FLOAT",
+    "values": {
+     "Mode 1": 20
+    },
+    "description": "Line height 20px for UI text (single-line and short-paragraph components). Added 2026-12-24 (Karl).",
+    "scopes": [
+     "LINE_HEIGHT"
+    ]
+   },
+   {
+    "name": "font/line-height/24",
+    "type": "FLOAT",
+    "values": {
+     "Mode 1": 24
+    },
+    "description": "Line height 24px for UI text (single-line and short-paragraph components). Added 2026-12-24 (Karl).",
+    "scopes": [
+     "LINE_HEIGHT"
+    ]
+   },
+   {
+    "name": "font/line-height/28",
+    "type": "FLOAT",
+    "values": {
+     "Mode 1": 28
+    },
+    "description": "Line height 28px for UI text (single-line and short-paragraph components). Added 2026-12-24 (Karl).",
+    "scopes": [
+     "LINE_HEIGHT"
+    ]
+   },
+   {
+    "name": "font/line-height/32",
+    "type": "FLOAT",
+    "values": {
+     "Mode 1": 32
+    },
+    "description": "Line height 32px for UI text (single-line and short-paragraph components). Added 2026-12-24 (Karl).",
+    "scopes": [
+     "LINE_HEIGHT"
     ]
    }
   ],

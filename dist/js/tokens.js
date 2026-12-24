@@ -67,6 +67,12 @@ export const core = {
       "36": "36px",
       "40": "40px"
     },
+    "line-height": {
+      "20": "20px",
+      "24": "24px",
+      "28": "28px",
+      "32": "32px"
+    },
     "weight": {
       "regular": 400,
       "bold": 700,
@@ -2016,6 +2022,10 @@ export const cssVars = {
   "font.size.31": "var(--mng-font-size-31)",
   "font.size.36": "var(--mng-font-size-36)",
   "font.size.40": "var(--mng-font-size-40)",
+  "font.line-height.20": "var(--mng-font-line-height-20)",
+  "font.line-height.24": "var(--mng-font-line-height-24)",
+  "font.line-height.28": "var(--mng-font-line-height-28)",
+  "font.line-height.32": "var(--mng-font-line-height-32)",
   "font.weight.regular": "var(--mng-font-weight-regular)",
   "font.weight.bold": "var(--mng-font-weight-bold)",
   "font.weight.medium": "var(--mng-font-weight-medium)",

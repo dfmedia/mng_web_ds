@@ -51,6 +51,19 @@ In Figma the variables hold bare family names. In code (`tokens/core/typography.
 | `font/size/36` | 36px | Article H1 / main headline. Confirmed live across all sites/themes. |
 | `font/size/40` | 40px | Section-front page H1 (e.g. a category page's "Sports" heading). Confirmed live on ocregister.com/sports/ and chicagotribune.com/sports/ (`class="section-header"`). Not a kicker/category label, which is 16px/700/uppercase. |
 
+### Line height (added 2026-12-24)
+
+UI line heights in px, for components (Modal, the single-use page parts and the like). Editorial styles keep their own production-measured line heights inside each composite (§2). Karl, 2026-12-24: "We built line height tokens in the font system … Why aren't they here too? And in the Modal designs."
+
+| Token | Value | Used by |
+|---|---|---|
+| `font/line-height/20` | 20px | 14px text (legal and helper lines). |
+| `font/line-height/24` | 24px | 16px body text: Modal body, single-use page intro. |
+| `font/line-height/28` | 28px | 20px titles: Modal title, single-use card heading. |
+| `font/line-height/32` | 32px | 24px titles: single-use page title. |
+
+In Figma the variables are scoped to line height only (bind them to a text layer's Line height). In code: `--mng-font-line-height-24` (also `-rem`).
+
 ### Font weight
 
 | Variable | Value | Note |
