@@ -45,6 +45,8 @@ Findings: the page title is smaller than the card headings today (20 vs 24), so 
 
 ## Decided
 
+- **Masthead** (Karl, 2026-12-24): single-use pages use a one-row masthead (All Sections, logo, account menu, Search; 64px; no Top Nav, Trending bar, Weather Bug or ads), in both the default and scrolled views. Template header icons scale proportionally only (never `resize` an icon).
+
 - **Buttons** (Karl, 2026-12-24; Button Review page, 7 of 7 decided). Every button fills the row (Width = Fill) and is centered; Mobile versions on Fold / Compact.
   - **A form's submit button starts as Button Tertiary and becomes Button Primary once the form is filled in; never disabled** (pressing it early shows the field errors; social log-in and wallet buttons work without the form): Search, Continue, Send Email, Submit Changes (no icon).
   - **Button Primary** where it's the one action and there's no form: Get Started, Log In.
