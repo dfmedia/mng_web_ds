@@ -416,6 +416,73 @@
         }
       }
     },
+    "line-height": {
+      "$type": "dimension",
+      "20": {
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$description": "Line height 20px for UI text (single-line and short-paragraph components). Added 2026-12-24 (Karl).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Type Primitives",
+              "variable": "font/line-height/20"
+            }
+          }
+        }
+      },
+      "24": {
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$description": "Line height 24px for UI text (single-line and short-paragraph components). Added 2026-12-24 (Karl).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Type Primitives",
+              "variable": "font/line-height/24"
+            }
+          }
+        }
+      },
+      "28": {
+        "$value": {
+          "value": 28,
+          "unit": "px"
+        },
+        "$description": "Line height 28px for UI text (single-line and short-paragraph components). Added 2026-12-24 (Karl).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Type Primitives",
+              "variable": "font/line-height/28"
+            }
+          }
+        }
+      },
+      "32": {
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$description": "Line height 32px for UI text (single-line and short-paragraph components). Added 2026-12-24 (Karl).",
+        "$extensions": {
+          "com.mng": {
+            "figma": {
+              "file": "MNG Web Design System",
+              "collection": "Type Primitives",
+              "variable": "font/line-height/32"
+            }
+          }
+        }
+      }
+    },
     "weight": {
       "$type": "fontWeight",
       "regular": {

@@ -228,6 +228,7 @@ fam_map = {}
 core_type = {'$description': 'MNG Web Design System core type primitives. Generated from Figma (Type Primitives and the '
                              'Shared/Buttons sizes); never edit by hand.',
              'font': {'family': {'$type': 'fontFamily'}, 'size': {'$type': 'dimension'},
+                      'line-height': {'$type': 'dimension'},  # UI line heights in px (Karl, 2026-12-24)
                       'weight': {'$type': 'fontWeight'}}}
 # Font stacks from the main file's Fonts page, "Font Styles and Fallbacks" frame (2768:1051), Font Stacks block:
 #   $body:    Noto Sans, Helvetica Neue, Arial, sans-serif
@@ -264,6 +265,8 @@ for v in fig['Type Primitives']:
         px = num(val, 3)
         size_by_px[px] = '{font.size.%s}' % parts[2]
         t = {'$value': {'value': px, 'unit': 'px'}}
+    elif parts[1] == 'line-height':
+        t = {'$value': {'value': num(val, 3), 'unit': 'px'}}
     elif parts[1] == 'weight':
         t = {'$value': num(val)}
     else:
@@ -280,6 +283,7 @@ def sort_sizes(d):
     keys.sort(key=lambda k: float(k.replace('-', '.')))
     return {**{k: d[k] for k in d if k.startswith('$')}, **{k: d[k] for k in keys}}
 core_type['font']['size'] = sort_sizes(core_type['font']['size'])
+core_type['font']['line-height'] = sort_sizes(core_type['font']['line-height'])
 
 weight_ref = {400: '{font.weight.regular}', 500: '{font.weight.medium}', 600: '{font.weight.semibold}', 700: '{font.weight.bold}'}
 
