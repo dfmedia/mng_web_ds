@@ -34,6 +34,22 @@
         }
       }
     },
+    "1300": {
+      "$value": {
+        "value": 104,
+        "unit": "px"
+      },
+      "$description": "104px. Space below the single-use page column on Mobile (Karl, 2026-12-24), as the Maintenance pages have today.",
+      "$extensions": {
+        "com.mng": {
+          "figma": {
+            "file": "MNG Web Design System",
+            "collection": "Spacing & Radius",
+            "variable": "spacing/1300"
+          }
+        }
+      }
+    },
     "150": {
       "$value": {
         "value": 12,
