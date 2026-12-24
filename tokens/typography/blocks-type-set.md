@@ -24,7 +24,7 @@
 
 ## Open questions
 
-For **Karl and Kristen together**, about 2026-12-31 (Karl, 2026-12-24: "have her review this proposal along with me"). The trial already uses each recommended answer.
+For **Karl and Kristen together**, about 2026-12-31 (Karl, 2026-12-24: "have her review this proposal along with me"). The trial shows the recommended answers to 1 and 2 and leaves 5, 6 and 8 as they are today; 3, 4 and 7 aren't in it.
 
 1. **UI text: is 1.33 right?** Karl started it there. It also sets captions, bylines, kickers, summaries and the deck. (`Kristen-Review-List.md` item 13.)
 2. **Headlines: 1.15, 1.2 and 1.25?** Recommended: 1.15 from 25px up, 1.2 for bold headlines of 16 to 24px, 1.25 for the 15 and 19px list and card headlines. Each is the clean ratio nearest to production. The section front name stays at 1.
@@ -281,20 +281,37 @@ No text color changes. Every pair passes AA (4.5:1). Theme colors show the lowes
 2. Claude design system: delete the trial file, its line in `build.py` and the trial line in the Overview; republish.
 3. Lo-fi: revert the change to `Main.dc.html` in the commit "Trial: Blocks type set line heights on the lo-fi landing page (temporary, Karl 12/24)" in `best_reviews_ui`.
 
-## Prompt for Kristen (draft)
+## Prompt for Kristen
 
-Karl takes this to the BestReviews conversation, where it replaces `docs/prompts/2026-12-24-kristen-blocks-type-set.md` (same file, Status: To do). It waits for the other prompt Karl is adding.
+Final, 2026-12-24. Karl takes it to the BestReviews UI project, where it replaces `docs/prompts/2026-12-24-kristen-blocks-type-set.md` (same file). Once it's there, that file is the current copy and this section can go.
 
-> # Kristen: review the Blocks type set with Karl
+> # Kristen: review the Blocks type set with Karl (written December 24, 2026)
 >
 > **Status:** To do
 >
-> Karl would like you two to review the proposed Blocks type set together the week you're back (about 12/31). Everything is in one file: `dfmedia/mng_web_ds`, `tokens/typography/blocks-type-set.md`. Start with "Open questions" (8 of them, each with a recommendation), then look at the two style tables under "Proposal".
+> Karl would like to go through the proposed Blocks type set with you the week you're back (about December 31). It's one consistent set of text styles for the Blocks components, UI text and, later, your landing page. Nothing is final: he wants your eye on it first.
 >
-> So you can judge it in place, the proposal's line heights are on your lo-fi landing page as a trial. Only line heights changed, no text sizes. It's in the repo and not on your canvas yet.
+> ## Where everything is
 >
-> 1. Pull, then compare `lofi/landing-page/` with the canvas. If they match apart from the trial, publish `Main.dc.html` to the canvas. If the canvas has newer edits, keep them and add the trial on top.
-> 2. Look at the headlines, summaries, kickers and nav at 1280 and 360. Note what feels too tight or too loose.
-> 3. Go through the open questions with Karl. Claude records your answers under "Decided" in that file, with the date, and ticks `Kristen-Review-List.md` item 13.
+> - **The proposal, the questions and the trial notes:** [`tokens/typography/blocks-type-set.md`](https://github.com/dfmedia/mng_web_ds/blob/main/tokens/typography/blocks-type-set.md) in `dfmedia/mng_web_ds`. It's the only copy; Claude can attach that repo and open it for you.
+> - **The trial in Figma:** [WordPress Elements › Homepage › Blocks](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3663-31072).
+> - **The trial in the Claude design system:** [Blocks Card, Blocks Article Row, Blocks Lead Article Card, Blocks Footer](https://claude.ai/artifact/RKJ37zyXP7Wcvm1SDU7nzz).
+> - **The trial on your lo-fi landing page:** in this repo, `lofi/landing-page/Main.dc.html`. It isn't on your canvas yet (step 1).
 >
-> Your hi-fi landing page isn't in the trial. It gets its own prompt once the set is decided.
+> ## What changed on your lo-fi page
+>
+> Line heights only. No text sizes, spacing, copy or layout. Headlines are 1.15 from 25px up, 1.2 from 16 to 24px, and 1.25 at 15px and under; other page text is 1.33. The hi-fi canvases and `explorations/nav/` aren't in the trial. (Decisions log, Karl, 12/24.)
+>
+> ## Steps
+>
+> 1. **Put the trial on your canvas, if you're happy to.** Only you can publish it. Claude compares the canvas with this repo first: on 12/24 they were identical apart from the trial (canvas version `1798040653-fe6b`). If you've edited the canvas since, keep your edits and add the trial on top. Then publish `Main.dc.html`. That earlier version is the "before", and what to go back to.
+> 2. **Look at it at 1280 and 360**: headlines, summaries, kickers, the disclosure line and the nav. Note anything that feels too tight or too loose.
+> 3. **Go through the 8 questions with Karl.** They're under "Open questions" in the file, each with a recommendation. These need you most:
+>    - Is **1.33** the right line height for UI text?
+>    - Are **1.15, 1.2 and 1.25** right for headlines?
+>    - Is the kicker **10 or 12px**?
+>    - Does the status badge keep production's **22.65px** line height?
+>
+> ## When you've decided
+>
+> Claude records each answer under "Decided" in `blocks-type-set.md`, with your names and the date, and ticks `Kristen-Review-List.md` item 13 (both in `mng_web_ds`). Then it marks this prompt Done. A MNGWebDesignSystem session makes the final changes or takes the trial out. Your hi-fi landing page gets its own prompt after that.
