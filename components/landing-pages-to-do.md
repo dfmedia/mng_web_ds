@@ -12,6 +12,9 @@
 
 ## Done 2026-12-24
 
+- **Template padding** (Karl): Single-Use Page Mobile 40 above (`spacing/500`) and 104 below (raw until `spacing/1300` is published), Desktop 40 / 40; the 104 vs 24 comparison frame on the Templates page marked decided.
+- **Line heights** bound in the main library's non-editorial components (1.33 scale); the template's own texts bind after the publish.
+
 - **Button 1, Search** (Karl): Button Tertiary, Width = Fill, centered (8px margin each side, label centered), in Activate Subscription v3 (3) and COMPONENTS v2 (1); Button Review page option 3 marked decided. Instances use the fill override until the library's Width property is published and accepted, then switch to Width = Fill.
 - **Main library: Width property** on Button Primary, Secondary and Tertiary (Karl: "they should be able to fill space when we want them to"): Width = Hug (Desktop, as before) / Fill (Desktop Fill rows added, inner Button set to Fill; Mobile variants are Fill). Primary 54 variants, Secondary 36, Tertiary 54; row labels, spec line and dates updated. Claude design system source: `width: 'Hug' | 'Fill'` prop on all three. Needs a publish.
 
