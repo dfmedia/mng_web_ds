@@ -272,7 +272,7 @@ No text color changes. Every pair passes AA (4.5:1). Theme colors show the lowes
 | Blocks Footer: 340, 360, 768, 1024, 1280 | 1197, 1197, 1225, 957, 743 | 1174, 1174, 1202, 948, 731 |
 | Top nav, tab nav, dropdown panel | 48; 48 and 88; 163 and 343 | The same |
 
-**Claude design system.** One file, `scripts/claude-design-system/src/blocks-type-set-trial.css`, added to the bundle by one line in `build.py`. It covers Blocks Card, Article Row, Lead Article Card and Footer, and the draft BlocksDS variants of TopNav and TabNav. Other components don't change.
+**Claude design system.** One file, `scripts/claude-design-system/src/blocks-type-set-trial.css`, added to the bundle by one line in `build.py`. It covers Blocks Card, Article Row, Lead Article Card and Footer, and the draft BlocksDS variants of TopNav and TabNav. Other components don't change. Live since version `1798131284-1bbb`, which holds only the trial and the new date: `main` also has design system changes from earlier today that aren't in the live version yet, and the next full republish brings both.
 
 **BestReviews lo-fi landing page.** `best_reviews_ui` `lofi/landing-page/Main.dc.html`, line heights only: headlines 1.15 from 25px, 1.2 at 16 to 24px, 1.25 at 15px and under; all other page text 1.33. Text sizes, the prototype controls, review tags, Karl's hi-fi menus, Masthead and Footer are as they were. The nav explorations' own files are unchanged; the page overrides them. All 15 artboards rendered without errors and are 0.2 to 1.2% shorter.
 
