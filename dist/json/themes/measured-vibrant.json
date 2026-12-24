@@ -118,6 +118,8 @@
   "spacing.050.rem": "0.25rem",
   "spacing.100": "8px",
   "spacing.100.rem": "0.5rem",
+  "spacing.1300": "104px",
+  "spacing.1300.rem": "6.5rem",
   "spacing.150": "12px",
   "spacing.150.rem": "0.75rem",
   "spacing.200": "16px",

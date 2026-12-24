@@ -123,6 +123,7 @@ const preset = {
       "spacing": {
         "mng-050": "4px",
         "mng-100": "8px",
+        "mng-1300": "104px",
         "mng-150": "12px",
         "mng-200": "16px",
         "mng-250": "20px",

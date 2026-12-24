@@ -99,6 +99,7 @@ export declare const core: {
   spacing: {
     "050": string;
     "100": string;
+    "1300": string;
     "150": string;
     "200": string;
     "250": string;
