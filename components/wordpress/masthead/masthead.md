@@ -14,7 +14,7 @@ exported: 2026-12-04
 
 # Masthead
 
-> The site header on every WordPress page. Page = Home, SectionFront, BestReviews, Article, Obituaries, Dashboard; State = Default (top of the page, with ads), AdFree (top of the page, subscriber), Scrolled (sticky condensed bar, logged out), AdFree-Scrolled (sticky condensed bar, subscriber); Device = the 5 WordPress grid widths. Every variant starts with the Skip Link ("Skip link focused" shows it). Built from Skip Link, SectionMenu, AccountMenu (UserStatus inside), Weather Bug, Top Nav (Top Nav Item inside; its own component since 2026-12-03), SocialButtons and Ad Blocks.
+> The site header on every WordPress page. Page = Home, SectionFront, BestReviews, Article, Obituaries, Dashboard, Basic; State = Default (top of the page, with ads), AdFree (top of the page, subscriber), Scrolled (sticky condensed bar, logged out), AdFree-Scrolled (sticky condensed bar, subscriber); Device = the 5 WordPress grid widths. Every variant starts with the Skip Link ("Skip link focused" shows it). Built from Skip Link, SectionMenu, AccountMenu (UserStatus inside), Weather Bug, Top Nav (Top Nav Item inside; its own component since 2026-12-03), SocialButtons and Ad Blocks.
 
 ## Figma
 
@@ -28,7 +28,7 @@ exported: 2026-12-04
 |---|---|---|
 | State | Default | Default, AdFree, Scrolled, AdFree-Scrolled |
 | Device | XS-Fold (≤639px · built 340px) | XL-Desktop (≥1040px), LG-TabletH (800–1039px), MD-TabletV (640–799px), SM-Mobile (≤639px · built 360px), XS-Fold (≤639px · built 340px) |
-| Page | Home | SectionFront, Obituaries, Dashboard, Home, Article, BestReviews |
+| Page | Home | SectionFront, Obituaries, Dashboard, Home, Article, BestReviews, Basic |
 
 | Other property | Type | Default |
 |---|---|---|
@@ -1178,6 +1178,8 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.device-xl-desktop-1040px.page-bestreviews.root.width` | 1040px |
 
 ## Behavior and breakpoints
+
+- **Page = Basic** (Karl, 2026-12-24 / 28; "Basic" is a working name and may be renamed): the masthead for single-use pages (account flows, checkout, maintenance and the like). One row, 64px, at every width and in every State: All Sections (the menu icon below 1040px), the newspaper logo in the middle, the account menu (Subscribe / Log In or the avatar), Search. No Top Nav, Trending bar, Weather Bug (it stays in the push nav) or ads, ever. Default and AdFree have no shadow (top of the page); Scrolled and AdFree-Scrolled keep the masthead shadow. Gaps on the 4 / 8 grid (the menu row's 14px and the account buttons' 15px → 16), text 133%. 20 variants, built 2026-12-28 from the Home Scrolled / AdFree-Scrolled variants; this export's variant table and previews are refreshed at the next Masthead export.
 
 | Device | Viewport | Built at |
 |---|---|---|
