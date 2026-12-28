@@ -24,7 +24,7 @@ The parts, in this order; each is optional except the page header.
 
 1. **Message**: a Message box, Placement Page, filling the column. Shown only when there's something to say (status, error, confirmation). Customer Service details go in its Details (Message box details / Customer Service).
 2. **Page header**: page title, an optional intro line, an optional account block (user picture, name, email or account number, then the Button Linkstyle "Manage A Different Account").
-3. **Card**, one per step: heading, fields or choices, one main action, other actions. Bordered on Desktop only.
+3. **Card**, one per step: heading, fields or choices, one main action, other actions. Bordered at every size (Karl, 2026-12-28; was Desktop only, carried over from the old Fold screens).
 4. **Bottom**: "Or log in to an existing account", legal or help line, return links.
 
 ## Spacing and type: today vs proposed
@@ -44,6 +44,8 @@ The parts, in this order; each is optional except the page header.
 Findings: the page title is smaller than the card headings today (20 vs 24), so the hierarchy is upside down. On Fold the content sits 8px from the screen edge while the header sits at 16px. The card corners are 5px, off the 4 / 8 grid.
 
 ## Decided
+
+- **Card outline on Fold too** (Karl, 2026-12-28, reviewing Newsletter 2: the log-in button "should be inside of the body box with the outline"). Single-Use Page / Card Size=Mobile: 1px `color/gray/500` outline, `radius/utility` corners, `color/gray/max` fill, 16px padding (`spacing/200`), so its content is 274 wide at 340. The "Desktop only" outline came from the old Fold screens, not from a decision of its own.
 
 - **Masthead** (Karl, 2026-12-24): single-use pages use a one-row masthead, the Masthead's **Page = Basic** (2026-12-28) (All Sections, logo, account menu, Search; 64px; no Top Nav, Trending bar, Weather Bug or ads), in both the default and scrolled views. Template header icons scale proportionally only (never `resize` an icon).
 
