@@ -39,21 +39,21 @@ exported: 2026-12-28
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
 | `Default / XL-Desktop (≥1040px) / SectionFront` | 1040×496 | [456:2653](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2653) | 3 | ![](previews/masthead--default-xl-desktop-1040px-sectionfront.png) |
-| `Default / XL-Desktop (≥1040px) / Obituaries` | 1040×257 | [456:3394](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3394) | 0 | ![](previews/masthead--default-xl-desktop-1040px-obituaries.png) |
+| `Default / XL-Desktop (≥1040px) / Obituaries` | 1040×259 | [456:3394](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3394) | 0 | ![](previews/masthead--default-xl-desktop-1040px-obituaries.png) |
 | `Default / XL-Desktop (≥1040px) / Dashboard` | 1280×144 | [456:2715](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2715) | 7 | ![](previews/masthead--default-xl-desktop-1040px-dashboard.png) |
 | `Default / XL-Desktop (≥1040px) / Home` | 1040×496 | [456:2573](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2573) | 10 | ![](previews/masthead--default-xl-desktop-1040px-home.png) |
 | `Default / XL-Desktop (≥1040px) / Article` | 1040×496 | [824:4526](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-4526) | 0 | ![](previews/masthead--default-xl-desktop-1040px-article.png) |
 | `Default / XL-Desktop (≥1040px) / BestReviews` | 1040×496 | [3902:44552](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3902-44552) | 0 | ![](previews/masthead--default-xl-desktop-1040px-bestreviews.png) |
 | `Default / XL-Desktop (≥1040px) / Basic` | 1040×64 | [4131:16025](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16025) | 0 | ![](previews/masthead--default-xl-desktop-1040px-basic.png) |
 | `Default / LG-TabletH (800–1039px) / SectionFront` | 1024×346 | [456:2896](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2896) | 0 | ![](previews/masthead--default-lg-tableth-800-1039px-sectionfront.png) |
-| `Default / LG-TabletH (800–1039px) / Obituaries` | 1024×324 | [456:3653](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3653) | 0 | ![](previews/masthead--default-lg-tableth-800-1039px-obituaries.png) |
+| `Default / LG-TabletH (800–1039px) / Obituaries` | 1024×325 | [456:3653](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3653) | 0 | ![](previews/masthead--default-lg-tableth-800-1039px-obituaries.png) |
 | `Default / LG-TabletH (800–1039px) / Dashboard` | 1024×64 | [456:2996](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2996) | 6 | ![](previews/masthead--default-lg-tableth-800-1039px-dashboard.png) |
 | `Default / LG-TabletH (800–1039px) / Home` | 1024×346 | [819:2854](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=819-2854) | 1 | ![](previews/masthead--default-lg-tableth-800-1039px-home.png) |
 | `Default / LG-TabletH (800–1039px) / Article` | 1024×346 | [824:5088](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-5088) | 0 | ![](previews/masthead--default-lg-tableth-800-1039px-article.png) |
 | `Default / LG-TabletH (800–1039px) / BestReviews` | 1024×346 | [3903:44852](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-44852) | 0 | ![](previews/masthead--default-lg-tableth-800-1039px-bestreviews.png) |
 | `Default / LG-TabletH (800–1039px) / Basic` | 1024×64 | [4131:16354](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16354) | 0 | ![](previews/masthead--default-lg-tableth-800-1039px-basic.png) |
 | `Default / MD-TabletV (640–799px) / SectionFront` | 768×186 | [456:3100](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3100) | 0 | ![](previews/masthead--default-md-tabletv-640-799px-sectionfront.png) |
-| `Default / MD-TabletV (640–799px) / Obituaries` | 768×340 | [456:3726](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3726) | 0 | ![](previews/masthead--default-md-tabletv-640-799px-obituaries.png) |
+| `Default / MD-TabletV (640–799px) / Obituaries` | 768×343 | [456:3726](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3726) | 0 | ![](previews/masthead--default-md-tabletv-640-799px-obituaries.png) |
 | `Default / MD-TabletV (640–799px) / Dashboard` | 768×104 | [456:3152](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3152) | 8 | ![](previews/masthead--default-md-tabletv-640-799px-dashboard.png) |
 | `Default / MD-TabletV (640–799px) / Home` | 768×186 | [456:3071](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3071) | 9 | ![](previews/masthead--default-md-tabletv-640-799px-home.png) |
 | `Default / MD-TabletV (640–799px) / Article` | 768×186 | [824:5147](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-5147) | 0 | ![](previews/masthead--default-md-tabletv-640-799px-article.png) |
@@ -74,19 +74,19 @@ exported: 2026-12-28
 | `Default / XS-Fold (≤639px · built 340px) / BestReviews` | 340×180 | [3903:45357](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45357) | 0 | ![](previews/masthead--default-xs-fold-639px-built-340px-bestreviews.png) |
 | `Default / XS-Fold (≤639px · built 340px) / Basic` | 340×64 | [4131:17201](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-17201) | 0 | ![](previews/masthead--default-xs-fold-639px-built-340px-basic.png) |
 | `AdFree / XL-Desktop (≥1040px) / SectionFront` | 1040×212 | [822:3434](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=822-3434) | 0 | ![](previews/masthead--adfree-xl-desktop-1040px-sectionfront.png) |
-| `AdFree / XL-Desktop (≥1040px) / Obituaries` | 1040×257 | [827:6067](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=827-6067) | 0 | ![](previews/masthead--adfree-xl-desktop-1040px-obituaries.png) |
+| `AdFree / XL-Desktop (≥1040px) / Obituaries` | 1040×259 | [827:6067](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=827-6067) | 0 | ![](previews/masthead--adfree-xl-desktop-1040px-obituaries.png) |
 | `AdFree / XL-Desktop (≥1040px) / Home` | 1040×212 | [819:1845](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=819-1845) | 0 | ![](previews/masthead--adfree-xl-desktop-1040px-home.png) |
 | `AdFree / XL-Desktop (≥1040px) / Article` | 1040×212 | [824:4625](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-4625) | 0 | ![](previews/masthead--adfree-xl-desktop-1040px-article.png) |
 | `AdFree / XL-Desktop (≥1040px) / BestReviews` | 1040×212 | [3903:44671](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-44671) | 0 | ![](previews/masthead--adfree-xl-desktop-1040px-bestreviews.png) |
 | `AdFree / XL-Desktop (≥1040px) / Basic` | 1040×64 | [4131:16128](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16128) | 0 | ![](previews/masthead--adfree-xl-desktop-1040px-basic.png) |
 | `AdFree / LG-TabletH (800–1039px) / SectionFront` | 1024×64 | [823:3812](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=823-3812) | 0 | ![](previews/masthead--adfree-lg-tableth-800-1039px-sectionfront.png) |
-| `AdFree / LG-TabletH (800–1039px) / Obituaries` | 1024×324 | [827:5676](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=827-5676) | 0 | ![](previews/masthead--adfree-lg-tableth-800-1039px-obituaries.png) |
+| `AdFree / LG-TabletH (800–1039px) / Obituaries` | 1024×325 | [827:5676](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=827-5676) | 0 | ![](previews/masthead--adfree-lg-tableth-800-1039px-obituaries.png) |
 | `AdFree / LG-TabletH (800–1039px) / Home` | 1024×64 | [823:3758](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=823-3758) | 0 | ![](previews/masthead--adfree-lg-tableth-800-1039px-home.png) |
 | `AdFree / LG-TabletH (800–1039px) / Article` | 1024×64 | [824:4780](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-4780) | 0 | ![](previews/masthead--adfree-lg-tableth-800-1039px-article.png) |
 | `AdFree / LG-TabletH (800–1039px) / BestReviews` | 1024×64 | [3903:44913](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-44913) | 0 | ![](previews/masthead--adfree-lg-tableth-800-1039px-bestreviews.png) |
 | `AdFree / LG-TabletH (800–1039px) / Basic` | 1024×64 | [4131:16444](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16444) | 0 | ![](previews/masthead--adfree-lg-tableth-800-1039px-basic.png) |
 | `AdFree / MD-TabletV (640–799px) / SectionFront` | 768×64 | [823:3969](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=823-3969) | 0 | ![](previews/masthead--adfree-md-tabletv-640-799px-sectionfront.png) |
-| `AdFree / MD-TabletV (640–799px) / Obituaries` | 768×276 | [827:5573](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=827-5573) | 0 | ![](previews/masthead--adfree-md-tabletv-640-799px-obituaries.png) |
+| `AdFree / MD-TabletV (640–799px) / Obituaries` | 768×277 | [827:5573](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=827-5573) | 0 | ![](previews/masthead--adfree-md-tabletv-640-799px-obituaries.png) |
 | `AdFree / MD-TabletV (640–799px) / Home` | 768×64 | [819:1940](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=819-1940) | 0 | ![](previews/masthead--adfree-md-tabletv-640-799px-home.png) |
 | `AdFree / MD-TabletV (640–799px) / Article` | 768×64 | [824:4885](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-4885) | 0 | ![](previews/masthead--adfree-md-tabletv-640-799px-article.png) |
 | `AdFree / MD-TabletV (640–799px) / BestReviews` | 768×64 | [3903:45024](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45024) | 0 | ![](previews/masthead--adfree-md-tabletv-640-799px-bestreviews.png) |
@@ -111,14 +111,14 @@ exported: 2026-12-28
 | `Scrolled / XL-Desktop (≥1040px) / BestReviews` | 1040×64 | [3903:44784](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-44784) | 0 | ![](previews/masthead--scrolled-xl-desktop-1040px-bestreviews.png) |
 | `Scrolled / XL-Desktop (≥1040px) / Basic` | 1040×64 | [4131:16189](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16189) | 0 | ![](previews/masthead--scrolled-xl-desktop-1040px-basic.png) |
 | `Scrolled / LG-TabletH (800–1039px) / SectionFront` | 1024×64 | [823:3917](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=823-3917) | 0 | ![](previews/masthead--scrolled-lg-tableth-800-1039px-sectionfront.png) |
-| `Scrolled / LG-TabletH (800–1039px) / Obituaries` | 1024×244 | [456:3977](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3977) | 0 | ![](previews/masthead--scrolled-lg-tableth-800-1039px-obituaries.png) |
+| `Scrolled / LG-TabletH (800–1039px) / Obituaries` | 1024×243 | [456:3977](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3977) | 0 | ![](previews/masthead--scrolled-lg-tableth-800-1039px-obituaries.png) |
 | `Scrolled / LG-TabletH (800–1039px) / Dashboard` | 1024×64 | [456:3047](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3047) | 0 | ![](previews/masthead--scrolled-lg-tableth-800-1039px-dashboard.png) |
 | `Scrolled / LG-TabletH (800–1039px) / Home` | 1024×64 | [456:3023](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3023) | 0 | ![](previews/masthead--scrolled-lg-tableth-800-1039px-home.png) |
 | `Scrolled / LG-TabletH (800–1039px) / Article` | 1024×64 | [824:4806](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-4806) | 0 | ![](previews/masthead--scrolled-lg-tableth-800-1039px-article.png) |
 | `Scrolled / LG-TabletH (800–1039px) / BestReviews` | 1024×64 | [3903:44969](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-44969) | 0 | ![](previews/masthead--scrolled-lg-tableth-800-1039px-bestreviews.png) |
 | `Scrolled / LG-TabletH (800–1039px) / Basic` | 1024×64 | [4131:16502](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16502) | 0 | ![](previews/masthead--scrolled-lg-tableth-800-1039px-basic.png) |
 | `Scrolled / MD-TabletV (640–799px) / SectionFront` | 768×64 | [823:4019](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=823-4019) | 0 | ![](previews/masthead--scrolled-md-tabletv-640-799px-sectionfront.png) |
-| `Scrolled / MD-TabletV (640–799px) / Obituaries` | 768×212 | [456:3915](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3915) | 0 | ![](previews/masthead--scrolled-md-tabletv-640-799px-obituaries.png) |
+| `Scrolled / MD-TabletV (640–799px) / Obituaries` | 768×211 | [456:3915](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3915) | 0 | ![](previews/masthead--scrolled-md-tabletv-640-799px-obituaries.png) |
 | `Scrolled / MD-TabletV (640–799px) / Dashboard` | 768×104 | [456:3177](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3177) | 0 | ![](previews/masthead--scrolled-md-tabletv-640-799px-dashboard.png) |
 | `Scrolled / MD-TabletV (640–799px) / Home` | 768×64 | [456:3129](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3129) | 0 | ![](previews/masthead--scrolled-md-tabletv-640-799px-home.png) |
 | `Scrolled / MD-TabletV (640–799px) / Article` | 768×64 | [456:2971](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2971) | 0 | ![](previews/masthead--scrolled-md-tabletv-640-799px-article.png) |
@@ -145,13 +145,13 @@ exported: 2026-12-28
 | `AdFree-Scrolled / XL-Desktop (≥1040px) / BestReviews` | 1040×64 | [3903:45526](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45526) | 0 | ![](previews/masthead--adfree-scrolled-xl-desktop-1040px-bestreviews.png) |
 | `AdFree-Scrolled / XL-Desktop (≥1040px) / Basic` | 1040×64 | [4131:16261](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16261) | 0 | ![](previews/masthead--adfree-scrolled-xl-desktop-1040px-basic.png) |
 | `AdFree-Scrolled / LG-TabletH (800–1039px) / SectionFront` | 1024×64 | [3676:40895](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-40895) | 0 | ![](previews/masthead--adfree-scrolled-lg-tableth-800-1039px-sectionfront.png) |
-| `AdFree-Scrolled / LG-TabletH (800–1039px) / Obituaries` | 1024×244 | [3415:52563](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3415-52563) | 0 | ![](previews/masthead--adfree-scrolled-lg-tableth-800-1039px-obituaries.png) |
+| `AdFree-Scrolled / LG-TabletH (800–1039px) / Obituaries` | 1024×243 | [3415:52563](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3415-52563) | 0 | ![](previews/masthead--adfree-scrolled-lg-tableth-800-1039px-obituaries.png) |
 | `AdFree-Scrolled / LG-TabletH (800–1039px) / Home` | 1024×64 | [3676:40536](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-40536) | 0 | ![](previews/masthead--adfree-scrolled-lg-tableth-800-1039px-home.png) |
 | `AdFree-Scrolled / LG-TabletH (800–1039px) / Article` | 1024×64 | [3676:41350](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-41350) | 0 | ![](previews/masthead--adfree-scrolled-lg-tableth-800-1039px-article.png) |
 | `AdFree-Scrolled / LG-TabletH (800–1039px) / BestReviews` | 1024×64 | [3903:45583](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45583) | 0 | ![](previews/masthead--adfree-scrolled-lg-tableth-800-1039px-bestreviews.png) |
 | `AdFree-Scrolled / LG-TabletH (800–1039px) / Basic` | 1024×64 | [4131:16561](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16561) | 0 | ![](previews/masthead--adfree-scrolled-lg-tableth-800-1039px-basic.png) |
 | `AdFree-Scrolled / MD-TabletV (640–799px) / SectionFront` | 768×64 | [3676:40968](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-40968) | 0 | ![](previews/masthead--adfree-scrolled-md-tabletv-640-799px-sectionfront.png) |
-| `AdFree-Scrolled / MD-TabletV (640–799px) / Obituaries` | 768×212 | [3415:52455](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3415-52455) | 0 | ![](previews/masthead--adfree-scrolled-md-tabletv-640-799px-obituaries.png) |
+| `AdFree-Scrolled / MD-TabletV (640–799px) / Obituaries` | 768×211 | [3415:52455](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3415-52455) | 0 | ![](previews/masthead--adfree-scrolled-md-tabletv-640-799px-obituaries.png) |
 | `AdFree-Scrolled / MD-TabletV (640–799px) / Home` | 768×64 | [3676:40609](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-40609) | 0 | ![](previews/masthead--adfree-scrolled-md-tabletv-640-799px-home.png) |
 | `AdFree-Scrolled / MD-TabletV (640–799px) / Article` | 768×64 | [3676:41282](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-41282) | 0 | ![](previews/masthead--adfree-scrolled-md-tabletv-640-799px-article.png) |
 | `AdFree-Scrolled / MD-TabletV (640–799px) / BestReviews` | 768×64 | [3903:45637](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45637) | 0 | ![](previews/masthead--adfree-scrolled-md-tabletv-640-799px-bestreviews.png) |
@@ -239,7 +239,8 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.button-frame.button.about.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.button-frame.button.about.font-size` | `{font.size.16}` |
 | `masthead.base.button-frame.button.about.font-weight` | `{font.weight.semibold}` |
-| `masthead.base.button-frame.powered-by-container.gap` | 2px |
+| `masthead.base.button-frame.button.about.line-height` | 1.33 |
+| `masthead.base.button-frame.powered-by-container.gap` | 4px |
 | `masthead.base.button-frame.powered-by-container.endless-tributes-black-logo-horizontal-1.height` | 20px |
 | `masthead.base.button-frame.powered-by-container.endless-tributes-black-logo-horizontal-1.width` | 74.9px |
 | `masthead.base.button-frame.powered-by-container.endless-tributes-black-logo-horizontal-1.logo-artwork.height` | 14.77px |
@@ -255,6 +256,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.button-frame.powered-by-container.powered-by-text.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.button-frame.powered-by-container.powered-by-text.font-size` | `{font.size.12}` |
 | `masthead.base.button-frame.powered-by-container.powered-by-text.font-weight` | `{font.weight.regular}` |
+| `masthead.base.button-frame.powered-by-container.powered-by-text.line-height` | 1.33 |
 | `masthead.base.button-frame.search-container.background` | `{color.gray.max}` |
 | `masthead.base.button-frame.search-container.padding-left` | `{spacing.100}` |
 | `masthead.base.button-frame.search-container.padding-right` | `{spacing.100}` |
@@ -272,6 +274,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.button-frame.search-container.search-field.about.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.button-frame.search-container.search-field.about.font-size` | `{font.size.14}` |
 | `masthead.base.button-frame.search-container.search-field.about.font-weight` | `{font.weight.regular}` |
+| `masthead.base.button-frame.search-container.search-field.about.line-height` | 1.33 |
 | `masthead.base.button-frame.search-container.search-field.search-icons.gap` | `{spacing.200}` |
 | `masthead.base.button-frame.search-container.search-field.search-icons.icons.height` | 26px |
 | `masthead.base.button-frame.search-container.search-field.search-icons.icons.icon-color` | `{color.gray.min}` |
@@ -295,6 +298,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.container.button-frame.button.about.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.container.button-frame.button.about.font-size` | `{font.size.16}` |
 | `masthead.base.container.button-frame.button.about.font-weight` | `{font.weight.semibold}` |
+| `masthead.base.container.button-frame.button.about.line-height` | 1.33 |
 | `masthead.base.container.container.height` | 42px |
 | `masthead.base.container.container.container.background` | `{color.gray.max}` |
 | `masthead.base.container.container.container.padding-left` | `{spacing.200}` |
@@ -314,6 +318,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.container.container.container.search-field.about.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.container.container.container.search-field.about.font-size` | `{font.size.16}` |
 | `masthead.base.container.container.container.search-field.about.font-weight` | `{font.weight.regular}` |
+| `masthead.base.container.container.container.search-field.about.line-height` | 1.33 |
 | `masthead.base.container.container.container.search-field.icon-group.gap` | `{spacing.200}` |
 | `masthead.base.container.container.container.search-field.icon-group.icons.height` | 26px |
 | `masthead.base.container.container.container.search-field.icon-group.icons.icon-color` | `{color.gray.min}` |
@@ -342,6 +347,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.container.container.powered-by-text.font-size` | `{font.size.12}` |
 | `masthead.base.container.container.powered-by-text.font-weight` | `{font.weight.regular}` |
 | `masthead.base.container.container.powered-by-text.letter-spacing` | 1.2px |
+| `masthead.base.container.container.powered-by-text.line-height` | 1.33 |
 | `masthead.base.container.powered-by-container.logo-container.padding-bottom` | `{spacing.100}` |
 | `masthead.base.container.powered-by-container.logo-container.padding-left` | `{spacing.100}` |
 | `masthead.base.container.powered-by-container.logo-container.padding-right` | `{spacing.100}` |
@@ -362,6 +368,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.container.powered-by-container.powered-by-text.font-size` | `{font.size.12}` |
 | `masthead.base.container.powered-by-container.powered-by-text.font-weight` | `{font.weight.regular}` |
 | `masthead.base.container.powered-by-container.powered-by-text.letter-spacing` | 1.2px |
+| `masthead.base.container.powered-by-container.powered-by-text.line-height` | 1.33 |
 | `masthead.base.divider.border-color` | `{color.gray.400}` |
 | `masthead.base.divider.border-style` | solid |
 | `masthead.base.divider.border-width` | 1px |
@@ -386,7 +393,6 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.masthead-container.ad-container.ad-blocks.height` | 250px |
 | `masthead.base.masthead-container.ad-container.ad-blocks.icon-color` | `{color.gray.min}` |
 | `masthead.base.masthead-container.ad-container.ad-blocks.width` | 970px |
-| `masthead.base.masthead-container.container.gap` | 14px |
 | `masthead.base.masthead-container.container.min-height` | 64px |
 | `masthead.base.masthead-container.container.padding-left` | `{spacing.500}` |
 | `masthead.base.masthead-container.container.padding-right` | `{spacing.500}` |
@@ -457,7 +463,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.masthead-container.divider.border-style` | solid |
 | `masthead.base.masthead-container.divider.border-width` | 1px |
 | `masthead.base.masthead-container.divider.height` | 0px |
-| `masthead.base.masthead-container.header.gap` | 14px |
+| `masthead.base.masthead-container.header.gap` | `{spacing.200}` |
 | `masthead.base.masthead-container.header.icon-container.height` | 48px |
 | `masthead.base.masthead-container.header.icon-container.width` | 235.25px |
 | `masthead.base.masthead-container.header.icon-container.vector.background` | `{color.gray.min}` |
@@ -494,7 +500,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.masthead-container.logo.logo-vectors.vector.height` | 22.89px |
 | `masthead.base.masthead-container.logo.logo-vectors.vector.width` | 15.79px |
 | `masthead.base.masthead-container.logo.vector.background` | `{color.gray.min}` |
-| `masthead.base.masthead-container.masthead-container.gap` | 14px |
+| `masthead.base.masthead-container.masthead-container.gap` | `{spacing.200}` |
 | `masthead.base.masthead-container.masthead-container.height` | 64px |
 | `masthead.base.masthead-container.masthead-container.icon-container.height` | 48px |
 | `masthead.base.masthead-container.masthead-container.icon-container.width` | 235.25px |
@@ -511,7 +517,6 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.masthead-container.masthead-container.sectionmenu.width` | 300px |
 | `masthead.base.masthead-container.mastheadtop.background` | `{color.gray.max}` |
 | `masthead.base.masthead-container.mastheadtop.menus-container.background` | `{color.gray.max}` |
-| `masthead.base.masthead-container.mastheadtop.menus-container.gap` | 14px |
 | `masthead.base.masthead-container.mastheadtop.menus-container.height` | 64px |
 | `masthead.base.masthead-container.mastheadtop.menus-container.accountmenu-container.background` | `{color.gray.max}` |
 | `masthead.base.masthead-container.mastheadtop.menus-container.accountmenu-container.height` | 64px |
@@ -534,7 +539,6 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.masthead-container.mastheadtop.menus-container.sectionmenu.icon-color` | `{color.gray.max}` |
 | `masthead.base.masthead-container.mastheadtop.menus-container.sectionmenu.width` | 300px |
 | `masthead.base.masthead-container.menus-container.background` | `{color.gray.max}` |
-| `masthead.base.masthead-container.menus-container.gap` | 14px |
 | `masthead.base.masthead-container.menus-container.height` | 64px |
 | `masthead.base.masthead-container.menus-container.accountmenu-container.background` | `{color.gray.max}` |
 | `masthead.base.masthead-container.menus-container.accountmenu-container.height` | 64px |
@@ -556,7 +560,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.masthead-container.menus-container.sectionmenu.height` | 64px |
 | `masthead.base.masthead-container.menus-container.sectionmenu.icon-color` | `{color.gray.max}` |
 | `masthead.base.masthead-container.menus-container.sectionmenu.width` | 300px |
-| `masthead.base.masthead-container.navigation.gap` | 14px |
+| `masthead.base.masthead-container.navigation.gap` | `{spacing.200}` |
 | `masthead.base.masthead-container.navigation.padding-left` | `{spacing.500}` |
 | `masthead.base.masthead-container.navigation.padding-right` | `{spacing.500}` |
 | `masthead.base.masthead-container.navigation.ad-blocks.height` | 50px |
@@ -580,7 +584,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.masthead-container.section-title.font-weight` | `{font.weight.bold}` |
 | `masthead.base.masthead-container.section-title-row.padding-left` | `{spacing.200}` |
 | `masthead.base.masthead-container.section-title-row.padding-right` | `{spacing.200}` |
-| `masthead.base.masthead-container.section-title-row.contents-container.gap` | 14px |
+| `masthead.base.masthead-container.section-title-row.contents-container.gap` | `{spacing.200}` |
 | `masthead.base.masthead-container.section-title-row.contents-container.ad-blocks.height` | 50px |
 | `masthead.base.masthead-container.section-title-row.contents-container.ad-blocks.icon-color` | `{color.gray.min}` |
 | `masthead.base.masthead-container.section-title-row.contents-container.ad-blocks.width` | 300px |
@@ -677,6 +681,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.obits-nav.button-frame.button.about.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.obits-nav.button-frame.button.about.font-size` | `{font.size.16}` |
 | `masthead.base.obits-nav.button-frame.button.about.font-weight` | `{font.weight.semibold}` |
+| `masthead.base.obits-nav.button-frame.button.about.line-height` | 1.33 |
 | `masthead.base.obits-nav.et-logo.endless-tributes-logo.padding-bottom` | `{spacing.100}` |
 | `masthead.base.obits-nav.et-logo.endless-tributes-logo.padding-left` | `{spacing.100}` |
 | `masthead.base.obits-nav.et-logo.endless-tributes-logo.padding-right` | `{spacing.100}` |
@@ -712,11 +717,13 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.obits-nav.et-logo.powered-by.font-size` | `{font.size.12}` |
 | `masthead.base.obits-nav.et-logo.powered-by.font-weight` | `{font.weight.regular}` |
 | `masthead.base.obits-nav.et-logo.powered-by.letter-spacing` | 1.2px |
+| `masthead.base.obits-nav.et-logo.powered-by.line-height` | 1.33 |
 | `masthead.base.obits-nav.et-logo.powered-by-text.color` | `{color.gray.min}` |
 | `masthead.base.obits-nav.et-logo.powered-by-text.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.obits-nav.et-logo.powered-by-text.font-size` | `{font.size.12}` |
 | `masthead.base.obits-nav.et-logo.powered-by-text.font-weight` | `{font.weight.regular}` |
 | `masthead.base.obits-nav.et-logo.powered-by-text.letter-spacing` | 1.2px |
+| `masthead.base.obits-nav.et-logo.powered-by-text.line-height` | 1.33 |
 | `masthead.base.obits-nav.search-container.background` | `{color.gray.max}` |
 | `masthead.base.obits-nav.search-container.padding-bottom` | `{spacing.200}` |
 | `masthead.base.obits-nav.search-container.padding-left` | `{spacing.200}` |
@@ -740,6 +747,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.obits-nav.search-container.search-field.placeholder-text.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.obits-nav.search-container.search-field.placeholder-text.font-size` | `{font.size.16}` |
 | `masthead.base.obits-nav.search-container.search-field.placeholder-text.font-weight` | `{font.weight.regular}` |
+| `masthead.base.obits-nav.search-container.search-field.placeholder-text.line-height` | 1.33 |
 | `masthead.base.obits-nav-what-it-is.button-frame.background` | `{color.gray.max}` |
 | `masthead.base.obits-nav-what-it-is.button-frame.padding-bottom` | `{spacing.200}` |
 | `masthead.base.obits-nav-what-it-is.button-frame.padding-left` | `{spacing.200}` |
@@ -753,6 +761,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.obits-nav-what-it-is.button-frame.button.about.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.obits-nav-what-it-is.button-frame.button.about.font-size` | `{font.size.16}` |
 | `masthead.base.obits-nav-what-it-is.button-frame.button.about.font-weight` | `{font.weight.semibold}` |
+| `masthead.base.obits-nav-what-it-is.button-frame.button.about.line-height` | 1.33 |
 | `masthead.base.obits-nav-what-it-is.container.background` | `{color.gray.max}` |
 | `masthead.base.obits-nav-what-it-is.container.height` | 102px |
 | `masthead.base.obits-nav-what-it-is.container.padding-left` | `{spacing.200}` |
@@ -798,6 +807,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.obits-nav-what-it-is.container.container.powered-by-container.powered-by-text.font-size` | `{font.size.12}` |
 | `masthead.base.obits-nav-what-it-is.container.container.powered-by-container.powered-by-text.font-weight` | `{font.weight.regular}` |
 | `masthead.base.obits-nav-what-it-is.container.container.powered-by-container.powered-by-text.letter-spacing` | 1.2px |
+| `masthead.base.obits-nav-what-it-is.container.container.powered-by-container.powered-by-text.line-height` | 1.33 |
 | `masthead.base.obits-nav-what-it-is.container.container.search-field.background` | `{color.gray.max}` |
 | `masthead.base.obits-nav-what-it-is.container.container.search-field.border-color` | `{color.gray.300}` |
 | `masthead.base.obits-nav-what-it-is.container.container.search-field.border-radius` | 3px |
@@ -812,6 +822,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.obits-nav-what-it-is.container.container.search-field.about.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.obits-nav-what-it-is.container.container.search-field.about.font-size` | `{font.size.16}` |
 | `masthead.base.obits-nav-what-it-is.container.container.search-field.about.font-weight` | `{font.weight.regular}` |
+| `masthead.base.obits-nav-what-it-is.container.container.search-field.about.line-height` | 1.33 |
 | `masthead.base.obits-nav-what-it-is.container.container.search-field.search-icons.gap` | `{spacing.200}` |
 | `masthead.base.obits-nav-what-it-is.container.container.search-field.search-icons.icons.height` | 26px |
 | `masthead.base.obits-nav-what-it-is.container.container.search-field.search-icons.icons.icon-color` | `{color.gray.min}` |
@@ -821,6 +832,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.obits-nav-what-it-is.container.container.subtitle.font-size` | `{font.size.12}` |
 | `masthead.base.obits-nav-what-it-is.container.container.subtitle.font-weight` | `{font.weight.regular}` |
 | `masthead.base.obits-nav-what-it-is.container.container.subtitle.letter-spacing` | 1.2px |
+| `masthead.base.obits-nav-what-it-is.container.container.subtitle.line-height` | 1.33 |
 | `masthead.base.obits-nav-what-it-is.container.search-field.background` | `{color.gray.max}` |
 | `masthead.base.obits-nav-what-it-is.container.search-field.border-color` | `{color.gray.300}` |
 | `masthead.base.obits-nav-what-it-is.container.search-field.border-radius` | 3px |
@@ -835,6 +847,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.obits-nav-what-it-is.container.search-field.about.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.obits-nav-what-it-is.container.search-field.about.font-size` | `{font.size.16}` |
 | `masthead.base.obits-nav-what-it-is.container.search-field.about.font-weight` | `{font.weight.regular}` |
+| `masthead.base.obits-nav-what-it-is.container.search-field.about.line-height` | 1.33 |
 | `masthead.base.obits-nav-what-it-is.container.search-field.container.gap` | `{spacing.200}` |
 | `masthead.base.obits-nav-what-it-is.container.search-field.container.icons.height` | 26px |
 | `masthead.base.obits-nav-what-it-is.container.search-field.container.icons.icon-color` | `{color.gray.min}` |
@@ -864,6 +877,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.obits-nav-what-it-is.search-container.powered-by-container.powered-by-text.font-size` | `{font.size.12}` |
 | `masthead.base.obits-nav-what-it-is.search-container.powered-by-container.powered-by-text.font-weight` | `{font.weight.regular}` |
 | `masthead.base.obits-nav-what-it-is.search-container.powered-by-container.powered-by-text.letter-spacing` | 1.2px |
+| `masthead.base.obits-nav-what-it-is.search-container.powered-by-container.powered-by-text.line-height` | 1.33 |
 | `masthead.base.obits-nav-what-it-is.search-container.search-field.background` | `{color.gray.max}` |
 | `masthead.base.obits-nav-what-it-is.search-container.search-field.border-color` | `{color.gray.300}` |
 | `masthead.base.obits-nav-what-it-is.search-container.search-field.border-radius` | 3px |
@@ -878,6 +892,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.obits-nav-what-it-is.search-container.search-field.about.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.obits-nav-what-it-is.search-container.search-field.about.font-size` | `{font.size.16}` |
 | `masthead.base.obits-nav-what-it-is.search-container.search-field.about.font-weight` | `{font.weight.regular}` |
+| `masthead.base.obits-nav-what-it-is.search-container.search-field.about.line-height` | 1.33 |
 | `masthead.base.obits-nav-what-it-is.search-container.search-field.search-icons-container.gap` | `{spacing.200}` |
 | `masthead.base.obits-nav-what-it-is.search-container.search-field.search-icons-container.icons.height` | 26px |
 | `masthead.base.obits-nav-what-it-is.search-container.search-field.search-icons-container.icons.icon-color` | `{color.gray.min}` |
@@ -902,6 +917,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.search-section.button-frame.button.about.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.search-section.button-frame.button.about.font-size` | `{font.size.16}` |
 | `masthead.base.search-section.button-frame.button.about.font-weight` | `{font.weight.semibold}` |
+| `masthead.base.search-section.button-frame.button.about.line-height` | 1.33 |
 | `masthead.base.search-section.powered-by-container.logo-container.padding-bottom` | `{spacing.100}` |
 | `masthead.base.search-section.powered-by-container.logo-container.padding-left` | `{spacing.100}` |
 | `masthead.base.search-section.powered-by-container.logo-container.padding-right` | `{spacing.100}` |
@@ -922,6 +938,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.search-section.powered-by-container.powered-by-text.font-size` | `{font.size.12}` |
 | `masthead.base.search-section.powered-by-container.powered-by-text.font-weight` | `{font.weight.regular}` |
 | `masthead.base.search-section.powered-by-container.powered-by-text.letter-spacing` | 1.2px |
+| `masthead.base.search-section.powered-by-container.powered-by-text.line-height` | 1.33 |
 | `masthead.base.search-section.search-container.height` | 42px |
 | `masthead.base.search-section.search-container.search-row.background` | `{color.gray.max}` |
 | `masthead.base.search-section.search-container.search-row.padding-left` | `{spacing.200}` |
@@ -941,6 +958,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.search-section.search-container.search-row.search-field.about.font-family` | `{font.family.noto-sans}` |
 | `masthead.base.search-section.search-container.search-row.search-field.about.font-size` | `{font.size.16}` |
 | `masthead.base.search-section.search-container.search-row.search-field.about.font-weight` | `{font.weight.regular}` |
+| `masthead.base.search-section.search-container.search-row.search-field.about.line-height` | 1.33 |
 | `masthead.base.search-section.search-container.search-row.search-field.search-icons.gap` | `{spacing.200}` |
 | `masthead.base.search-section.search-container.search-row.search-field.search-icons.icons.height` | 26px |
 | `masthead.base.search-section.search-container.search-row.search-field.search-icons.icons.icon-color` | `{color.gray.min}` |
@@ -1008,26 +1026,35 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.state-scrolled.device-xs-fold-639px-built-340px.button-frame.button.background` | `{color.theme.primary}` |
 | `masthead.state-adfree-scrolled.device-sm-mobile-639px-built-360px.button-frame.button.background` | `{color.theme.primary}` |
 | `masthead.state-adfree-scrolled.device-xs-fold-639px-built-340px.button-frame.button.background` | `{color.theme.primary}` |
-| `masthead.page-obituaries.masthead-container.gap` | 14px |
+| `masthead.page-obituaries.masthead-container.gap` | `{spacing.200}` |
 | `masthead.page-obituaries.masthead-container.accountmenu.width` | 112px |
+| `masthead.page-obituaries.masthead-container.container.gap` | `{spacing.200}` |
+| `masthead.page-obituaries.masthead-container.menus-container.gap` | `{spacing.200}` |
 | `masthead.page-sectionfront.masthead-container.gap` | 14px |
 | `masthead.page-sectionfront.masthead-container.accountmenu.width` | 112px |
 | `masthead.page-sectionfront.masthead-container.accountmenu-container.accountmenu.width` | 112px |
+| `masthead.page-sectionfront.masthead-container.mastheadtop.menus-container.gap` | 14px |
 | `masthead.page-sectionfront.mastheadtop.menus-container.gap` | 14px |
 | `masthead.page-dashboard.masthead-container.gap` | 14px |
 | `masthead.page-dashboard.masthead-container.accountmenu.width` | 112px |
 | `masthead.page-dashboard.masthead-container.accountmenu-container.accountmenu.width` | 112px |
+| `masthead.page-dashboard.masthead-container.container.gap` | 14px |
+| `masthead.page-dashboard.masthead-container.mastheadtop.menus-container.gap` | 14px |
 | `masthead.page-home.masthead-container.gap` | 14px |
 | `masthead.page-home.masthead-container.accountmenu.width` | 112px |
 | `masthead.page-home.masthead-container.accountmenu-container.accountmenu.width` | 112px |
+| `masthead.page-home.masthead-container.menus-container.gap` | 14px |
 | `masthead.page-home.mastheadtop.menus-container.gap` | 14px |
 | `masthead.page-article.masthead-container.gap` | 14px |
 | `masthead.page-article.masthead-container.accountmenu.width` | 112px |
 | `masthead.page-article.masthead-container.accountmenu-container.accountmenu.width` | 112px |
-| `masthead.page-bestreviews.masthead-container.gap` | 14px |
+| `masthead.page-article.masthead-container.container.gap` | 14px |
+| `masthead.page-article.masthead-container.mastheadtop.menus-container.gap` | 14px |
+| `masthead.page-bestreviews.masthead-container.gap` | `{spacing.200}` |
 | `masthead.page-bestreviews.masthead-container.accountmenu.width` | 66px |
 | `masthead.page-bestreviews.masthead-container.accountmenu-container.accountmenu.width` | 66px |
-| `masthead.page-bestreviews.mastheadtop.menus-container.gap` | 14px |
+| `masthead.page-bestreviews.masthead-container.mastheadtop.menus-container.gap` | `{spacing.200}` |
+| `masthead.page-bestreviews.mastheadtop.menus-container.gap` | `{spacing.200}` |
 | `masthead.page-basic.masthead-container.gap` | `{spacing.200}` |
 | `masthead.page-basic.masthead-container.accountmenu.width` | 112px |
 | `masthead.page-basic.masthead-container.accountmenu-container.accountmenu.width` | 112px |
@@ -1255,6 +1282,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 - **Skip to content** (Karl, 2026-12-01; WCAG 2.4.1): the masthead's first focusable element on every page and state is the Skip Link, a link to the page's main content (`#content` by default, as production on the 6 review sites). It's visually hidden until it has keyboard focus, then shows at the top left of the full masthead, over it (the "Skip link focused" property shows it). It lives at the top of the page, never on the scrolled bar: focusing it while the bar is pinned scrolls back to the top, as production. Following it moves focus to the main content.
 - **Section name link** (Karl, 2026-12-01): on Article (as production's `.section-header` link on the 6 review sites) and BestReviews sub-sections, the section name can link to its section front, in the name's own color and type, with no underline and no hover change (as production). A Section Front's own name stays plain text; it's a paragraph, not a heading (production's is an `h1`), because pages supply their own H1.
 - **Page = Basic** (Karl, 2026-12-24 / 28; "Basic" is a working name and may be renamed): the masthead for single-use pages (account flows, checkout, maintenance and the like). One row, 64px, at every width and in every State: All Sections (the menu icon below 1040px), the newspaper logo in the middle, the account menu (Subscribe / Log In or the avatar), Search. No Top Nav, Trending bar, Weather Bug (it stays in the push nav) or ads, ever. Default and AdFree have no shadow (top of the page); Scrolled and AdFree-Scrolled keep `shadow/masthead`. Gaps on the 4 / 8 grid (the menu row's 14px and the account buttons' 15px → 16), text 133%.
+- **Existing pages match production; new pages use the current rules** (Karl, 2026-12-28): Home, SectionFront, Article and Dashboard keep production's line heights, gaps and padding, and the shared subcomponents (AccountMenu, SearchBar, Trending Bar, Skip Link, SectionMenuHeader) stay as production. Basic, BestReviews and Obituaries (new, or changing soon) use 16px gaps (`spacing/200`) and 133% UI text, as overrides in their own variants; Top Nav, the Weather Bug, the ad slots and the serif section names are left as they are. The open search bar's button padding is 8 (was 6; SearchBar Status=Open, used by no Masthead today).
 
 ## Accessibility
 
@@ -1282,13 +1310,13 @@ WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / 
 3. The Top Nav row is a fixed 48px with the 26px items centered (11px above and below), as production (Karl, 2026-11-03; was 58px with 16px padding). The 48px height and 26px line height have no tokens.
 4. At 1040–1279px production wraps long nav items onto two lines (Chicago Tribune "Chicago Magazine"; Morning Call "Local News", "Photos and Videos", "Public Notices" at 1046px). The design doesn't show wrapping (design-vs-production 9.4).
 5. Article, Scrolled, XL-Desktop: the logo touches the section name and the row is wider than the bar, as in production (logo 20% and headline 62% with no gap, on all 6 review sites, measured 2026-12-03). A bug for production to fix (Karl, 2026-12-03): design-vs-production 9.7; the headline running under the share buttons is 9.2. Found 2026-10-30.
-6. Obituaries and Dashboard variants aren't audited for the design system yet (open item 17): they keep raw 14px and 2px gaps and 3px / 5px radii.
+6. Dashboard variants aren't audited for the design system yet (open item 17): they keep raw 14px and 2px gaps and 3px / 5px radii. Obituaries is updated as a new page (Karl, 2026-12-28): gaps 16 (`spacing/200`), the 2px Powered By gap 4, UI text 133%; its 3px / 5px radii are still raw.
 7. The 7px top and bottom padding of the weather row (Home, Section Front, Article, Dashboard) was rounded to 8px (`spacing/100`) on 2026-10-30; the row height didn't change. Production not measured.
 8. The logo is the Fakeville Daily News placeholder drawn as vectors, not an instance of the Logo component (status open item 10(d)).
 9. The search bar's own shadow (production 0 3px 3px, 25%) hasn't been checked.
 10. Production's skip link (`a.sr-only`) sits outside `#page`, so it shows the theme's default primary instead of the site's on Denver Post (#007580, site #8E1024), Orlando Sentinel (#3F51B5, site #1776C4) and The Morning Call (#BC3B10, site #014B78); its padding is 10 / 30px and its type Helvetica 19.2px (design-vs-production 9.5).
 11. Skip link keyboard behavior in production (focus doesn't move, no scroll padding for the pinned bar, the jump lands on the Top Leaderboard ad): design-vs-production 9.6.
-12. **Values not bound to a token** (literal in the component tokens): `base` button-frame.button border-radius = 5px; `base` button-frame.powered-by-container gap = 2px; `base` button-frame.search-container.search-field gap = 8px; `base` container.button-frame.button border-radius = 5px; `base` container.container.container.search-field border-radius = 3px; `base` container.container.container.search-field gap = 8px; `page-obituaries` masthead-container gap = 14px; `page-sectionfront` masthead-container gap = 14px; `page-dashboard` masthead-container gap = 14px; `page-home` masthead-container gap = 14px; `page-article` masthead-container gap = 14px; `page-bestreviews` masthead-container gap = 14px; and 24 more.
+12. **Values not bound to a token** (literal in the component tokens): `base` button-frame.button border-radius = 5px; `base` button-frame.powered-by-container gap = 4px; `base` button-frame.search-container.search-field gap = 8px; `base` container.button-frame.button border-radius = 5px; `base` container.container.container.search-field border-radius = 3px; `base` container.container.container.search-field gap = 8px; `page-sectionfront` masthead-container gap = 14px; `page-dashboard` masthead-container gap = 14px; `page-home` masthead-container gap = 14px; `page-article` masthead-container gap = 14px; `page-dashboard` masthead-container.container gap = 14px; `page-article` masthead-container.container gap = 14px; and 20 more.
 
 ## Files
 

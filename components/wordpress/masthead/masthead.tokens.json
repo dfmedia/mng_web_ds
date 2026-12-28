@@ -217,6 +217,10 @@
                   }
                 }
               }
+            },
+            "line-height": {
+              "$type": "number",
+              "$value": 1.33
             }
           }
         },
@@ -224,7 +228,7 @@
           "gap": {
             "$type": "dimension",
             "$value": {
-              "value": 2,
+              "value": 4,
               "unit": "px"
             },
             "$extensions": {
@@ -367,6 +371,10 @@
                   }
                 }
               }
+            },
+            "line-height": {
+              "$type": "number",
+              "$value": 1.33
             }
           }
         },
@@ -549,6 +557,10 @@
                     }
                   }
                 }
+              },
+              "line-height": {
+                "$type": "number",
+                "$value": 1.33
               }
             },
             "search-icons": {
@@ -803,6 +815,10 @@
                     }
                   }
                 }
+              },
+              "line-height": {
+                "$type": "number",
+                "$value": 1.33
               }
             }
           }
@@ -1002,6 +1018,10 @@
                       }
                     }
                   }
+                },
+                "line-height": {
+                  "$type": "number",
+                  "$value": 1.33
                 }
               },
               "icon-group": {
@@ -1273,6 +1293,10 @@
                 "value": 1.2,
                 "unit": "px"
               }
+            },
+            "line-height": {
+              "$type": "number",
+              "$value": 1.33
             }
           }
         },
@@ -1464,6 +1488,10 @@
                 "value": 1.2,
                 "unit": "px"
               }
+            },
+            "line-height": {
+              "$type": "number",
+              "$value": 1.33
             }
           }
         }
@@ -1692,18 +1720,6 @@
           }
         },
         "container": {
-          "gap": {
-            "$type": "dimension",
-            "$value": {
-              "value": 14,
-              "unit": "px"
-            },
-            "$extensions": {
-              "com.mng": {
-                "unbound": true
-              }
-            }
-          },
           "min-height": {
             "$type": "dimension",
             "$value": {
@@ -2358,13 +2374,12 @@
         "header": {
           "gap": {
             "$type": "dimension",
-            "$value": {
-              "value": 14,
-              "unit": "px"
-            },
+            "$value": "{spacing.200}",
             "$extensions": {
               "com.mng": {
-                "unbound": true
+                "figma": {
+                  "variable": "Spacing & Radius/spacing/200"
+                }
               }
             }
           },
@@ -2698,13 +2713,12 @@
         "masthead-container": {
           "gap": {
             "$type": "dimension",
-            "$value": {
-              "value": 14,
-              "unit": "px"
-            },
+            "$value": "{spacing.200}",
             "$extensions": {
               "com.mng": {
-                "unbound": true
+                "figma": {
+                  "variable": "Spacing & Radius/spacing/200"
+                }
               }
             }
           },
@@ -2854,18 +2868,6 @@
                   "figma": {
                     "variable": "Colors/color/gray/max"
                   }
-                }
-              }
-            },
-            "gap": {
-              "$type": "dimension",
-              "$value": {
-                "value": 14,
-                "unit": "px"
-              },
-              "$extensions": {
-                "com.mng": {
-                  "unbound": true
                 }
               }
             },
@@ -3067,18 +3069,6 @@
               }
             }
           },
-          "gap": {
-            "$type": "dimension",
-            "$value": {
-              "value": 14,
-              "unit": "px"
-            },
-            "$extensions": {
-              "com.mng": {
-                "unbound": true
-              }
-            }
-          },
           "height": {
             "$type": "dimension",
             "$value": {
@@ -3267,13 +3257,12 @@
         "navigation": {
           "gap": {
             "$type": "dimension",
-            "$value": {
-              "value": 14,
-              "unit": "px"
-            },
+            "$value": "{spacing.200}",
             "$extensions": {
               "com.mng": {
-                "unbound": true
+                "figma": {
+                  "variable": "Spacing & Radius/spacing/200"
+                }
               }
             }
           },
@@ -3514,13 +3503,12 @@
           "contents-container": {
             "gap": {
               "$type": "dimension",
-              "$value": {
-                "value": 14,
-                "unit": "px"
-              },
+              "$value": "{spacing.200}",
               "$extensions": {
                 "com.mng": {
-                  "unbound": true
+                  "figma": {
+                    "variable": "Spacing & Radius/spacing/200"
+                  }
                 }
               }
             },
@@ -4462,6 +4450,10 @@
                     }
                   }
                 }
+              },
+              "line-height": {
+                "$type": "number",
+                "$value": 1.33
               }
             }
           }
@@ -4790,6 +4782,10 @@
                 "value": 1.2,
                 "unit": "px"
               }
+            },
+            "line-height": {
+              "$type": "number",
+              "$value": 1.33
             }
           },
           "powered-by-text": {
@@ -4843,6 +4839,10 @@
                 "value": 1.2,
                 "unit": "px"
               }
+            },
+            "line-height": {
+              "$type": "number",
+              "$value": 1.33
             }
           }
         },
@@ -5088,6 +5088,10 @@
                     }
                   }
                 }
+              },
+              "line-height": {
+                "$type": "number",
+                "$value": 1.33
               }
             }
           }
@@ -5240,6 +5244,10 @@
                     }
                   }
                 }
+              },
+              "line-height": {
+                "$type": "number",
+                "$value": 1.33
               }
             }
           }
@@ -5672,6 +5680,10 @@
                     "value": 1.2,
                     "unit": "px"
                   }
+                },
+                "line-height": {
+                  "$type": "number",
+                  "$value": 1.33
                 }
               }
             },
@@ -5821,6 +5833,10 @@
                       }
                     }
                   }
+                },
+                "line-height": {
+                  "$type": "number",
+                  "$value": 1.33
                 }
               },
               "search-icons": {
@@ -5915,6 +5931,10 @@
                   "value": 1.2,
                   "unit": "px"
                 }
+              },
+              "line-height": {
+                "$type": "number",
+                "$value": 1.33
               }
             }
           },
@@ -6064,6 +6084,10 @@
                     }
                   }
                 }
+              },
+              "line-height": {
+                "$type": "number",
+                "$value": 1.33
               }
             },
             "container": {
@@ -6348,6 +6372,10 @@
                   "value": 1.2,
                   "unit": "px"
                 }
+              },
+              "line-height": {
+                "$type": "number",
+                "$value": 1.33
               }
             }
           },
@@ -6497,6 +6525,10 @@
                     }
                   }
                 }
+              },
+              "line-height": {
+                "$type": "number",
+                "$value": 1.33
               }
             },
             "search-icons-container": {
@@ -6768,6 +6800,10 @@
                     }
                   }
                 }
+              },
+              "line-height": {
+                "$type": "number",
+                "$value": 1.33
               }
             }
           }
@@ -6960,6 +6996,10 @@
                 "value": 1.2,
                 "unit": "px"
               }
+            },
+            "line-height": {
+              "$type": "number",
+              "$value": 1.33
             }
           }
         },
@@ -7158,6 +7198,10 @@
                       }
                     }
                   }
+                },
+                "line-height": {
+                  "$type": "number",
+                  "$value": 1.33
                 }
               },
               "search-icons": {
@@ -7933,13 +7977,12 @@
       "masthead-container": {
         "gap": {
           "$type": "dimension",
-          "$value": {
-            "value": 14,
-            "unit": "px"
-          },
+          "$value": "{spacing.200}",
           "$extensions": {
             "com.mng": {
-              "unbound": true
+              "figma": {
+                "variable": "Spacing & Radius/spacing/200"
+              }
             }
           }
         },
@@ -7949,6 +7992,32 @@
             "$value": {
               "value": 112,
               "unit": "px"
+            }
+          }
+        },
+        "container": {
+          "gap": {
+            "$type": "dimension",
+            "$value": "{spacing.200}",
+            "$extensions": {
+              "com.mng": {
+                "figma": {
+                  "variable": "Spacing & Radius/spacing/200"
+                }
+              }
+            }
+          }
+        },
+        "menus-container": {
+          "gap": {
+            "$type": "dimension",
+            "$value": "{spacing.200}",
+            "$extensions": {
+              "com.mng": {
+                "figma": {
+                  "variable": "Spacing & Radius/spacing/200"
+                }
+              }
             }
           }
         }
@@ -7984,6 +8053,22 @@
               "$value": {
                 "value": 112,
                 "unit": "px"
+              }
+            }
+          }
+        },
+        "mastheadtop": {
+          "menus-container": {
+            "gap": {
+              "$type": "dimension",
+              "$value": {
+                "value": 14,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.mng": {
+                  "unbound": true
+                }
               }
             }
           }
@@ -8039,6 +8124,36 @@
               }
             }
           }
+        },
+        "container": {
+          "gap": {
+            "$type": "dimension",
+            "$value": {
+              "value": 14,
+              "unit": "px"
+            },
+            "$extensions": {
+              "com.mng": {
+                "unbound": true
+              }
+            }
+          }
+        },
+        "mastheadtop": {
+          "menus-container": {
+            "gap": {
+              "$type": "dimension",
+              "$value": {
+                "value": 14,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.mng": {
+                  "unbound": true
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -8072,6 +8187,20 @@
               "$value": {
                 "value": 112,
                 "unit": "px"
+              }
+            }
+          }
+        },
+        "menus-container": {
+          "gap": {
+            "$type": "dimension",
+            "$value": {
+              "value": 14,
+              "unit": "px"
+            },
+            "$extensions": {
+              "com.mng": {
+                "unbound": true
               }
             }
           }
@@ -8127,6 +8256,36 @@
               }
             }
           }
+        },
+        "container": {
+          "gap": {
+            "$type": "dimension",
+            "$value": {
+              "value": 14,
+              "unit": "px"
+            },
+            "$extensions": {
+              "com.mng": {
+                "unbound": true
+              }
+            }
+          }
+        },
+        "mastheadtop": {
+          "menus-container": {
+            "gap": {
+              "$type": "dimension",
+              "$value": {
+                "value": 14,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.mng": {
+                  "unbound": true
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -8134,13 +8293,12 @@
       "masthead-container": {
         "gap": {
           "$type": "dimension",
-          "$value": {
-            "value": 14,
-            "unit": "px"
-          },
+          "$value": "{spacing.200}",
           "$extensions": {
             "com.mng": {
-              "unbound": true
+              "figma": {
+                "variable": "Spacing & Radius/spacing/200"
+              }
             }
           }
         },
@@ -8163,19 +8321,33 @@
               }
             }
           }
+        },
+        "mastheadtop": {
+          "menus-container": {
+            "gap": {
+              "$type": "dimension",
+              "$value": "{spacing.200}",
+              "$extensions": {
+                "com.mng": {
+                  "figma": {
+                    "variable": "Spacing & Radius/spacing/200"
+                  }
+                }
+              }
+            }
+          }
         }
       },
       "mastheadtop": {
         "menus-container": {
           "gap": {
             "$type": "dimension",
-            "$value": {
-              "value": 14,
-              "unit": "px"
-            },
+            "$value": "{spacing.200}",
             "$extensions": {
               "com.mng": {
-                "unbound": true
+                "figma": {
+                  "variable": "Spacing & Radius/spacing/200"
+                }
               }
             }
           }
