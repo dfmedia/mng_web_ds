@@ -2025,6 +2025,45 @@
       "production": "Used in the Embedded Login designs (Apple, Google and Facebook sign-in buttons and circles, Continue, Create Account; switched to the brand variants by Karl 2026-11-17) and ModalsOffset; not checked against production. Vendor rules checked 2026-11-11 (Apple Human Interface Guidelines, Google Sign-In branding, Facebook brand guidelines)."
     },
     {
+      "slug": "button-pay-vendor",
+      "name": "Button Pay Vendor",
+      "group": "buttons",
+      "layer": "core",
+      "order": 13,
+      "file": "jFHYqhZbJjvWQmDI4myCsd",
+      "node": "7589:29129",
+      "documentationFrame": "7589:29205",
+      "description": "The design system's pay buttons (Karl, 2026-12-28): Apple Pay, Google Pay and PayPal, as each vendor draws its own. **For mockups only: never build these from our artwork. In production each vendor's own code draws its button**, set to 40px tall with 4px corners. Brand = Google Pay (Style Dark or Light; Type Buy, Pay or Subscribe), PayPal (Style Blue, White or Black; Type Logo or Pay), Apple Pay (Style Black or White, outlined; Type Pay, Subscribe or Logo). Replaces Button Pay (retired 2026-11-12); a proposal until 2026-12-28.",
+      "rules": [
+        "**For developers** (Karl, 2026-12-28): never build these buttons from our artwork, this skeleton or these tokens. Draw each one with the vendor's own code, set to match the design: 40px tall, 4px corners, the full width of the payment column, 8px apart.",
+        "**Apple Pay** (Apple Pay JS, `<apple-pay-button>`): `--apple-pay-button-height: 40px; --apple-pay-button-border-radius: 4px; --apple-pay-button-width: 100%`. Black is `buttonstyle=\"black\"`, White is `white-outline`; `type` is `pay`, `subscribe` or `plain` (Logo). Apple's minimums: 30px tall; 140px wide with words, 100px for the logo-only button (Apple renders at the minimum if a smaller value is set); clear space 1/10 of the height; never smaller than the other payment buttons. Show it only where the device and browser support Apple Pay, and never hide or disable it once shown.",
+        "**Google Pay** (pay.js, `createButton`): a 40px-tall container, `buttonSizeMode: 'fill'` (the default, `static`, ignores the container), `buttonRadius: 4`. Dark is `buttonColor: 'black'`, Light is `'white'`; `buttonType` is `buy`, `pay` or `subscribe`. Minimum width in fill mode: 240px for Buy and Pay, 160px for Subscribe.",
+        "**PayPal** (JavaScript SDK v5, `paypal.Buttons`): `style: { height: 40, borderRadius: 4 }`. PayPal allows heights from 25 to 55px. `borderRadius` overrides `shape`; PayPal gives no pixel value for `shape: 'rect'`, so set the radius. The button stops growing at 750px wide unless `disableMaxWidth` is set. `color` is `blue`, `white` or `black`; `label` is `paypal` (Logo) or `pay`.",
+        "**PayPal SDK v6** (`<paypal-button>`), if the checkout uses it: `--paypal-button-border-radius: 4px` and `width: 100%`. PayPal documents no height setting there and no black style, so check that it renders at 40px.",
+        "**Size in Figma:** a 240 × 40 button in a 256 × 56 frame: 8px (`spacing/100`) clear space on every side (Google: at least 8; Apple: 1/10 of the height). The clear space is part of each variant, so stack instances with a gap of -8 to show the buttons 8px apart. Set to fill, the button takes its container's width less the clear space.",
+        "**Corners:** 4px (`radius/sm`).",
+        "**Google Pay colors:** Dark #000000 with a 1px inside #757575 border and white text (21:1). Light white with a 1px inside #3C4043 border, \"Buy with\" #3C4043 (10.5:1) and \"Pay\" #5F6368 (6.1:1). Google Sans Flex Medium 14 and 16.",
+        "**PayPal colors:** Blue #0070BA with the white logo (5.2:1); White with a 1px inside #555555 border and the black logo (21:1); Black #2C2E2F with the white logo (13.7:1). Gold is left out: PayPal's 2026 update turns gold buttons blue.",
+        "**Apple Pay artwork:** an instance of Apple's kit (the \"Apple Pay\" set, `5830:5071`) scaled proportionally from 54 to 40px, as Apple's own code scales the button's content; never stretched. Black 21:1, White 21:1.",
+        "**Vendor exception** (Karl, 2026-12-28; CLAUDE.md, Design vs. production): these buttons are drawn the way each vendor requires, so raw vendor values and fonts are allowed; tokens only where a value matches one exactly (4px corners `radius/sm`, 8px clear space `spacing/100`). The unbound values and the vendor font listed under Known issues are this exception, not defects. The `style-white` and `style-black` button colors in the tokens are PayPal's; Apple's are pure black and white, from its kit.",
+        "**Hover, pressed and focus:** no variants; each vendor's code draws its own.",
+        "**Alignment** (Karl, 2026-12-24): center buttons in their container, whether they hug or fill; a stack of buttons is centered as a group."
+      ],
+      "breakpoints": "One size at every width: 40px tall, as wide as the payment column.",
+      "knownIssues": [
+        "**Apple Pay isn't checked in production** (2026-12-28): it needs one checkout opened in Safari to confirm its height.",
+        "The Google Pay and PayPal logos are our icon-set artwork, for mockups only.",
+        "The HTML skeleton has a placeholder where Apple's kit goes (the Black buttons are blank there); see `previews/` for the real look.",
+        "PayPal's \"Pay with\" words are Noto Sans Medium 14 until PayPal's own rendering is checked.",
+        "PayPal's White logo is drawn about 20% smaller than the Blue and Black ones (13px against 16.5px tall)."
+      ],
+      "production": "Subscription checkouts only (Naviga), drawn by the vendors' own code. Google Pay on ocregister, denverpost, orlandosentinel, canoncitydailyrecord and mcall (Chrome, 2026-11-12): 40px tall, 4px corners, full width of the payment column, which matches the design; chicagotribune loads the same code behind a ZIP-code step (not opened). PayPal isn't offered on any checkout opened. Apple Pay didn't show in Chrome; not checked in Safari. Vendor settings checked against Apple's, Google's and PayPal's documentation 2026-12-28.",
+      "accessibility": [
+        "Each vendor's code supplies the button's accessible name and focus style; don't wrap it in another button or link.",
+        "Tab order follows the order on the page."
+      ]
+    },
+    {
       "slug": "social-media-button",
       "name": "Social Media Button",
       "group": "buttons",

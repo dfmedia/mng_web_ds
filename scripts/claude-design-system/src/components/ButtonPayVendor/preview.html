@@ -1,0 +1,23 @@
+<!-- @dsCard group="Core" height=900 subtitle="Figma: Button Pay Vendor · 18 variants (Brand × Style × Type)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>ButtonPayVendor</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}
+.demo-col{width:308px;padding:8px;background:var(--mng-color-gray-max);}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal, B = NS.ButtonPayVendor;
+  function items(brand, styles, types) {
+    return types.reduce(function (a, t) { return a.concat(styles.map(function (s) { return { label: s + ' / ' + brand + ' / ' + t, node: h(B, { brand: brand, style: s, type: t }) }; })); }, []);
+  }
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(I.SpecimenSection, { title: 'In a payment column', note: 'For mockups only: in production each vendor\u2019s own code draws its button, set to 40px tall, 4px corners, the full width of the column, 8px apart.' },
+      h(I.Specimen, { items: [{ label: 'fill, stacked', node: h('div', { className: 'demo-col' },
+        h(B, { brand: 'Apple Pay', type: 'Pay', fill: true }), h(B, { brand: 'Google Pay', type: 'Pay', fill: true }), h(B, { brand: 'PayPal', type: 'Pay', fill: true })) }] })),
+    h(I.SpecimenSection, { title: 'Apple Pay', note: 'Black or White (outlined). 21:1.' }, h(I.Specimen, { items: items('Apple Pay', ['Black', 'White'], ['Pay', 'Subscribe', 'Logo']) })),
+    h(I.SpecimenSection, { title: 'Google Pay', note: 'Dark 21:1; Light 10.5:1, \u201cPay\u201d 6.1:1.' }, h(I.Specimen, { items: items('Google Pay', ['Dark', 'Light'], ['Buy', 'Pay', 'Subscribe']) })),
+    h(I.SpecimenSection, { title: 'PayPal', note: 'Blue 5.2:1, White 21:1, Black 13.7:1.' }, h(I.Specimen, { items: items('PayPal', ['Blue', 'White', 'Black'], ['Logo', 'Pay']) }))));
+</script>
+</body>
+</html>

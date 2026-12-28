@@ -48,6 +48,7 @@ COMPONENTS = [
     ("button-secondary", "ButtonSecondary", "Button Secondary", "Core"),
     ("button-tertiary", "ButtonTertiary", "Button Tertiary", "Core"),
     ("button-social-login", "ButtonSocialLogin", "Button Social-Login", "Core"),
+    ("button-pay-vendor", "ButtonPayVendor", "Button Pay Vendor", "Core"),
     ("button-linkstyle", "ButtonLinkstyle", "Button Linkstyle", "Core"),
     ("action-button", "ButtonAction", "Button Action", "Core"),
     ("in-line-close", "ButtonInLineClose", "Button In-Line Close", "Core"),

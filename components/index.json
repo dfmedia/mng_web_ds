@@ -98,6 +98,22 @@
       "exported": "2026-12-21"
     },
     {
+      "slug": "button-pay-vendor",
+      "name": "Button Pay Vendor",
+      "group": "buttons",
+      "layer": "core",
+      "path": "components/core/button-pay-vendor/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "7589:29129",
+        "set": "Button Pay Vendor"
+      },
+      "variants": 18,
+      "instances": 4,
+      "knownIssues": 7,
+      "exported": "2026-12-28"
+    },
+    {
       "slug": "button-primary",
       "name": "Button Primary",
       "group": "buttons",

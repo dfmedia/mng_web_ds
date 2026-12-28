@@ -1,0 +1,40 @@
+/* For mockups only: in production each vendor's own code draws its button (Karl, 2026-12-28). Vendor values are raw component
+   tokens (CLAUDE.md, "Exception: vendor pay buttons"). Root: the 8px clear space (spacing/100) is part of the component. */
+.mngds-button-pay-vendor {
+  display: flex; box-sizing: border-box; width: 256px; max-width: 100%;
+  padding: var(--mng-button-pay-vendor-base-root-padding-top) var(--mng-button-pay-vendor-base-root-padding-right) var(--mng-button-pay-vendor-base-root-padding-bottom) var(--mng-button-pay-vendor-base-root-padding-left);
+}
+.mngds-button-pay-vendor--fill { width: 100%; }
+/* Stacked: the clear spaces overlap, so the buttons sit 8px apart. Use a column with no gap. */
+.mngds-button-pay-vendor + .mngds-button-pay-vendor { margin-top: calc(-1 * var(--mng-button-pay-vendor-base-root-padding-top)); }
+.mngds-button-pay-vendor__button {
+  box-sizing: border-box; display: flex; align-items: center; justify-content: center; flex: 1 1 0; min-width: 0; margin: 0; padding: 0;
+  height: var(--mng-button-pay-vendor-base-button-height); border: 0; border-radius: var(--mng-button-pay-vendor-base-button-border-radius); overflow: hidden;
+  background: var(--pv-bg); color: var(--pv-color); box-shadow: inset 0 0 0 var(--mng-button-pay-vendor-base-button-border-width) var(--pv-border, transparent);
+  cursor: pointer; font: inherit;
+}
+.mngds-button-pay-vendor__art { display: block; flex: none; } /* fixed size: never stretched */
+.mngds-button-pay-vendor__button:focus-visible { outline: 2px solid var(--mng-color-gray-black); outline-offset: 1px; }
+.mngds-button-pay-vendor--google-pay.mngds-button-pay-vendor--dark {
+  --pv-bg: var(--mng-button-pay-vendor-style-dark-button-background); --pv-border: var(--mng-button-pay-vendor-style-dark-button-border-color);
+  --pv-color: var(--mng-button-pay-vendor-style-dark-button-content-call-to-action-color); --pv-mark: var(--mng-button-pay-vendor-style-dark-button-content-logo-pay-color);
+}
+.mngds-button-pay-vendor--google-pay.mngds-button-pay-vendor--light {
+  --pv-bg: var(--mng-button-pay-vendor-style-light-button-background); --pv-border: var(--mng-button-pay-vendor-style-light-button-border-color);
+  --pv-color: var(--mng-button-pay-vendor-style-light-button-content-call-to-action-color); --pv-mark: var(--mng-button-pay-vendor-style-light-button-content-logo-pay-color);
+}
+.mngds-button-pay-vendor--pay-pal.mngds-button-pay-vendor--blue {
+  --pv-bg: var(--mng-button-pay-vendor-style-blue-button-background); --pv-color: var(--mng-button-pay-vendor-style-blue-button-content-call-to-action-color);
+}
+.mngds-button-pay-vendor--pay-pal.mngds-button-pay-vendor--white {
+  --pv-bg: var(--mng-button-pay-vendor-style-white-button-background); --pv-border: var(--mng-button-pay-vendor-style-white-button-border-color);
+  --pv-color: var(--mng-button-pay-vendor-style-white-button-content-call-to-action-color);
+}
+.mngds-button-pay-vendor--pay-pal.mngds-button-pay-vendor--black {
+  --pv-bg: var(--mng-button-pay-vendor-style-black-button-background); --pv-color: var(--mng-button-pay-vendor-style-black-button-content-call-to-action-color);
+}
+/* Apple: Apple's kit is pure black and white; the White button has a black outline. */
+.mngds-button-pay-vendor--apple-pay.mngds-button-pay-vendor--black { --pv-bg: var(--mng-color-gray-black); --pv-color: var(--mng-button-pay-vendor-style-black-button-apple-pay-apple-kit-icon-color); }
+.mngds-button-pay-vendor--apple-pay.mngds-button-pay-vendor--white {
+  --pv-bg: var(--mng-color-gray-max); --pv-border: var(--mng-color-gray-black); --pv-color: var(--mng-button-pay-vendor-style-white-button-apple-pay-apple-kit-icon-color);
+}

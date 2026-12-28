@@ -209,11 +209,12 @@
      "updated": "2026-11-11"
     },
     {
-     "name": "Button Pay",
-     "where": "Buttons, 5333:16009",
-     "status": "Removed",
-     "note": "Retired (Karl, 2026-11-12): Apple, Google and PayPal allow only their own wallet buttons, and the checkouts draw those with the vendors' code. Reference set for the product owners: Button Pay Vendor (proposal, Figma only).",
-     "updated": "2026-11-12"
+     "name": "Button Pay Vendor",
+     "where": "Buttons, 7589:29129",
+     "status": "In system",
+     "updated": "2026-12-28",
+     "component": "ButtonPayVendor",
+     "note": "The pay buttons (Karl, 2026-12-28): Apple Pay, Google Pay and PayPal, 40px tall with 4px corners. 18 variants. For mockups only: developers never build them from our artwork; each vendor's own code draws its button. Replaces Button Pay (retired 2026-11-12)."
     },
     {
      "name": "Button Social-Login",
