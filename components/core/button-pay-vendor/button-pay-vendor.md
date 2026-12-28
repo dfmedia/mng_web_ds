@@ -87,28 +87,26 @@ From `button-pay-vendor.tokens.json`. References point at system tokens (`tokens
 | `button-pay-vendor.style-blue.button.content.gap` | 4px |
 | `button-pay-vendor.style-blue.button.content.call-to-action.color` | #ffffff |
 | `button-pay-vendor.style-blue.button.content.call-to-action.font-family` | Noto Sans |
+| `button-pay-vendor.style-blue.button.content.logo.paypal-wordmark-paypal-2026-12-09.background` | #ffffff |
 | `button-pay-vendor.style-white.button.background` | #ffffff |
 | `button-pay-vendor.style-white.button.border-color` | #555555 |
 | `button-pay-vendor.style-white.button.apple-pay-apple-kit.icon-color` | #000000 |
-| `button-pay-vendor.style-white.button.content.gap` | -3px |
+| `button-pay-vendor.style-white.button.content.gap` | 4px |
 | `button-pay-vendor.style-white.button.content.call-to-action.color` | #000000 |
 | `button-pay-vendor.style-white.button.content.call-to-action.font-family` | Noto Sans |
+| `button-pay-vendor.style-white.button.content.logo.paypal-wordmark-paypal-2026-12-09.background` | #000000 |
 | `button-pay-vendor.style-black.button.background` | #2c2e2f |
 | `button-pay-vendor.style-black.button.apple-pay-apple-kit.icon-color` | #ffffff |
 | `button-pay-vendor.style-black.button.content.gap` | 4px |
 | `button-pay-vendor.style-black.button.content.call-to-action.color` | #ffffff |
 | `button-pay-vendor.style-black.button.content.call-to-action.font-family` | Noto Sans |
+| `button-pay-vendor.style-black.button.content.logo.paypal-wordmark-paypal-2026-12-09.background` | #ffffff |
 | `button-pay-vendor.base.button.border-radius` | `{radius.sm}` |
 | `button-pay-vendor.base.button.border-style` | solid |
 | `button-pay-vendor.base.button.border-width` | 1px |
 | `button-pay-vendor.base.button.height` | 40px |
 | `button-pay-vendor.base.button.content.call-to-action.font-size` | 14px |
 | `button-pay-vendor.base.button.content.call-to-action.font-weight` | 500 |
-| `button-pay-vendor.base.button.content.logo.height` | 17.7px |
-| `button-pay-vendor.base.button.content.logo.icon-color` | #000000 |
-| `button-pay-vendor.base.button.content.logo.paypal-wordmark-paypal-2026-12-09.background` | #ffffff |
-| `button-pay-vendor.base.button.content.logo.paypal-wordmark-paypal-2026-12-09.height` | 22.15px |
-| `button-pay-vendor.base.button.content.logo.paypal-wordmark-paypal-2026-12-09.width` | 66px |
 | `button-pay-vendor.base.root.padding-bottom` | `{spacing.100}` |
 | `button-pay-vendor.base.root.padding-left` | `{spacing.100}` |
 | `button-pay-vendor.base.root.padding-right` | `{spacing.100}` |
@@ -123,6 +121,8 @@ From `button-pay-vendor.tokens.json`. References point at system tokens (`tokens
 | `button-pay-vendor.brand-google-pay.button.content.logo.pay.font-size` | 16px |
 | `button-pay-vendor.brand-google-pay.button.content.logo.pay.font-weight` | 500 |
 | `button-pay-vendor.brand-paypal.button.content.logo.width` | 66.33px |
+| `button-pay-vendor.brand-paypal.button.content.logo.paypal-wordmark-paypal-2026-12-09.height` | 22.15px |
+| `button-pay-vendor.brand-paypal.button.content.logo.paypal-wordmark-paypal-2026-12-09.width` | 66px |
 
 ## Behavior and breakpoints
 
@@ -136,7 +136,7 @@ One size at every width: 40px tall, as wide as the payment column.
 - **Size in Figma:** a 240 × 40 button in a 256 × 56 frame: 8px (`spacing/100`) clear space on every side (Google: at least 8; Apple: 1/10 of the height). The clear space is part of each variant, so stack instances with a gap of -8 to show the buttons 8px apart. Set to fill, the button takes its container's width less the clear space.
 - **Corners:** 4px (`radius/sm`).
 - **Google Pay colors:** Dark #000000 with a 1px inside #757575 border and white text (21:1). Light white with a 1px inside #3C4043 border, "Buy with" #3C4043 (10.5:1) and "Pay" #5F6368 (6.1:1). Google Sans Flex Medium 14 and 16.
-- **PayPal colors:** Blue #0070BA with the white logo (5.2:1); White with a 1px inside #555555 border and the black logo (21:1); Black #2C2E2F with the white logo (13.7:1). Gold is left out: PayPal's 2026 update turns gold buttons blue.
+- **PayPal colors:** Blue #0070BA with the white logo (5.2:1); White with a 1px inside #555555 border and the black logo (21:1); Black #2C2E2F with the white logo (13.7:1). The logo is 66 × 22px on every style. Gold is left out: PayPal's 2026 update turns gold buttons blue.
 - **Apple Pay artwork:** an instance of Apple's kit (the "Apple Pay" set, `5830:5071`) scaled proportionally from 54 to 40px, as Apple's own code scales the button's content; never stretched. Black 21:1, White 21:1.
 - **Vendor exception** (Karl, 2026-12-28; CLAUDE.md, Design vs. production): these buttons are drawn the way each vendor requires, so raw vendor values and fonts are allowed; tokens only where a value matches one exactly (4px corners `radius/sm`, 8px clear space `spacing/100`). The unbound values and the vendor font listed under Known issues are this exception, not defects. The `style-white` and `style-black` button colors in the tokens are PayPal's; Apple's are pure black and white, from its kit.
 - **Hover, pressed and focus:** no variants; each vendor's code draws its own.
@@ -155,8 +155,8 @@ One size at every width: 40px tall, as wide as the payment column.
 Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **4**.
 
 
-**Built from:** Icons ×8, _Button ×6
-Icon variants: `google-color` ×6, `PayPalIcon` ×2.
+**Built from:** Icons ×6, _Button ×6
+Icon variants: `google-color` ×6.
 
 ## Production
 
@@ -164,13 +164,12 @@ Subscription checkouts only (Naviga), drawn by the vendors' own code. Google Pay
 
 ## Known issues
 
-1. **Apple Pay isn't checked in production** (2026-12-28): it needs one checkout opened in Safari to confirm its height.
+1. **Apple Pay isn't checked in production** (2026-12-28): Karl can't open a checkout in Safari, so whoever builds or tests the checkout confirms that it renders at 40px.
 2. The Google Pay and PayPal logos are our icon-set artwork, for mockups only.
 3. The HTML skeleton has a placeholder where Apple's kit goes (the Black buttons are blank there); see `previews/` for the real look.
 4. PayPal's "Pay with" words are Noto Sans Medium 14 until PayPal's own rendering is checked.
-5. PayPal's White logo is drawn about 20% smaller than the Blue and Black ones (13px against 16.5px tall).
-6. **Values not bound to a token** (literal in the component tokens): `style-dark` button background = #000000; `style-light` button background = #ffffff; `style-blue` button background = #0070ba; `style-white` button background = #ffffff; `style-black` button background = #2c2e2f; `style-dark` button border-color = #757575; `style-light` button border-color = #3c4043; `style-white` button border-color = #555555; `style-white` button.apple-pay-apple-kit icon-color = #000000; `style-black` button.apple-pay-apple-kit icon-color = #ffffff; `style-dark` button.content gap = 6px; `style-light` button.content gap = 6px; and 24 more.
-7. **Fonts outside Noto Sans / Noto Serif:** Google Sans Flex.
+5. **Values not bound to a token** (literal in the component tokens): `style-dark` button background = #000000; `style-light` button background = #ffffff; `style-blue` button background = #0070ba; `style-white` button background = #ffffff; `style-black` button background = #2c2e2f; `style-dark` button border-color = #757575; `style-light` button border-color = #3c4043; `style-white` button border-color = #555555; `style-white` button.apple-pay-apple-kit icon-color = #000000; `style-black` button.apple-pay-apple-kit icon-color = #ffffff; `style-dark` button.content gap = 6px; `style-light` button.content gap = 6px; and 25 more.
+6. **Fonts outside Noto Sans / Noto Serif:** Google Sans Flex.
 
 ## Files
 

@@ -296,6 +296,29 @@
                 }
               }
             }
+          },
+          "logo": {
+            "paypal-wordmark-paypal-2026-12-09": {
+              "background": {
+                "$type": "color",
+                "$value": {
+                  "colorSpace": "srgb",
+                  "components": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "alpha": 1,
+                  "hex": "#ffffff"
+                },
+                "$extensions": {
+                  "com.mng": {
+                    "rgba": "rgba(255, 255, 255, 1)",
+                    "unbound": true
+                  }
+                }
+              }
+            }
           }
         }
       }
@@ -365,7 +388,7 @@
           "gap": {
             "$type": "dimension",
             "$value": {
-              "value": -3,
+              "value": 4,
               "unit": "px"
             },
             "$extensions": {
@@ -400,6 +423,29 @@
               "$extensions": {
                 "com.mng": {
                   "unbound": true
+                }
+              }
+            }
+          },
+          "logo": {
+            "paypal-wordmark-paypal-2026-12-09": {
+              "background": {
+                "$type": "color",
+                "$value": {
+                  "colorSpace": "srgb",
+                  "components": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "alpha": 1,
+                  "hex": "#000000"
+                },
+                "$extensions": {
+                  "com.mng": {
+                    "rgba": "rgba(0, 0, 0, 1)",
+                    "unbound": true
+                  }
                 }
               }
             }
@@ -491,6 +537,29 @@
                 }
               }
             }
+          },
+          "logo": {
+            "paypal-wordmark-paypal-2026-12-09": {
+              "background": {
+                "$type": "color",
+                "$value": {
+                  "colorSpace": "srgb",
+                  "components": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "alpha": 1,
+                  "hex": "#ffffff"
+                },
+                "$extensions": {
+                  "com.mng": {
+                    "rgba": "rgba(255, 255, 255, 1)",
+                    "unbound": true
+                  }
+                }
+              }
+            }
           }
         }
       }
@@ -546,69 +615,6 @@
               "$extensions": {
                 "com.mng": {
                   "unbound": true
-                }
-              }
-            }
-          },
-          "logo": {
-            "height": {
-              "$type": "dimension",
-              "$value": {
-                "value": 17.7,
-                "unit": "px"
-              }
-            },
-            "icon-color": {
-              "$type": "color",
-              "$value": {
-                "colorSpace": "srgb",
-                "components": [
-                  0.0,
-                  0.0,
-                  0.0
-                ],
-                "alpha": 1,
-                "hex": "#000000"
-              },
-              "$extensions": {
-                "com.mng": {
-                  "rgba": "rgba(0, 0, 0, 1)",
-                  "unbound": true
-                }
-              }
-            },
-            "paypal-wordmark-paypal-2026-12-09": {
-              "background": {
-                "$type": "color",
-                "$value": {
-                  "colorSpace": "srgb",
-                  "components": [
-                    1.0,
-                    1.0,
-                    1.0
-                  ],
-                  "alpha": 1,
-                  "hex": "#ffffff"
-                },
-                "$extensions": {
-                  "com.mng": {
-                    "rgba": "rgba(255, 255, 255, 1)",
-                    "unbound": true
-                  }
-                }
-              },
-              "height": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 22.15,
-                  "unit": "px"
-                }
-              },
-              "width": {
-                "$type": "dimension",
-                "$value": {
-                  "value": 66,
-                  "unit": "px"
                 }
               }
             }
@@ -778,6 +784,22 @@
               "$value": {
                 "value": 66.33,
                 "unit": "px"
+              }
+            },
+            "paypal-wordmark-paypal-2026-12-09": {
+              "height": {
+                "$type": "dimension",
+                "$value": {
+                  "value": 22.15,
+                  "unit": "px"
+                }
+              },
+              "width": {
+                "$type": "dimension",
+                "$value": {
+                  "value": 66,
+                  "unit": "px"
+                }
               }
             }
           }

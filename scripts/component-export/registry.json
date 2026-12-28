@@ -2043,7 +2043,7 @@
         "**Size in Figma:** a 240 × 40 button in a 256 × 56 frame: 8px (`spacing/100`) clear space on every side (Google: at least 8; Apple: 1/10 of the height). The clear space is part of each variant, so stack instances with a gap of -8 to show the buttons 8px apart. Set to fill, the button takes its container's width less the clear space.",
         "**Corners:** 4px (`radius/sm`).",
         "**Google Pay colors:** Dark #000000 with a 1px inside #757575 border and white text (21:1). Light white with a 1px inside #3C4043 border, \"Buy with\" #3C4043 (10.5:1) and \"Pay\" #5F6368 (6.1:1). Google Sans Flex Medium 14 and 16.",
-        "**PayPal colors:** Blue #0070BA with the white logo (5.2:1); White with a 1px inside #555555 border and the black logo (21:1); Black #2C2E2F with the white logo (13.7:1). Gold is left out: PayPal's 2026 update turns gold buttons blue.",
+        "**PayPal colors:** Blue #0070BA with the white logo (5.2:1); White with a 1px inside #555555 border and the black logo (21:1); Black #2C2E2F with the white logo (13.7:1). The logo is 66 × 22px on every style. Gold is left out: PayPal's 2026 update turns gold buttons blue.",
         "**Apple Pay artwork:** an instance of Apple's kit (the \"Apple Pay\" set, `5830:5071`) scaled proportionally from 54 to 40px, as Apple's own code scales the button's content; never stretched. Black 21:1, White 21:1.",
         "**Vendor exception** (Karl, 2026-12-28; CLAUDE.md, Design vs. production): these buttons are drawn the way each vendor requires, so raw vendor values and fonts are allowed; tokens only where a value matches one exactly (4px corners `radius/sm`, 8px clear space `spacing/100`). The unbound values and the vendor font listed under Known issues are this exception, not defects. The `style-white` and `style-black` button colors in the tokens are PayPal's; Apple's are pure black and white, from its kit.",
         "**Hover, pressed and focus:** no variants; each vendor's code draws its own.",
@@ -2051,11 +2051,10 @@
       ],
       "breakpoints": "One size at every width: 40px tall, as wide as the payment column.",
       "knownIssues": [
-        "**Apple Pay isn't checked in production** (2026-12-28): it needs one checkout opened in Safari to confirm its height.",
+        "**Apple Pay isn't checked in production** (2026-12-28): Karl can't open a checkout in Safari, so whoever builds or tests the checkout confirms that it renders at 40px.",
         "The Google Pay and PayPal logos are our icon-set artwork, for mockups only.",
         "The HTML skeleton has a placeholder where Apple's kit goes (the Black buttons are blank there); see `previews/` for the real look.",
-        "PayPal's \"Pay with\" words are Noto Sans Medium 14 until PayPal's own rendering is checked.",
-        "PayPal's White logo is drawn about 20% smaller than the Blue and Black ones (13px against 16.5px tall)."
+        "PayPal's \"Pay with\" words are Noto Sans Medium 14 until PayPal's own rendering is checked."
       ],
       "production": "Subscription checkouts only (Naviga), drawn by the vendors' own code. Google Pay on ocregister, denverpost, orlandosentinel, canoncitydailyrecord and mcall (Chrome, 2026-11-12): 40px tall, 4px corners, full width of the payment column, which matches the design; chicagotribune loads the same code behind a ZIP-code step (not opened). PayPal isn't offered on any checkout opened. Apple Pay didn't show in Chrome; not checked in Safari. Vendor settings checked against Apple's, Google's and PayPal's documentation 2026-12-28.",
       "accessibility": [

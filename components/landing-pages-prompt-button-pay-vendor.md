@@ -1,6 +1,6 @@
 # Prompt for the MNGWebDesignSystem project: pay buttons with a 40px Apple Pay
 
-**Status:** Done 2026-12-28 in the MNGWebDesignSystem project (`components/core/button-pay-vendor/`). Changed from the prompt: PayPal is set with `borderRadius: 4`, not `shape: 'rect'` (PayPal gives no pixel value for `rect`). Still open: Karl checks Apple Pay's height on one checkout in Safari. The prompt as written is below.
+**Status:** Done 2026-12-28 in the MNGWebDesignSystem project (`components/core/button-pay-vendor/`). Changed from the prompt: PayPal is set with `borderRadius: 4`, not `shape: 'rect'` (PayPal gives no pixel value for `rect`). Still open: whoever builds or tests the checkout confirms Apple Pay's 40px height in Safari (Karl can't check it). The prompt as written is below.
 
 ---
 
