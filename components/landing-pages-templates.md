@@ -45,6 +45,8 @@ Findings: the page title is smaller than the card headings today (20 vs 24), so 
 
 ## Decided
 
+- **Fold card style from the old Newsletter card** (Karl, 2026-12-28, pointing at COMPONENTS v2 `2852:32498`, NewsletterManagement Fold "Body Container: Unknown User", which was in the design before the rebuild): the Fold card sits **8px from the screen edge** (324 wide; the page's sides `spacing/100`, while the header and the bottom keep the title and links at 16 with their own 8px), **24px top and bottom inside, 16px sides** (`spacing/300`, `spacing/200`) and **8px from the card heading to its content** (`spacing/100`). The message box fills the same 324. The card heading stays Bold 20 (Karl kept the 12/23 sizes: page title 24, card heading 20).
+
 - **Card outline on Fold too** (Karl, 2026-12-28, reviewing Newsletter 2: the log-in button "should be inside of the body box with the outline"). Single-Use Page / Card Size=Mobile: 1px `color/gray/500` outline, `radius/utility` corners, `color/gray/max` fill, 16px padding (`spacing/200`), so its content is 274 wide at 340. The "Desktop only" outline came from the old Fold screens, not from a decision of its own.
 
 - **Masthead** (Karl, 2026-12-24): single-use pages use a one-row masthead, the Masthead's **Page = Basic** (2026-12-28) (All Sections, logo, account menu, Search; 64px; no Top Nav, Trending bar, Weather Bug or ads), in both the default and scrolled views. Template header icons scale proportionally only (never `resize` an icon).
