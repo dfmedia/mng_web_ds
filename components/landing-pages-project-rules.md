@@ -54,6 +54,11 @@ Also:
 - Typos are fixed wherever they're found on in-scope pages.
 - **Templates:** there's no template yet. One goal of the project is to compare all the pages and arrive at one template, or as few as possible.
 
+## Stand-alone links (Karl, 2026-12-28)
+
+- A stand-alone Button Linkstyle on a single-use page ("Manage A Different Account", "Return To Homepage", "Resend Email (3:21)") **hugs its text** and is **centered by its container**; never set it to Fill. Button Linkstyle's no-icon label is right-aligned so it stays right-aligned in Reader Dashboard v2.0, where many instances fill their row and sit on the right: the library component doesn't change.
+- The container around a centered link has equal left and right padding, so the link sits exactly in the middle (Single-Use Page / Bottom's slot centers its content).
+
 ## Flows
 
 - Each flow is listed in the to-do with its steps, entry points and end states.
