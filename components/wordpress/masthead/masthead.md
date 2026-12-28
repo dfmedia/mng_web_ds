@@ -6,10 +6,10 @@ figma_file: b1iZxkFwtAYq9rElmnCAzd
 figma_set: "Masthead"
 figma_node: "456:2572"
 component_key: 5cf04e3021e4ccd5357b9d77f3d03e02ed41dc28
-variants: 110
+variants: 130
 tokens: masthead.tokens.json
 skeleton: masthead.html
-exported: 2026-12-04
+exported: 2026-12-28
 ---
 
 # Masthead
@@ -44,110 +44,130 @@ exported: 2026-12-04
 | `Default / XL-Desktop (≥1040px) / Home` | 1040×496 | [456:2573](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2573) | 10 | ![](previews/masthead--default-xl-desktop-1040px-home.png) |
 | `Default / XL-Desktop (≥1040px) / Article` | 1040×496 | [824:4526](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-4526) | 0 | ![](previews/masthead--default-xl-desktop-1040px-article.png) |
 | `Default / XL-Desktop (≥1040px) / BestReviews` | 1040×496 | [3902:44552](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3902-44552) | 0 | ![](previews/masthead--default-xl-desktop-1040px-bestreviews.png) |
+| `Default / XL-Desktop (≥1040px) / Basic` | 1040×64 | [4131:16025](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16025) | 0 | ![](previews/masthead--default-xl-desktop-1040px-basic.png) |
 | `Default / LG-TabletH (800–1039px) / SectionFront` | 1024×346 | [456:2896](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2896) | 0 | ![](previews/masthead--default-lg-tableth-800-1039px-sectionfront.png) |
 | `Default / LG-TabletH (800–1039px) / Obituaries` | 1024×324 | [456:3653](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3653) | 0 | ![](previews/masthead--default-lg-tableth-800-1039px-obituaries.png) |
 | `Default / LG-TabletH (800–1039px) / Dashboard` | 1024×64 | [456:2996](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2996) | 6 | ![](previews/masthead--default-lg-tableth-800-1039px-dashboard.png) |
 | `Default / LG-TabletH (800–1039px) / Home` | 1024×346 | [819:2854](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=819-2854) | 1 | ![](previews/masthead--default-lg-tableth-800-1039px-home.png) |
 | `Default / LG-TabletH (800–1039px) / Article` | 1024×346 | [824:5088](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-5088) | 0 | ![](previews/masthead--default-lg-tableth-800-1039px-article.png) |
 | `Default / LG-TabletH (800–1039px) / BestReviews` | 1024×346 | [3903:44852](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-44852) | 0 | ![](previews/masthead--default-lg-tableth-800-1039px-bestreviews.png) |
+| `Default / LG-TabletH (800–1039px) / Basic` | 1024×64 | [4131:16354](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16354) | 0 | ![](previews/masthead--default-lg-tableth-800-1039px-basic.png) |
 | `Default / MD-TabletV (640–799px) / SectionFront` | 768×186 | [456:3100](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3100) | 0 | ![](previews/masthead--default-md-tabletv-640-799px-sectionfront.png) |
 | `Default / MD-TabletV (640–799px) / Obituaries` | 768×340 | [456:3726](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3726) | 0 | ![](previews/masthead--default-md-tabletv-640-799px-obituaries.png) |
 | `Default / MD-TabletV (640–799px) / Dashboard` | 768×104 | [456:3152](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3152) | 8 | ![](previews/masthead--default-md-tabletv-640-799px-dashboard.png) |
 | `Default / MD-TabletV (640–799px) / Home` | 768×186 | [456:3071](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3071) | 9 | ![](previews/masthead--default-md-tabletv-640-799px-home.png) |
 | `Default / MD-TabletV (640–799px) / Article` | 768×186 | [824:5147](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-5147) | 0 | ![](previews/masthead--default-md-tabletv-640-799px-article.png) |
 | `Default / MD-TabletV (640–799px) / BestReviews` | 768×186 | [3903:45077](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45077) | 0 | ![](previews/masthead--default-md-tabletv-640-799px-bestreviews.png) |
+| `Default / MD-TabletV (640–799px) / Basic` | 768×64 | [4131:16650](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16650) | 0 | ![](previews/masthead--default-md-tabletv-640-799px-basic.png) |
 | `Default / SM-Mobile (≤639px · built 360px) / SectionFront` | 360×130 | [456:3230](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3230) | 1 | ![](previews/masthead--default-sm-mobile-639px-built-360px-sectionfront.png) |
 | `Default / SM-Mobile (≤639px · built 360px) / Obituaries` | 360×353 | [456:3531](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3531) | 0 | ![](previews/masthead--default-sm-mobile-639px-built-360px-obituaries.png) |
 | `Default / SM-Mobile (≤639px · built 360px) / Dashboard` | 360×104 | [456:3300](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3300) | 8 | ![](previews/masthead--default-sm-mobile-639px-built-360px-dashboard.png) |
 | `Default / SM-Mobile (≤639px · built 360px) / Home` | 360×130 | [456:3201](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3201) | 11 | ![](previews/masthead--default-sm-mobile-639px-built-360px-home.png) |
 | `Default / SM-Mobile (≤639px · built 360px) / Article` | 360×130 | [824:5173](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-5173) | 0 | ![](previews/masthead--default-sm-mobile-639px-built-360px-article.png) |
 | `Default / SM-Mobile (≤639px · built 360px) / BestReviews` | 360×130 | [3903:45244](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45244) | 0 | ![](previews/masthead--default-sm-mobile-639px-built-360px-bestreviews.png) |
+| `Default / SM-Mobile (≤639px · built 360px) / Basic` | 360×64 | [4131:16910](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16910) | 0 | ![](previews/masthead--default-sm-mobile-639px-built-360px-basic.png) |
 | `Default / XS-Fold (≤639px · built 340px) / SectionFront` | 340×180 | [736:1647](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=736-1647) | 0 | ![](previews/masthead--default-xs-fold-639px-built-340px-sectionfront.png) |
 | `Default / XS-Fold (≤639px · built 340px) / Obituaries` | 340×353 | [456:3592](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3592) | 0 | ![](previews/masthead--default-xs-fold-639px-built-340px-obituaries.png) |
 | `Default / XS-Fold (≤639px · built 340px) / Dashboard` | 340×104 | [456:3324](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3324) | 0 | ![](previews/masthead--default-xs-fold-639px-built-340px-dashboard.png) |
 | `Default / XS-Fold (≤639px · built 340px) / Home` | 340×180 | [736:2450](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=736-2450) | 2 | ![](previews/masthead--default-xs-fold-639px-built-340px-home.png) |
 | `Default / XS-Fold (≤639px · built 340px) / Article` | 340×180 | [824:5197](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-5197) | 0 | ![](previews/masthead--default-xs-fold-639px-built-340px-article.png) |
 | `Default / XS-Fold (≤639px · built 340px) / BestReviews` | 340×180 | [3903:45357](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45357) | 0 | ![](previews/masthead--default-xs-fold-639px-built-340px-bestreviews.png) |
+| `Default / XS-Fold (≤639px · built 340px) / Basic` | 340×64 | [4131:17201](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-17201) | 0 | ![](previews/masthead--default-xs-fold-639px-built-340px-basic.png) |
 | `AdFree / XL-Desktop (≥1040px) / SectionFront` | 1040×212 | [822:3434](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=822-3434) | 0 | ![](previews/masthead--adfree-xl-desktop-1040px-sectionfront.png) |
 | `AdFree / XL-Desktop (≥1040px) / Obituaries` | 1040×257 | [827:6067](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=827-6067) | 0 | ![](previews/masthead--adfree-xl-desktop-1040px-obituaries.png) |
 | `AdFree / XL-Desktop (≥1040px) / Home` | 1040×212 | [819:1845](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=819-1845) | 0 | ![](previews/masthead--adfree-xl-desktop-1040px-home.png) |
 | `AdFree / XL-Desktop (≥1040px) / Article` | 1040×212 | [824:4625](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-4625) | 0 | ![](previews/masthead--adfree-xl-desktop-1040px-article.png) |
 | `AdFree / XL-Desktop (≥1040px) / BestReviews` | 1040×212 | [3903:44671](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-44671) | 0 | ![](previews/masthead--adfree-xl-desktop-1040px-bestreviews.png) |
+| `AdFree / XL-Desktop (≥1040px) / Basic` | 1040×64 | [4131:16128](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16128) | 0 | ![](previews/masthead--adfree-xl-desktop-1040px-basic.png) |
 | `AdFree / LG-TabletH (800–1039px) / SectionFront` | 1024×64 | [823:3812](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=823-3812) | 0 | ![](previews/masthead--adfree-lg-tableth-800-1039px-sectionfront.png) |
 | `AdFree / LG-TabletH (800–1039px) / Obituaries` | 1024×324 | [827:5676](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=827-5676) | 0 | ![](previews/masthead--adfree-lg-tableth-800-1039px-obituaries.png) |
 | `AdFree / LG-TabletH (800–1039px) / Home` | 1024×64 | [823:3758](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=823-3758) | 0 | ![](previews/masthead--adfree-lg-tableth-800-1039px-home.png) |
 | `AdFree / LG-TabletH (800–1039px) / Article` | 1024×64 | [824:4780](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-4780) | 0 | ![](previews/masthead--adfree-lg-tableth-800-1039px-article.png) |
 | `AdFree / LG-TabletH (800–1039px) / BestReviews` | 1024×64 | [3903:44913](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-44913) | 0 | ![](previews/masthead--adfree-lg-tableth-800-1039px-bestreviews.png) |
+| `AdFree / LG-TabletH (800–1039px) / Basic` | 1024×64 | [4131:16444](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16444) | 0 | ![](previews/masthead--adfree-lg-tableth-800-1039px-basic.png) |
 | `AdFree / MD-TabletV (640–799px) / SectionFront` | 768×64 | [823:3969](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=823-3969) | 0 | ![](previews/masthead--adfree-md-tabletv-640-799px-sectionfront.png) |
 | `AdFree / MD-TabletV (640–799px) / Obituaries` | 768×276 | [827:5573](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=827-5573) | 0 | ![](previews/masthead--adfree-md-tabletv-640-799px-obituaries.png) |
 | `AdFree / MD-TabletV (640–799px) / Home` | 768×64 | [819:1940](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=819-1940) | 0 | ![](previews/masthead--adfree-md-tabletv-640-799px-home.png) |
 | `AdFree / MD-TabletV (640–799px) / Article` | 768×64 | [824:4885](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-4885) | 0 | ![](previews/masthead--adfree-md-tabletv-640-799px-article.png) |
 | `AdFree / MD-TabletV (640–799px) / BestReviews` | 768×64 | [3903:45024](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45024) | 0 | ![](previews/masthead--adfree-md-tabletv-640-799px-bestreviews.png) |
+| `AdFree / MD-TabletV (640–799px) / Basic` | 768×64 | [4131:16738](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16738) | 0 | ![](previews/masthead--adfree-md-tabletv-640-799px-basic.png) |
 | `AdFree / SM-Mobile (≤639px · built 360px) / SectionFront` | 360×64 | [823:4068](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=823-4068) | 0 | ![](previews/masthead--adfree-sm-mobile-639px-built-360px-sectionfront.png) |
 | `AdFree / SM-Mobile (≤639px · built 360px) / Obituaries` | 360×295 | [827:5440](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=827-5440) | 0 | ![](previews/masthead--adfree-sm-mobile-639px-built-360px-obituaries.png) |
 | `AdFree / SM-Mobile (≤639px · built 360px) / Home` | 360×64 | [819:1966](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=819-1966) | 0 | ![](previews/masthead--adfree-sm-mobile-639px-built-360px-home.png) |
 | `AdFree / SM-Mobile (≤639px · built 360px) / Article` | 360×64 | [824:4909](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-4909) | 0 | ![](previews/masthead--adfree-sm-mobile-639px-built-360px-article.png) |
 | `AdFree / SM-Mobile (≤639px · built 360px) / BestReviews` | 360×64 | [3903:45304](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45304) | 0 | ![](previews/masthead--adfree-sm-mobile-639px-built-360px-bestreviews.png) |
+| `AdFree / SM-Mobile (≤639px · built 360px) / Basic` | 360×64 | [4131:16998](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16998) | 0 | ![](previews/masthead--adfree-sm-mobile-639px-built-360px-basic.png) |
 | `AdFree / XS-Fold (≤639px · built 340px) / SectionFront` | 340×64 | [823:4190](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=823-4190) | 0 | ![](previews/masthead--adfree-xs-fold-639px-built-340px-sectionfront.png) |
 | `AdFree / XS-Fold (≤639px · built 340px) / Obituaries` | 340×295 | [827:5968](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=827-5968) | 0 | ![](previews/masthead--adfree-xs-fold-639px-built-340px-obituaries.png) |
 | `AdFree / XS-Fold (≤639px · built 340px) / Home` | 340×64 | [819:1992](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=819-1992) | 0 | ![](previews/masthead--adfree-xs-fold-639px-built-340px-home.png) |
 | `AdFree / XS-Fold (≤639px · built 340px) / Article` | 340×64 | [824:4933](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-4933) | 0 | ![](previews/masthead--adfree-xs-fold-639px-built-340px-article.png) |
 | `AdFree / XS-Fold (≤639px · built 340px) / BestReviews` | 340×64 | [3903:45191](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45191) | 0 | ![](previews/masthead--adfree-xs-fold-639px-built-340px-bestreviews.png) |
+| `AdFree / XS-Fold (≤639px · built 340px) / Basic` | 340×64 | [4131:17289](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-17289) | 0 | ![](previews/masthead--adfree-xs-fold-639px-built-340px-basic.png) |
 | `Scrolled / XL-Desktop (≥1040px) / SectionFront` | 1040×64 | [822:3585](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=822-3585) | 0 | ![](previews/masthead--scrolled-xl-desktop-1040px-sectionfront.png) |
 | `Scrolled / XL-Desktop (≥1040px) / Obituaries` | 1040×145 | [456:3468](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3468) | 0 | ![](previews/masthead--scrolled-xl-desktop-1040px-obituaries.png) |
 | `Scrolled / XL-Desktop (≥1040px) / Dashboard` | 1280×64 | [456:2840](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2840) | 0 | ![](previews/masthead--scrolled-xl-desktop-1040px-dashboard.png) |
 | `Scrolled / XL-Desktop (≥1040px) / Home` | 1040×64 | [456:2776](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2776) | 1 | ![](previews/masthead--scrolled-xl-desktop-1040px-home.png) |
 | `Scrolled / XL-Desktop (≥1040px) / Article` | 1040×64 | [456:2800](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2800) | 0 | ![](previews/masthead--scrolled-xl-desktop-1040px-article.png) |
 | `Scrolled / XL-Desktop (≥1040px) / BestReviews` | 1040×64 | [3903:44784](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-44784) | 0 | ![](previews/masthead--scrolled-xl-desktop-1040px-bestreviews.png) |
+| `Scrolled / XL-Desktop (≥1040px) / Basic` | 1040×64 | [4131:16189](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16189) | 0 | ![](previews/masthead--scrolled-xl-desktop-1040px-basic.png) |
 | `Scrolled / LG-TabletH (800–1039px) / SectionFront` | 1024×64 | [823:3917](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=823-3917) | 0 | ![](previews/masthead--scrolled-lg-tableth-800-1039px-sectionfront.png) |
 | `Scrolled / LG-TabletH (800–1039px) / Obituaries` | 1024×244 | [456:3977](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3977) | 0 | ![](previews/masthead--scrolled-lg-tableth-800-1039px-obituaries.png) |
 | `Scrolled / LG-TabletH (800–1039px) / Dashboard` | 1024×64 | [456:3047](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3047) | 0 | ![](previews/masthead--scrolled-lg-tableth-800-1039px-dashboard.png) |
 | `Scrolled / LG-TabletH (800–1039px) / Home` | 1024×64 | [456:3023](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3023) | 0 | ![](previews/masthead--scrolled-lg-tableth-800-1039px-home.png) |
 | `Scrolled / LG-TabletH (800–1039px) / Article` | 1024×64 | [824:4806](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=824-4806) | 0 | ![](previews/masthead--scrolled-lg-tableth-800-1039px-article.png) |
 | `Scrolled / LG-TabletH (800–1039px) / BestReviews` | 1024×64 | [3903:44969](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-44969) | 0 | ![](previews/masthead--scrolled-lg-tableth-800-1039px-bestreviews.png) |
+| `Scrolled / LG-TabletH (800–1039px) / Basic` | 1024×64 | [4131:16502](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16502) | 0 | ![](previews/masthead--scrolled-lg-tableth-800-1039px-basic.png) |
 | `Scrolled / MD-TabletV (640–799px) / SectionFront` | 768×64 | [823:4019](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=823-4019) | 0 | ![](previews/masthead--scrolled-md-tabletv-640-799px-sectionfront.png) |
 | `Scrolled / MD-TabletV (640–799px) / Obituaries` | 768×212 | [456:3915](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3915) | 0 | ![](previews/masthead--scrolled-md-tabletv-640-799px-obituaries.png) |
 | `Scrolled / MD-TabletV (640–799px) / Dashboard` | 768×104 | [456:3177](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3177) | 0 | ![](previews/masthead--scrolled-md-tabletv-640-799px-dashboard.png) |
 | `Scrolled / MD-TabletV (640–799px) / Home` | 768×64 | [456:3129](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3129) | 0 | ![](previews/masthead--scrolled-md-tabletv-640-799px-home.png) |
 | `Scrolled / MD-TabletV (640–799px) / Article` | 768×64 | [456:2971](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-2971) | 0 | ![](previews/masthead--scrolled-md-tabletv-640-799px-article.png) |
 | `Scrolled / MD-TabletV (640–799px) / BestReviews` | 768×64 | [3903:45137](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45137) | 0 | ![](previews/masthead--scrolled-md-tabletv-640-799px-bestreviews.png) |
+| `Scrolled / MD-TabletV (640–799px) / Basic` | 768×64 | [4131:16795](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16795) | 0 | ![](previews/masthead--scrolled-md-tabletv-640-799px-basic.png) |
 | `Scrolled / SM-Mobile (≤639px · built 360px) / SectionFront` | 360×64 | [823:4092](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=823-4092) | 0 | ![](previews/masthead--scrolled-sm-mobile-639px-built-360px-sectionfront.png) |
 | `Scrolled / SM-Mobile (≤639px · built 360px) / Obituaries` | 360×215 | [456:3799](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3799) | 0 | ![](previews/masthead--scrolled-sm-mobile-639px-built-360px-obituaries.png) |
 | `Scrolled / SM-Mobile (≤639px · built 360px) / Dashboard` | 360×104 | [456:3348](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3348) | 0 | ![](previews/masthead--scrolled-sm-mobile-639px-built-360px-dashboard.png) |
 | `Scrolled / SM-Mobile (≤639px · built 360px) / Home` | 360×64 | [456:3254](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3254) | 0 | ![](previews/masthead--scrolled-sm-mobile-639px-built-360px-home.png) |
 | `Scrolled / SM-Mobile (≤639px · built 360px) / Article` | 360×64 | [456:3277](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3277) | 0 | ![](previews/masthead--scrolled-sm-mobile-639px-built-360px-article.png) |
 | `Scrolled / SM-Mobile (≤639px · built 360px) / BestReviews` | 360×64 | [3903:45418](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45418) | 0 | ![](previews/masthead--scrolled-sm-mobile-639px-built-360px-bestreviews.png) |
+| `Scrolled / SM-Mobile (≤639px · built 360px) / Basic` | 360×64 | [4131:17055](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-17055) | 0 | ![](previews/masthead--scrolled-sm-mobile-639px-built-360px-basic.png) |
 | `Scrolled / XS-Fold (≤639px · built 340px) / SectionFront` | 340×64 | [823:4167](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=823-4167) | 0 | ![](previews/masthead--scrolled-xs-fold-639px-built-340px-sectionfront.png) |
 | `Scrolled / XS-Fold (≤639px · built 340px) / Obituaries` | 340×215 | [456:3857](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3857) | 0 | ![](previews/masthead--scrolled-xs-fold-639px-built-340px-obituaries.png) |
 | `Scrolled / XS-Fold (≤639px · built 340px) / Dashboard` | 340×104 | [456:3371](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=456-3371) | 0 | ![](previews/masthead--scrolled-xs-fold-639px-built-340px-dashboard.png) |
 | `Scrolled / XS-Fold (≤639px · built 340px) / Home` | 340×64 | [736:2476](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=736-2476) | 0 | ![](previews/masthead--scrolled-xs-fold-639px-built-340px-home.png) |
 | `Scrolled / XS-Fold (≤639px · built 340px) / Article` | 340×64 | [736:1671](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=736-1671) | 0 | ![](previews/masthead--scrolled-xs-fold-639px-built-340px-article.png) |
 | `Scrolled / XS-Fold (≤639px · built 340px) / BestReviews` | 340×64 | [3903:45472](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45472) | 0 | ![](previews/masthead--scrolled-xs-fold-639px-built-340px-bestreviews.png) |
+| `Scrolled / XS-Fold (≤639px · built 340px) / Basic` | 340×64 | [4131:17346](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-17346) | 0 | ![](previews/masthead--scrolled-xs-fold-639px-built-340px-basic.png) |
 | `AdFree-Scrolled / XL-Desktop (≥1040px) / SectionFront` | 1040×64 | [3676:40813](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-40813) | 0 | ![](previews/masthead--adfree-scrolled-xl-desktop-1040px-sectionfront.png) |
 | `AdFree-Scrolled / XL-Desktop (≥1040px) / Obituaries` | 1040×145 | [3415:52128](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3415-52128) | 0 | ![](previews/masthead--adfree-scrolled-xl-desktop-1040px-obituaries.png) |
 | `AdFree-Scrolled / XL-Desktop (≥1040px) / Home` | 1040×64 | [3676:40454](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-40454) | 0 | ![](previews/masthead--adfree-scrolled-xl-desktop-1040px-home.png) |
 | `AdFree-Scrolled / XL-Desktop (≥1040px) / Article` | 1040×64 | [3676:41172](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-41172) | 0 | ![](previews/masthead--adfree-scrolled-xl-desktop-1040px-article.png) |
 | `AdFree-Scrolled / XL-Desktop (≥1040px) / BestReviews` | 1040×64 | [3903:45526](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45526) | 0 | ![](previews/masthead--adfree-scrolled-xl-desktop-1040px-bestreviews.png) |
+| `AdFree-Scrolled / XL-Desktop (≥1040px) / Basic` | 1040×64 | [4131:16261](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16261) | 0 | ![](previews/masthead--adfree-scrolled-xl-desktop-1040px-basic.png) |
 | `AdFree-Scrolled / LG-TabletH (800–1039px) / SectionFront` | 1024×64 | [3676:40895](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-40895) | 0 | ![](previews/masthead--adfree-scrolled-lg-tableth-800-1039px-sectionfront.png) |
 | `AdFree-Scrolled / LG-TabletH (800–1039px) / Obituaries` | 1024×244 | [3415:52563](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3415-52563) | 0 | ![](previews/masthead--adfree-scrolled-lg-tableth-800-1039px-obituaries.png) |
 | `AdFree-Scrolled / LG-TabletH (800–1039px) / Home` | 1024×64 | [3676:40536](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-40536) | 0 | ![](previews/masthead--adfree-scrolled-lg-tableth-800-1039px-home.png) |
 | `AdFree-Scrolled / LG-TabletH (800–1039px) / Article` | 1024×64 | [3676:41350](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-41350) | 0 | ![](previews/masthead--adfree-scrolled-lg-tableth-800-1039px-article.png) |
 | `AdFree-Scrolled / LG-TabletH (800–1039px) / BestReviews` | 1024×64 | [3903:45583](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45583) | 0 | ![](previews/masthead--adfree-scrolled-lg-tableth-800-1039px-bestreviews.png) |
+| `AdFree-Scrolled / LG-TabletH (800–1039px) / Basic` | 1024×64 | [4131:16561](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16561) | 0 | ![](previews/masthead--adfree-scrolled-lg-tableth-800-1039px-basic.png) |
 | `AdFree-Scrolled / MD-TabletV (640–799px) / SectionFront` | 768×64 | [3676:40968](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-40968) | 0 | ![](previews/masthead--adfree-scrolled-md-tabletv-640-799px-sectionfront.png) |
 | `AdFree-Scrolled / MD-TabletV (640–799px) / Obituaries` | 768×212 | [3415:52455](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3415-52455) | 0 | ![](previews/masthead--adfree-scrolled-md-tabletv-640-799px-obituaries.png) |
 | `AdFree-Scrolled / MD-TabletV (640–799px) / Home` | 768×64 | [3676:40609](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-40609) | 0 | ![](previews/masthead--adfree-scrolled-md-tabletv-640-799px-home.png) |
 | `AdFree-Scrolled / MD-TabletV (640–799px) / Article` | 768×64 | [3676:41282](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-41282) | 0 | ![](previews/masthead--adfree-scrolled-md-tabletv-640-799px-article.png) |
 | `AdFree-Scrolled / MD-TabletV (640–799px) / BestReviews` | 768×64 | [3903:45637](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45637) | 0 | ![](previews/masthead--adfree-scrolled-md-tabletv-640-799px-bestreviews.png) |
+| `AdFree-Scrolled / MD-TabletV (640–799px) / Basic` | 768×64 | [4131:16853](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-16853) | 0 | ![](previews/masthead--adfree-scrolled-md-tabletv-640-799px-basic.png) |
 | `AdFree-Scrolled / SM-Mobile (≤639px · built 360px) / SectionFront` | 360×64 | [3676:41036](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-41036) | 0 | ![](previews/masthead--adfree-scrolled-sm-mobile-639px-built-360px-sectionfront.png) |
 | `AdFree-Scrolled / SM-Mobile (≤639px · built 360px) / Obituaries` | 360×215 | [3415:52247](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3415-52247) | 0 | ![](previews/masthead--adfree-scrolled-sm-mobile-639px-built-360px-obituaries.png) |
 | `AdFree-Scrolled / SM-Mobile (≤639px · built 360px) / Home` | 360×64 | [3676:40677](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-40677) | 1 | ![](previews/masthead--adfree-scrolled-sm-mobile-639px-built-360px-home.png) |
 | `AdFree-Scrolled / SM-Mobile (≤639px · built 360px) / Article` | 360×64 | [3676:41423](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-41423) | 0 | ![](previews/masthead--adfree-scrolled-sm-mobile-639px-built-360px-article.png) |
 | `AdFree-Scrolled / SM-Mobile (≤639px · built 360px) / BestReviews` | 360×64 | [3903:45690](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45690) | 0 | ![](previews/masthead--adfree-scrolled-sm-mobile-639px-built-360px-bestreviews.png) |
+| `AdFree-Scrolled / SM-Mobile (≤639px · built 360px) / Basic` | 360×64 | [4131:17113](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-17113) | 0 | ![](previews/masthead--adfree-scrolled-sm-mobile-639px-built-360px-basic.png) |
 | `AdFree-Scrolled / XS-Fold (≤639px · built 340px) / SectionFront` | 340×64 | [3676:41104](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-41104) | 0 | ![](previews/masthead--adfree-scrolled-xs-fold-639px-built-340px-sectionfront.png) |
 | `AdFree-Scrolled / XS-Fold (≤639px · built 340px) / Obituaries` | 340×215 | [3415:52351](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3415-52351) | 0 | ![](previews/masthead--adfree-scrolled-xs-fold-639px-built-340px-obituaries.png) |
 | `AdFree-Scrolled / XS-Fold (≤639px · built 340px) / Home` | 340×64 | [3676:40745](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-40745) | 0 | ![](previews/masthead--adfree-scrolled-xs-fold-639px-built-340px-home.png) |
 | `AdFree-Scrolled / XS-Fold (≤639px · built 340px) / Article` | 340×64 | [3676:41491](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3676-41491) | 0 | ![](previews/masthead--adfree-scrolled-xs-fold-639px-built-340px-article.png) |
 | `AdFree-Scrolled / XS-Fold (≤639px · built 340px) / BestReviews` | 340×64 | [3903:45743](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3903-45743) | 0 | ![](previews/masthead--adfree-scrolled-xs-fold-639px-built-340px-bestreviews.png) |
+| `AdFree-Scrolled / XS-Fold (≤639px · built 340px) / Basic` | 340×64 | [4131:17404](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=4131-17404) | 0 | ![](previews/masthead--adfree-scrolled-xs-fold-639px-built-340px-basic.png) |
 
 ## Anatomy
 
@@ -350,7 +370,6 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.masthead-container.border-bottom-width` | 1px |
 | `masthead.base.masthead-container.border-color` | `{color.gray.300}` |
 | `masthead.base.masthead-container.border-style` | solid |
-| `masthead.base.masthead-container.gap` | 14px |
 | `masthead.base.masthead-container.height` | 64px |
 | `masthead.base.masthead-container.padding-right` | `{spacing.500}` |
 | `masthead.base.masthead-container.accountmenu.height` | 64px |
@@ -624,7 +643,6 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.base.masthead-container.weather-ad-row.weather-bug.width` | 285.78px |
 | `masthead.base.mastheadtop.background` | `{color.gray.max}` |
 | `masthead.base.mastheadtop.menus-container.background` | `{color.gray.max}` |
-| `masthead.base.mastheadtop.menus-container.gap` | 14px |
 | `masthead.base.mastheadtop.menus-container.height` | 64px |
 | `masthead.base.mastheadtop.menus-container.accountmenu-container.background` | `{color.gray.max}` |
 | `masthead.base.mastheadtop.menus-container.accountmenu-container.height` | 64px |
@@ -990,19 +1008,32 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.state-scrolled.device-xs-fold-639px-built-340px.button-frame.button.background` | `{color.theme.primary}` |
 | `masthead.state-adfree-scrolled.device-sm-mobile-639px-built-360px.button-frame.button.background` | `{color.theme.primary}` |
 | `masthead.state-adfree-scrolled.device-xs-fold-639px-built-340px.button-frame.button.background` | `{color.theme.primary}` |
-| `masthead.device-xl-desktop-1040px.masthead-container.padding-bottom` | `{spacing.100}` |
-| `masthead.device-xl-desktop-1040px.masthead-container.padding-top` | `{spacing.500}` |
+| `masthead.page-obituaries.masthead-container.gap` | 14px |
+| `masthead.page-obituaries.masthead-container.accountmenu.width` | 112px |
+| `masthead.page-sectionfront.masthead-container.gap` | 14px |
 | `masthead.page-sectionfront.masthead-container.accountmenu.width` | 112px |
 | `masthead.page-sectionfront.masthead-container.accountmenu-container.accountmenu.width` | 112px |
-| `masthead.page-home.masthead-container.accountmenu.width` | 112px |
-| `masthead.page-home.masthead-container.accountmenu-container.accountmenu.width` | 112px |
-| `masthead.page-article.masthead-container.accountmenu.width` | 112px |
-| `masthead.page-article.masthead-container.accountmenu-container.accountmenu.width` | 112px |
-| `masthead.page-bestreviews.masthead-container.accountmenu.width` | 66px |
-| `masthead.page-bestreviews.masthead-container.accountmenu-container.accountmenu.width` | 66px |
-| `masthead.page-obituaries.masthead-container.accountmenu.width` | 112px |
+| `masthead.page-sectionfront.mastheadtop.menus-container.gap` | 14px |
+| `masthead.page-dashboard.masthead-container.gap` | 14px |
 | `masthead.page-dashboard.masthead-container.accountmenu.width` | 112px |
 | `masthead.page-dashboard.masthead-container.accountmenu-container.accountmenu.width` | 112px |
+| `masthead.page-home.masthead-container.gap` | 14px |
+| `masthead.page-home.masthead-container.accountmenu.width` | 112px |
+| `masthead.page-home.masthead-container.accountmenu-container.accountmenu.width` | 112px |
+| `masthead.page-home.mastheadtop.menus-container.gap` | 14px |
+| `masthead.page-article.masthead-container.gap` | 14px |
+| `masthead.page-article.masthead-container.accountmenu.width` | 112px |
+| `masthead.page-article.masthead-container.accountmenu-container.accountmenu.width` | 112px |
+| `masthead.page-bestreviews.masthead-container.gap` | 14px |
+| `masthead.page-bestreviews.masthead-container.accountmenu.width` | 66px |
+| `masthead.page-bestreviews.masthead-container.accountmenu-container.accountmenu.width` | 66px |
+| `masthead.page-bestreviews.mastheadtop.menus-container.gap` | 14px |
+| `masthead.page-basic.masthead-container.gap` | `{spacing.200}` |
+| `masthead.page-basic.masthead-container.accountmenu.width` | 112px |
+| `masthead.page-basic.masthead-container.accountmenu-container.accountmenu.width` | 112px |
+| `masthead.page-basic.mastheadtop.menus-container.gap` | `{spacing.200}` |
+| `masthead.device-xl-desktop-1040px.masthead-container.padding-bottom` | `{spacing.100}` |
+| `masthead.device-xl-desktop-1040px.masthead-container.padding-top` | `{spacing.500}` |
 | `masthead.state-default.masthead-container.container.height` | 80px |
 | `masthead.state-default.masthead-container.container.ad-blocks.height` | 250px |
 | `masthead.state-default.masthead-container.container.ad-blocks.width` | 970px |
@@ -1077,6 +1108,12 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.device-md-tabletv-640-799px.page-bestreviews.masthead-container.logo.vector.width` | 9.8px |
 | `masthead.device-md-tabletv-640-799px.page-bestreviews.masthead-container.sectionmenu.width` | 88px |
 | `masthead.device-md-tabletv-640-799px.page-bestreviews.root.width` | 768px |
+| `masthead.device-md-tabletv-640-799px.page-basic.masthead-container.logo.height` | 29.79px |
+| `masthead.device-md-tabletv-640-799px.page-basic.masthead-container.logo.width` | 146px |
+| `masthead.device-md-tabletv-640-799px.page-basic.masthead-container.logo.vector.height` | 14.21px |
+| `masthead.device-md-tabletv-640-799px.page-basic.masthead-container.logo.vector.width` | 9.8px |
+| `masthead.device-md-tabletv-640-799px.page-basic.masthead-container.sectionmenu.width` | 88px |
+| `masthead.device-md-tabletv-640-799px.page-basic.root.width` | 768px |
 | `masthead.device-sm-mobile-639px-built-360px.page-sectionfront.masthead-container.logo.height` | 30px |
 | `masthead.device-sm-mobile-639px-built-360px.page-sectionfront.masthead-container.logo.width` | 147.03px |
 | `masthead.device-sm-mobile-639px-built-360px.page-sectionfront.masthead-container.logo.vector.height` | 14.31px |
@@ -1108,6 +1145,11 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.device-sm-mobile-639px-built-360px.page-bestreviews.masthead-container.logo.vector.height` | 14.31px |
 | `masthead.device-sm-mobile-639px-built-360px.page-bestreviews.masthead-container.logo.vector.width` | 9.87px |
 | `masthead.device-sm-mobile-639px-built-360px.page-bestreviews.masthead-container.sectionmenu.width` | 64px |
+| `masthead.device-sm-mobile-639px-built-360px.page-basic.masthead-container.logo.height` | 30px |
+| `masthead.device-sm-mobile-639px-built-360px.page-basic.masthead-container.logo.width` | 147.03px |
+| `masthead.device-sm-mobile-639px-built-360px.page-basic.masthead-container.logo.vector.height` | 14.31px |
+| `masthead.device-sm-mobile-639px-built-360px.page-basic.masthead-container.logo.vector.width` | 9.87px |
+| `masthead.device-sm-mobile-639px-built-360px.page-basic.masthead-container.sectionmenu.width` | 64px |
 | `masthead.device-xs-fold-639px-built-340px.page-sectionfront.masthead-container.logo.height` | 30px |
 | `masthead.device-xs-fold-639px-built-340px.page-sectionfront.masthead-container.logo.width` | 147.03px |
 | `masthead.device-xs-fold-639px-built-340px.page-sectionfront.masthead-container.logo.vector.height` | 14.31px |
@@ -1144,6 +1186,12 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.device-xs-fold-639px-built-340px.page-bestreviews.masthead-container.logo.vector.width` | 9.87px |
 | `masthead.device-xs-fold-639px-built-340px.page-bestreviews.masthead-container.sectionmenu.width` | 64px |
 | `masthead.device-xs-fold-639px-built-340px.page-bestreviews.root.width` | 340px |
+| `masthead.device-xs-fold-639px-built-340px.page-basic.masthead-container.logo.height` | 30px |
+| `masthead.device-xs-fold-639px-built-340px.page-basic.masthead-container.logo.width` | 147.03px |
+| `masthead.device-xs-fold-639px-built-340px.page-basic.masthead-container.logo.vector.height` | 14.31px |
+| `masthead.device-xs-fold-639px-built-340px.page-basic.masthead-container.logo.vector.width` | 9.87px |
+| `masthead.device-xs-fold-639px-built-340px.page-basic.masthead-container.sectionmenu.width` | 64px |
+| `masthead.device-xs-fold-639px-built-340px.page-basic.root.width` | 340px |
 | `masthead.device-xl-desktop-1040px.page-article.masthead-container.logo.height` | 36px |
 | `masthead.device-xl-desktop-1040px.page-article.masthead-container.logo.width` | 176.43px |
 | `masthead.device-xl-desktop-1040px.page-article.masthead-container.logo.vector.height` | 17.17px |
@@ -1160,26 +1208,31 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.device-lg-tableth-800-1039px.page-article.root.width` | 1024px |
 | `masthead.device-lg-tableth-800-1039px.page-bestreviews.masthead-container.sectionmenu.width` | 300px |
 | `masthead.device-lg-tableth-800-1039px.page-bestreviews.root.width` | 1024px |
+| `masthead.device-lg-tableth-800-1039px.page-basic.masthead-container.sectionmenu.width` | 300px |
+| `masthead.device-lg-tableth-800-1039px.page-basic.root.width` | 1024px |
 | `masthead.device-xl-desktop-1040px.page-dashboard.masthead-container.sectionmenu.width` | 300px |
 | `masthead.device-xl-desktop-1040px.page-dashboard.root.width` | 1280px |
 | `masthead.device-lg-tableth-800-1039px.page-obituaries.masthead-container.sectionmenu.width` | 300px |
 | `masthead.device-lg-tableth-800-1039px.page-obituaries.root.width` | 1024px |
 | `masthead.device-md-tabletv-640-799px.page-obituaries.masthead-container.sectionmenu.width` | 88px |
 | `masthead.device-md-tabletv-640-799px.page-obituaries.root.width` | 768px |
+| `masthead.state-default.page-basic.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 291px |
+| `masthead.state-adfree.page-basic.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 112px |
 | `masthead.state-scrolled.page-sectionfront.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 291px |
 | `masthead.state-scrolled.page-home.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 291px |
 | `masthead.state-scrolled.page-bestreviews.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 253px |
+| `masthead.state-scrolled.page-basic.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 291px |
 | `masthead.state-adfree-scrolled.page-sectionfront.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 112px |
 | `masthead.state-adfree-scrolled.page-home.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 112px |
 | `masthead.state-adfree-scrolled.page-bestreviews.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 66px |
+| `masthead.state-adfree-scrolled.page-basic.mastheadtop.menus-container.accountmenu-container.accountmenu.width` | 112px |
 | `masthead.device-xl-desktop-1040px.page-sectionfront.root.width` | 1040px |
 | `masthead.device-xl-desktop-1040px.page-obituaries.root.width` | 1040px |
 | `masthead.device-xl-desktop-1040px.page-home.root.width` | 1040px |
 | `masthead.device-xl-desktop-1040px.page-bestreviews.root.width` | 1040px |
+| `masthead.device-xl-desktop-1040px.page-basic.root.width` | 1040px |
 
 ## Behavior and breakpoints
-
-- **Page = Basic** (Karl, 2026-12-24 / 28; "Basic" is a working name and may be renamed): the masthead for single-use pages (account flows, checkout, maintenance and the like). One row, 64px, at every width and in every State: All Sections (the menu icon below 1040px), the newspaper logo in the middle, the account menu (Subscribe / Log In or the avatar), Search. No Top Nav, Trending bar, Weather Bug (it stays in the push nav) or ads, ever. Default and AdFree have no shadow (top of the page); Scrolled and AdFree-Scrolled keep the masthead shadow. Gaps on the 4 / 8 grid (the menu row's 14px and the account buttons' 15px → 16), text 133%. 20 variants, built 2026-12-28 from the Home Scrolled / AdFree-Scrolled variants; this export's variant table and previews are refreshed at the next Masthead export.
 
 | Device | Viewport | Built at |
 |---|---|---|
@@ -1201,6 +1254,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 - **Obituaries title:** centered horizontally and vertically in its row at every width (Karl, 2026-10-30). At 1040px and up it's styled as the Section Front name: Noto Serif Bold 40, line height 100%, `color/theme/primary` (production's obituaries pages use the same `.section-header`, 40px / 40px, on all 6 review sites; Karl, 2026-11-25). Below 1040px it's 26px (`font/size/26`), also line height 100% (production 1.6em = 25.6px / 1em at 320–1039px). Section Front, Article and BestReviews have no section name below 1040px: production hides the name row (`.nav-primary-middle`) there on all 6 review sites; only obituaries keep it. Ads show wherever ads are expected: in Default, Sponsorship 1 300x50 sits to the right of the title at 800px and up and in its own centered row under the title below 800px; AdFree hides it.
 - **Skip to content** (Karl, 2026-12-01; WCAG 2.4.1): the masthead's first focusable element on every page and state is the Skip Link, a link to the page's main content (`#content` by default, as production on the 6 review sites). It's visually hidden until it has keyboard focus, then shows at the top left of the full masthead, over it (the "Skip link focused" property shows it). It lives at the top of the page, never on the scrolled bar: focusing it while the bar is pinned scrolls back to the top, as production. Following it moves focus to the main content.
 - **Section name link** (Karl, 2026-12-01): on Article (as production's `.section-header` link on the 6 review sites) and BestReviews sub-sections, the section name can link to its section front, in the name's own color and type, with no underline and no hover change (as production). A Section Front's own name stays plain text; it's a paragraph, not a heading (production's is an `h1`), because pages supply their own H1.
+- **Page = Basic** (Karl, 2026-12-24 / 28; "Basic" is a working name and may be renamed): the masthead for single-use pages (account flows, checkout, maintenance and the like). One row, 64px, at every width and in every State: All Sections (the menu icon below 1040px), the newspaper logo in the middle, the account menu (Subscribe / Log In or the avatar), Search. No Top Nav, Trending bar, Weather Bug (it stays in the push nav) or ads, ever. Default and AdFree have no shadow (top of the page); Scrolled and AdFree-Scrolled keep `shadow/masthead`. Gaps on the 4 / 8 grid (the menu row's 14px and the account buttons' 15px → 16), text 133%.
 
 ## Accessibility
 
@@ -1214,7 +1268,7 @@ Scope: instances in the Figma file **WordPress Elements** only (other files that
 
 Placed on pages: Menus and Parts ×51, Homepage ×6, Article Page ×4, Section Front ×2.
 
-**Built from:** SectionMenu ×110, AccountMenu ×108, Icons ×40, Ad Blocks ×35, Weather Bug ×14, Top Nav ×8, Trending Bar ×8, NavMenu ×6, SocialButtons ×2
+**Built from:** SectionMenu ×130, AccountMenu ×128, Icons ×40, Ad Blocks ×35, Weather Bug ×14, Top Nav ×8, Trending Bar ×8, NavMenu ×6, SocialButtons ×2
 Icon variants: `search` ×20, `equalizer2` ×20.
 
 ## Production
@@ -1234,7 +1288,7 @@ WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / 
 9. The search bar's own shadow (production 0 3px 3px, 25%) hasn't been checked.
 10. Production's skip link (`a.sr-only`) sits outside `#page`, so it shows the theme's default primary instead of the site's on Denver Post (#007580, site #8E1024), Orlando Sentinel (#3F51B5, site #1776C4) and The Morning Call (#BC3B10, site #014B78); its padding is 10 / 30px and its type Helvetica 19.2px (design-vs-production 9.5).
 11. Skip link keyboard behavior in production (focus doesn't move, no scroll padding for the pinned bar, the jump lands on the Top Leaderboard ad): design-vs-production 9.6.
-12. **Values not bound to a token** (literal in the component tokens): `base` button-frame.button border-radius = 5px; `base` button-frame.powered-by-container gap = 2px; `base` button-frame.search-container.search-field gap = 8px; `base` container.button-frame.button border-radius = 5px; `base` container.container.container.search-field border-radius = 3px; `base` container.container.container.search-field gap = 8px; `base` masthead-container gap = 14px; `base` masthead-container.container gap = 14px; `base` masthead-container.header gap = 14px; `base` masthead-container.masthead-container gap = 14px; `base` masthead-container.mastheadtop.menus-container gap = 14px; `base` masthead-container.menus-container gap = 14px; and 17 more.
+12. **Values not bound to a token** (literal in the component tokens): `base` button-frame.button border-radius = 5px; `base` button-frame.powered-by-container gap = 2px; `base` button-frame.search-container.search-field gap = 8px; `base` container.button-frame.button border-radius = 5px; `base` container.container.container.search-field border-radius = 3px; `base` container.container.container.search-field gap = 8px; `page-obituaries` masthead-container gap = 14px; `page-sectionfront` masthead-container gap = 14px; `page-dashboard` masthead-container gap = 14px; `page-home` masthead-container gap = 14px; `page-article` masthead-container gap = 14px; `page-bestreviews` masthead-container gap = 14px; and 24 more.
 
 ## Files
 
@@ -1242,4 +1296,4 @@ WordPress themes header (`.nav-wrapper-primary`, headroom.js `.headroom--top` / 
 - `masthead.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-04 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-28 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
