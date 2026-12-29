@@ -54,6 +54,11 @@ Also:
 - Typos are fixed wherever they're found on in-scope pages.
 - **Templates:** there's no template yet. One goal of the project is to compare all the pages and arrive at one template, or as few as possible.
 
+## Review frames (Karl, 2026-12-29)
+
+- Labels above the screen mockups (a set's title, each row's label) are **white**, so they read on Figma's dark canvas.
+- A screen with a modal, or a short page whose point is at the top (a message above the content), is shown as **one viewport**: Fold 340 × 882, Desktop 1280 × 960, clipped. Long screens show the whole page.
+
 ## Stand-alone links (Karl, 2026-12-28)
 
 - A stand-alone Button Linkstyle on a single-use page ("Manage A Different Account", "Return To Homepage", "Resend Email (3:21)") **hugs its text** and is **centered by its container**; never set it to Fill. Button Linkstyle's no-icon label is right-aligned so it stays right-aligned in Reader Dashboard v2.0, where many instances fill their row and sit on the right: the library component doesn't change.
