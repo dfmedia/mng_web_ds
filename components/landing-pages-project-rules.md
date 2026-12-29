@@ -94,3 +94,7 @@ Also:
 ## Type (2026-12-24)
 
 - Type for these pages comes from the design system. **The Blocks type set** (styles, line heights, and the rule that line heights are ratios, not on the 4 / 8 grid) lives in one place: `tokens/typography/blocks-type-set.md`. This project applies it; questions and gaps go into that file's "Open questions", and only a MNGWebDesignSystem session changes the set.
+
+## Page names (Karl, 2026-12-29)
+
+- When we change a page in Single Use Landing Pages, its date changes to that day (`Name | YYYY.MM.DD`), as we go.
