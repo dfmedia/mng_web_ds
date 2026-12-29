@@ -17,8 +17,9 @@ Two main-library changes for the Activate Subscription screens in Single Use Lan
   - Take it off its proposal page and onto the page where approved components live. Follow how the library names and orders its other finished component pages.
   - Remove "(proposal)" from the page name and remove any DRAFT COMPONENT label.
   - Check the spec, Dev Mode description and Gherkin against the four styles.
-  - Karl publishes the main library.
-- **After the publish:**
+- **Already published** (status doc, 2026-12-21: main library published and accepted; WordPress Elements' 32 eyebrows and the Custom Checkout Page's 110 use the library Eyebrow). So this is the page clean-up above, not a new publish of the component. Karl publishes once more only if the page move or doc changes need it.
+- **WordPress Elements** (`b1iZxkFwtAYq9rElmnCAzd`; Karl, 2026-12-29): the Eyebrow lives in the main library, and WordPress Elements' designs use it from there. Check that every eyebrow in WordPress Elements (kickers above headlines, gray bands, card labels) is an instance of the library Eyebrow with the right Style, and swap any hand-drawn or detached copy for it. Section Title stays its own component in WordPress Elements. List what you swapped in the status doc.
+- **After the page move:**
   - Re-export Eyebrow (`components/core/eyebrow/`).
   - Update the status doc.
   - Republish the Claude design system only if something in it changed.
