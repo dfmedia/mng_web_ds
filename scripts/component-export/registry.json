@@ -279,7 +279,7 @@
         "**Label:** Noto Sans Bold 15 (`font/size/15`), line height 24px, `color/gray/200`. Hugs its text. The custom checkout Offer Card (\"Offer Summary\").",
         "**Contrast (WCAG AA):** Kicker 10 and 12 `color/theme/primary` on white, 4.75:1 at lowest (orlandosentinel.com); Band 16.04:1; Label 6.57:1 on white.",
         "**Spacing:** 8px (`spacing/100`) between a kicker and its headline in For You cards and rows; 4px (`spacing/050`) in the featured story.",
-        "**Used in:** 1Col Article Card, Horizontal Thumbnail Card and Zone 1 Lead Article Card (`Style=For You`), as an exposed instance; WordPress assemblies use it from the main library."
+        "**Used in:** Blocks Card, Blocks Article Row and Blocks Lead Article Card (WordPress Elements; Kicker 10), as an exposed instance from the main library; the custom checkout (Label)."
       ],
       "breakpoints": null,
       "knownIssues": [

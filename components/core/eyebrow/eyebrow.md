@@ -9,7 +9,7 @@ component_key: fb3ab227bb1ff5589510dd812812b65061ad2aa5
 variants: 4
 tokens: eyebrow.tokens.json
 skeleton: eyebrow.html
-exported: 2026-12-21
+exported: 2026-12-29
 ---
 
 # Eyebrow
@@ -18,7 +18,7 @@ exported: 2026-12-21
 
 ## Figma
 
-- File: **MNG Web Design System** (`jFHYqhZbJjvWQmDI4myCsd`), page **Eyebrow (proposal) | 2026.12.21**
+- File: **MNG Web Design System** (`jFHYqhZbJjvWQmDI4myCsd`), page **Eyebrow | 2026.12.29**
 - Component set: [`Eyebrow` · 7977:33886](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7977-33886) · key `fb3ab227bb1ff5589510dd812812b65061ad2aa5`
 - Documentation frame: [Eyebrow Container](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7977-33849) · overview: [previews/eyebrow--documentation.png](previews/eyebrow--documentation.png)
 
@@ -36,10 +36,10 @@ exported: 2026-12-21
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `Kicker 10` | 135×13 | [7977:33855](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7977-33855) | 0 | ![](previews/eyebrow--kicker-10.png) |
+| `Kicker 10` | 135×13 | [7977:33855](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7977-33855) | 2 | ![](previews/eyebrow--kicker-10.png) |
 | `Kicker 12` | 161×13 | [7977:33880](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7977-33880) | 1 | ![](previews/eyebrow--kicker-12.png) |
 | `Band` | 308×24 | [7977:33882](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7977-33882) | 1 | ![](previews/eyebrow--band.png) |
-| `Label` | 202×24 | [7977:33884](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7977-33884) | 5 | ![](previews/eyebrow--label.png) |
+| `Label` | 202×24 | [7977:33884](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7977-33884) | 1 | ![](previews/eyebrow--label.png) |
 
 ## Anatomy
 
@@ -86,7 +86,7 @@ No Breakpoint property: one size at every width.
 - **Label:** Noto Sans Bold 15 (`font/size/15`), line height 24px, `color/gray/200`. Hugs its text. The custom checkout Offer Card ("Offer Summary").
 - **Contrast (WCAG AA):** Kicker 10 and 12 `color/theme/primary` on white, 4.75:1 at lowest (orlandosentinel.com); Band 16.04:1; Label 6.57:1 on white.
 - **Spacing:** 8px (`spacing/100`) between a kicker and its headline in For You cards and rows; 4px (`spacing/050`) in the featured story.
-- **Used in:** 1Col Article Card, Horizontal Thumbnail Card and Zone 1 Lead Article Card (`Style=For You`), as an exposed instance; WordPress assemblies use it from the main library.
+- **Used in:** Blocks Card, Blocks Article Row and Blocks Lead Article Card (WordPress Elements; Kicker 10), as an exposed instance from the main library; the custom checkout (Label).
 
 ## Accessibility
 
@@ -96,9 +96,8 @@ No Breakpoint property: one size at every width.
 
 ## Where it is used
 
-Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **7**.
+Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **5**.
 
-Inside components: Offer Card (proposal) ×4.
 
 **Built from:** no nested components.
 
@@ -116,4 +115,4 @@ No production selector recorded yet. Production gaps go in `design-vs-production
 - `eyebrow.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-21 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-29 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
