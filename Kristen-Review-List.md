@@ -11,7 +11,7 @@ Figma files: MNG Web Design System (main library) `jFHYqhZbJjvWQmDI4myCsd` · Wo
 
 ## Typography and naming
 
-- [ ] **2. The Eyebrow's four styles** ([main library, 7977:33886](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7977-33886)). Article Section Kicker moved to the main library as the Eyebrow (Karl, 2026-12-21) with Style = Kicker 10 (default; the old kicker), Kicker 12 (her 12px BestReviews size, 12.5px line height), Band (the gray band label on Single Use Landing Pages) and Label (15px, `color/gray/200`; made for the checkout's "Offer Summary").
+- [ ] **2. The Eyebrow's four styles** ([main library, 7977:33886](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7977-33886)). Article Section Kicker moved to the main library as the Eyebrow (Karl, 2026-12-21) with Style = Kicker 10 (default; the old kicker), Kicker 12 (her 12px BestReviews size, 12.5px line height), Band (the gray band label on Single Use Landing Pages) and Label (15px, `color/gray/200`; made for the checkout's "Offer Summary"). Karl approved it as final on 2026-12-29.
   **Question:** are these the right four, with the right names and sizes? Is Label an Eyebrow, or something else?
 - [ ] **3. Section Title's Case option** ([WordPress Elements, 3333:42278](https://www.figma.com/design/b1iZxkFwtAYq9rElmnCAzd/?node-id=3333-42278)). New variant Case = All Caps (default, what production shows) | Title Case (shown as typed), plus a Title text property (Karl, 2026-12-21).
   **Question:** when should each case be used? Does Title Case keep small words lowercase ("Baby, Kids, and Toys"), or capitalize every word as the BestReviews menus do?
