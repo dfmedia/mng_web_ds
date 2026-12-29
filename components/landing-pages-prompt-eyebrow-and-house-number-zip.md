@@ -24,8 +24,7 @@ Two main-library changes for the Activate Subscription screens in Single Use Lan
   - Update the status doc.
   - Republish the Claude design system only if something in it changed.
 - **Why it matters for the landing pages:** Single Use Landing Pages (`5slzjnFAnyGRi0UXS8xbIW`) couldn't import the Eyebrow (`importComponentSetByKeyAsync` timed out). Its Activate Subscription screens use copied gray bands, "SUBSCRIPTION DETAILS" and "DIGITAL LOGIN", until Eyebrow Style = Band can be placed there.
-  - After Karl publishes, check that the set imports into that file by its key.
-  - If the import still hangs, close and relaunch the Desktop Bridge plugin first (the 2026-10-02 note in the status doc).
+  - Check that the set imports into that file by its key. It's published, so if the import hangs, close and relaunch the Desktop Bridge plugin first (the 2026-10-02 note in the status doc). If it still won't import, find out why (for example, the library isn't enabled in that file) and tell Karl.
 
 ## 2. Form Field Assembly / Zip + Street #: house number only
 
