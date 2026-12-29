@@ -329,3 +329,4 @@ Token value changes, new official breakpoints and changes to this standard go on
 
 - Renaming, moving or deleting one of these files, or changing a token's `$type` (for example a font weight going from a number to a reference to a string token, or a line height gaining a unit), stops the CRUX import until CRUX updates its maps. Say so in the commit or pull request title.
 - CRUX doesn't read `dist/`, `figma-exports/`, `tokens/colors/` or `mng.resolver.json`.
+- **Weekly change list** (Karl, 2026-12-29): every Monday morning Seth (CRUX) gets a Slack summary of the week's changes and adds in the Claude design system, with the renames of files and token paths above. Rules: `CLAUDE.md`, Exports, "Weekly update to Seth".
