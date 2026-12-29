@@ -12,6 +12,7 @@
 
 ## Next: flow format for every set (Karl, 2026-12-29)
 
+- **Built 2026-12-29, waiting for Karl's review:** Activate Subscription v3 page, section "Activate Subscription · flow on the Single-Use Page template" (`2931:56429`). Main flow 1 Introduction → 2 Create a digital login → 3 Verify the email address → 4 Find the print subscription → 7 Confirm the details → 8 Done (yellow arrows, green into Done); edge cases right of step 4: 5 Not found (High message) and 6 Not found again (High message with Customer Service details), red arrows, then a yellow arrow back to 7 when found. Yellow notes: the three ways in (email link → 1, paywall → 2, Reader Dashboard → 4), "Or log in" skipping 2 and 3, and the checkout exit. Every screen: template, Basic masthead, Fold 340 beside Desktop 1280, white label. Content copied from DigiSubActivation (`2852:32732`); copy unchanged.
 - Activate Subscription v3 rebuilt on the template **as a flow** in the Custom Checkout Page's format (`2ATKWXpviAmbYUhREEq2Mc`, `11497:14657`): the screens (Mobile and Desktop) in place of flowchart shapes, joined by arrows: yellow, red for errors, green for confirmations. Karl approved the v3 step chart ("one flow, three ways in") on 2026-12-29.
 - Then, once every set is approved and redrawn on the template, the other pages in this file (Maintenance, Newsletter Management, Update Payment Method) get the same flow format (Karl, 2026-12-29).
 
