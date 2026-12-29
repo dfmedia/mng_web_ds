@@ -127,8 +127,8 @@ function Modal(props) {
         }, content),
       scrolling && sc.size ? h('span', { className: 'mngds-modal__indicator', 'aria-hidden': 'true', style: { top: sc.top + 'px', height: sc.size + 'px' } }) : null),
     hasFooter ? h('div', { className: cx('mngds-modal__footer', footerShadow && 'mngds-modal__footer--shadow') }, footerItems) : null,
-    /* Close: Button In-Line Close in the card's top-right corner, inside the card; last in the Tab order. */
-    h(ButtonInLineClose, { className: 'mngds-modal__close', label: props.closeLabel || 'Close', onClick: props.onClose }));
+    /* Close: Button Close in the card's top-right corner, inside the card; last in the Tab order. */
+    h(ButtonClose, { className: 'mngds-modal__close', label: props.closeLabel || 'Close', onClick: props.onClose }));
 
   var used = ['device', 'scroll', 'body', 'inline', 'open', 'offsetTop', 'title', 'showIcon', 'iconName', 'text', 'children', 'actions',
     'showLinkAbove', 'showButton', 'showLinkBelow', 'linkAboveLabel', 'buttonLabel', 'linkBelowLabel', 'onLinkAbove', 'onButton', 'onLinkBelow',

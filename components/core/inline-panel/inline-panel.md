@@ -51,7 +51,7 @@ Default variant `Desktop` (hidden layers marked):
     - **Title row** `FRAME`: 496×27, horizontal, gap 0, padding 0/16/0/0, fill×hug
       - **Title** `TEXT`: 480×27, fill×hug, "Panel Title", Noto Sans Bold 20px
     - **Content** `INSTANCE`: 496×120, vertical, gap 0, padding 0/0/0/0, fill×fixed, instance of InLine Panel content (placeholder) ()
-  - **Close** `INSTANCE`: 40×40, horizontal, gap 8, padding 0/0/0/0, hug×hug, absolute, instance of Button In-Line Close (State=Default)
+  - **Close** `INSTANCE`: 40×40, horizontal, gap 8, padding 0/0/0/0, hug×hug, absolute, instance of Button Close (State=Default)
 
 ## Component tokens
 
@@ -94,7 +94,7 @@ From `inline-panel.tokens.json`. References point at system tokens (`tokens/core
 Size = Desktop / Mobile changes padding and gaps only; width fills the container.
 
 - **Panel:** `color/gray/max` with a 1px `color/gray/500` border, `radius/utility`; contents padding 24 / 16 (Desktop / Mobile), gap 16 / 8.
-- **Title:** Noto Sans Bold 20 (`font/size/20`), `color/gray/min`; Show title; close (Button In-Line Close) pinned top-right with Show close.
+- **Title:** Noto Sans Bold 20 (`font/size/20`), `color/gray/min`; Show title; close (Button Close) pinned top-right with Show close.
 - **Content:** an instance-swap slot (`Content`), default InLine Panel content (placeholder); swap in the form or list.
 
 ## Accessibility
@@ -108,7 +108,7 @@ Size = Desktop / Mobile changes padding and gaps only; width fills the container
 Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **0**.
 
 
-**Built from:** InLine Panel content (placeholder) ×2, Button In-Line Close ×2
+**Built from:** InLine Panel content (placeholder) ×2, Button Close ×2
 
 ## Production
 

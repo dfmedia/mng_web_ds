@@ -162,20 +162,12 @@
      "component": "ButtonAction"
     },
     {
-     "name": "Button Modal Close",
-     "where": "Buttons, 5335:16196",
-     "status": "In system",
-     "note": "Called \"Pop-Up Modal Close\" in older files.",
-     "updated": "2026-11-10",
-     "component": "ButtonModalClose"
-    },
-    {
-     "name": "Button In-Line Close",
+     "name": "Button Close",
      "where": "Buttons, 5335:16200",
      "status": "In system",
-     "note": "Called \"In-Line Close\" in older files.",
-     "updated": "2026-12-23",
-     "component": "ButtonInLineClose"
+     "note": "Called \"Button In-Line Close\" until 2026-12-29. The only close button: Button Modal Close was removed the same day.",
+     "updated": "2026-12-29",
+     "component": "ButtonClose"
     },
     {
      "name": "Spinner",

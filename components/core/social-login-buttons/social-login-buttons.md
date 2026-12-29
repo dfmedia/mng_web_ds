@@ -100,4 +100,4 @@ Embedded Login design (main library page "Embedded Login", and the Embedded Logi
 
 ## Alignment
 
-**Center buttons in their container** (Karl, 2026-12-24), whether the button hugs its label or fills (Width = Fill): a lone button sits in the middle of its column, and a row or stack of buttons is centered as a group. In code: the container centers its buttons (`display: flex; justify-content: center` for a row, `align-items: center` for a stack). Exception: the close buttons (Button Modal Close, Button In-Line Close) stay pinned to their corner.
+**Center buttons in their container** (Karl, 2026-12-24), whether the button hugs its label or fills (Width = Fill): a lone button sits in the middle of its column, and a row or stack of buttons is centered as a group. In code: the container centers its buttons (`display: flex; justify-content: center` for a row, `align-items: center` for a stack). Exception: the close buttons (Button Modal Close, Button Close) stay pinned to their corner.

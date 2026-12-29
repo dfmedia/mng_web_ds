@@ -30,7 +30,7 @@ function MessageBox(props) {
         h(ButtonPrimary, { label: btn.label, href: btn.href, onClick: btn.onClick, loading: btn.loading, disabled: btn.disabled }),
         link && link.label ? h(ButtonLinkstyle, { className: 'mngds-message-box__link', label: link.label, href: link.href, onClick: link.onClick,
           target: link.target, disabled: link.disabled }) : null) : null),
-    showClose ? h(ButtonInLineClose, { className: 'mngds-message-box__close', label: props.closeLabel || 'Dismiss message', onClick: props.onClose }) : null);
+    showClose ? h(ButtonClose, { className: 'mngds-message-box__close', label: props.closeLabel || 'Dismiss message', onClick: props.onClose }) : null);
   return h('div', Object.assign(rest(props, ['priority', 'placement', 'size', 'messageStyle', 'showIcon', 'icon', 'showClose', 'onClose', 'closeLabel',
       'title', 'titleAs', 'message', 'children', 'details', 'messageIcon', 'button', 'link', 'announce', 'className']), {
       className: cx('mngds-message-box', 'mngds-message-box--' + slug(priority), 'mngds-message-box--' + slug(placement),

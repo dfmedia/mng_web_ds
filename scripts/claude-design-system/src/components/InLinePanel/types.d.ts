@@ -6,7 +6,7 @@ export interface InLinePanelProps extends Omit<React.HTMLAttributes<HTMLElement>
   /** Heading element for the title. Default 'h2'. */
   titleAs?: string;
   showTitle?: boolean;
-  /** Show close: Button In-Line Close at the top-right; closes without saving. */
+  /** Show close: Button Close at the top-right; closes without saving. */
   onClose?: (e: React.MouseEvent) => void;
   showClose?: boolean;
   closeLabel?: string;

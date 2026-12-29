@@ -3,7 +3,7 @@
 - **Spacing** (matches today's InLineMessage): padding Header Desktop and Page Desktop 24, Header Mobile, Page Mobile and Menu 16, Modal 8; title to message Page Desktop 16, the rest 8; text to button Header, Menu and Page Desktop 16, Page Mobile and Modal 8. Header Desktop puts text and button in a row; every other variant stacks them and centers the button.
 - **Title:** Noto Sans Bold 16 / 22. The 16px icon sits in a 16 × 22 box, 8px before the title, row top-aligned, so it stays on the first line when the title wraps. Colors on `gray/600`: High `color/feedback/high-error` 4.64:1, Low `color/feedback/medium` 4.51:1, Neutral and Confirmation `color/gray/min` 16.0:1. Confirmation's green (`color/feedback/low-success`, 4.35:1) is on its icon only (icons need 3:1).
 - **Message:** Noto Sans Regular 16 (Modal Mobile 14), `color/gray/min` (16.0:1). Italic only when the reader can't act and has to wait. Links: `color/theme/primary-dark` with its 1px underline (4.77:1 or more on `gray/600` in every theme; `primary` is 4.13:1 on Orlando Sentinel). Production still uses `primary` there: design-vs-production 41.1.
-- **Close:** Button In-Line Close (40 × 40) pinned to the top-right corner; the title row keeps room for it (40px less the padding: 16 / 24 / 32) only when it shows.
+- **Close:** Button Close (40 × 40) pinned to the top-right corner; the title row keeps room for it (40px less the padding: 16 / 24 / 32) only when it shows.
 - **Details:** a slot under the message (customer-service hours, a payment mark, app-store badges and a QR code). Which kind-of-device content shows is decided by each message's own rule, not by a variant.
 - The Embedded Login error banners are this component (High, Modal, Mobile); `ErrorBanner` here draws them with it. The old Figma Error banner set was deleted 2026-12-23; every screen uses the Message box directly.
 - The old InLineMessage (2776:2) moved to Reader Dashboard v2.0 (2026-12-21) and its instances move to the Message box, InLine Panel and Status Notice (status open item 6). `InLineMessageDashSubsNonSub` was retired on 2026-12-23 (Karl): it is the Message box, Low, Page. Its old name still works (`MessageBoxDashSubsNonSub` maps the old props: `device`, `description`, `buttonLabel`, `linkLabel` …) so the For You prototype keeps working.
@@ -40,7 +40,7 @@ Feature: Message box
       And focus stays where it was
 
   Rule: The reader can close a message that shows the close button
-    # Button In-Line Close: aria-label "Close", 40 x 40
+    # Button Close: aria-label "Close", 40 x 40
 
     Scenario: The reader closes the message
       Given the message shows the close button

@@ -1,9 +1,9 @@
 The close (X) button of modals, in-line panels, alerts and toggletips (Modal; ModalsCenter from 2026-11-10 until it was replaced; InLineMessage, Toggletip Content=Text). Consumer supplies `onClick` and, when "Close" is not specific enough, a `label`. It renders a `<button>` (the 40px hit area); the icon is decorative and the `label` is its accessible name.
 
 ```js
-const { ButtonInLineClose } = window.mng_web_design_system;
-h(ButtonInLineClose, { onClick: dismiss })
-h(ButtonInLineClose, { label: 'Dismiss message', onClick: dismiss })
+const { ButtonClose } = window.mng_web_design_system;
+h(ButtonClose, { onClick: dismiss })
+h(ButtonClose, { label: 'Dismiss message', onClick: dismiss })
 ```
 
 | Prop | Values | Default |

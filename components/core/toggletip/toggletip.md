@@ -73,7 +73,7 @@ Default variant `Center / Text / Top` (hidden layers marked):
   - **Box** `FRAME`: 275×80, horizontal, gap 0, padding 0/0/0/0, fill×hug
     - **Text Container** `FRAME`: 233×78, vertical, gap 0, padding 12/12/12/12, fill×hug
       - **Text** `TEXT`: 209×54, fill×hug, "For You picks stories from what you’ve r", Noto Sans Regular 13px
-    - **Close** `INSTANCE`: 40×40, horizontal, gap 8, padding 0/0/0/0, hug×hug, instance of Button In-Line Close (State=Default)
+    - **Close** `INSTANCE`: 40×40, horizontal, gap 8, padding 0/0/0/0, hug×hug, instance of Button Close (State=Default)
   - **Caret row** `FRAME`: 275×6, horizontal, gap 0, padding 0/0/0/0, fill×hug
     - **Caret** `FRAME`: 12×6, fixed×fixed
       - **Caret Border** `VECTOR`: 12×6, fixed×fixed
@@ -139,7 +139,7 @@ From `toggletip.tokens.json`. References point at system tokens (`tokens/core/`,
 No Breakpoint property: one size at every width.
 
 - **Box:** `color/gray/max`, 1px `color/gray/300` inside border, `radius/sm` (4px), `shadow/lg`.
-- **Content=Text:** 275px wide by default (resize for wider; the For You callout is 520); text Noto Sans Regular 13 (`font/size/13`), `color/gray/100` (11.56:1 on white); 12px (`spacing/150`) around the text; Button In-Line Close (40×40) at the top right when Show Close is on (default). Never holds links or buttons.
+- **Content=Text:** 275px wide by default (resize for wider; the For You callout is 520); text Noto Sans Regular 13 (`font/size/13`), `color/gray/100` (11.56:1 on white); 12px (`spacing/150`) around the text; Button Close (40×40) at the top right when Show Close is on (default). Never holds links or buttons.
 - **Content=Actions** (was the Popover): the Actions slot holds buttons or links in a row, 8px (`spacing/100`) apart; 8px (`spacing/100`) padding on every side; the box hugs its content; no close button. Never holds a long explanation.
 - **Caret:** 12×6 with a 1px `color/gray/300` edge, drawn over the box so the outline follows the point. Placement sets its side: Top (below the box), Bottom (above), Left (on the box's right), Right (on the box's left). Caret Center, or Start / End 16px (`spacing/200`) in from the corner on Top and Bottom, 12px (`spacing/150`) on Left and Right.
 - **Placement:** 8px (`spacing/100`) from the trigger to the caret tip (4px for the For You tab callout); flips to the other side when there isn't room; the box stays inside the page and the caret moves to Start or End to stay at the trigger.
@@ -157,7 +157,7 @@ No Breakpoint property: one size at every width.
 Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **4**.
 
 
-**Built from:** Button In-Line Close ×12
+**Built from:** Button Close ×12
 
 ## Production
 

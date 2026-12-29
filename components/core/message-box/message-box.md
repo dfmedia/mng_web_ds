@@ -111,7 +111,7 @@ Default variant `Regular / Header / Neutral / Desktop` (hidden layers marked):
       - **Actions** `FRAME`: 149×40, vertical, gap 8, padding 0/0/0/0, hug×hug
         - **Button** `INSTANCE`: 149×40, vertical, gap 8, padding 0/8/0/8, hug×hug, instance of Button Primary (Icon=None, State=Default, Breakpoint=Desktop)
         - **Link** `INSTANCE`: 64×38, horizontal, gap 8, padding 8/8/8/8, hug×hug, instance of Button Linkstyle (Icon=None, Style=1 Row, State=Default), **hidden**
-    - **Close** `INSTANCE`: 40×40, horizontal, gap 8, padding 0/0/0/0, hug×hug, absolute, instance of Button In-Line Close (State=Default), **hidden**
+    - **Close** `INSTANCE`: 40×40, horizontal, gap 8, padding 0/0/0/0, hug×hug, absolute, instance of Button Close (State=Default), **hidden**
 
 ## Component tokens
 
@@ -213,7 +213,7 @@ Size = Desktop / Mobile changes padding and gaps only (Header Desktop also puts 
 - **Title:** Noto Sans Bold 16 / 22. Icon 16px in a 16 × 22 box, 8px before the title, row top-aligned (first-line rule). Colors: High `color/feedback/high-error` (4.64:1 on gray/600), Low `color/feedback/medium` (4.51:1), Neutral and Confirmation `color/gray/min` (16.0:1). Confirmation's green is on its icon only (`color/feedback/low-success` is 4.35:1).
 - **Icons:** Neutral info2 (gray/min), Confirmation checkmark3 (low-success), Low notification2 (medium), High yield-filled (high-error).
 - **Message:** Noto Sans Regular 16 (Modal Mobile 14), `color/gray/min`. Message style = Italic only when the reader can't act and just has to wait ("No shares remain … replenish on [next month] 1st."); Regular when they can act. Links in the message: `color/theme/primary-dark`, underlined (links on gray containers).
-- **Optional parts:** Show message icon (32px icon beside the message, 8px apart), Show details (Details slot under the message for extra content such as customer-service hours, app-store badges or a QR code), Show button (Button Primary, hugging its label), Show close (Button In-Line Close 40 × 40 pinned top-right; the title row keeps room for it only when it's on).
+- **Optional parts:** Show message icon (32px icon beside the message, 8px apart), Show details (Details slot under the message for extra content such as customer-service hours, app-store badges or a QR code), Show button (Button Primary, hugging its label), Show close (Button Close 40 × 40 pinned top-right; the title row keeps room for it only when it's on).
 - **Announced:** a message that appears after something the reader did is announced once (High `role="alert"`, others `role="status"`); focus stays where it was. Messages already on the page when it loads aren't announced.
 - **Second action (2026-12-10, Karl):** Show link (off by default) adds a Button Linkstyle (Icon=None, 1 Row; e.g. "Log In") 8px (`spacing/100`) under the Button Primary; both are centered in an Actions stack at both sizes, as in ModalsCenter's CTA. Its label is `color/theme/primary-dark` (links on gray/600). It shows only with Show button.
 
