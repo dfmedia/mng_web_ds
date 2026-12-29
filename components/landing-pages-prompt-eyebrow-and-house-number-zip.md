@@ -1,6 +1,6 @@
 # Prompt for the MNGWebDesignSystem project: finalize the Eyebrow, fix the House Number + Zip assembly
 
-**Done 2026-12-29** (see the status doc; waiting for Karl's publish and the set's name). Written 2026-12-29 in the Single Use Landing Pages project (Karl). Paste everything below the line into a new conversation in the MNGWebDesignSystem project.
+**Done 2026-12-29** (see the status doc; the set is now Form Field Assembly / House Number + Zip; waiting for Karl's publish). Written 2026-12-29 in the Single Use Landing Pages project (Karl). Paste everything below the line into a new conversation in the MNGWebDesignSystem project.
 
 ---
 
