@@ -11,7 +11,7 @@ Review every in-scope page and component in the two Figma files below, bring the
 | Role | File | fileKey | Access in this project |
 |---|---|---|---|
 | Work file | Single Use Landing Pages | `5slzjnFAnyGRi0UXS8xbIW` | write (in-scope pages only) |
-| Work file | Email Options for Non-Registered Users | `CvIMbKFlZ68vEGaBRzQ3g6` | write (in-scope pages only) |
+| Reference file | Email Options for Non-Registered Users | `CvIMbKFlZ68vEGaBRzQ3g6` | read; Email Opt-Out Page v2 stays there as the earlier version (Karl, 2026-12-29) |
 | Library | MNG Web Design System (main library) | `jFHYqhZbJjvWQmDI4myCsd` | read-only until a component is approved for building |
 | Library | WordPress Elements | `b1iZxkFwtAYq9rElmnCAzd` | read-only |
 | Library | Reader Dashboard v2.0 | `PhXogWaQcnNSnQqxyRu4b2` | read-only until a component is approved for building or refinement |
@@ -23,7 +23,7 @@ Review every in-scope page and component in the two Figma files below, bring the
 ## Scope (Karl, 2026-12-14)
 
 - **Single Use Landing Pages: every page is in scope.** Activate Subscription (2026.08.12) is mined for useful pieces while v2 is refined into **Activate Subscription v3**.
-- **Email Options for Non-Registered Users: only Email Opt-Out Page | 2026.06.04 (E1) is in scope.** The file owns the opt-out page. Its refined copy is made there, and the "pause your emails" idea from Enhanced Unsubscribe Page | 2026.02.23 can be brought into it. Nothing else in that file is touched. Its other pages' old `InLineMessage` instances are handled by the `InLineMessage` migration, not this project.
+- **The opt-out page is rebuilt in Single Use Landing Pages** (Karl, 2026-12-29: "instead of doing this work on the email opt-out page, version 2, let's move [it] to the single-use landing page file, or just rebuild it there"): page **Email Opt-Out v3**. Email Options for Non-Registered Users keeps Email Opt-Out Page v2 as the earlier version and isn't edited. *Before 2026-12-29:* **Email Options for Non-Registered Users: only Email Opt-Out Page | 2026.06.04 (E1) is in scope.** The file owns the opt-out page. Its refined copy is made there, and the "pause your emails" idea from Enhanced Unsubscribe Page | 2026.02.23 can be brought into it. Nothing else in that file is touched. Its other pages' old `InLineMessage` instances are handled by the `InLineMessage` migration, not this project.
 - The Single Use Landing Pages Overview links to the opt-out page instead of carrying its own copy of the flow.
 - Out-of-scope pages aren't edited, audited or reported on.
 - **No live-site checks for now** (Karl, 2026-12-14): these pages aren't in production yet. Specific components can still be checked when it helps.
