@@ -49,7 +49,7 @@ Component: Tab Nav (`tab-nav`) with Tab Nav Item (`tab-nav-item`). It follows th
 
 ## 2. Welcome to For You modal (first visit)
 
-Component: ModalsCenter (`modals-center`), with Button Primary "Got it" and Button In-Line Close (`in-line-close`) inside the card's top-right corner, flush with its top and right edges (design of 2026-11-10; it was Button Modal Close centered on the corner).
+Component: ModalsCenter (`modals-center`), with Button Primary "Got it" and Button Close (`button-close`) inside the card's top-right corner, flush with its top and right edges (design of 2026-11-10; it was Button Modal Close centered on the corner).
 
 **Markup:**
 - `role="dialog"`, `aria-modal="true"`

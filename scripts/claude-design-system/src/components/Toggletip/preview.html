@@ -40,7 +40,7 @@
       h('table', { className: 'demo-table' },
         h('thead', null, h('tr', null, h('th', null, ''), h('th', null, 'Content=Text'), h('th', null, 'Content=Actions (was the Popover)'))),
         h('tbody', null, diff.map(function (d, i) { return h('tr', { key: i, className: d[3] ? 'hl' : null }, h('td', null, h('b', null, d[0])), h('td', null, d[1]), h('td', null, d[2])); })))),
-    h(I.SpecimenSection, { title: 'Content=Text · Placement × Caret', note: 'Text (Noto Sans 13, gray/100) and Button In-Line Close (Show Close); 275px by default.' },
+    h(I.SpecimenSection, { title: 'Content=Text · Placement × Caret', note: 'Text (Noto Sans 13, gray/100) and Button Close (Show Close); 275px by default.' },
       h(I.Specimen, { items: row('Text') })),
     h(I.SpecimenSection, { title: 'Content=Actions · Placement × Caret', note: 'The Actions slot: buttons or links in a row, 8px apart; the box hugs them.' },
       h(I.Specimen, { items: row('Actions') })),

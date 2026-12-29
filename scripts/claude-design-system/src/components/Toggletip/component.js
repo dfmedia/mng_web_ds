@@ -85,7 +85,7 @@ function Toggletip(props) {
     : h('div', { className: 'mngds-toggletip__box', style: boxStyle },
         h('div', { className: 'mngds-toggletip__text-container' },
           h('p', { className: 'mngds-toggletip__text' }, props.text != null ? props.text : props.children != null ? props.children : 'For You picks stories from what you’ve read on this site in the last 14 days.')),
-        showClose ? h(ButtonInLineClose, { className: 'mngds-toggletip__close', label: props.closeLabel || 'Close',
+        showClose ? h(ButtonClose, { className: 'mngds-toggletip__close', label: props.closeLabel || 'Close',
           onClick: function (e) { if (props.onClose) props.onClose(e); if (trigger) setOpen(false, true); } }) : null);
 
   var used = ['content', 'placement', 'caret', 'text', 'width', 'showClose', 'closeLabel', 'onClose', 'trigger', 'open', 'defaultOpen', 'onOpenChange', 'flip', 'id', 'anchored', 'className', 'children', 'onKeyDown', 'role'];

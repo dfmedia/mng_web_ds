@@ -1,26 +1,26 @@
 ---
-name: In-Line Close
-slug: in-line-close
+name: Close
+slug: button-close
 layer: core
 figma_file: jFHYqhZbJjvWQmDI4myCsd
-figma_set: "Button In-Line Close"
+figma_set: "Button Close"
 figma_node: "5335:16200"
 component_key: f0d7dc9ffa766ef6e54c1d46416a37d1405acaa6
 variants: 5
-tokens: in-line-close.tokens.json
-skeleton: in-line-close.html
-exported: 2026-12-23
+tokens: button-close.tokens.json
+skeleton: button-close.html
+exported: 2026-12-29
 ---
 
-# In-Line Close
+# Close
 
 > Close (X) button for in-line panels, alerts and modals (InLineMessage, ModalsOffset, ModalsCenter since 2026-11-10). Bare 12px icon in a 40px hit area at rest; the 28px `Box` gets a white fill and 1px near-black border on Hover/Pressed.
 
 ## Figma
 
 - File: **MNG Web Design System** (`jFHYqhZbJjvWQmDI4myCsd`), page **Buttons | 2026.09.30**
-- Component set: [`Button In-Line Close` · 5335:16200](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5335-16200) · key `f0d7dc9ffa766ef6e54c1d46416a37d1405acaa6`
-- Documentation frame: [In-Line Close — Documentation](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7078-7975) · overview: [previews/in-line-close--documentation.png](previews/in-line-close--documentation.png)
+- Component set: [`Button Close` · 5335:16200](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5335-16200) · key `f0d7dc9ffa766ef6e54c1d46416a37d1405acaa6`
+- Documentation frame: [Close — Documentation](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7078-7975) · overview: [previews/button-close--documentation.png](previews/button-close--documentation.png)
 
 ## Properties
 
@@ -32,11 +32,11 @@ exported: 2026-12-23
 
 | Variant | Size | Node | Instances | Preview |
 |---|---|---|---|---|
-| `Default` | 40×40 | [5335:16197](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5335-16197) | 217 | ![](previews/in-line-close--default.png) |
-| `Hover` | 40×40 | [5335:16198](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5335-16198) | 2 | ![](previews/in-line-close--hover.png) |
-| `Pressed` | 40×40 | [7078:7697](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7078-7697) | 1 | ![](previews/in-line-close--pressed.png) |
-| `InFocus` | 40×40 | [5335:16199](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5335-16199) | 1 | ![](previews/in-line-close--infocus.png) |
-| `Disabled` | 40×40 | [7682:25701](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7682-25701) | 0 | ![](previews/in-line-close--disabled.png) |
+| `Default` | 40×40 | [5335:16197](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5335-16197) | 365 | ![](previews/button-close--default.png) |
+| `Hover` | 40×40 | [5335:16198](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5335-16198) | 2 | ![](previews/button-close--hover.png) |
+| `Pressed` | 40×40 | [7078:7697](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7078-7697) | 1 | ![](previews/button-close--pressed.png) |
+| `InFocus` | 40×40 | [5335:16199](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=5335-16199) | 1 | ![](previews/button-close--infocus.png) |
+| `Disabled` | 40×40 | [7682:25701](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7682-25701) | 0 | ![](previews/button-close--disabled.png) |
 
 ## Anatomy
 
@@ -57,33 +57,33 @@ InFocus variant `InFocus`:
 
 ## Component tokens
 
-From `in-line-close.tokens.json`. References point at system tokens (`tokens/core/`, `tokens/themes/`); the CSS variable is `--mng-` + the token path. A literal value means the Figma layer isn't bound to a token.
+From `button-close.tokens.json`. References point at system tokens (`tokens/core/`, `tokens/themes/`); the CSS variable is `--mng-` + the token path. A literal value means the Figma layer isn't bound to a token.
 
 | Token | Value |
 |---|---|
-| `in-line-close.base.button.border-radius` | 40px |
-| `in-line-close.base.button.height` | 40px |
-| `in-line-close.base.button.width` | 40px |
-| `in-line-close.base.button.box.background` | `{color.gray.max}` |
-| `in-line-close.base.button.box.border-color` | `{color.gray.min}` |
-| `in-line-close.base.button.box.border-radius` | `{radius.sm}` |
-| `in-line-close.base.button.box.border-style` | solid |
-| `in-line-close.base.button.box.border-width` | 1px |
-| `in-line-close.base.button.box.padding-bottom` | `{spacing.100}` |
-| `in-line-close.base.button.box.padding-left` | `{spacing.100}` |
-| `in-line-close.base.button.box.padding-right` | `{spacing.100}` |
-| `in-line-close.base.button.box.padding-top` | `{spacing.100}` |
-| `in-line-close.base.button.box.icon.height` | 12px |
-| `in-line-close.base.button.box.icon.width` | 12px |
-| `in-line-close.state-default.button.box.icon.icon-color` | `{color.gray.min}` |
-| `in-line-close.state-hover.button.box.icon.icon-color` | `{color.gray.min}` |
-| `in-line-close.state-pressed.button.box.icon.icon-color` | `{color.gray.min}` |
-| `in-line-close.state-infocus.button.box.icon.icon-color` | `{color.gray.min}` |
-| `in-line-close.state-infocus.focus-ring.border-color` | `{color.gray.black}` |
-| `in-line-close.state-infocus.focus-ring.border-radius` | `{radius.sm}` |
-| `in-line-close.state-infocus.focus-ring.border-style` | solid |
-| `in-line-close.state-infocus.focus-ring.border-width` | 2px |
-| `in-line-close.state-disabled.button.box.icon.icon-color` | `{color.gray.400}` |
+| `button-close.base.button.border-radius` | 40px |
+| `button-close.base.button.height` | 40px |
+| `button-close.base.button.width` | 40px |
+| `button-close.base.button.box.background` | `{color.gray.max}` |
+| `button-close.base.button.box.border-color` | `{color.gray.min}` |
+| `button-close.base.button.box.border-radius` | `{radius.sm}` |
+| `button-close.base.button.box.border-style` | solid |
+| `button-close.base.button.box.border-width` | 1px |
+| `button-close.base.button.box.padding-bottom` | `{spacing.100}` |
+| `button-close.base.button.box.padding-left` | `{spacing.100}` |
+| `button-close.base.button.box.padding-right` | `{spacing.100}` |
+| `button-close.base.button.box.padding-top` | `{spacing.100}` |
+| `button-close.base.button.box.icon.height` | 12px |
+| `button-close.base.button.box.icon.width` | 12px |
+| `button-close.state-default.button.box.icon.icon-color` | `{color.gray.min}` |
+| `button-close.state-hover.button.box.icon.icon-color` | `{color.gray.min}` |
+| `button-close.state-pressed.button.box.icon.icon-color` | `{color.gray.min}` |
+| `button-close.state-infocus.button.box.icon.icon-color` | `{color.gray.min}` |
+| `button-close.state-infocus.focus-ring.border-color` | `{color.gray.black}` |
+| `button-close.state-infocus.focus-ring.border-radius` | `{radius.sm}` |
+| `button-close.state-infocus.focus-ring.border-style` | solid |
+| `button-close.state-infocus.focus-ring.border-width` | 2px |
+| `button-close.state-disabled.button.box.icon.icon-color` | `{color.gray.400}` |
 
 ## Behavior and breakpoints
 
@@ -103,11 +103,11 @@ No Breakpoint property: one size at every width.
 
 ## Where it is used
 
-Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **221**.
+Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **369**.
 
-Inside components: InLineMessage ×59, Message box ×42, Toggletip ×24, Modal ×17, Tooltip ×8, Status Notice ×8, ModalsCenter (OLD, don’t use) ×7, ModalsCenter ×6, Header STICKY ×3, InLine Panel ×2.
-Placed on pages: In-Line Content Containers | 2026.01.02 ×18, Modal Panels | 2026.11.10 ×17, Buttons | 2026.09.30 ×2.
-3 instances are nested inside other instances.
+Inside components: InLineMessage ×59, Message box ×42, Modal ×32, Toggletip ×24, Login Panel ×12, ModalsCenter (OLD, don’t use) ×11, Status Notice ×8, Tooltip ×8, ModalsCenter ×6, Body ×5, ReaderDash Tempates ×5, Header STICKY ×3, InLine Panel ×2, Page Body Templates ×1.
+Placed on pages: Modal Panels | 2026.11.10 ×48, Embedded Login | 2026.11.20 ×31, In-Line Content Containers | 2026.01.02 ×18, Alerts and Icons ×11, Tooltips | 2026.10.23 ×3, Form Fields | 2026.12.22 ×1.
+34 instances are nested inside other instances.
 
 **Built from:** Icons ×5
 Icon variants: `close` ×5.
@@ -123,8 +123,8 @@ No production selector recorded yet. Production gaps go in `design-vs-production
 
 ## Files
 
-- `in-line-close.tokens.json`: component tokens (DTCG 2025.10).
-- `in-line-close.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
+- `button-close.tokens.json`: component tokens (DTCG 2025.10).
+- `button-close.html`: HTML/CSS skeleton of every variant, using the `dist/` CSS variables (open it in a browser).
 - `previews/`: PNG of every variant @2x and the documentation frame.
 
-*Generated 2026-12-23 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*
+*Generated 2026-12-29 by `scripts/component-export/export.py` (EXPORT-STANDARD.md section 7). Edit the text in `scripts/component-export/registry.json`, not here.*

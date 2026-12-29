@@ -220,29 +220,8 @@
       "production": null
     },
     {
-      "slug": "pop-up-modal-close",
-      "name": "Pop-Up Modal Close",
-      "group": "buttons",
-      "layer": "core",
-      "order": 6,
-      "file": "jFHYqhZbJjvWQmDI4myCsd",
-      "node": "5335:16196",
-      "documentationFrame": "7078:7807",
-      "description": "Circular 32px close (X) button. Light-gray circle at rest, white on Hover/Pressed; InFocus keeps the Default look and adds the ring. No longer used on ModalsCenter: since 2026-11-10 modals use In-Line Close inside the card's corner (Karl).",
-      "rules": [
-        "Single size at every breakpoint (32×32 in every state). No Breakpoint property.",
-        "Was the ModalsCenter close button, centered on the card's top-right corner, until 2026-11-10; modals now use In-Line Close inside the corner (Karl).",
-        "**Focus ring:** InFocus adds one `Focus Ring` frame, absolutely positioned 1px outside the element, with a 2px OUTSIDE stroke bound to `color/gray/black`. It draws outside the component and never changes its size or moves anything inside or around it (the 32px circle reads as 38px with the ring). In CSS: `outline: 2px solid var(--mng-color-gray-black); outline-offset: 1px;` or an absolutely positioned pseudo-element; never a border or padding change."
-      ],
-      "breakpoints": null,
-      "knownIssues": [
-        "**Margin not specified** (open spec gap, per the Figma Specifications column)."
-      ],
-      "production": null
-    },
-    {
-      "slug": "in-line-close",
-      "name": "In-Line Close",
+      "slug": "button-close",
+      "name": "Close",
       "group": "buttons",
       "layer": "core",
       "order": 7,
@@ -772,7 +751,7 @@
       "description": "A small box with a caret beside its trigger (Karl, 2026-12-14; replaces the Tooltip and the Popover, both deleted). Content=Text explains something (an info button, the first-time “New” callout): text and a close button; focus stays on the trigger. Content=Actions offers a few actions (the share bar's More button): an Actions slot of buttons or links; focus moves into the box. Placement = Top, Bottom, Left, Right; Caret = Center, Start, End.",
       "rules": [
         "**Box:** `color/gray/max`, 1px `color/gray/300` inside border, `radius/sm` (4px), `shadow/lg`.",
-        "**Content=Text:** 275px wide by default (resize for wider; the For You callout is 520); text Noto Sans Regular 13 (`font/size/13`), `color/gray/100` (11.56:1 on white); 12px (`spacing/150`) around the text; Button In-Line Close (40×40) at the top right when Show Close is on (default). Never holds links or buttons.",
+        "**Content=Text:** 275px wide by default (resize for wider; the For You callout is 520); text Noto Sans Regular 13 (`font/size/13`), `color/gray/100` (11.56:1 on white); 12px (`spacing/150`) around the text; Button Close (40×40) at the top right when Show Close is on (default). Never holds links or buttons.",
         "**Content=Actions** (was the Popover): the Actions slot holds buttons or links in a row, 8px (`spacing/100`) apart; 8px (`spacing/100`) padding on every side; the box hugs its content; no close button. Never holds a long explanation.",
         "**Caret:** 12×6 with a 1px `color/gray/300` edge, drawn over the box so the outline follows the point. Placement sets its side: Top (below the box), Bottom (above), Left (on the box's right), Right (on the box's left). Caret Center, or Start / End 16px (`spacing/200`) in from the corner on Top and Bottom, 12px (`spacing/150`) on Left and Right.",
         "**Placement:** 8px (`spacing/100`) from the trigger to the caret tip (4px for the For You tab callout); flips to the other side when there isn't room; the box stays inside the page and the caret moves to Start or End to stay at the trigger.",
@@ -800,7 +779,7 @@
         "**Height:** hugs the content up to the screen less 24px top and bottom; then the card fills that height and only the body scrolls.",
         "**Card:** `color/gray/max`, 1px `color/gray/400` outline (inside), `radius/lg` (8px), `shadow/lg`. Overlay: `color/surface/overlay` (black 33%) over the page.",
         "**Header** (sticky): padding 16px (`spacing/200`) top and bottom, 24px (`spacing/300`) left; on the right a 40px close space (`spacing/500`) and 16px (`spacing/200`) padding, so the title and subtitle wrap before the close; icon box one text line tall (20 × 28, 16px icon centered; Show icon, Icon), 8px (`spacing/100`) to the text; title Noto Sans Bold 20 / 28 (`font/size/20`); optional subtitle (Show subtitle, Subtitle) Noto Sans Regular 16 / 24 (`font/size/16`); both `color/gray/min`.",
-        "**Close:** Button In-Line Close (40×40 target) in the card's top-right corner, inside the card. Its accessible name is \"Close\". It must stay inside the card: no part of the button or its focus ring sits outside it (Karl, 2026-12-23).",
+        "**Close:** Button Close (40×40 target) in the card's top-right corner, inside the card. Its accessible name is \"Close\". It must stay inside the card: no part of the button or its focus ring sits outside it (Karl, 2026-12-23).",
         "**Body:** padding 16px top and bottom, 24px each side; 16px between its contents; Noto Sans Regular 16 / 24, `color/gray/min`. Body = Panel: the content sits in the InLine Panel look (1px `color/gray/500`, `radius/utility`, 16px padding). Optional Message box (Show message: Priority=High, Placement=Modal, matching Size) first in the body, for errors and warnings (replaces the old InLineMessage ModalError); optional Form Field (Show form field, matching Size) after the text, filling the body width.",
         "**Footer** (sticky): padding 16px top, 24px each side and bottom; 8px between items, centered: Link above (Button Linkstyle, off by default), Button Primary, Link below (Button Linkstyle). The order is the design's: links can come before or after the button, and a modal can have links only (Karl, 2026-12-14).",
         "**Sticky shadows:** `shadow/sticky` (0 0 8px 0, black 25%) on the header once the body has scrolled, and on the footer while content is cut off below. No lines between the header, body and footer.",
@@ -2260,7 +2239,7 @@
       "rules": [
         "**Size:** 324px wide, 64px tall; compact mode (visible area under 560px) 48px, logo row only.",
         "**Look:** `color/gray/max` background, no line under it (Karl, 2026-12-14), top corners 8px (`radius/lg`), bottom 0px. **Shadow** = Off (default) / On: `shadow/sticky` (0 0 8, black 25%) only once the body has scrolled, so content is cut off above (Karl, 2026-12-14). The panel has its own shadow (Karl, 2026-12-08).",
-        "**Layout:** 16px top and bottom (compact mode 8px), 32px left and right in the component; the logo (`Logo Container`, the site logo, 32px tall) is centered across the header; the close button (Button In-Line Close, 40×40) sits at the right.",
+        "**Layout:** 16px top and bottom (compact mode 8px), 32px left and right in the component; the logo (`Logo Container`, the site logo, 32px tall) is centered across the header; the close button (Button Close, 40×40) sits at the right.",
         "**Behavior:** stays in place while the body scrolls; shrinks to 48px when the keyboard opens and the visible area is under 560px, and returns to 64px when it closes."
       ],
       "breakpoints": "The panel is 324px wide in every placement (screens narrower than 340px: screen width minus 16px), so this part is the same at every breakpoint; Login Panel places the panel per device.",
@@ -2481,7 +2460,7 @@
         "**Title:** Noto Sans Bold 16 / 22. Icon 16px in a 16 × 22 box, 8px before the title, row top-aligned (first-line rule). Colors: High `color/feedback/high-error` (4.64:1 on gray/600), Low `color/feedback/medium` (4.51:1), Neutral and Confirmation `color/gray/min` (16.0:1). Confirmation's green is on its icon only (`color/feedback/low-success` is 4.35:1).",
         "**Icons:** Neutral info2 (gray/min), Confirmation checkmark3 (low-success), Low notification2 (medium), High yield-filled (high-error).",
         "**Message:** Noto Sans Regular 16 (Modal Mobile 14), `color/gray/min`. Message style = Italic only when the reader can't act and just has to wait (\"No shares remain … replenish on [next month] 1st.\"); Regular when they can act. Links in the message: `color/theme/primary-dark`, underlined (links on gray containers).",
-        "**Optional parts:** Show message icon (32px icon beside the message, 8px apart), Show details (Details slot under the message for extra content such as customer-service hours, app-store badges or a QR code), Show button (Button Primary, hugging its label), Show close (Button In-Line Close 40 × 40 pinned top-right; the title row keeps room for it only when it's on).",
+        "**Optional parts:** Show message icon (32px icon beside the message, 8px apart), Show details (Details slot under the message for extra content such as customer-service hours, app-store badges or a QR code), Show button (Button Primary, hugging its label), Show close (Button Close 40 × 40 pinned top-right; the title row keeps room for it only when it's on).",
         "**Announced:** a message that appears after something the reader did is announced once (High `role=\"alert\"`, others `role=\"status\"`); focus stays where it was. Messages already on the page when it loads aren't announced.",
         "**Second action (2026-12-10, Karl):** Show link (off by default) adds a Button Linkstyle (Icon=None, 1 Row; e.g. \"Log In\") 8px (`spacing/100`) under the Button Primary; both are centered in an Actions stack at both sizes, as in ModalsCenter's CTA. Its label is `color/theme/primary-dark` (links on gray/600). It shows only with Show button."
       ],
@@ -2504,7 +2483,7 @@
       "description": "A bordered white panel that holds a form or a list (the 7 old InLineMessage form panels): title, optional close, and a Content slot. Size = Desktop / Mobile. New 2026-12-09 (Karl).",
       "rules": [
         "**Panel:** `color/gray/max` with a 1px `color/gray/500` border, `radius/utility`; contents padding 24 / 16 (Desktop / Mobile), gap 16 / 8.",
-        "**Title:** Noto Sans Bold 20 (`font/size/20`), `color/gray/min`; Show title; close (Button In-Line Close) pinned top-right with Show close.",
+        "**Title:** Noto Sans Bold 20 (`font/size/20`), `color/gray/min`; Show title; close (Button Close) pinned top-right with Show close.",
         "**Content:** an instance-swap slot (`Content`), default InLine Panel content (placeholder); swap in the form or list."
       ],
       "breakpoints": "Size = Desktop / Mobile changes padding and gaps only; width fills the container.",
@@ -2526,7 +2505,7 @@
       "rules": [
         "**Panel:** `color/gray/600`, `radius/utility`, `shadow/lg`; padding 8px (`spacing/100`) top and bottom, 48px each side so the centered title never runs under the close; 56px tall.",
         "**Title:** Noto Sans Bold 16 / 22, centered; icon 16px in a 16 × 22 box, 8px before it. Colors and icons as the Message box: Neutral gray/min + info2, Confirmation gray/min + checkmark3 (low-success), Low feedback/medium + notification2, High feedback/high-error + yield-filled.",
-        "**Close:** Button In-Line Close (40 × 40), 8px from the right edge.",
+        "**Close:** Button Close (40 × 40), 8px from the right edge.",
         "**Position:** fixed at the bottom of the screen, centered, 40px (`spacing/500`) above the bottom edge (plus the safe area), or 40px above the Mobile Adhesion ad when it shows. Fills the content column up to 878px; on narrow screens the screen less 16px each side.",
         "**Timer:** shows for max(6 s, 5 s + 50 ms × characters in the title); pauses while the pointer or focus is on it; fades out in 200ms (no fade with reduced motion).",
         "**Announced:** `role=\"status\"` (`aria-live=\"polite\"`); focus stays where it was."

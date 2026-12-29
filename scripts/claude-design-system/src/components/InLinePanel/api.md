@@ -12,5 +12,5 @@ h(InLinePanel, { size: 'Mobile', title: 'Update Card', onClose: cancel }, h(CcDe
 | `size` | `'Desktop'`, `'Mobile'`: padding 24 / 16, title to content 16 / 8 (Tablet uses Desktop, Fold uses Mobile) | `'Desktop'` |
 | `title`, `titleAs` | the title (`false` hides it) and its heading element | `'Panel Title'`, `'h2'` |
 | children | the Content slot | |
-| `onClose`, `closeLabel` | shows Button In-Line Close; the panel closes without saving, and focus goes back to the control that opened it | none, `'Close'` |
+| `onClose`, `closeLabel` | shows Button Close; the panel closes without saving, and focus goes back to the control that opened it | none, `'Close'` |
 | `autoFocus` | move focus to the title when the panel opens (do this when the reader opens it) | `false` |

@@ -24,5 +24,5 @@ h(MessageBox, { priority: 'High', placement: 'Modal', size: 'Mobile', announce: 
 | `details` | extra content under the message | none |
 | `button` | `{ label, href, onClick, loading, disabled }`: a Button Primary | none |
 | `link` | `{ label, href, onClick, target, disabled }`: a Button Linkstyle 8px under the button, both centered, label `color/theme/primary-dark` (Figma Show link). Needs `button`; hidden without a label | none |
-| `onClose`, `closeLabel` | shows Button In-Line Close at the top-right | none, `'Dismiss message'` |
+| `onClose`, `closeLabel` | shows Button Close at the top-right | none, `'Dismiss message'` |
 | `announce` | it appeared after something the reader did: `role="alert"` (High) or `role="status"` | `false` |

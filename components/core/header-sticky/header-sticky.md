@@ -60,7 +60,7 @@ Default variant `Off` (hidden layers marked):
       - **Vector** `VECTOR`: 13.31×14.73, fixed×fixed
       - **Vector** `VECTOR`: 21.27×15, fixed×fixed
       - **Vector** `VECTOR`: 10.53×15.26, fixed×fixed
-  - **Button In-Line Close** `INSTANCE`: 40×40, horizontal, gap 8, padding 0/0/0/0, hug×hug, absolute, instance of Button In-Line Close (State=Default)
+  - **Button Close** `INSTANCE`: 40×40, horizontal, gap 8, padding 0/0/0/0, hug×hug, absolute, instance of Button Close (State=Default)
 
 ## Component tokens
 
@@ -68,8 +68,8 @@ From `header-sticky.tokens.json`. References point at system tokens (`tokens/cor
 
 | Token | Value |
 |---|---|
-| `header-sticky.base.button-in-line-close.height` | 40px |
-| `header-sticky.base.button-in-line-close.width` | 40px |
+| `header-sticky.base.button-button-close.height` | 40px |
+| `header-sticky.base.button-button-close.width` | 40px |
 | `header-sticky.base.logo-container.logo.width` | 156.83px |
 | `header-sticky.base.logo-container.logo.vector.background` | `{color.gray.min}` |
 | `header-sticky.base.logo-container.logo.vector.height` | 15.26px |
@@ -88,7 +88,7 @@ The panel is 324px wide in every placement (screens narrower than 340px: screen 
 
 - **Size:** 324px wide, 64px tall; compact mode (visible area under 560px) 48px, logo row only.
 - **Look:** `color/gray/max` background, no line under it (Karl, 2026-12-14), top corners 8px (`radius/lg`), bottom 0px. **Shadow** = Off (default) / On: `shadow/sticky` (0 0 8, black 25%) only once the body has scrolled, so content is cut off above (Karl, 2026-12-14). The panel has its own shadow (Karl, 2026-12-08).
-- **Layout:** 16px top and bottom (compact mode 8px), 32px left and right in the component; the logo (`Logo Container`, the site logo, 32px tall) is centered across the header; the close button (Button In-Line Close, 40×40) sits at the right.
+- **Layout:** 16px top and bottom (compact mode 8px), 32px left and right in the component; the logo (`Logo Container`, the site logo, 32px tall) is centered across the header; the close button (Button Close, 40×40) sits at the right.
 - **Behavior:** stays in place while the body scrolls; shrinks to 48px when the keyboard opens and the visible area is under 560px, and returns to 64px when it closes.
 
 ## Accessibility
@@ -106,7 +106,7 @@ Scope: instances in the Figma file **MNG Web Design System** only (other files t
 Inside components: Login Panel ×12.
 Placed on pages: Embedded Login | 2026.11.20 ×16.
 
-**Built from:** Button In-Line Close ×2
+**Built from:** Button Close ×2
 
 ## Production
 

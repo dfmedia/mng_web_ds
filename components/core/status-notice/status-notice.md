@@ -52,7 +52,7 @@ Default variant `Neutral` (hidden layers marked):
     - **Icon box** `FRAME`: 16×22, horizontal, gap 0, padding 0/0/0/0, fixed×fixed
       - **Icon** `INSTANCE`: 16×16, horizontal, gap 8, padding 0/0/0/0, fixed×fixed, instance of Icons (Name=info2)
     - **Title** `TEXT`: 89×22, hug×hug, "Status title", Noto Sans Bold 16px
-  - **Close** `INSTANCE`: 40×40, horizontal, gap 8, padding 0/0/0/0, hug×hug, absolute, instance of Button In-Line Close (State=Default)
+  - **Close** `INSTANCE`: 40×40, horizontal, gap 8, padding 0/0/0/0, hug×hug, absolute, instance of Button Close (State=Default)
 
 ## Component tokens
 
@@ -94,7 +94,7 @@ No Size variant: only the width changes (column up to 878px; screen less 32px on
 
 - **Panel:** `color/gray/600`, `radius/utility`, `shadow/lg`; padding 8px (`spacing/100`) top and bottom, 48px each side so the centered title never runs under the close; 56px tall.
 - **Title:** Noto Sans Bold 16 / 22, centered; icon 16px in a 16 × 22 box, 8px before it. Colors and icons as the Message box: Neutral gray/min + info2, Confirmation gray/min + checkmark3 (low-success), Low feedback/medium + notification2, High feedback/high-error + yield-filled.
-- **Close:** Button In-Line Close (40 × 40), 8px from the right edge.
+- **Close:** Button Close (40 × 40), 8px from the right edge.
 - **Position:** fixed at the bottom of the screen, centered, 40px (`spacing/500`) above the bottom edge (plus the safe area), or 40px above the Mobile Adhesion ad when it shows. Fills the content column up to 878px; on narrow screens the screen less 16px each side.
 - **Timer:** shows for max(6 s, 5 s + 50 ms × characters in the title); pauses while the pointer or focus is on it; fades out in 200ms (no fade with reduced motion).
 - **Announced:** `role="status"` (`aria-live="polite"`); focus stays where it was.
@@ -110,7 +110,7 @@ No Size variant: only the width changes (column up to 878px; screen less 32px on
 Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **0**.
 
 
-**Built from:** Icons ×4, Button In-Line Close ×4
+**Built from:** Icons ×4, Button Close ×4
 Icon variants: `info2` ×1, `checkmark3` ×1, `notification2` ×1, `yield-filled` ×1.
 
 ## Production

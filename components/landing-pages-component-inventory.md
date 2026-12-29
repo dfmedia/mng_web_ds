@@ -129,7 +129,7 @@ Scanned 2026-12-14, outermost instances. No missing main components anywhere in 
 | Button Primary | main library | 8 | 8 | 8 | 1 | 12 | — | |
 | Button Linkstyle | main library | 14 | 16 | 12 | 3 | 16 | — | |
 | Hyperlink | main library | 2 | — | — | — | — | — | |
-| Button In-Line Close (instances show as `Button PanelClose`) | main library | — | — | 2 | — | — | — | |
+| Button Close (instances show as `Button PanelClose`) | main library | — | — | 2 | — | — | — | |
 | Toggle Switch | main library | 7 | 7 | 3 | 7 | 79 | — | |
 | CheckBox | main library | 3 | 3 | — | — | — | — | |
 | **Form Field OLD** | main library | 4 | 4 | 4 | — | — | 1 | **deprecated** → Form Field |

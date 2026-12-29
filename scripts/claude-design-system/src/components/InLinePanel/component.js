@@ -16,5 +16,5 @@ function InLinePanel(props) {
     h('div', { className: 'mngds-inline-panel__contents' },
       showTitle ? h(props.titleAs || 'h2', { id: idRef.current, ref: titleRef, tabIndex: -1, className: 'mngds-inline-panel__title' }, props.title != null ? props.title : 'Panel Title') : null,
       h('div', { className: 'mngds-inline-panel__content' }, props.children)),
-    showClose ? h(ButtonInLineClose, { className: 'mngds-inline-panel__close', label: props.closeLabel || 'Close', onClick: props.onClose }) : null);
+    showClose ? h(ButtonClose, { className: 'mngds-inline-panel__close', label: props.closeLabel || 'Close', onClick: props.onClose }) : null);
 }

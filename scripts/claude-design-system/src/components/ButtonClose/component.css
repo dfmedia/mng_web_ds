@@ -1,0 +1,39 @@
+.mngds-button-close {
+  position: relative; box-sizing: border-box; flex-shrink: 0; margin: 0; padding: 0; border: 0; background: none;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: var(--mng-button-close-base-button-width); height: var(--mng-button-close-base-button-height);
+  border-radius: var(--mng-button-close-base-button-border-radius);
+  cursor: pointer; font: inherit; color: inherit; outline: none;
+}
+/* Box: hugs the 12px icon with 8px padding (28px). Default and InFocus have no fill or border. */
+.mngds-button-close__box {
+  box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center;
+  padding: var(--mng-button-close-base-button-box-padding-top) var(--mng-button-close-base-button-box-padding-right) var(--mng-button-close-base-button-box-padding-bottom) var(--mng-button-close-base-button-box-padding-left);
+  border-radius: var(--mng-button-close-base-button-box-border-radius);
+}
+.mngds-button-close__icon {
+  width: var(--mng-button-close-base-button-box-icon-width); height: var(--mng-button-close-base-button-box-icon-height);
+  display: inline-flex; align-items: center; justify-content: center;
+  color: var(--mng-button-close-state-default-button-box-icon-icon-color);
+}
+/* Hover and Pressed: white box with a 1px inside border (drawn inside so the box stays 28px, as in the skeleton). */
+.mngds-button-close:hover .mngds-button-close__box, .mngds-button-close.is-hover .mngds-button-close__box,
+.mngds-button-close:active .mngds-button-close__box, .mngds-button-close.is-pressed .mngds-button-close__box {
+  background: var(--mng-button-close-base-button-box-background);
+  box-shadow: inset 0 0 0 var(--mng-button-close-base-button-box-border-width) var(--mng-button-close-base-button-box-border-color);
+}
+/* InFocus (Karl, 2026-12-23): no box; a 2px ring with 4px corners (radius/sm) drawn inside the 40px hit area: a 32px
+   pseudo-element 4px in from each edge, its outline reaching 2px inside the edge (36px), so a container that
+   clips its content (the Modal card) never cuts it off. Pseudo-element, since the hit area is a 40px-radius circle. */
+.mngds-button-close.is-infocus .mngds-button-close__box { background: none; box-shadow: none; }
+.mngds-button-close:focus-visible::after, .mngds-button-close.is-infocus::after {
+  content: ""; position: absolute; inset: 4px; pointer-events: none;
+  border-radius: var(--mng-button-close-state-infocus-focus-ring-border-radius);
+  outline: var(--mng-button-close-state-infocus-focus-ring-border-width) var(--mng-button-close-state-infocus-focus-ring-border-style) var(--mng-button-close-state-infocus-focus-ring-border-color);
+}
+/* Disabled (Karl, 2026-11-24, option C2): the 12px icon in color/gray/400, no box on hover or press; not focusable. */
+.mngds-button-close:disabled, .mngds-button-close.is-disabled { cursor: not-allowed; }
+.mngds-button-close.is-disabled .mngds-button-close__box,
+.mngds-button-close.is-disabled:hover .mngds-button-close__box, .mngds-button-close.is-disabled:active .mngds-button-close__box { background: none; box-shadow: none; }
+.mngds-button-close.is-disabled .mngds-button-close__icon { color: var(--mng-button-close-state-disabled-button-box-icon-icon-color); }
+.mngds-button-close.is-disabled::after { content: none; }

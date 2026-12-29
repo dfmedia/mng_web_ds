@@ -76,7 +76,7 @@ Default variant `Plain / Desktop / Fits` (hidden layers marked):
       - **Title** `TEXT`: 330×28, fill×fill, "Upgrade Your Subscription", Noto Sans Bold 20px
       - **Subtitle** `TEXT`: 330×24, fixed×fixed, "Sub-title text", Noto Sans Regular 16px, **hidden**
     - **Close space** `FRAME`: 40×1, fixed×fixed
-    - **Button In-Line Close** `INSTANCE`: 40×40, horizontal, gap 8, padding 0/0/0/0, hug×hug, absolute, instance of Button In-Line Close (State=Default)
+    - **Button Close** `INSTANCE`: 40×40, horizontal, gap 8, padding 0/0/0/0, hug×hug, absolute, instance of Button Close (State=Default)
   - **Body** `FRAME`: 446×80, vertical, gap 0, padding 0/0/0/0, fill×hug
     - **Body content** `FRAME`: 446×80, vertical, gap 16, padding 16/24/16/24, fill×hug
       - **Message box** `INSTANCE`: 398×90, vertical, gap 0, padding 0/0/0/0, fixed×hug, instance of Message box (Priority=High, Placement=Modal, Size=Desktop, Message style=Regular), **hidden**
@@ -148,8 +148,8 @@ From `modal.tokens.json`. References point at system tokens (`tokens/core/`, `to
 | `modal.base.header.padding-left` | `{spacing.300}` |
 | `modal.base.header.padding-right` | `{spacing.200}` |
 | `modal.base.header.padding-top` | `{spacing.200}` |
-| `modal.base.header.button-in-line-close.height` | 40px |
-| `modal.base.header.button-in-line-close.width` | 40px |
+| `modal.base.header.button-button-close.height` | 40px |
+| `modal.base.header.button-button-close.width` | 40px |
 | `modal.base.header.close-space.height` | 1px |
 | `modal.base.header.close-space.width` | `{spacing.500}` |
 | `modal.base.header.icon-box.height` | 28px |
@@ -214,7 +214,7 @@ From `modal.tokens.json`. References point at system tokens (`tokens/core/`, `to
 - **Height:** hugs the content up to the screen less 24px top and bottom; then the card fills that height and only the body scrolls.
 - **Card:** `color/gray/max`, 1px `color/gray/400` outline (inside), `radius/lg` (8px), `shadow/lg`. Overlay: `color/surface/overlay` (black 33%) over the page.
 - **Header** (sticky): padding 16px (`spacing/200`) top and bottom, 24px (`spacing/300`) left; on the right a 40px close space (`spacing/500`) and 16px (`spacing/200`) padding, so the title and subtitle wrap before the close; icon box one text line tall (20 × 28, 16px icon centered; Show icon, Icon), 8px (`spacing/100`) to the text; title Noto Sans Bold 20 / 28 (`font/size/20`); optional subtitle (Show subtitle, Subtitle) Noto Sans Regular 16 / 24 (`font/size/16`); both `color/gray/min`.
-- **Close:** Button In-Line Close (40×40 target) in the card's top-right corner, inside the card. Its accessible name is "Close". It must stay inside the card: no part of the button or its focus ring sits outside it (Karl, 2026-12-23).
+- **Close:** Button Close (40×40 target) in the card's top-right corner, inside the card. Its accessible name is "Close". It must stay inside the card: no part of the button or its focus ring sits outside it (Karl, 2026-12-23).
 - **Body:** padding 16px top and bottom, 24px each side; 16px between its contents; Noto Sans Regular 16 / 24, `color/gray/min`. Body = Panel: the content sits in the InLine Panel look (1px `color/gray/500`, `radius/utility`, 16px padding). Optional Message box (Show message: Priority=High, Placement=Modal, matching Size) first in the body, for errors and warnings (replaces the old InLineMessage ModalError); optional Form Field (Show form field, matching Size) after the text, filling the body width.
 - **Footer** (sticky): padding 16px top, 24px each side and bottom; 8px between items, centered: Link above (Button Linkstyle, off by default), Button Primary, Link below (Button Linkstyle). The order is the design's: links can come before or after the button, and a modal can have links only (Karl, 2026-12-14).
 - **Sticky shadows:** `shadow/sticky` (0 0 8px 0, black 25%) on the header once the body has scrolled, and on the footer while content is cut off below. No lines between the header, body and footer.
@@ -246,7 +246,7 @@ From `modal.tokens.json`. References point at system tokens (`tokens/core/`, `to
 Scope: instances in the Figma file **MNG Web Design System** only (other files that use the library are not counted). Total: **8**.
 
 
-**Built from:** Icons ×16, Button In-Line Close ×16, Button Primary ×16, Button Linkstyle ×16, Scroll indicator ×12
+**Built from:** Icons ×16, Button Close ×16, Button Primary ×16, Button Linkstyle ×16, Scroll indicator ×12
 Icon variants: `notification` ×16.
 
 ## Production

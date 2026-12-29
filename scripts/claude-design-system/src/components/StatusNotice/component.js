@@ -34,7 +34,7 @@ function StatusNotice(props) {
     h('p', { className: 'mngds-status-notice__title' },
       props.showIcon !== false ? h('span', { className: 'mngds-status-notice__icon-box' }, h(Icon, { name: SN_ICONS[priority], size: 16, className: 'mngds-status-notice__icon' })) : null,
       h('span', null, title)),
-    props.showClose !== false ? h(ButtonInLineClose, { className: 'mngds-status-notice__close', label: props.closeLabel || 'Close', onClick: close }) : null);
+    props.showClose !== false ? h(ButtonClose, { className: 'mngds-status-notice__close', label: props.closeLabel || 'Close', onClick: close }) : null);
 }
 StatusNotice.duration = snDuration;
 StatusNotice.priorities = ['Neutral', 'Confirmation', 'Low', 'High'];

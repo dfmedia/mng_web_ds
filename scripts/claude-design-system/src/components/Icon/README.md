@@ -17,7 +17,7 @@ h(Icon, { name: 'close', size: 16, label: 'Close' })    // meaningful on its own
 | `color` | CSS color | inherits | Use a token: `var(--mng-color-gray-min)`, `var(--mng-color-theme-primary)`. |
 | `label` | string | none | Only for an icon that carries meaning with no visible text. |
 
-- Icons are 16px on Button Primary, Secondary, Tertiary and Button Action; 12px on Button Modal Close and Button In-Line Close (Buttons page findings, 2026-10-02).
+- Icons are 16px on Button Primary, Secondary, Tertiary and Button Action; 12px on Button Close (Buttons page findings, 2026-10-02).
 - Icon color follows text color unless a spec names a token. Icons that carry meaning need 3:1 against their background.
 - Inside a labelled control an icon is decorative (`aria-hidden`); an icon-only control needs an `aria-label` on the control.
 - Names never change to IcoMoon's names: production names are kept, always (Karl, 2026-10-22). Search IcoMoon by `icomoonName` in `icons.json`.

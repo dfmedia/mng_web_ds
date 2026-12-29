@@ -2490,7 +2490,7 @@ The design (Modal, Karl 2026-12-14) has a sticky header (16px top and bottom, 24
 
 ### 31.7 Close button: half outside the card, 32px, browser focus ring
 
-**Design** (Karl, 2026-12-23): every modal's close button is Button In-Line Close in the card's top-right corner, inside the card: no part of the button or its focus ring sits outside it. Its accessible name is "Close"; Esc closes the modal and focus returns to whatever opened it (Modal Gherkin).
+**Design** (Karl, 2026-12-23): every modal's close button is Button Close in the card's top-right corner, inside the card: no part of the button or its focus ring sits outside it. Its accessible name is "Close"; Esc closes the modal and focus returns to whatever opened it (Modal Gherkin).
 
 **Production:** every review site loads the same modal from `mng-digisubs.styles.css`, with the same close rules on all six (ocregister, denverpost, chicagotribune, orlandosentinel, canoncitydailyrecord, mcall; checked 2026-12-23):
 
@@ -2503,7 +2503,7 @@ The design (Modal, Karl 2026-12-14) has a sticky header (16px top and bottom, 24
 
 Already inside: the change-display-name modal (`#changeUserName`) puts the container at `top: 0; right: 0` with a transparent button.
 
-**Fix:** move the close inside the card and give it the Button In-Line Close look and focus ring:
+**Fix:** move the close inside the card and give it the Button Close look and focus ring:
 
 ```css
 #digisubs-modal-button-container, .digisubs-modal-closer { top: 0; right: 0; width: 40px; height: 40px; }
@@ -2515,7 +2515,7 @@ Already inside: the change-display-name modal (`#changeUserName`) puts the conta
 }
 ```
 
-Keep the headline clear of the button (reserve 40px on its right, as the Modal's header does), and keep the hover and pressed box from `components/core/in-line-close/`.
+Keep the headline clear of the button (reserve 40px on its right, as the Modal's header does), and keep the hover and pressed box from `components/core/button-close/`.
 
 **Not checked, and not needed** (Karl, 2026-12-23): the new log-in modal (`mng-auth`, `.mng-modal-close`; its stylesheet draws the focus ring 3px outside the button, `outline: 2px solid black; outline-offset: 3px`) and the Reader Dashboard `react-modal` close. The fix above applies to them too. The obituary modal puts its close on its own row inside the card (a 40px circle in the obituary primary color), so it isn't off the corner; Obits aren't audited yet.
 
@@ -2576,7 +2576,7 @@ Only one instance of the disclosure pattern (Login Methods on Profile) was found
 | Padding | `15px 10px` | 12px (`spacing/150`) around the text, then the 40×40 close button |
 | Text | Helvetica 14.4px (0.9em), #000000 | Noto Sans Regular 13 (`font/size/13`), `color/gray/100` |
 | Caret | 10px border triangle (#787878) with an 8px white one inside | 12×6, 1px `color/gray/300` edge |
-| Close | `a.icon-close` link, 18px | Button In-Line Close (40×40) |
+| Close | `a.icon-close` link, 18px | Button Close (40×40) |
 | Trigger | `aria-controls="popupContent"`, but the popup's id is `tiPopupContent`, so screen readers can't find it | `aria-controls` must match the popup's id; `aria-expanded` as now |
 | Placement | below the label | centered on the trigger, 8px (`spacing/100`) between the trigger and the caret tip |
 
