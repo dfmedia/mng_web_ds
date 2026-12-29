@@ -10,6 +10,9 @@
 4. Email Opt-Out Page v2 (`995:427242`): compare with S1's opt-out flow, bring in E5's pause idea, swap components.
 5. Decisions A, B and C: all decided 2026-12-23 (see Done); the Decisions page is deleted. From A: the Update CreditCard v2 phone modal (`2856:222747`) is back to 292px with 24px sides (2026-12-23).
 
+## Done 2026-12-29
+- **Colored pay buttons** (Karl, 2026-12-29: "use the colored pay buttons instead of the white ones"). Apple Pay Black, Google Pay Dark, PayPal Blue (Type = Pay) everywhere in Single Use Landing Pages: PaymentMethodUpdates (v2), the rebuilt Update Payment Method screens and the components page section (42 switched; all 81 on the Update CreditCard v2 page now colored). Each vendor allows these on a white or light page (Apple: black on white or light backgrounds; Google: dark; PayPal: blue).
+
 ## Done 2026-12-28
 
 - **New pay buttons in place** (after Karl's publish): PaymentMethodUpdates (v2) and all 10 forms on the rebuilt Update Payment Method screens use Button Pay Vendor for Apple Pay, Google Pay and PayPal (White / Light, Type = Pay), all 40px; the card fields hug (Card Number 288 on Desktop). The September and June pages (COMPONENTS | 2026.09.28, Update CreditCard | 2026.06.08) keep Apple's kit: old pages, left as they are. Single-Use Page Components page: new section "Payment buttons (from the main library: Button Pay Vendor)", Fold 292 and Desktop 546, with the developer note.
