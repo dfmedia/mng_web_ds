@@ -96,12 +96,26 @@ Source library is matched by component key against each library on 2026-12-14.
 |---|---|---|---|
 | EmailOptions | `1:34244` (S1) | 52 | ? overlaps with the Email Options file |
 | Item Tile (local copy) | on S1 | 12 | duplicate of the Reader Dashboard Item Tile → swap |
-| DigiSubActivation | `2727:31275` (S2) and `2153:38686` (S6) | 32 | **two copies**; pick one |
+| DigiSubActivation | `2727:31275` (S2) and `2153:38686` (S6) | 32 | **two copies**; pick one. **2026-12-29 (Karl):** the working copies are deleted, `2852:38661` (Activate Subscription v3, with the comparison block that was its only use) and `2852:32732` (COMPONENTS v2, no instances); replaced by the Activate Subscription parts below. The old pages' copies stay. |
 | NewsletterManagement | `2727:31210` (S2) | — | ? |
 | PaymentMethodUpdates | `2727:31662` (S2) | — | ? |
 | PageMaintenance | `2727:31946` (S2) | — | ? |
 | PWReset | `2727:31982` (S2) | — | ? |
 | Authentication Modes | `2727:32038` (S2) | — | ? |
+
+### Activate Subscription parts (Single-Use Page Components page, 2026-12-29)
+
+Built from the flow screens, design system components inside wherever one exists (Karl: design system first, this file's Single-Use Page components second). Used by the Activate Subscription flow (`2931:56429`).
+
+| Component | Node | Variants | Inside |
+|---|---|---|---|
+| Activate Subscription / Account Panel | `2941:54025` | Size = Mobile, Desktop × Shows = Subscription Details, Digital Login, Both; Show change links | Eyebrow (Band), UserPic, Button Linkstyle |
+| Activate Subscription / Create Login | `2941:54523` | Size | Social Login Buttons (Full width; was three loose Button Social-Login, labels now the system's "Continue with…"), Form Field, Form Field Assembly / Password, Button Tertiary |
+| Activate Subscription / Verify Email | `2941:54644` | Size | Form Field Assembly / Verification Code, Button Linkstyle |
+| Activate Subscription / Find Subscription | `2941:54729` | Size × Form = Basic, Open | Form Field (Last Name, Print Account Number), Form Field Assembly / House Number + Zip, Button Linkstyle, Button Tertiary (Search; Mobile was Button Secondary) |
+| Activate Subscription / App Onboarding | `2941:54835` | Size | Item Tile |
+
+Each goes in the Single-Use Page template's slots (Header › Account, Card › Content). The introduction (text + Button Primary) and the confirm step (Message box) use design system components directly.
 
 ## 3. From outside the libraries
 
