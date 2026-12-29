@@ -10,6 +10,11 @@
 4. Email Opt-Out Page v2 (`995:427242`): compare with S1's opt-out flow, bring in E5's pause idea, swap components.
 5. Decisions A, B and C: all decided 2026-12-23 (see Done); the Decisions page is deleted. From A: the Update CreditCard v2 phone modal (`2856:222747`) is back to 292px with 24px sides (2026-12-23).
 
+## Next: flow format for every set (Karl, 2026-12-29)
+
+- Activate Subscription v3 rebuilt on the template **as a flow** in the Custom Checkout Page's format (`2ATKWXpviAmbYUhREEq2Mc`, `11497:14657`): the screens (Mobile and Desktop) in place of flowchart shapes, joined by arrows: yellow, red for errors, green for confirmations. Karl approved the v3 step chart ("one flow, three ways in") on 2026-12-29.
+- Then, once every set is approved and redrawn on the template, the other pages in this file (Maintenance, Newsletter Management, Update Payment Method) get the same flow format (Karl, 2026-12-29).
+
 ## Done 2026-12-29
 - **"Apple Pay ID"** (Karl, 2026-12-29; Apple's trademark is two words): "ApplePay ID …1234" → "Apple Pay ID …1234" in PaymentMethodUpdates (COMPONENTS v2, 2) and on the Update CreditCard v2 page (28).
 - **Update Payment Method review done** (Karl, screens 1–7, 2026-12-28 / 29). Copy for Kristen: screen 3's modal ("Update Failed", "Please try again after checking your information for errors. / If this error persists, please call Customer Service.", "Close This Window") and screen 4's message ("We are unable to process your request at this time…", which doesn't start "Please try again…").
