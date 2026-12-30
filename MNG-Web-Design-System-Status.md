@@ -1,6 +1,12 @@
 # MNG Web Design System — Project Status
 
-> **Updated 2026-12-30 (latest)** for **the Logo component rebuilt from Marketing's new Drive folder, with platforms** (Karl). Set `389:385`, Newspaper Logos, Favicons, User Pics: **885 → 2,329 variants**, 141 real publications (44 new) and 4 fake newspapers.
+> **Updated 2026-12-30 (latest)** for **the Logo component's second pass, ready to move to the main library** (Karl). Set `389:385`: **2,502 variants** (was 2,329).
+> - **Missing assets:** every publication now has all 11 Master slots; 173 magenta placeholder variants added (472 in all). On App, PageSuite, ex.co Video and Email Ops, what's missing is outlined on the page only (580 outlines, a locked group), not as variants.
+> - **Layout tightened** (24,411 to 14,717px wide): one-off lockups (TwinCities.com, Campbell's town icon, Stacked Tall, Baltimore's stacked masthead) sit in a row under their publication; Web, Paywall, Paid Media, BlueConic, Social and the one App Icon are in a small table at the right. Mastheads are 64px tall (were 128).
+> - **Fake newspapers:** the background boxes and padding in Marketing's dark and light files are removed.
+> - **Next, the move** (CLAUDE.md, second exception; Karl moved it up from February): Karl cuts the section "Logo | 2026.12.30" and pastes it on the main library's new empty page **"Logos | 2026.12.30"**, publishes the main library with "Move to this file", then publishes Newspaper Logos. Then Claude checks the links and variables, exports it, adds `Logo` to the Claude design system, and makes it the default in the Checkout Header's Logo slot.
+>
+> **Earlier, 2026-12-30,** for **the Logo component rebuilt from Marketing's new Drive folder, with platforms** (Karl). Set `389:385`, Newspaper Logos, Favicons, User Pics: **885 → 2,329 variants**, 141 real publications (44 new) and 4 fake newspapers.
 > - **Source:** Drive "MNG-TRB Brand Assets" (`0AKlygMzogJp-Uk9PVA`): Market Logos and Fake Newspaper Logos. Left out: Fonts, Master Working Files, Templates, x_ folders, Credit Card Logos (Karl). It replaces "Completed Market Logos".
 > - **Existing Master variants with a file (586):** 371 already matched, 167 replaced, 48 placeholders filled. Nodes kept, so instances stay linked. 299 slots still have no file (magenta box). Longmont, Woodland and the TwinCities.com color logos are now used (Karl; reverses 2026-10-30).
 > - **New property Platform:** Master (default), App, Web, Paywall, Paid Media, PageSuite, ex.co Video, BlueConic, Social, Email Ops. One variant per different drawing; the sizes are in its description. **Format label:** a magenta PNG or JPG label (`note/fullMagenta`) in the center where the platform has no SVG; switch "Show format label". Placeholders get none.
@@ -552,7 +558,7 @@ The mercurynews.com and eastbaytimes.com sites were removed from the list on 202
 | Breaking News Banner | WordPress Elements, Menus and Parts | `506:5632` |
 | Footer / Footer_w_signup | WordPress Elements, Menus and Parts | `354:1282` / `801:1755` |
 | Ad Blocks (ad slot placeholders, 37 units) | WordPress Elements, Ads and Sponsored | `517:4304` |
-| Logo (newspaper logos: Publication × Platform × Layout × Color, 2,329 variants) | Newspaper Logos, Favicons, User Pics, section "Logo \| 2026.10.08" (page `339:2`) | `389:385` |
+| Logo (newspaper logos: Publication × Platform × Layout × Color, 2,502 variants) | Newspaper Logos, Favicons, User Pics, section "Logo \| 2026.12.30" (page `339:2`) | `389:385` |
 
 &nbsp;
 
