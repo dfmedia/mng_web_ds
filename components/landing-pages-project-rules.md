@@ -99,6 +99,7 @@ Also:
 
 - When we change a page in Single Use Landing Pages, its date changes to that day (`Name | YYYY.MM.DD`), as we go.
 
-## Messages in a modal (Karl, 2026-12-30)
+## Pop-ups are Modals; Message boxes are in-line (Karl, 2026-12-30)
 
-- A Message box shown as a pop-up always sits inside the design system **Modal** (Body = Plain, Show message on, the Paragraph hidden), never on its own over the overlay. The Modal gives the header title and Button Close, and the footer link ("Close This Message"); the Message box inside has no close, button or link of its own. Every page and screen in Single Use Landing Pages.
+- A message that pops up over the page is the design system **Modal** on its own: its title (with an icon where it helps), its body text, Button Close and the footer link. Never a Message box over the overlay, and never a Message box inside the Modal.
+- A **Message box is always an in-line message**, in the page (Placement = Page or Header). Every page and screen in Single Use Landing Pages.
