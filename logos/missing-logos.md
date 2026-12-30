@@ -1,5 +1,7 @@
 # Missing newspaper logos
 
+> **Replaced 2026-12-30** by the shared Google Sheet [MNG newspaper logo corrections](https://docs.google.com/spreadsheets/d/1XTN74mPQyKHiSyE8h3uko81UQQ6miSx5yEvRoLpt9qQ/edit) (Kristen and Karl can edit). Use the sheet; the list below is from the older "Completed Market Logos" folder and is kept for history.
+>
 > **Updated 2026-10-30.** What's still missing from the Figma `Logo` component (Newspaper Logos, Favicons, User Pics, `oXaN4tEoa4GsH4x7kWpAFZ`, set `389:385`), and what to ask Marketing for. Every slot listed here shows the magenta placeholder box in Figma. When a file arrives, update this list, swap the variant in Figma and update the status doc (open item 10).
 
 ## The rules (Karl, 2026-10-30)

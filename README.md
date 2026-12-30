@@ -89,7 +89,8 @@ mng_web_ds/
     ├── design-system-export/               ← extract.js + build-design-system-export.py + curated.json
     │                                         (hand-checked notes) + save-previews.py
     └── logos-export/                       ← build-logos.py + sources.json (publication → .ai file) +
-                                              extract-placeholders.js + figma-placeholders.json
+                                              extract-placeholders.js + figma-placeholders.json;
+                                              serve-logos.mjs + figma-logo-component.js (the Figma Logo component)
 ```
 
 ## Where new files go
@@ -109,7 +110,7 @@ mng_web_ds/
 | Icon font, glyph map, icon previews | `tokens/icons/` (edit `icons.json`, then run `scripts/icon-font/build.py` to rebuild `icomoon.css` and `preview.html`) |
 | Credit card payment badges | `tokens/icons/payment-badges/` (brand files in `source/`, never edited; sizes and sources in `payment-badges.json`; run `scripts/payment-badges/build.py` to rebuild `badges/` and `preview.html`) |
 | Newspaper logo SVGs, manifest, preview | `logos/` (rebuilt by `scripts/logos-export/build-logos.py`; don't hand-edit the SVGs) |
-| Missing newspaper logos (what to ask Marketing for) | Update `logos/missing-logos.md` in place |
+| Newspaper logos that are missing or need work | The [MNG newspaper logo corrections](https://docs.google.com/spreadsheets/d/1XTN74mPQyKHiSyE8h3uko81UQQ6miSx5yEvRoLpt9qQ/edit) Google Sheet, shared with Kristen (`logos/missing-logos.md` is history) |
 | A token or component export | Follow `EXPORT-STANDARD.md` (DTCG `.tokens.json`, layers, `dist/`). Never add to `figma-exports/` (legacy). |
 | A script that rebuilds an export | `scripts/<export-name>/` (inputs and outputs explained at the top of the script) |
 | The Design System artifact in Claude (components, previews, guidance) | `scripts/claude-design-system/src/`; rebuild with `build.py --out <folder outside the repo>` and republish (that folder's README) |

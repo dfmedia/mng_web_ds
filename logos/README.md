@@ -21,7 +21,7 @@ logos/
 - **124 publications.** 83 of the 97 publications in `tokens/colors/mng-colors-sites.csv` have a logo (`in_color_tokens: true` in the manifest). The other 41 are sub-market weeklies that only exist in the PageSuite set (Alameda Journal, Almaden Resident, Berkeley Voice and so on); they're kept because they came free with the source.
 - **14 color-token publications have no logo yet.** See "Missing" below.
 - **3 placeholder brands × 4 layouts × 2 colors** (24 files), from the main Figma file's "FAKE NEWSPAPER LOGOS" set (`jFHYqhZbJjvWQmDI4myCsd`, node `3051:2728`). Use these in mock-ups and templates instead of real mastheads.
-- **Figma component** (cleaned up 2026-10-30): the `Logo` component set (`389:385`) in Newspaper Logos, Favicons, User Pics (`oXaN4tEoa4GsH4x7kWpAFZ`, page `339:2`): Publication × Layout (Horizontal, Stacked, Lettermark) × Color (Light, Dark, Color), 885 variants for the 97 color-token markets plus Fakeville Daily News. Every logo there is the official Drive artwork imported as is (never redrawn or recolored); slots with no official file are a magenta box (#ff00ff, 8 px inside stroke) whose description starts with PLACEHOLDER. The stacked, lettermark, white and brand-color logos are **in Figma only** for now (Karl: they come to the repo once more of the missing artwork arrives). The 41 publications without color tokens aren't in Figma. Rules and the per-publication list of missing files: `missing-logos.md` in this folder.
+- **Figma component** (rebuilt 2026-12-30): the `Logo` component set (`389:385`) in Newspaper Logos, Favicons, User Pics (`oXaN4tEoa4GsH4x7kWpAFZ`, page `339:2`): Publication × Platform × Layout × Color, 2,329 variants for 141 publications and 4 fake newspapers. Every logo is the official file from Drive "MNG-TRB Brand Assets", imported as is. A magenta PNG or JPG label means the platform needs that format, not an SVG; an empty magenta box means there is no file yet. The SVGs in this folder are still the 2026-10-08 set. Logos that need work: the [MNG newspaper logo corrections](https://docs.google.com/spreadsheets/d/1XTN74mPQyKHiSyE8h3uko81UQQ6miSx5yEvRoLpt9qQ/edit) Google Sheet.
 
 ## How the files are built
 
@@ -83,3 +83,9 @@ See `MNG-Web-Design-System-Status.md` for the open decisions.
 2. Add or change rows in `scripts/logos-export/sources.json` for new publications (a publication with no row is still picked up if it has a `_PageSuite.ai` file).
 3. Run `python3 scripts/logos-export/build-logos.py --source "<path to Completed Market Logos>"`. It needs `pdftocairo` (poppler) and the Python packages `pymupdf`, `cairosvg` and `Pillow`.
 4. Placeholders: rerun `scripts/logos-export/extract-placeholders.js` in Figma only if the FAKE NEWSPAPER LOGOS frames change, and save the result as `figma-placeholders.json`.
+
+## Rebuilding the Figma component
+
+1. Download "Master Logos SVG", the platform folders and "Fake Newspaper Logos" from Drive "MNG-TRB Brand Assets" to `~/Downloads` (leave them zipped). If the zips are older than the last build, move the old ones out first.
+2. Run `node scripts/logos-export/serve-logos.mjs` on the Mac that has Figma open. It only reads those zips and only that Mac can reach it.
+3. In Figma (Desktop Bridge), use `scripts/logos-export/figma-logo-component.js`: `plan()` maps every file to a variant; the helpers import a logo, compare it with the one in Figma and write its description. Run long loops in the background in small steps; SVG export hangs on some logos, so compare geometry instead.
