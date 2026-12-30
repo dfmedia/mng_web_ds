@@ -110,7 +110,7 @@ mng_web_ds/
 | Icon font, glyph map, icon previews | `tokens/icons/` (edit `icons.json`, then run `scripts/icon-font/build.py` to rebuild `icomoon.css` and `preview.html`) |
 | Credit card payment badges | `tokens/icons/payment-badges/` (brand files in `source/`, never edited; sizes and sources in `payment-badges.json`; run `scripts/payment-badges/build.py` to rebuild `badges/` and `preview.html`) |
 | Newspaper logo SVGs, manifest, preview | `logos/` (rebuilt by `scripts/logos-export/build-logos.py`; don't hand-edit the SVGs) |
-| Newspaper logos that are missing or need work | The [MNG newspaper logo corrections](https://docs.google.com/spreadsheets/d/1XTN74mPQyKHiSyE8h3uko81UQQ6miSx5yEvRoLpt9qQ/edit) Google Sheet, shared with Kristen (`logos/missing-logos.md` is history) |
+| Newspaper logos that are missing or need work | The ["Logo corrections" tab in All Papers Brand Assets](https://docs.google.com/spreadsheets/d/1sAZsSzJZTQ76S1yJD6AADn_HCQbMQ1z8zBObYjGXCkQ/edit?gid=812300412#gid=812300412) Google Sheet, shared with Kristen (`logos/missing-logos.md` is history) |
 | A token or component export | Follow `EXPORT-STANDARD.md` (DTCG `.tokens.json`, layers, `dist/`). Never add to `figma-exports/` (legacy). |
 | A script that rebuilds an export | `scripts/<export-name>/` (inputs and outputs explained at the top of the script) |
 | The Design System artifact in Claude (components, previews, guidance) | `scripts/claude-design-system/src/`; rebuild with `build.py --out <folder outside the repo>` and republish (that folder's README) |

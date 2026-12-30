@@ -1,6 +1,11 @@
 # MNG Web Design System — Project Status
 
-> **Updated 2026-12-30 (latest)** for **the Logo component moved to the main library** (Karl moved it). Set `8126:99808` (key `45cd57bc7b067bcdaebde63952fff29d254b6728`), page "Logos | 2026.12.30" (`8121:342`): **2,509 variants**.
+> **Updated 2026-12-30 (latest)** for **logo corrections moved into Kristen's sheet** (Karl). The one list is now the tab **"Logo corrections"** in Marketing's [All Papers Brand Assets](https://docs.google.com/spreadsheets/d/1sAZsSzJZTQ76S1yJD6AADn_HCQbMQ1z8zBObYjGXCkQ/edit?gid=812300412#gid=812300412): 29 rows (18 of the 22 corrections; 10 markets whose checkboxes and files don't match; 1 row for papers with no artwork). The separate sheet made earlier today is in the trash.
+> - **Settled, not carried over:** Milpitas Post lettermarks (tiles by design), Pioneer Press color (the TwinCities.com version is the color logo), Main Line name (the artwork is right), Los Gatos color lettermark (not needed; merged with its file-name row).
+> - **Missing versions** are tracked by the checkboxes on "Market Logos Master". Most sub-site favicons aren't missing: they use the parent paper's. Some color lettermarks will never exist.
+> - **Lamar Ledger** is discontinued; its 11 placeholders are still in the Logo component.
+>
+> **Earlier, 2026-12-30,** for **the Logo component moved to the main library** (Karl moved it). Set `8126:99808` (key `45cd57bc7b067bcdaebde63952fff29d254b6728`), page "Logos | 2026.12.30" (`8121:342`): **2,509 variants**.
 > - **Checked after the move:** all 2,512 variants came through (726 raster images, 726 format labels, 457 placeholders); no duplicates, nothing stretched, aspect ratios locked, dropdown order and default kept; labels and outlines use the Notes variables.
 > - **Then:** the three-line Stacked Tall of Newspaper Town News removed (Karl), 3 variants.
 > - **Next:** Karl publishes the main library. Then Claude exports it, adds `Logo` to the Claude design system, and makes it the default in the Checkout Header's Logo slot.
@@ -31,7 +36,7 @@
 > - **New property Platform:** Master (default), App, Web, Paywall, Paid Media, PageSuite, ex.co Video, BlueConic, Social, Email Ops. One variant per different drawing; the sizes are in its description. **Format label:** a magenta PNG or JPG label (`note/fullMagenta`) in the center where the platform has no SVG; switch "Show format label". Placeholders get none.
 > - **New layouts:** Masthead, Favicon, App Icon, Masthead Stacked, Horizontal DotCom, Stacked DotCom, Stacked Icon.
 > - **Order and names:** fakes first ("Fake › Fakeville Daily News", Newspaper Town Times, Newspaper Town News, Hill Valley Telegraph from Karl's vectors, frame `459:4`), then real publications A to Z with sub-sites right after their parent ("The Baltimore Sun › Aegis"), from the "Site and pub list" tab of All Papers Brand Assets. Sonoma County Gazette is now "The Press Democrat › Sonoma County Gazette".
-> - **Logos that need work:** shared Google Sheet [MNG newspaper logo corrections](https://docs.google.com/spreadsheets/d/1XTN74mPQyKHiSyE8h3uko81UQQ6miSx5yEvRoLpt9qQ/edit) (Kristen can edit): 22 corrections, plus missing versions by publication. It replaces the list in `logos/missing-logos.md`. The Press-Enterprise and Denver Post app logos are a known issue (Karl).
+> - **Logos that need work:** a Google Sheet, "MNG newspaper logo corrections" (deleted the same day; see the entry at the top): 22 corrections, plus missing versions by publication. It replaces the list in `logos/missing-logos.md`. The Press-Enterprise and Denver Post app logos are a known issue (Karl).
 > - **Figma version saved before the rebuild:** "Before Logo component rebuild (2026-12-30)". **Waiting on Karl:** review, then publish the file. The repo SVGs in `logos/` are still the 2026-10-08 set.
 > - **Checked:** all 2,329 variants: none duplicated, empty or stretched; 726 raster variants all have the format label; aspect ratio locked on every variant.
 >
