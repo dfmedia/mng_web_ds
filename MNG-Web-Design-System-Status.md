@@ -3,7 +3,7 @@
 > **Updated 2026-12-30 (latest)** for **logo corrections moved into Kristen's sheet** (Karl). The one list is now the tab **"Logo corrections"** in Marketing's [All Papers Brand Assets](https://docs.google.com/spreadsheets/d/1sAZsSzJZTQ76S1yJD6AADn_HCQbMQ1z8zBObYjGXCkQ/edit?gid=812300412#gid=812300412): 29 rows (18 of the 22 corrections; 10 markets whose checkboxes and files don't match; 1 row for papers with no artwork). The separate sheet made earlier today is in the trash.
 > - **Settled, not carried over:** Milpitas Post lettermarks (tiles by design), Pioneer Press color (the TwinCities.com version is the color logo), Main Line name (the artwork is right), Los Gatos color lettermark (not needed; merged with its file-name row).
 > - **Missing versions** are tracked by the checkboxes on "Market Logos Master". Most sub-site favicons aren't missing: they use the parent paper's. Some color lettermarks will never exist.
-> - **Lamar Ledger** is discontinued; its 11 placeholders are still in the Logo component.
+> - **Lamar Ledger removed from the Logo component** (Karl; discontinued): 11 placeholder variants and its page outlines. Set is now **2,498 variants**, 140 real publications and 4 fakes. Karl had already published the main library, so **it needs one more publish**. Its color tokens are unchanged.
 >
 > **Earlier, 2026-12-30,** for **the Logo component moved to the main library** (Karl moved it). Set `8126:99808` (key `45cd57bc7b067bcdaebde63952fff29d254b6728`), page "Logos | 2026.12.30" (`8121:342`): **2,509 variants**.
 > - **Checked after the move:** all 2,512 variants came through (726 raster images, 726 format labels, 457 placeholders); no duplicates, nothing stretched, aspect ratios locked, dropdown order and default kept; labels and outlines use the Notes variables.
@@ -582,7 +582,7 @@ The mercurynews.com and eastbaytimes.com sites were removed from the list on 202
 | Breaking News Banner | WordPress Elements, Menus and Parts | `506:5632` |
 | Footer / Footer_w_signup | WordPress Elements, Menus and Parts | `354:1282` / `801:1755` |
 | Ad Blocks (ad slot placeholders, 37 units) | WordPress Elements, Ads and Sponsored | `517:4304` |
-| Logo (newspaper logos: Publication × Platform × Layout × Color, 2,509 variants) | Main library, page "Logos \| 2026.12.30" (`8121:342`) | `8126:99808` |
+| Logo (newspaper logos: Publication × Platform × Layout × Color, 2,498 variants) | Main library, page "Logos \| 2026.12.30" (`8121:342`) | `8126:99808` |
 
 &nbsp;
 
