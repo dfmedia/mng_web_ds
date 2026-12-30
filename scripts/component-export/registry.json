@@ -2607,6 +2607,60 @@
         "Production's Unsubscribed / Resubscribed bars are the old InLineMessage OptOut variants (green Resubscribed title, 4.35:1)."
       ],
       "production": "Newsletter opt-out / opt-in confirmations (Unsubscribed, Resubscribed)."
+    },
+    {
+      "slug": "figcaption",
+      "name": "Figcaption",
+      "group": "in-line-content",
+      "layer": "core",
+      "order": 6,
+      "file": "jFHYqhZbJjvWQmDI4myCsd",
+      "node": "8120:28262",
+      "documentationFrame": "8120:28325",
+      "description": "A photo's caption: Noto Serif Italic on a gray box, as wide as its photo. Moved from WordPress Elements to the main library (Karl, 2026-12-30).",
+      "rules": [
+        "**Text:** Noto Serif Italic 16 (`font/size/16`), line height 31.5px. Photo captions are always Noto Serif Italic (Karl, 2026-12-30).",
+        "**Mode:** Light = `color/gray/100` text on `color/gray/600`; Dark = `color/gray/500` text on `color/gray/100`.",
+        "**Padding:** 16px (`spacing/200`) top and sides, 32px (`spacing/400`) at the bottom.",
+        "**Width:** fills its photo's width. The Device variants are the Photo Carousel's widths (324 to 1200px); nothing else changes between them.",
+        "**Contrast (WCAG AA):** Light 10.07:1, Dark 7.07:1.",
+        "**Used in:** Photo With Caption; the Photo Carousel (WordPress Elements)."
+      ],
+      "breakpoints": null,
+      "knownIssues": [
+        "Line height 31.5px has no token."
+      ],
+      "production": null,
+      "accessibility": [
+        "A real `figcaption` inside the photo's `figure`."
+      ]
+    },
+    {
+      "slug": "photo-with-caption",
+      "name": "Photo With Caption",
+      "group": "in-line-content",
+      "layer": "core",
+      "order": 7,
+      "file": "jFHYqhZbJjvWQmDI4myCsd",
+      "node": "8111:28475",
+      "documentationFrame": "8111:28548",
+      "description": "One photo with its caption under it, for any place outside the Photo Carousel. The photo fills its frame and is cropped, never stretched.",
+      "rules": [
+        "**Ratio:** 16:9, 4:3, 1:1, or Fill height (the photo takes the height the column leaves above the caption).",
+        "**Width:** fills its container; the photo keeps its ratio at any width. Drawn 384 wide, so the photo is 216, 288 or 384 tall (on the 4 / 8 grid; Karl, 2026-12-30).",
+        "**Photo:** cropped to fill (`object-fit: cover`), square corners.",
+        "**Caption** (Show caption): Figcaption, directly under the photo with no gap, as in the Photo Carousel.",
+        "**Contrast (WCAG AA):** caption 10.07:1 on `color/gray/600`.",
+        "**Used in:** The Morning Memo sign-up (Single Use Landing Pages): Fill height in the side column on Desktop, a fixed ratio under the card on Fold."
+      ],
+      "breakpoints": null,
+      "knownIssues": [
+        "Not in production yet as a single photo: new 2026-12-30 (Karl)."
+      ],
+      "production": "Not in production yet as a single photo: new 2026-12-30 (Karl).",
+      "accessibility": [
+        "A `figure` with an `img` and a `figcaption`. The `img` always has alt text; the caption doesn't replace it."
+      ]
     }
   ]
 }

@@ -1,0 +1,9 @@
+/* 16px top and sides, 32px at the bottom; fills the photo's width. */
+.mngds-figcaption {
+  display: block; box-sizing: border-box; width: 100%; margin: 0;
+  padding: var(--mng-figcaption-base-root-padding-top) var(--mng-figcaption-base-root-padding-right) var(--mng-figcaption-base-root-padding-bottom) var(--mng-figcaption-base-root-padding-left);
+  font-family: var(--mng-figcaption-base-caption-font-family); font-size: var(--mng-figcaption-base-caption-font-size); font-style: italic;
+  font-weight: var(--mng-figcaption-base-caption-font-weight); line-height: var(--mng-figcaption-base-caption-line-height);
+  background: var(--mng-figcaption-mode-light-root-background); color: var(--mng-figcaption-mode-light-caption-color);
+}
+.mngds-figcaption--dark { background: var(--mng-figcaption-mode-dark-root-background); color: var(--mng-figcaption-mode-dark-caption-color); }

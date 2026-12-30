@@ -65,6 +65,8 @@ COMPONENTS = [
     ("inline-panel", "InLinePanel", "InLine Panel", "Core"),
     ("status-notice", "StatusNotice", "Status Notice", "Core"),
     ("eyebrow", "Eyebrow", "Eyebrow", "Core"),
+    ("photo-with-caption", "PhotoWithCaption", "Photo With Caption", "Core"),
+    ("figcaption", "Figcaption", "Figcaption", "Core"),
     ("error-banner", "ErrorBanner", "Error banner", "Core"),
     ("scroll-indicator", "ScrollIndicator", "Scroll indicator", "Core"),
     ("regiwall", "Regiwall", "Regiwall", "Core"),

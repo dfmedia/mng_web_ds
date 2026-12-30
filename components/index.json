@@ -674,6 +674,22 @@
       "exported": "2026-12-29"
     },
     {
+      "slug": "figcaption",
+      "name": "Figcaption",
+      "group": "in-line-content",
+      "layer": "core",
+      "path": "components/core/figcaption/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "8120:28262",
+        "set": "Figcaption"
+      },
+      "variants": 12,
+      "instances": 4,
+      "knownIssues": 2,
+      "exported": "2026-12-30"
+    },
+    {
       "slug": "inline-panel",
       "name": "InLine Panel",
       "group": "in-line-content",
@@ -704,6 +720,22 @@
       "instances": 106,
       "knownIssues": 3,
       "exported": "2026-12-18"
+    },
+    {
+      "slug": "photo-with-caption",
+      "name": "Photo With Caption",
+      "group": "in-line-content",
+      "layer": "core",
+      "path": "components/core/photo-with-caption/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "8111:28475",
+        "set": "Photo With Caption"
+      },
+      "variants": 4,
+      "instances": 0,
+      "knownIssues": 1,
+      "exported": "2026-12-30"
     },
     {
       "slug": "regiwall",

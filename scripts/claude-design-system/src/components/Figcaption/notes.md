@@ -1,0 +1,2 @@
+- Moved from WordPress Elements to the main library (Karl, 2026-12-30). The Photo Carousel uses it too.
+- Figma's Device property (Small to XL) only sets the drawn width, so there's no `device` prop: the caption fills its photo's width.

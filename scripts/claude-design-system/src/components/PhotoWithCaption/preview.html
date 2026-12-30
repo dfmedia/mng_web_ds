@@ -1,0 +1,15 @@
+<!-- @dsCard group="Core" height=1500 subtitle="Figma: Photo With Caption · 4 variants (Ratio)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Photo With Caption</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  function it(r) { return { label: 'Ratio=' + r, node: h('div', { style: { width: 384, height: r === 'Fill height' ? 608 : undefined } }, h(NS.PhotoWithCaption, { ratio: r, alt: 'Sample photo' })) }; }
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null, h(I.SpecimenSection, { title: 'Ratio', note: 'The photo keeps its ratio at any width. Fill height takes what its column leaves above the caption.' },
+    h(I.Specimen, { items: ['16:9', '4:3', '1:1', 'Fill height'].map(it) }))));
+</script>
+</body>
+</html>

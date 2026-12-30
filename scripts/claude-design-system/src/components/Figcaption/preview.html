@@ -1,0 +1,15 @@
+<!-- @dsCard group="Core" height=620 subtitle="Figma: Figcaption · 12 variants (Device × Mode)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Figcaption</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  function it(w, mode) { return { label: 'Mode=' + mode + ', ' + w + 'px wide', node: h('figure', { style: { width: w, margin: 0 } }, h(NS.Figcaption, { mode: mode })) }; }
+  ReactDOM.createRoot(document.getElementById('root')).render(h(I.SpecimenSection, { title: 'Mode', note: 'Fills its photo’s width; Device in Figma is only the drawn width.' },
+    h(I.Specimen, { items: [it(324, 'Light'), it(324, 'Dark'), it(688, 'Light'), it(688, 'Dark')] })));
+</script>
+</body>
+</html>

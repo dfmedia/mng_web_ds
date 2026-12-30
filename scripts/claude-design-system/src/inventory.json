@@ -440,6 +440,21 @@
      "component": "EmailPreferenceCard"
     },
     {
+     "name": "Photo With Caption",
+     "where": "New Components (proposal) | 2026.12.30, 8111:28475",
+     "status": "In system",
+     "updated": "2026-12-30",
+     "component": "PhotoWithCaption"
+    },
+    {
+     "name": "Figcaption",
+     "where": "New Components (proposal) | 2026.12.30, 8120:28262",
+     "status": "In system",
+     "updated": "2026-12-30",
+     "component": "Figcaption",
+     "note": "Moved from WordPress Elements (2026-12-30); the Photo Carousel uses it."
+    },
+    {
      "name": "Dropdown Menu",
      "where": "Dropdown Menus | 2026.11.11, 7543:1880",
      "status": "In system",
@@ -751,7 +766,7 @@
      "note": "Obits isn't connected yet: audit it in the future (Karl, 2026-10-29), then build it with the SlideShow family."
     },
     {
-     "name": "Photo Carousel Widget: PhotoCarousel, Image Viewer, FilmStrip, Figcaption, Slide Controls, Slide Counter, Button Backward / Forward, Image and Caption Collection",
+     "name": "Photo Carousel Widget: PhotoCarousel, Image Viewer, FilmStrip, Slide Controls, Slide Counter, Button Backward / Forward, Image and Caption Collection",
      "where": "Photo Carousel Widget, 1345:29271, 3286:42186, 3286:42587",
      "status": "To review",
      "note": "Three copies of the set (Light and Dark modes); consolidate with the SlideShow family."

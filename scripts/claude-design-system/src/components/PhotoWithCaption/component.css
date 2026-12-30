@@ -1,0 +1,8 @@
+/* The photo keeps its ratio at any width; the caption touches it. */
+.mngds-photo-with-caption { display: flex; flex-direction: column; box-sizing: border-box; width: 100%; min-width: 0; margin: 0; }
+.mngds-photo-with-caption__photo { flex-shrink: 0; box-sizing: border-box; aspect-ratio: 16 / 9; }
+.mngds-photo-with-caption--4-3 .mngds-photo-with-caption__photo { aspect-ratio: 4 / 3; }
+.mngds-photo-with-caption--1-1 .mngds-photo-with-caption__photo { aspect-ratio: 1 / 1; }
+.mngds-photo-with-caption--fill-height { height: 100%; }
+.mngds-photo-with-caption--fill-height .mngds-photo-with-caption__photo { flex: 1 1 0; min-height: 0; aspect-ratio: auto; }
+.mngds-photo-with-caption--fill-height .mngds-photo-with-caption__photo .mngds-image__img { position: absolute; inset: 0; }
