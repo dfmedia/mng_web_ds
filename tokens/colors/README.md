@@ -23,7 +23,7 @@ Every site row in the JSON, CSS and CSV shows its theme and sub-theme.
 
 ## Structure (tokens.json)
 
-- `color.gray / feedback / neutral / surface / tributes`: shared global colors.
+- `color.gray / feedback / neutral / surface / obits`: shared global colors. `obits` is the obituaries section palette (Endless Tributes theme), the same on every site; it was `tributes` until 2026-12-30.
 - `color.theme.<key>`: 10 tokens per theme or sub-theme (`primary-lighter` … `tertiary`, plus `near-black`, `white`, `nav-text`, and `subsite-custom`). **`subsite-custom` cascades** (Karl, 2026-10-19): a theme's value applies to every sub-theme and site under it unless one sets its own override (Bold Coastal `#0097a7`; overrides: Denver Post `#000000`, The Press Democrat `#eeeeee`, St. Paul Pioneer Press `#ffffff`, The Baltimore Sun `#1c2551`, South Florida Sun Sentinel `#000000`, and the single-site values listed in `mng-colors.css`). Modern Earthy and Measured Vibrant have no value, so their sub-themes show it as missing.
   - `$extensions.com.mng` holds `level` (theme / sub-theme), `parentTheme`, `loads` (theme files), `figmaMode` (`null` = not in Figma), `productionAudit` date, `mismatches` (the Figma red-dashed callouts, each with design value, production value and fix) and `sites`.
 - `site.<domain-slug>`: each publication's tokens, as aliases to its theme / sub-theme, plus literal site overrides. Slugs replace dots with dashes (dots break DTCG alias paths).

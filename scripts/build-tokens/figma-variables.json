@@ -1,7 +1,7 @@
 {
  "$description": "Snapshot of the MNG Web Design System Figma variables and shadow/* effect styles (file jFHYqhZbJjvWQmDI4myCsd), from one full read with scripts/build-tokens/extract.js through the Desktop Bridge plugin, saved by scripts/build-tokens/save-snapshot.py; never edit by hand. \"read\" is the date of that read; \"counts\" and \"hashes\" are what the read reported, and the saved data matches them. wordpressEffectStyles: the WordPress Elements shadow/* effect styles (shadow/masthead), read the same way in that file. Input for make-tokens.py. Dashboard Typography is not included yet (Reader Dashboard tokens are added to core when ready).",
  "file": "jFHYqhZbJjvWQmDI4myCsd",
- "read": "2026-12-24",
+ "read": "2026-12-30",
  "counts": {
   "collections": {
    "Colors": 34,
@@ -17,7 +17,7 @@
  },
  "hashes": {
   "collections": {
-   "Colors": "17556b19310b00",
+   "Colors": "0c0d917eb69bdb",
    "Type Primitives": "101f5ab0c439c9",
    "Typeography Tokens": "0b5b4326362dd5",
    "Typography Theme": "07eb27b110067b",
@@ -325,7 +325,7 @@
      "Hartford Courant": "#5796bd",
      "GrowthSpotter": "#529950"
     },
-    "description": "Theme primary ramp — lighter step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/tributes/primary-lighter (#F15F87) — the prior UI Style Guide value (#A39C8A) was a row-misalignment error that actually matched the Tan swatch, not this ramp step.",
+    "description": "Theme primary ramp — lighter step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/obits/primary-obit-lighter (#F15F87) — the prior UI Style Guide value (#A39C8A) was a row-misalignment error that actually matched the Tan swatch, not this ramp step.",
     "scopes": [
      "ALL_SCOPES"
     ]
@@ -445,7 +445,7 @@
      "Hartford Courant": "#171e44",
      "GrowthSpotter": "#146024"
     },
-    "description": "Theme primary ramp — darker step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/tributes/primary-darker (#4D0000) — the prior UI Style Guide value (#E8E6E2) was a row-misalignment error that actually matched the Tan-light swatch, not this ramp step.",
+    "description": "Theme primary ramp — darker step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/obits/primary-obit-darker (#4D0000) — the prior UI Style Guide value (#E8E6E2) was a row-misalignment error that actually matched the Tan-light swatch, not this ramp step.",
     "scopes": [
      "ALL_SCOPES"
     ]
@@ -751,7 +751,7 @@
     ]
    },
    {
-    "name": "color/tributes/primary-lighter",
+    "name": "color/obits/primary-obit-lighter",
     "type": "COLOR",
     "values": {
      "MeasuredVibrant": "#f15f87",
@@ -781,7 +781,7 @@
     ]
    },
    {
-    "name": "color/tributes/primary-light",
+    "name": "color/obits/primary-obit-light",
     "type": "COLOR",
     "values": {
      "MeasuredVibrant": "#c00c3d",
@@ -811,7 +811,7 @@
     ]
    },
    {
-    "name": "color/tributes/primary",
+    "name": "color/obits/primary-obit",
     "type": "COLOR",
     "values": {
      "MeasuredVibrant": "#8d092d",
@@ -841,7 +841,7 @@
     ]
    },
    {
-    "name": "color/tributes/primary-dark",
+    "name": "color/obits/primary-obit-dark",
     "type": "COLOR",
     "values": {
      "MeasuredVibrant": "#770000",
@@ -871,7 +871,7 @@
     ]
    },
    {
-    "name": "color/tributes/primary-darker",
+    "name": "color/obits/primary-obit-darker",
     "type": "COLOR",
     "values": {
      "MeasuredVibrant": "#4d0000",
@@ -901,7 +901,7 @@
     ]
    },
    {
-    "name": "color/tributes/secondary",
+    "name": "color/obits/secondary-obit",
     "type": "COLOR",
     "values": {
      "MeasuredVibrant": "#b3bc9c",
@@ -931,7 +931,7 @@
     ]
    },
    {
-    "name": "color/tributes/tertiary",
+    "name": "color/obits/tertiary-obit",
     "type": "COLOR",
     "values": {
      "MeasuredVibrant": "#2d84bb",
@@ -961,7 +961,7 @@
     ]
    },
    {
-    "name": "color/tributes/tan",
+    "name": "color/obits/quaternary-obit-tan",
     "type": "COLOR",
     "values": {
      "MeasuredVibrant": "#a39c8a",
@@ -991,7 +991,7 @@
     ]
    },
    {
-    "name": "color/tributes/tan-light",
+    "name": "color/obits/quaternary-obit-tan-light",
     "type": "COLOR",
     "values": {
      "MeasuredVibrant": "#e8e6e2",

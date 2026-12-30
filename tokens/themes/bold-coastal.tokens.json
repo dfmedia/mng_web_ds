@@ -29,7 +29,7 @@
           "alpha": 1,
           "hex": "#1799a5"
         },
-        "$description": "Theme primary ramp — lighter step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/tributes/primary-lighter (#F15F87) — the prior UI Style Guide value (#A39C8A) was a row-misalignment error that actually matched the Tan swatch, not this ramp step.",
+        "$description": "Theme primary ramp — lighter step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/obits/primary-obit-lighter (#F15F87) — the prior UI Style Guide value (#A39C8A) was a row-misalignment error that actually matched the Tan swatch, not this ramp step.",
         "$extensions": {
           "com.mng": {
             "rgba": "rgba(23, 153, 165, 1)",
@@ -161,7 +161,7 @@
           "alpha": 1,
           "hex": "#014a52"
         },
-        "$description": "Theme primary ramp — darker step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/tributes/primary-darker (#4D0000) — the prior UI Style Guide value (#E8E6E2) was a row-misalignment error that actually matched the Tan-light swatch, not this ramp step.",
+        "$description": "Theme primary ramp — darker step, Endless Tributes mode. Corrected 2026.08.27 to match MNG Design System's confirmed color/obits/primary-obit-darker (#4D0000) — the prior UI Style Guide value (#E8E6E2) was a row-misalignment error that actually matched the Tan-light swatch, not this ramp step.",
         "$extensions": {
           "com.mng": {
             "rgba": "rgba(1, 74, 82, 1)",

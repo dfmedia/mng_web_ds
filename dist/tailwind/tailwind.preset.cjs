@@ -27,16 +27,16 @@ module.exports = {
           "nav-panel": "#fbfbfb",
           "overlay": "rgba(0, 0, 0, 0.33)"
         },
-        "tributes": {
-          "primary-lighter": "#f15f87",
-          "primary-light": "#c00c3d",
-          "primary": "#8d092d",
-          "primary-dark": "#770000",
-          "primary-darker": "#4d0000",
-          "secondary": "#b3bc9c",
-          "tertiary": "#2d84bb",
-          "tan": "#a39c8a",
-          "tan-light": "#e8e6e2"
+        "obits": {
+          "primary-obit-lighter": "#f15f87",
+          "primary-obit-light": "#c00c3d",
+          "primary-obit": "#8d092d",
+          "primary-obit-dark": "#770000",
+          "primary-obit-darker": "#4d0000",
+          "secondary-obit": "#b3bc9c",
+          "tertiary-obit": "#2d84bb",
+          "quaternary-obit-tan": "#a39c8a",
+          "quaternary-obit-tan-light": "#e8e6e2"
         },
         "theme": {
           "nav-text": "var(--mng-color-theme-nav-text)",

@@ -24,16 +24,16 @@ export declare const core: {
       "nav-panel": string;
       overlay: string;
     };
-    tributes: {
-      "primary-lighter": string;
-      "primary-light": string;
-      primary: string;
-      "primary-dark": string;
-      "primary-darker": string;
-      secondary: string;
-      tertiary: string;
-      tan: string;
-      "tan-light": string;
+    obits: {
+      "primary-obit-lighter": string;
+      "primary-obit-light": string;
+      "primary-obit": string;
+      "primary-obit-dark": string;
+      "primary-obit-darker": string;
+      "secondary-obit": string;
+      "tertiary-obit": string;
+      "quaternary-obit-tan": string;
+      "quaternary-obit-tan-light": string;
     };
   };
   font: {

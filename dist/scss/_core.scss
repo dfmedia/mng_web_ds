@@ -14,15 +14,15 @@ $mng-color-feedback-high-error: #cc2b27;
 $mng-color-neutral-panel: #f1f1f1;
 $mng-color-surface-nav-panel: #fbfbfb;
 $mng-color-surface-overlay: rgba(0, 0, 0, 0.33);
-$mng-color-tributes-primary-lighter: #f15f87;
-$mng-color-tributes-primary-light: #c00c3d;
-$mng-color-tributes-primary: #8d092d;
-$mng-color-tributes-primary-dark: #770000;
-$mng-color-tributes-primary-darker: #4d0000;
-$mng-color-tributes-secondary: #b3bc9c;
-$mng-color-tributes-tertiary: #2d84bb;
-$mng-color-tributes-tan: #a39c8a;
-$mng-color-tributes-tan-light: #e8e6e2;
+$mng-color-obits-primary-obit-lighter: #f15f87;
+$mng-color-obits-primary-obit-light: #c00c3d;
+$mng-color-obits-primary-obit: #8d092d;
+$mng-color-obits-primary-obit-dark: #770000;
+$mng-color-obits-primary-obit-darker: #4d0000;
+$mng-color-obits-secondary-obit: #b3bc9c;
+$mng-color-obits-tertiary-obit: #2d84bb;
+$mng-color-obits-quaternary-obit-tan: #a39c8a;
+$mng-color-obits-quaternary-obit-tan-light: #e8e6e2;
 $mng-font-family-noto-sans: "Noto Sans", "Helvetica Neue", "Arial", sans-serif;
 $mng-font-family-noto-serif: "Noto Serif", "Georgia", "Times New Roman", serif;
 $mng-font-family-noto-sans-mono: "Noto Sans Mono", "Menlo", "Consolas", monospace;
@@ -113,15 +113,15 @@ $mng-core: (
   "color-neutral-panel": $mng-color-neutral-panel,
   "color-surface-nav-panel": $mng-color-surface-nav-panel,
   "color-surface-overlay": $mng-color-surface-overlay,
-  "color-tributes-primary-lighter": $mng-color-tributes-primary-lighter,
-  "color-tributes-primary-light": $mng-color-tributes-primary-light,
-  "color-tributes-primary": $mng-color-tributes-primary,
-  "color-tributes-primary-dark": $mng-color-tributes-primary-dark,
-  "color-tributes-primary-darker": $mng-color-tributes-primary-darker,
-  "color-tributes-secondary": $mng-color-tributes-secondary,
-  "color-tributes-tertiary": $mng-color-tributes-tertiary,
-  "color-tributes-tan": $mng-color-tributes-tan,
-  "color-tributes-tan-light": $mng-color-tributes-tan-light,
+  "color-obits-primary-obit-lighter": $mng-color-obits-primary-obit-lighter,
+  "color-obits-primary-obit-light": $mng-color-obits-primary-obit-light,
+  "color-obits-primary-obit": $mng-color-obits-primary-obit,
+  "color-obits-primary-obit-dark": $mng-color-obits-primary-obit-dark,
+  "color-obits-primary-obit-darker": $mng-color-obits-primary-obit-darker,
+  "color-obits-secondary-obit": $mng-color-obits-secondary-obit,
+  "color-obits-tertiary-obit": $mng-color-obits-tertiary-obit,
+  "color-obits-quaternary-obit-tan": $mng-color-obits-quaternary-obit-tan,
+  "color-obits-quaternary-obit-tan-light": $mng-color-obits-quaternary-obit-tan-light,
   "font-family-noto-sans": $mng-font-family-noto-sans,
   "font-family-noto-serif": $mng-font-family-noto-serif,
   "font-family-noto-sans-mono": $mng-font-family-noto-sans-mono,

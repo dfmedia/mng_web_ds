@@ -107,20 +107,19 @@ GRAY_ALERT = [  # design-vs-production entry 3, audited 2026-10-19; identical on
     ('alert high-error', 'MISSING', '#cc2b27', 'Add the high-error alert color #cc2b27.'),
 ]
 THEME_CSS = {'Bold Coastal': 'boldcoastal.css', 'Modern Earthy': 'modernearthy.css', 'Measured Vibrant': 'measuredvibrant.css'}
-OBIT_WIDGET = ("The obituaries widget is retired and won't be in production (Karl, 2026-12-03): remove its whole --*-obit color set "
-               "and map nothing to it. Obituary pages use only the Endless Tributes palette.")
-OBITS = [  # design-vs-production entry 4 (rechecked 2026-10-19); obituaries look the same on every site
-    ('primary-lighter (tributes)', 'MISSING', '#f15f87', 'Add Endless Tributes primary-lighter #f15f87.'),
-    ('primary-dark (tributes)', 'MISSING', '#770000', 'Add Endless Tributes primary-dark #770000 (rgb 119, 0, 0).'),
-    ('primary-darker (tributes)', 'MISSING', '#4d0000', 'Add Endless Tributes primary-darker #4d0000.'),
-    ('tan-light (tributes)', '#ecede7', '#e8e6e2', 'Change tan-light from #ecede7 to #e8e6e2.'),
-    ('--primary-obit', '#8d092d', 'remove (widget retired)', 'Remove --primary-obit. '+OBIT_WIDGET),
-    ('--primary-obit-light', '#c00c3d', 'remove (widget retired)', 'Remove --primary-obit-light. '+OBIT_WIDGET),
-    ('--secondary-obit', '#946c82', 'remove (widget retired)', 'Remove --secondary-obit. '+OBIT_WIDGET),
-    ('tertiary (tributes)', '#3a252b', '#2d84bb', 'Change the Endless Tributes tertiary from Brown #3a252b to #2d84bb (hard-coded on .obits-homepage-service-*). Design changed 2026-12-03 (Karl) so dark text passes on it.'),
-    ('--tertiary-obit', '#227db4', 'remove (widget retired)', 'Remove --tertiary-obit. '+OBIT_WIDGET),
-    ('--quaternary-obit', '#b3bc9c', 'remove (widget retired)', 'Remove --quaternary-obit. '+OBIT_WIDGET),
-    ('beige #ccc7bc (article pages)', '#ccc7bc', '#e8e6e2', 'Replace #ccc7bc with tan-light #e8e6e2 on the Send Flowers banner (.obit-tribute-wrapper), the guestbook submit button and the Upcoming events / Sign Guestbook buttons (styleArticleObit.min.css).'),
+OBITS = [  # design-vs-production entry 4 (rechecked 2026-10-19); obituaries look the same on every site. The CMS team keeps
+    # the --*-obit names, with the obituaries section palette's values (Karl, 2026-12-30; replaces "remove them all", 2026-12-03).
+    ('--primary-obit-lighter', 'MISSING', '#f15f87', 'Add --primary-obit-lighter #f15f87.'),
+    ('--primary-obit-dark', 'MISSING', '#770000', 'Add --primary-obit-dark #770000 (rgb 119, 0, 0).'),
+    ('--primary-obit-darker', 'MISSING', '#4d0000', 'Add --primary-obit-darker #4d0000.'),
+    ('--quaternary-obit-tan-light', '#ecede7', '#e8e6e2', 'Add --quaternary-obit-tan-light #e8e6e2 and use it in place of the hard-coded #ecede7.'),
+    ('--quaternary-obit-tan', '#a39c8a', '#a39c8a', 'Add --quaternary-obit-tan #a39c8a and use it in place of the hard-coded #a39c8a (search filter button, .obits-homepage-assurance-*). The color stays the same.'),
+    ('--primary-obit, --primary-obit-light', '#8d092d, #c00c3d', '#8d092d, #c00c3d', 'Keep both as they are; they match the design. An earlier version of this list said to remove them: do not (Karl, 2026-12-30).'),
+    ('--secondary-obit', '#946c82', '#b3bc9c', 'Change --secondary-obit from purple #946c82 to sage #b3bc9c. The purple is not used anywhere.'),
+    ('tertiary, hard-coded', '#3a252b', '#2d84bb', 'Replace the hard-coded Brown #3a252b with --tertiary-obit #2d84bb (.obits-homepage-service-*). Design changed 2026-12-03 (Karl) so dark text passes on it.'),
+    ('--tertiary-obit', '#227db4', '#2d84bb', 'Change --tertiary-obit from #227db4 to #2d84bb, so dark text (color/gray/min) passes 4.5:1 on it.'),
+    ('--quaternary-obit', '#b3bc9c', 'remove', 'Remove --quaternary-obit. Its sage #b3bc9c is now --secondary-obit; point anything that uses it there.'),
+    ('beige #ccc7bc (article pages)', '#ccc7bc', '#e8e6e2', 'Replace #ccc7bc with --quaternary-obit-tan-light #e8e6e2 on the Send Flowers banner (.obit-tribute-wrapper), the guestbook submit button and the Upcoming events / Sign Guestbook buttons (styleArticleObit.min.css).'),
 ]
 def where(fix):
     m = re.search(r'\(([^()]*(?:\.css|Customizer)[^()]*)\)', fix)
@@ -134,7 +133,7 @@ for t in ['Bold Coastal', 'Modern Earthy', 'Measured Vibrant']:
                         THEME_CSS[t], 'theme file: fix once', fix, '3', ''])
 for tok, prod, des, fix in OBITS:
     fixrows.append(['Endless Tributes', '(all clusters)', '', '(obituaries)', '(every site)', tok, prod, des,
-                    'obituaries widget CSS (widget retired)' if tok.endswith('-obit') or tok.endswith('-obit-light') else 'obituaries pages CSS (Endless Tributes)',
+                    'obituaries CSS, :root' if tok.startswith('--') else 'obituaries pages CSS',
                     'platform: fix once', fix, '4', ''])
 cur_theme = None
 for x in sites:

@@ -3,7 +3,7 @@
    gray/500 divider), then the share buttons in one order: Facebook, Bluesky, Reddit, X, Print, Email, LinkedIn, Link,
    then Gift, then More. More rule (Karl, 2026-11-12): up to 6 share buttons show; with more than 6, the first 6 show
    (Gift always one of them) and More is the 7th, opening a Toggletip (Content=Actions) below it with the rest.
-   theme: 'Bold Coastal', 'Endless Tributes' (obituaries; the tributes colors) and 'TwinCities' use the filled style;
+   theme: 'Bold Coastal', 'Endless Tributes' (obituaries; the color/obits colors) and 'TwinCities' use the filled style;
    'Measured Vibrant' and 'Modern Earthy' their own. `moreOpen` forces the panel open or closed (documentation). */
 var SOCIAL_ORDER = ['Facebook', 'Bluesky', 'Reddit', 'X', 'Print', 'Email', 'LinkedIn', 'Link', 'Gift'];
 var SOCIAL_DEFAULT = ['Facebook', 'Reddit', 'X', 'Email', 'Link', 'Gift'];

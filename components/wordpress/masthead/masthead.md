@@ -1020,7 +1020,7 @@ From `masthead.tokens.json`. References point at system tokens (`tokens/core/`, 
 | `masthead.device-xs-fold-639px-built-340px.page-title.navmenu.width` | 340px |
 | `masthead.state-default.device-sm-mobile-639px-built-360px.button-frame.button.background` | `{color.theme.primary}` |
 | `masthead.state-default.device-xs-fold-639px-built-340px.button-frame.button.background` | `{color.theme.primary}` |
-| `masthead.state-adfree.device-sm-mobile-639px-built-360px.button-frame.button.background` | `{color.tributes.primary}` |
+| `masthead.state-adfree.device-sm-mobile-639px-built-360px.button-frame.button.background` | `{color.obits.primary-obit}` |
 | `masthead.state-adfree.device-xs-fold-639px-built-340px.button-frame.button.background` | `{color.theme.primary}` |
 | `masthead.state-scrolled.device-sm-mobile-639px-built-360px.button-frame.button.background` | `{color.theme.primary}` |
 | `masthead.state-scrolled.device-xs-fold-639px-built-340px.button-frame.button.background` | `{color.theme.primary}` |

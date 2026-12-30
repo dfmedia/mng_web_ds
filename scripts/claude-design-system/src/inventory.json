@@ -30,7 +30,7 @@
      "name": "Endless Tributes (obituaries) theme",
      "where": "Color Pallets page; color file in the repo",
      "status": "To add",
-     "note": "Its colors are already here as the Tributes colors (mng-color-tributes-*); the obituary pages aren't a theme here yet."
+     "note": "Its colors are already here as the obituaries colors (mng-color-obits-*); the obituary pages aren't a theme here yet."
     },
     {
      "name": "Typography: families, sizes, weights, Editorial styles, per-theme roles and Section Title type",
