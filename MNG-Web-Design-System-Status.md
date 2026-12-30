@@ -1,6 +1,8 @@
 # MNG Web Design System — Project Status
 
-> **Updated 2026-12-30 (latest)** for **the Logo component's second pass, ready to move to the main library** (Karl). Set `389:385`: **2,502 variants** (was 2,329).
+> **Updated 2026-12-30 (latest)** for **links on gray panels (drift 41.1) on hold** (Karl): the CMS team knows and isn't fixing it now; the `primary-dark` links ship with the Message box when it is built in production. Drift doc, Google Sheet row and `message-box.md` updated.
+>
+> **Earlier, 2026-12-30,** for **the Logo component's second pass, ready to move to the main library** (Karl). Set `389:385`: **2,502 variants** (was 2,329).
 > - **Missing assets:** every publication now has all 11 Master slots; 173 magenta placeholder variants added (472 in all). On App, PageSuite, ex.co Video and Email Ops, what's missing is outlined on the page only (580 outlines, a locked group), not as variants.
 > - **Layout tightened** (24,411 to 14,717px wide): one-off lockups (TwinCities.com, Campbell's town icon, Stacked Tall, Baltimore's stacked masthead) sit in a row under their publication; Web, Paywall, Paid Media, BlueConic, Social and the one App Icon are in a small table at the right. Mastheads are 64px tall (were 128).
 > - **Fake newspapers:** the background boxes and padding in Marketing's dark and light files are removed.

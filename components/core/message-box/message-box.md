@@ -240,7 +240,7 @@ Reader Dashboard messages (subscription, gift articles, saved articles) and the 
 
 ## Known issues
 
-1. Production still uses the old InLineMessage and `primary` links on gray panels (design-vs-production 41.1).
+1. Production still uses the old InLineMessage and `primary` links on gray panels (design-vs-production 41.1). The CMS team knows and isn't fixing it separately: the `primary-dark` links ship with this component when it is built in production (Karl, 2026-12-30).
 2. The old InLineMessage set moves to Reader Dashboard v2.0 and its 1,173 instances move to the Message box, InLine Panel and Status Notice (status open item 6).
 3. **Values not bound to a token** (literal in the component tokens): `base` panel.content.text.message-row.message font-family = Noto Sans; `base` panel.content.text.message-row.message font-weight = 400; `base` panel.content.text.title-row.title font-family = Noto Sans; `base` panel.content.text.title-row.title font-weight = 700.
 

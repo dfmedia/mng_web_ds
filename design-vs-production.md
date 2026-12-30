@@ -2825,7 +2825,7 @@ Not body links: the newsletter sign-up's Terms of Use and Privacy Policy links u
 
 **Fix (production):** inside gray panels, links (color and the 1px bottom border) use the theme's `--primary-dark`, e.g. `.<gray-panel> a { color: var(--primary-dark); border-bottom-color: var(--primary-dark); }`. Where it matters most: Reader Dashboard messages and the embedded login error banner when they ship.
 
-**Status:** Open (bug; failing contrast on two themes).
+**Status:** Known, on hold (Karl, 2026-12-30). The CMS team knows about it and isn't fixing it now. The fix ships with the Message box when that is built in production: its links use `--primary-dark` from the start. The design stays `primary-dark`.
 
 ## 42. Payment marks — Google Pay mark scaled to the other marks' size
 
