@@ -1,0 +1,27 @@
+/* Picture at the top of the row, name and switch centered: the picture lines up with the name's first line when the name is taller. */
+.mngds-email-preference-card { display: flex; flex-direction: column; gap: var(--mng-spacing-200); width: 100%; min-width: 0; box-sizing: border-box; }
+.mngds-email-preference-card__list { display: flex; align-items: center; gap: var(--mng-email-preference-card-size-desktop-list-gap); }
+.mngds-email-preference-card__image {
+  align-self: flex-start; flex-shrink: 0; overflow: hidden; aspect-ratio: auto;
+  width: var(--mng-email-preference-card-size-desktop-list-image-column-list-image-width); height: var(--mng-email-preference-card-size-desktop-list-image-column-list-image-height);
+  border-radius: var(--mng-email-preference-card-base-list-image-column-list-image-border-radius);
+}
+.mngds-email-preference-card__image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.mngds-email-preference-card__name {
+  flex: 1; min-width: 0; cursor: pointer;
+  font-family: var(--mng-email-preference-card-base-list-list-name-font-family); font-size: var(--mng-email-preference-card-size-desktop-list-list-name-font-size);
+  font-weight: var(--mng-email-preference-card-base-list-list-name-font-weight); line-height: var(--mng-email-preference-card-base-list-list-name-line-height);
+  color: var(--mng-email-preference-card-base-list-list-name-color);
+}
+.mngds-email-preference-card__toggle { display: flex; flex-direction: column; align-items: center; flex-shrink: 0; width: var(--mng-email-preference-card-base-list-toggle-and-status-width); }
+.mngds-email-preference-card__status {
+  font-family: var(--mng-email-preference-card-base-list-toggle-and-status-status-font-family); font-size: var(--mng-email-preference-card-base-list-toggle-and-status-status-font-size);
+  font-weight: var(--mng-email-preference-card-base-list-toggle-and-status-status-font-weight); line-height: var(--mng-email-preference-card-base-list-toggle-and-status-status-line-height);
+  color: var(--mng-email-preference-card-base-list-toggle-and-status-status-color); text-align: center;
+}
+.mngds-email-preference-card__pause { display: flex; justify-content: center; }
+.mngds-email-preference-card--mobile .mngds-email-preference-card__list { gap: var(--mng-email-preference-card-size-mobile-list-gap); }
+.mngds-email-preference-card--mobile .mngds-email-preference-card__image {
+  width: var(--mng-email-preference-card-size-mobile-list-image-column-list-image-width); height: var(--mng-email-preference-card-size-mobile-list-image-column-list-image-height);
+}
+.mngds-email-preference-card--mobile .mngds-email-preference-card__name { font-size: var(--mng-email-preference-card-size-mobile-list-list-name-font-size); }

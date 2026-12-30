@@ -1973,6 +1973,98 @@
       ]
     },
     {
+      "slug": "toggle-row",
+      "name": "Toggle Row",
+      "group": "forms",
+      "layer": "core",
+      "order": 18,
+      "file": "jFHYqhZbJjvWQmDI4myCsd",
+      "node": "8111:28212",
+      "documentationFrame": "8111:28593",
+      "description": "One setting: its name, an optional info button, and a Toggle Switch. An optional description sits under it.",
+      "rules": [
+        "**Name:** Noto Sans 16 on Desktop, 14 on Mobile, line height 133%, `color/gray/min`. Name Weight = Regular, or Bold for a row that acts on every list (\"Unsubscribe from all emails\").",
+        "**Row:** at least 40px tall. The name fills the row; the info button and the switch sit at the right, centered on the name, 8px (`spacing/100`) apart.",
+        "**Info button** (Show info): the `info` icon, 16px, in a 24x24 target: an exception to the 40x40 rule (Karl, 2026-12-30). It opens the Toggletip with the list's description.",
+        "**Toggle Switch:** the library component with its icon on; 64x40 target.",
+        "**Description** (Show description): Noto Sans Regular 12, line height 133%, `color/gray/min`, 4px (`spacing/050`) under the row. \"Important Account Emails:\" is Bold.",
+        "**Check boxes instead:** Reader Dashboard's newsletters and notifications lists use check boxes on purpose; they're a different affordance, not an older version of this one. Don't swap them (Karl, 2026-12-30).",
+        "**Contrast (WCAG AA):** name and description 18.42:1 on white.",
+        "**Used in:** Email Opt-Out, manage other lists."
+      ],
+      "breakpoints": "| Size value | Viewport |\n|---|---|\n| Desktop | Desktop, TabletH, TabletV |\n| Mobile | Mobile, Fold |\n\n*As on the single-use page template (Karl, 2026-12-23).*",
+      "knownIssues": [
+        "Not in production yet: new 2026-12-30 (Karl)."
+      ],
+      "production": "Not in production yet: new 2026-12-30 (Karl).",
+      "accessibility": [
+        "The name is the switch's `label`; the description is linked with `aria-describedby`.",
+        "The info button is outside the label, a real `button` named \"About <name>\".",
+        "The info button is 24x24, the minimum in WCAG 2.2 AA (2.5.8)."
+      ]
+    },
+    {
+      "slug": "toggle-group",
+      "name": "Toggle Group",
+      "group": "forms",
+      "layer": "core",
+      "order": 19,
+      "file": "jFHYqhZbJjvWQmDI4myCsd",
+      "node": "8111:28313",
+      "documentationFrame": "8111:28787",
+      "description": "A heading and the Toggle Rows under it. An optional divider sets off a group that acts on all the others.",
+      "rules": [
+        "**Heading** (Show heading): Noto Sans Bold 16 at both sizes, line height 133%, `color/gray/min`.",
+        "**Rows:** a slot of Toggle Rows with no gap between them (each is at least 40px tall).",
+        "**Divider** (Show divider): 1px `color/gray/500`, 16px (`spacing/200`) above the group.",
+        "**Between groups:** 24px (`spacing/300`).",
+        "**Size:** Desktop or Mobile; it sets the size of the rows.",
+        "**Check boxes instead:** Reader Dashboard's newsletters and notifications lists keep their check boxes on purpose (Karl, 2026-12-30).",
+        "**Contrast (WCAG AA):** heading 18.42:1 on white.",
+        "**Used in:** Email Opt-Out: Newsletters, e-Notify, Promotions, and \"Unsubscribe from all emails\" (divider, no heading)."
+      ],
+      "breakpoints": "| Size value | Viewport |\n|---|---|\n| Desktop | Desktop, TabletH, TabletV |\n| Mobile | Mobile, Fold |\n\n*As on the single-use page template (Karl, 2026-12-23).*",
+      "knownIssues": [
+        "Not in production yet: new 2026-12-30 (Karl)."
+      ],
+      "production": "Not in production yet: new 2026-12-30 (Karl).",
+      "accessibility": [
+        "A `fieldset` with the heading as its `legend`; with no heading, it needs an `aria-label`."
+      ]
+    },
+    {
+      "slug": "email-preference-card",
+      "name": "Email Preference Card",
+      "group": "forms",
+      "layer": "core",
+      "order": 20,
+      "file": "jFHYqhZbJjvWQmDI4myCsd",
+      "node": "8111:28458",
+      "documentationFrame": "8111:28805",
+      "description": "The list the reader's email came from: its picture, its name, and a Toggle Switch with its status under it.",
+      "rules": [
+        "**Status:** Subscribed (switch on), Unsubscribed or Paused (switch off).",
+        "**Picture:** 96x64 on Desktop, 64x40 on Mobile, cropped to fill, 4px corners (`radius/sm`).",
+        "**Picture position:** its top lines up with the first line of the name. When the picture is taller than the name, the name is centered beside it. The switch is always centered (Karl, 2026-12-30).",
+        "**Name:** Noto Sans Bold 18 on Desktop, 16 on Mobile, line height 133%, `color/gray/min`.",
+        "**Status text:** Noto Sans Regular 12, line height 133%, `color/gray/min`, centered under the switch in a fixed 80px column, so the name doesn't re-wrap when the status changes.",
+        "**Gaps:** 16px (`spacing/200`) on Desktop, 8px (`spacing/100`) on Mobile.",
+        "**Pause button** (Show pause button, future): Button Primary, hugging its label, centered, 16px (`spacing/200`) under the list. \"[Timeframe]\" is a placeholder.",
+        "**No border or padding:** it sits inside a card.",
+        "**Contrast (WCAG AA):** name and status 18.42:1 on white.",
+        "**Used in:** Email Opt-Out, every screen that shows the email's list."
+      ],
+      "breakpoints": "| Size value | Viewport |\n|---|---|\n| Desktop | Desktop, TabletH, TabletV |\n| Mobile | Mobile, Fold |\n\n*As on the single-use page template (Karl, 2026-12-23).*",
+      "knownIssues": [
+        "Not in production yet: new 2026-12-30 (Karl)."
+      ],
+      "production": "Not in production yet: new 2026-12-30 (Karl).",
+      "accessibility": [
+        "The list name is the switch's `label`; the status is linked with `aria-describedby`.",
+        "The picture is decorative (`alt=\"\"`)."
+      ]
+    },
+    {
       "slug": "button-social-login",
       "name": "Button Social-Login",
       "group": "buttons",

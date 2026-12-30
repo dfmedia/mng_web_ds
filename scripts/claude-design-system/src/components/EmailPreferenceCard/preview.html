@@ -1,0 +1,18 @@
+<!-- @dsCard group="Core" height=1180 subtitle="Figma: Email Preference Card · 6 variants (Size × Status)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Email Preference Card</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}
+.card{box-sizing:border-box;padding:24px;background:var(--mng-color-gray-max);border-radius:var(--mng-radius-utility);}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  function card(w, node) { return h('div', { className: 'card', style: { width: w + 48 } }, node); }
+  function it(size, status) { return { label: 'Size=' + size + ', Status=' + status, node: card(size === 'Desktop' ? 544 : 290, h(NS.EmailPreferenceCard, { size: size, status: status })) }; }
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    ['Desktop', 'Mobile'].map(function (z) { return h(I.SpecimenSection, { key: z, title: 'Size=' + z }, h(I.Specimen, { items: ['Subscribed', 'Unsubscribed', 'Paused'].map(function (s) { return it(z, s); }) })); }),
+    h(I.SpecimenSection, { title: 'With the pause button (future)' }, h(I.Specimen, { items: [{ label: 'Show pause button', node: card(544, h(NS.EmailPreferenceCard, { showPauseButton: true })) }] }))));
+</script>
+</body>
+</html>

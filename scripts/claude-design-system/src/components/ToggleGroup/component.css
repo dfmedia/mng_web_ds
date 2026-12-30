@@ -1,0 +1,10 @@
+/* A heading and its rows (no gap: each row is at least 40px tall). */
+.mngds-toggle-group { width: 100%; min-width: 0; box-sizing: border-box; }
+.mngds-toggle-group--divider { padding-top: var(--mng-spacing-200); border-top: 1px solid var(--mng-color-gray-500); }
+.mngds-toggle-group__group { display: block; min-width: 0; margin: 0; padding: 0; border: 0; }
+.mngds-toggle-group__heading {
+  display: block; padding: 0;
+  font-family: var(--mng-toggle-group-base-group-heading-font-family); font-size: var(--mng-toggle-group-base-group-heading-font-size);
+  font-weight: var(--mng-toggle-group-base-group-heading-font-weight); line-height: var(--mng-toggle-group-base-group-heading-line-height);
+  color: var(--mng-toggle-group-base-group-heading-color);
+}

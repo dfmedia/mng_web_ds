@@ -1,0 +1,22 @@
+<!-- @dsCard group="Core" height=760 subtitle="Figma: Toggle Row · 4 variants (Size × Name Weight)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Toggle Row</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);}
+.card{box-sizing:border-box;padding:24px;background:var(--mng-color-gray-max);border-radius:var(--mng-radius-utility);}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal;
+  function card(w, node) { return h('div', { className: 'card', style: { width: w + 48 } }, node); }
+  function Row(p) { var s = React.useState(!!p.on); return h(NS.ToggleRow, Object.assign({ infoText: 'Alerts about companies, jobs and the local economy, as news breaks.' }, p.row, { status: s[0] ? 'selected' : 'unselected', onChange: function (e) { s[1](e.target.checked); } })); }
+  function it(size, weight, on) { return { label: 'Size=' + size + ', Name Weight=' + weight, node: card(size === 'Desktop' ? 544 : 274, h(Row, { on: on, row: { size: size, nameWeight: weight } })) }; }
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(I.SpecimenSection, { title: 'Size × Name Weight', note: 'Try the switch, the name and the info button. The samples sit on white cards, because the On slider is gray/500.' },
+      h(I.Specimen, { items: [it('Desktop', 'Regular', true), it('Desktop', 'Bold', false), it('Mobile', 'Regular', true), it('Mobile', 'Bold', false)] })),
+    h(I.SpecimenSection, { title: 'With a description' },
+      h(I.Specimen, { items: [{ label: 'Show info off, Show description on', node: card(544, h(Row, { row: { nameText: 'Unsubscribe from all emails', nameWeight: 'Bold', showInfo: false, showDescription: true,
+        description: ['Remove me from all current email lists. ', h('strong', { key: 1 }, 'Important Account Emails:'), ' Some messages such as billing notices, account alerts, and e-Edition delivery will still be sent to active subscribers.'] } })) }] }))));
+</script>
+</body>
+</html>

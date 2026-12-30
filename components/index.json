@@ -466,6 +466,22 @@
       "exported": "2026-11-25"
     },
     {
+      "slug": "email-preference-card",
+      "name": "Email Preference Card",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/email-preference-card/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "8111:28458",
+        "set": "Email Preference Card"
+      },
+      "variants": 6,
+      "instances": 2,
+      "knownIssues": 1,
+      "exported": "2026-12-30"
+    },
+    {
       "slug": "form-field",
       "name": "Form Field",
       "group": "forms",
@@ -544,6 +560,38 @@
       "instances": 26,
       "knownIssues": 2,
       "exported": "2026-12-23"
+    },
+    {
+      "slug": "toggle-group",
+      "name": "Toggle Group",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/toggle-group/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "8111:28313",
+        "set": "Toggle Group"
+      },
+      "variants": 2,
+      "instances": 3,
+      "knownIssues": 1,
+      "exported": "2026-12-30"
+    },
+    {
+      "slug": "toggle-row",
+      "name": "Toggle Row",
+      "group": "forms",
+      "layer": "core",
+      "path": "components/core/toggle-row/",
+      "figma": {
+        "fileKey": "jFHYqhZbJjvWQmDI4myCsd",
+        "node": "8111:28212",
+        "set": "Toggle Row"
+      },
+      "variants": 4,
+      "instances": 19,
+      "knownIssues": 1,
+      "exported": "2026-12-30"
     },
     {
       "slug": "toggle-switch",

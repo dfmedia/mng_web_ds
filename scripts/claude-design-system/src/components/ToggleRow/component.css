@@ -1,0 +1,22 @@
+/* Name, info button and switch on one row, at least 40px tall; the description sits 4px under it. */
+.mngds-toggle-row { display: flex; flex-direction: column; gap: var(--mng-spacing-050); width: 100%; min-width: 0; box-sizing: border-box; }
+.mngds-toggle-row__row { display: flex; align-items: center; gap: var(--mng-toggle-row-base-row-gap); }
+.mngds-toggle-row__name {
+  display: flex; align-items: center; align-self: stretch; flex: 1; min-width: 0; cursor: pointer;
+  font-family: var(--mng-toggle-row-base-row-name-font-family); font-size: var(--mng-toggle-row-size-desktop-row-name-font-size);
+  font-weight: var(--mng-toggle-row-name-weight-regular-row-name-font-weight); line-height: var(--mng-toggle-row-base-row-name-line-height);
+  color: var(--mng-toggle-row-base-row-name-color);
+}
+.mngds-toggle-row--mobile .mngds-toggle-row__name { font-size: var(--mng-toggle-row-size-mobile-row-name-font-size); }
+.mngds-toggle-row--bold .mngds-toggle-row__name { font-weight: var(--mng-toggle-row-name-weight-bold-row-name-font-weight); }
+.mngds-toggle-row__info {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; box-sizing: border-box; margin: 0; padding: 0; border: 0; background: none; cursor: pointer;
+  width: var(--mng-toggle-row-base-row-info-button-width); height: var(--mng-toggle-row-base-row-info-button-height);
+  color: var(--mng-toggle-row-base-row-info-button-icons-icon-color); border-radius: var(--mng-radius-sm);
+}
+.mngds-toggle-row__info:focus-visible { outline: 2px solid var(--mng-color-gray-black); outline-offset: 0; }
+.mngds-toggle-row__description {
+  margin: 0; font-family: var(--mng-font-family-noto-sans); font-size: var(--mng-font-size-12); font-weight: var(--mng-font-weight-regular);
+  line-height: var(--mng-toggle-row-base-row-name-line-height); color: var(--mng-color-gray-min);
+}
+.mngds-toggle-row__description strong { font-weight: var(--mng-font-weight-bold); }

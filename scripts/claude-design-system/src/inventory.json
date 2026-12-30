@@ -419,6 +419,27 @@
      "component": "ToggleSwitch"
     },
     {
+     "name": "Toggle Row",
+     "where": "New Components (proposal) | 2026.12.30, 8111:28212",
+     "status": "In system",
+     "updated": "2026-12-30",
+     "component": "ToggleRow"
+    },
+    {
+     "name": "Toggle Group",
+     "where": "New Components (proposal) | 2026.12.30, 8111:28313",
+     "status": "In system",
+     "updated": "2026-12-30",
+     "component": "ToggleGroup"
+    },
+    {
+     "name": "Email Preference Card",
+     "where": "New Components (proposal) | 2026.12.30, 8111:28458",
+     "status": "In system",
+     "updated": "2026-12-30",
+     "component": "EmailPreferenceCard"
+    },
+    {
      "name": "Dropdown Menu",
      "where": "Dropdown Menus | 2026.11.11, 7543:1880",
      "status": "In system",
