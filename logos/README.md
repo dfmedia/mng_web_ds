@@ -14,6 +14,7 @@ logos/
 ├── publications/<slug>/
 │   ├── <slug>--horizontal--black.svg
 │   └── <slug>--horizontal--white.svg
+├── component/                ← the Claude design system's Logo component: fakes and the real papers in use (logo-component.json)
 └── placeholder/<slug>/       ← fake logos for mock-ups (Fakeville Daily News, Newspaper Town Times / News)
     └── <slug>--<layout>--<black|white>.svg     layout: horizontal, stacked, stacked-tall, lettermark
 ```

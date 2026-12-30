@@ -94,25 +94,12 @@
      "component": "Icon"
     },
     {
-     "name": "Placeholder logos (Fakeville Daily News, Newspaper Town Times, Newspaper Town News)",
-     "where": "Main file, FAKE NEWSPAPER LOGOS 3051:2728; logos/placeholder/",
-     "status": "In system",
-     "note": "In Assets › Placeholder Logos.",
-     "updated": "2026-10-29"
-    },
-    {
-     "name": "Newspaper logos (124 publications)",
-     "where": "Newspaper Logos, Favicons, User Pics; SVG files in the repo's logos folder",
-     "status": "To add",
-     "note": "Coming here with the Logo component (Karl, 2026-12-03). Until then the Overview links to Figma and the logos folder.",
-     "updated": "2026-12-03"
-    },
-    {
      "name": "Logo component (Publication × Platform × Layout × Color, 2,498 variants)",
      "where": "Main file, Logos | 2026.12.30, 8126:99808",
-     "status": "To add",
-     "note": "Part of the main system, in Core (Karl, 2026-12-03). It moves into the main Figma file first, then gets built here.",
-     "updated": "2026-12-03"
+     "status": "In system",
+     "note": "The 4 fake newspapers and 9 real papers already used in designs, Platform=Master (131 versions). Other papers are added when a design needs them (Karl, 2026-12-30). Replaces Assets › Placeholder Logos.",
+     "updated": "2026-12-30",
+     "component": "Logo"
     },
     {
      "name": "Fonts page (fallbacks, font changes)",
@@ -1036,7 +1023,7 @@
      "name": "Logo / Wordmark (placeholder draft)",
      "where": "Menus and Parts, 3338:47048",
      "status": "To review",
-     "note": "Superseded by the Logo component?"
+     "note": "Superseded by the Logo component."
     },
     {
      "name": "Article page: Breadcrumbs, Article Header, AuthorImage, Byline, TrinityAudioPlayer, TrendingNowSpecial",

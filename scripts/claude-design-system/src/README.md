@@ -6,7 +6,7 @@ The MNG Web Design System is the shared set of colors, fonts, spacing and buildi
 
 ## How to use it
 
-- **Browse.** The sidebar has the basics (Colors, Typography, Spacing, Corner radius, Shadows, Breakpoint, Font size, Font weight), every **Component** as a live sample you can try, and **Assets** (placeholder logos and new icon artwork).
+- **Browse.** The sidebar has the basics (Colors, Typography, Spacing, Corner radius, Shadows, Breakpoint, Font size, Font weight), every **Component** as a live sample you can try, and **Assets** (new icon artwork and payment badges).
 - **Switch themes.** Our sites share three looks, called themes: Bold Coastal, Measured Vibrant and Modern Earthy. The theme menu at the top of the Components page shows any component in another theme.
 - **Read a component's guidance.** On the Components page, the note button at the right of each row opens its guidance: what it's for, its versions, how to keep it accessible, and where the live sites still differ. Each sample's header gives its full name, says whether it's **Core** or **WordPress Elements** (see below), and links to it in Figma.
 - **Long names.** The pages cut long names short. Open a row's note to see the full name: it's the first line.
@@ -66,7 +66,7 @@ The same rules are on the main library’s Voice, Copy, Naming page in Figma. Qu
 | Breakpoints | [Breakpoints and Page Templates](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1782-1151) |
 | Icons | [Icons](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1082-55553) |
 | Component pages (main file) | [Buttons](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1079-34282) · [Tooltips](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7372-25702) · [Modal Panels](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1079-12064) · [In-Line Content Containers](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=1079-15767) |
-| Newspaper logos | [Newspaper Logos, Favicons, User Pics](https://www.figma.com/design/oXaN4tEoa4GsH4x7kWpAFZ/?node-id=0-1) |
+| Newspaper logos | [Logos](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=8126-99808) |
 
 ## Core and WordPress Elements
 
@@ -150,8 +150,10 @@ The icons are the set the live sites use plus the next update of the icon font: 
 
 ## Logos
 
-- **Newspaper logos** are in Figma ([Newspaper Logos, Favicons, User Pics](https://www.figma.com/design/oXaN4tEoa4GsH4x7kWpAFZ/?node-id=0-1)) and as SVG files in the [logos folder](https://github.com/dfmedia/mng_web_ds/tree/main/logos); they're coming to this system as a Logo component. Never draw or imitate a logo: a publication without artwork gets its name in plain type.
-- **Placeholder logos** (made-up newspapers for mock-ups) are in **Assets › Placeholder Logos**. Use them in prototypes unless the work is for a specific publication.
+- **Newspaper logos** are the **Logo** component. It has the fake newspapers for mock-ups (Fakeville Daily News, Newspaper Town Times, Newspaper Town News, Hill Valley Telegraph) and the real papers our designs already use (Chicago Tribune, Daily Oakland Press, The Denver Post, Eureka Times-Standard, Hartford Courant, The Mercury News, The Morning Call, Norristown Times Herald, San Diego Union-Tribune).
+- **Use a fake newspaper** in prototypes unless the work is for a specific paper.
+- **Every other paper's logo** is in the [Figma Logo set](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=8126-99808). Ask Karl to add one here when a design needs it.
+- Never draw, stretch or imitate a logo: a publication without artwork gets its name in plain type.
 
 ## Sample content
 

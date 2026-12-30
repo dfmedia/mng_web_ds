@@ -1,0 +1,1120 @@
+{
+ "_about": "Logos in the Claude design system's Logo component: the 4 fake newspapers, and the real papers used in existing Claude designs (Karl, 2026-12-30). Platform=Master only. Built by scripts/logos-export/build-logo-component.mjs.",
+ "figma": "jFHYqhZbJjvWQmDI4myCsd 8126:99808",
+ "generated": "2026-12-30",
+ "publications": {
+  "Fakeville Daily News": {
+   "fake": true,
+   "logos": [
+    {
+     "layout": "Horizontal",
+     "color": "Light",
+     "w": 873.28,
+     "h": 64,
+     "file": "fakeville-daily-news/fakeville-daily-news--horizontal--light.svg",
+     "source": "Figma 8126:128509"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Dark",
+     "w": 873.28,
+     "h": 64,
+     "file": "fakeville-daily-news/fakeville-daily-news--horizontal--dark.svg",
+     "source": "Figma 8126:128489"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Color",
+     "w": 873.28,
+     "h": 64,
+     "file": "fakeville-daily-news/fakeville-daily-news--horizontal--color.svg",
+     "source": "Figma 8126:128469"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Light",
+     "w": 625.4,
+     "h": 128,
+     "file": "fakeville-daily-news/fakeville-daily-news--stacked--light.svg",
+     "source": "Figma 8126:128449"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Dark",
+     "w": 625.4,
+     "h": 128,
+     "file": "fakeville-daily-news/fakeville-daily-news--stacked--dark.svg",
+     "source": "Figma 8126:128429"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Color",
+     "w": 625.4,
+     "h": 128,
+     "file": "fakeville-daily-news/fakeville-daily-news--stacked--color.svg",
+     "source": "Figma 8126:128409"
+    },
+    {
+     "layout": "Stacked Tall",
+     "color": "Light",
+     "w": 172.1,
+     "h": 128,
+     "file": "fakeville-daily-news/fakeville-daily-news--stacked-tall--light.svg",
+     "source": "Figma 8126:128389"
+    },
+    {
+     "layout": "Stacked Tall",
+     "color": "Dark",
+     "w": 172.1,
+     "h": 128,
+     "file": "fakeville-daily-news/fakeville-daily-news--stacked-tall--dark.svg",
+     "source": "Figma 8126:128369"
+    },
+    {
+     "layout": "Stacked Tall",
+     "color": "Color",
+     "w": 172.1,
+     "h": 128,
+     "file": "fakeville-daily-news/fakeville-daily-news--stacked-tall--color.svg",
+     "source": "Figma 8126:128349"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Light",
+     "w": 91.5,
+     "h": 128,
+     "file": "fakeville-daily-news/fakeville-daily-news--lettermark--light.svg",
+     "source": "Figma 8126:128344"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Dark",
+     "w": 91.4,
+     "h": 128,
+     "file": "fakeville-daily-news/fakeville-daily-news--lettermark--dark.svg",
+     "source": "Figma 8126:128339"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Color",
+     "w": 91.5,
+     "h": 128,
+     "file": "fakeville-daily-news/fakeville-daily-news--lettermark--color.svg",
+     "source": "Figma 8126:128334"
+    },
+    {
+     "layout": "Masthead",
+     "color": "Color",
+     "w": 873.28,
+     "h": 64,
+     "file": "fakeville-daily-news/fakeville-daily-news--masthead--color.svg",
+     "source": "Figma 8126:168604"
+    },
+    {
+     "layout": "Favicon",
+     "color": "Color",
+     "w": 64,
+     "h": 64,
+     "file": "fakeville-daily-news/fakeville-daily-news--favicon--color.svg",
+     "source": "Figma 8126:168688"
+    }
+   ]
+  },
+  "Newspaper Town Times": {
+   "fake": true,
+   "logos": [
+    {
+     "layout": "Horizontal",
+     "color": "Light",
+     "w": 968.69,
+     "h": 64,
+     "file": "newspaper-town-times/newspaper-town-times--horizontal--light.svg",
+     "source": "Figma 8126:163202"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Dark",
+     "w": 968.65,
+     "h": 64,
+     "file": "newspaper-town-times/newspaper-town-times--horizontal--dark.svg",
+     "source": "Figma 8126:163021"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Color",
+     "w": 968.69,
+     "h": 64,
+     "file": "newspaper-town-times/newspaper-town-times--horizontal--color.svg",
+     "source": "Figma 8126:168023"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Light",
+     "w": 486.8,
+     "h": 128,
+     "file": "newspaper-town-times/newspaper-town-times--stacked--light.svg",
+     "source": "Figma 8126:163041"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Dark",
+     "w": 486.8,
+     "h": 128,
+     "file": "newspaper-town-times/newspaper-town-times--stacked--dark.svg",
+     "source": "Figma 8126:163182"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Color",
+     "w": 486.8,
+     "h": 128,
+     "file": "newspaper-town-times/newspaper-town-times--stacked--color.svg",
+     "source": "Figma 8126:168043"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Light",
+     "w": 173.1,
+     "h": 128,
+     "file": "newspaper-town-times/newspaper-town-times--lettermark--light.svg",
+     "source": "Figma 8126:163173"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Dark",
+     "w": 173.1,
+     "h": 128,
+     "file": "newspaper-town-times/newspaper-town-times--lettermark--dark.svg",
+     "source": "Figma 8126:163080"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Color",
+     "w": 173.1,
+     "h": 128,
+     "file": "newspaper-town-times/newspaper-town-times--lettermark--color.svg",
+     "source": "Figma 8126:168063"
+    },
+    {
+     "layout": "Masthead",
+     "color": "Color",
+     "w": 968.69,
+     "h": 64,
+     "file": "newspaper-town-times/newspaper-town-times--masthead--color.svg",
+     "source": "Figma 8126:168624"
+    },
+    {
+     "layout": "Favicon",
+     "color": "Color",
+     "w": 64,
+     "h": 64,
+     "file": "newspaper-town-times/newspaper-town-times--favicon--color.svg",
+     "source": "Figma 8126:168694"
+    }
+   ]
+  },
+  "Newspaper Town News": {
+   "fake": true,
+   "logos": [
+    {
+     "layout": "Horizontal",
+     "color": "Light",
+     "w": 936.93,
+     "h": 64,
+     "file": "newspaper-town-news/newspaper-town-news--horizontal--light.svg",
+     "source": "Figma 8126:163230"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Dark",
+     "w": 936.92,
+     "h": 64,
+     "file": "newspaper-town-news/newspaper-town-news--horizontal--dark.svg",
+     "source": "Figma 8126:163127"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Color",
+     "w": 936.93,
+     "h": 64,
+     "file": "newspaper-town-news/newspaper-town-news--horizontal--color.svg",
+     "source": "Figma 8126:168072"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Light",
+     "w": 485,
+     "h": 128,
+     "file": "newspaper-town-news/newspaper-town-news--stacked--light.svg",
+     "source": "Figma 8126:163146"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Dark",
+     "w": 485,
+     "h": 128,
+     "file": "newspaper-town-news/newspaper-town-news--stacked--dark.svg",
+     "source": "Figma 8126:163089"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Color",
+     "w": 485,
+     "h": 128,
+     "file": "newspaper-town-news/newspaper-town-news--stacked--color.svg",
+     "source": "Figma 8126:168091"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Light",
+     "w": 155.5,
+     "h": 128,
+     "file": "newspaper-town-news/newspaper-town-news--lettermark--light.svg",
+     "source": "Figma 8126:163222"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Dark",
+     "w": 155.5,
+     "h": 128,
+     "file": "newspaper-town-news/newspaper-town-news--lettermark--dark.svg",
+     "source": "Figma 8126:163165"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Color",
+     "w": 155.5,
+     "h": 128,
+     "file": "newspaper-town-news/newspaper-town-news--lettermark--color.svg",
+     "source": "Figma 8126:168110"
+    },
+    {
+     "layout": "Masthead",
+     "color": "Color",
+     "w": 936.93,
+     "h": 64,
+     "file": "newspaper-town-news/newspaper-town-news--masthead--color.svg",
+     "source": "Figma 8126:168644"
+    },
+    {
+     "layout": "Favicon",
+     "color": "Color",
+     "w": 64,
+     "h": 64,
+     "file": "newspaper-town-news/newspaper-town-news--favicon--color.svg",
+     "source": "Figma 8126:168699"
+    }
+   ]
+  },
+  "Hill Valley Telegraph": {
+   "fake": true,
+   "logos": [
+    {
+     "layout": "Horizontal",
+     "color": "Light",
+     "w": 549.24,
+     "h": 64,
+     "file": "hill-valley-telegraph/hill-valley-telegraph--horizontal--light.svg",
+     "source": "Figma 8126:128529"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Dark",
+     "w": 549.24,
+     "h": 64,
+     "file": "hill-valley-telegraph/hill-valley-telegraph--horizontal--dark.svg",
+     "source": "Figma 8126:128554"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Color",
+     "w": 549.23,
+     "h": 64,
+     "file": "hill-valley-telegraph/hill-valley-telegraph--horizontal--color.svg",
+     "source": "Figma 8126:168118"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Light",
+     "w": 272.6,
+     "h": 128,
+     "file": "hill-valley-telegraph/hill-valley-telegraph--stacked--light.svg",
+     "source": "Figma 8126:128579"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Dark",
+     "w": 272.6,
+     "h": 128,
+     "file": "hill-valley-telegraph/hill-valley-telegraph--stacked--dark.svg",
+     "source": "Figma 8126:128604"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Color",
+     "w": 272.6,
+     "h": 128,
+     "file": "hill-valley-telegraph/hill-valley-telegraph--stacked--color.svg",
+     "source": "Figma 8126:168143"
+    },
+    {
+     "layout": "Stacked Tall",
+     "color": "Light",
+     "w": 163.5,
+     "h": 128,
+     "file": "hill-valley-telegraph/hill-valley-telegraph--stacked-tall--light.svg",
+     "source": "Figma 8126:168529"
+    },
+    {
+     "layout": "Stacked Tall",
+     "color": "Dark",
+     "w": 163.5,
+     "h": 128,
+     "file": "hill-valley-telegraph/hill-valley-telegraph--stacked-tall--dark.svg",
+     "source": "Figma 8126:168554"
+    },
+    {
+     "layout": "Stacked Tall",
+     "color": "Color",
+     "w": 163.5,
+     "h": 128,
+     "file": "hill-valley-telegraph/hill-valley-telegraph--stacked-tall--color.svg",
+     "source": "Figma 8126:168579"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Light",
+     "w": 223.7,
+     "h": 128,
+     "file": "hill-valley-telegraph/hill-valley-telegraph--lettermark--light.svg",
+     "source": "Figma 8126:168168"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Dark",
+     "w": 223.7,
+     "h": 128,
+     "file": "hill-valley-telegraph/hill-valley-telegraph--lettermark--dark.svg",
+     "source": "Figma 8126:168174"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Color",
+     "w": 223.7,
+     "h": 128,
+     "file": "hill-valley-telegraph/hill-valley-telegraph--lettermark--color.svg",
+     "source": "Figma 8126:168180"
+    },
+    {
+     "layout": "Masthead",
+     "color": "Color",
+     "w": 549.23,
+     "h": 64,
+     "file": "hill-valley-telegraph/hill-valley-telegraph--masthead--color.svg",
+     "source": "Figma 8126:168663"
+    },
+    {
+     "layout": "Favicon",
+     "color": "Color",
+     "w": 64,
+     "h": 64,
+     "file": "hill-valley-telegraph/hill-valley-telegraph--favicon--color.svg",
+     "source": "Figma 8126:168704"
+    }
+   ]
+  },
+  "Chicago Tribune": {
+   "fake": false,
+   "logos": [
+    {
+     "layout": "Horizontal",
+     "color": "Light",
+     "w": 1977.2,
+     "h": 298.7,
+     "file": "chicago-tribune/chicago-tribune--horizontal--light.svg",
+     "source": "CT_MainLogo_Black.svg"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Dark",
+     "w": 1977.2,
+     "h": 298.7,
+     "file": "chicago-tribune/chicago-tribune--horizontal--dark.svg",
+     "source": "CT_MainLogo_White.svg"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Color",
+     "w": 1977.2,
+     "h": 298.7,
+     "file": "chicago-tribune/chicago-tribune--horizontal--color.svg",
+     "source": "CT_MainLogo_Color.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Light",
+     "w": 1024.4,
+     "h": 597.5,
+     "file": "chicago-tribune/chicago-tribune--stacked--light.svg",
+     "source": "CT_StackedLogo_Black.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Dark",
+     "w": 1024.4,
+     "h": 597.5,
+     "file": "chicago-tribune/chicago-tribune--stacked--dark.svg",
+     "source": "CT_StackedLogo_White.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Color",
+     "w": 1024.4,
+     "h": 597.5,
+     "file": "chicago-tribune/chicago-tribune--stacked--color.svg",
+     "source": "CT_StackedLogo_Color.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Light",
+     "w": 853,
+     "h": 1024,
+     "file": "chicago-tribune/chicago-tribune--lettermark--light.svg",
+     "source": "CT_Lettermark_Black.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Dark",
+     "w": 853,
+     "h": 1024,
+     "file": "chicago-tribune/chicago-tribune--lettermark--dark.svg",
+     "source": "CT_Lettermark_White.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Color",
+     "w": 853,
+     "h": 1024,
+     "file": "chicago-tribune/chicago-tribune--lettermark--color.svg",
+     "source": "CT_Lettermark_Color.svg"
+    },
+    {
+     "layout": "Masthead",
+     "color": "Color",
+     "w": 4311.3,
+     "h": 642.7,
+     "file": "chicago-tribune/chicago-tribune--masthead--color.svg",
+     "source": "CT_Masthead.svg"
+    },
+    {
+     "layout": "Favicon",
+     "color": "Color",
+     "w": 32,
+     "h": 32,
+     "file": "chicago-tribune/chicago-tribune--favicon--color.svg",
+     "source": "CT_Favicon.svg"
+    }
+   ]
+  },
+  "Daily Oakland Press": {
+   "fake": false,
+   "logos": [
+    {
+     "layout": "Horizontal",
+     "color": "Light",
+     "w": 1977.2,
+     "h": 167.2,
+     "file": "daily-oakland-press/daily-oakland-press--horizontal--light.svg",
+     "source": "TOP_MainLogo_Black.svg"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Dark",
+     "w": 1977.2,
+     "h": 167.2,
+     "file": "daily-oakland-press/daily-oakland-press--horizontal--dark.svg",
+     "source": "TOP_MainLogo_White.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Light",
+     "w": 1020.1,
+     "h": 613.1,
+     "file": "daily-oakland-press/daily-oakland-press--stacked--light.svg",
+     "source": "TOP_StackedLogo_Black.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Dark",
+     "w": 1020.1,
+     "h": 613.1,
+     "file": "daily-oakland-press/daily-oakland-press--stacked--dark.svg",
+     "source": "TOP_StackedLogo_White.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Light",
+     "w": 1026.1,
+     "h": 681,
+     "file": "daily-oakland-press/daily-oakland-press--lettermark--light.svg",
+     "source": "TOP_Lettermark_Black.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Dark",
+     "w": 1026.1,
+     "h": 681,
+     "file": "daily-oakland-press/daily-oakland-press--lettermark--dark.svg",
+     "source": "TOP_Lettermark_White.svg"
+    },
+    {
+     "layout": "Masthead",
+     "color": "Color",
+     "w": 4317.3,
+     "h": 365.2,
+     "file": "daily-oakland-press/daily-oakland-press--masthead--color.svg",
+     "source": "TOP_Masthead.svg"
+    },
+    {
+     "layout": "Favicon",
+     "color": "Color",
+     "w": 32,
+     "h": 32,
+     "file": "daily-oakland-press/daily-oakland-press--favicon--color.svg",
+     "source": "TOP_Favicon.svg"
+    }
+   ]
+  },
+  "The Denver Post": {
+   "fake": false,
+   "logos": [
+    {
+     "layout": "Horizontal",
+     "color": "Light",
+     "w": 1977.2,
+     "h": 201.3,
+     "file": "the-denver-post/the-denver-post--horizontal--light.svg",
+     "source": "TDP_MainLogo_Black.svg"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Dark",
+     "w": 1977.2,
+     "h": 201.3,
+     "file": "the-denver-post/the-denver-post--horizontal--dark.svg",
+     "source": "TDP_MainLogo_White.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Light",
+     "w": 1023,
+     "h": 788,
+     "file": "the-denver-post/the-denver-post--stacked--light.svg",
+     "source": "TDP_StackedLogo_Black.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Dark",
+     "w": 1023,
+     "h": 788,
+     "file": "the-denver-post/the-denver-post--stacked--dark.svg",
+     "source": "TDP_StackedLogo_White.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Light",
+     "w": 1023.9,
+     "h": 587.4,
+     "file": "the-denver-post/the-denver-post--lettermark--light.svg",
+     "source": "TDP_Lettermark_Black.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Dark",
+     "w": 1023.9,
+     "h": 587.4,
+     "file": "the-denver-post/the-denver-post--lettermark--dark.svg",
+     "source": "TDP_Lettermark_White.svg"
+    },
+    {
+     "layout": "Masthead",
+     "color": "Color",
+     "w": 4381.6,
+     "h": 446.1,
+     "file": "the-denver-post/the-denver-post--masthead--color.svg",
+     "source": "TDP_Masthead.svg"
+    },
+    {
+     "layout": "Favicon",
+     "color": "Color",
+     "w": 32,
+     "h": 32,
+     "file": "the-denver-post/the-denver-post--favicon--color.svg",
+     "source": "TDP_Favicon.svg"
+    }
+   ]
+  },
+  "Eureka Times-Standard": {
+   "fake": false,
+   "logos": [
+    {
+     "layout": "Horizontal",
+     "color": "Light",
+     "w": 1977.2,
+     "h": 289.1,
+     "file": "eureka-times-standard/eureka-times-standard--horizontal--light.svg",
+     "source": "ETS_MainLogo_Black.svg"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Dark",
+     "w": 1977.2,
+     "h": 289.1,
+     "file": "eureka-times-standard/eureka-times-standard--horizontal--dark.svg",
+     "source": "ETS_MainLogo_White.svg"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Color",
+     "w": 1977.2,
+     "h": 289.1,
+     "file": "eureka-times-standard/eureka-times-standard--horizontal--color.svg",
+     "source": "ETS_MainLogo_Color.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Light",
+     "w": 1021.9,
+     "h": 456.3,
+     "file": "eureka-times-standard/eureka-times-standard--stacked--light.svg",
+     "source": "ETS_StackedLogo_Black.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Dark",
+     "w": 1021.9,
+     "h": 456.3,
+     "file": "eureka-times-standard/eureka-times-standard--stacked--dark.svg",
+     "source": "ETS_StackedLogo_White.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Color",
+     "w": 1021.9,
+     "h": 456.3,
+     "file": "eureka-times-standard/eureka-times-standard--stacked--color.svg",
+     "source": "ETS_StackedLogo_Color.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Light",
+     "w": 1020,
+     "h": 656.8,
+     "file": "eureka-times-standard/eureka-times-standard--lettermark--light.svg",
+     "source": "ETS_Lettermark_Black.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Dark",
+     "w": 1020,
+     "h": 656.8,
+     "file": "eureka-times-standard/eureka-times-standard--lettermark--dark.svg",
+     "source": "ETS_Lettermark_White.svg"
+    },
+    {
+     "layout": "Masthead",
+     "color": "Color",
+     "w": 3954.2,
+     "h": 626.6,
+     "file": "eureka-times-standard/eureka-times-standard--masthead--color.svg",
+     "source": "ETS_Masthead.svg"
+    },
+    {
+     "layout": "Favicon",
+     "color": "Color",
+     "w": 32,
+     "h": 32,
+     "file": "eureka-times-standard/eureka-times-standard--favicon--color.svg",
+     "source": "ETS_Favicon.svg"
+    }
+   ]
+  },
+  "Hartford Courant": {
+   "fake": false,
+   "logos": [
+    {
+     "layout": "Horizontal",
+     "color": "Light",
+     "w": 1977.2,
+     "h": 304.5,
+     "file": "hartford-courant/hartford-courant--horizontal--light.svg",
+     "source": "HC_MainLogo_Black.svg"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Dark",
+     "w": 1977.2,
+     "h": 305,
+     "file": "hartford-courant/hartford-courant--horizontal--dark.svg",
+     "source": "HC_MainLogo_White.svg"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Color",
+     "w": 1977.8,
+     "h": 275.7,
+     "file": "hartford-courant/hartford-courant--horizontal--color.svg",
+     "source": "HC_MainLogo_Color.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Light",
+     "w": 1024.9,
+     "h": 516.2,
+     "file": "hartford-courant/hartford-courant--stacked--light.svg",
+     "source": "HC_StackedLogo_Black.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Dark",
+     "w": 1024.9,
+     "h": 516.2,
+     "file": "hartford-courant/hartford-courant--stacked--dark.svg",
+     "source": "HC_StackedLogo_White.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Light",
+     "w": 765,
+     "h": 1025,
+     "file": "hartford-courant/hartford-courant--lettermark--light.svg",
+     "source": "HC_Lettermark_Black.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Dark",
+     "w": 765,
+     "h": 1025,
+     "file": "hartford-courant/hartford-courant--lettermark--dark.svg",
+     "source": "HC_Lettermark_White.svg"
+    },
+    {
+     "layout": "Masthead",
+     "color": "Color",
+     "w": 4341.1,
+     "h": 605.1,
+     "file": "hartford-courant/hartford-courant--masthead--color.svg",
+     "source": "HC_Masthead.svg"
+    },
+    {
+     "layout": "Favicon",
+     "color": "Color",
+     "w": 32,
+     "h": 32,
+     "file": "hartford-courant/hartford-courant--favicon--color.svg",
+     "source": "HC_Favicon.svg"
+    }
+   ]
+  },
+  "The Mercury News": {
+   "fake": false,
+   "logos": [
+    {
+     "layout": "Horizontal",
+     "color": "Light",
+     "w": 1977.2,
+     "h": 258.7,
+     "file": "the-mercury-news/the-mercury-news--horizontal--light.svg",
+     "source": "MN_MainLogo_Black.svg"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Dark",
+     "w": 1977.2,
+     "h": 258.7,
+     "file": "the-mercury-news/the-mercury-news--horizontal--dark.svg",
+     "source": "MN_MainLogo_White.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Light",
+     "w": 1025,
+     "h": 795,
+     "file": "the-mercury-news/the-mercury-news--stacked--light.svg",
+     "source": "MN_StackedLogo_Black.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Dark",
+     "w": 1025,
+     "h": 795,
+     "file": "the-mercury-news/the-mercury-news--stacked--dark.svg",
+     "source": "MN_StackedLogo_White.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Light",
+     "w": 1023,
+     "h": 825,
+     "file": "the-mercury-news/the-mercury-news--lettermark--light.svg",
+     "source": "MN_Lettermark_Black.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Dark",
+     "w": 1023,
+     "h": 825,
+     "file": "the-mercury-news/the-mercury-news--lettermark--dark.svg",
+     "source": "MN_Lettermark_White.svg"
+    },
+    {
+     "layout": "Masthead",
+     "color": "Color",
+     "w": 4320,
+     "h": 565.1,
+     "file": "the-mercury-news/the-mercury-news--masthead--color.svg",
+     "source": "MN_Masthead.svg"
+    },
+    {
+     "layout": "Favicon",
+     "color": "Color",
+     "w": 32,
+     "h": 32,
+     "file": "the-mercury-news/the-mercury-news--favicon--color.svg",
+     "source": "MN_Favicon.svg"
+    }
+   ]
+  },
+  "The Morning Call": {
+   "fake": false,
+   "logos": [
+    {
+     "layout": "Horizontal",
+     "color": "Light",
+     "w": 1977.2,
+     "h": 158.7,
+     "file": "the-morning-call/the-morning-call--horizontal--light.svg",
+     "source": "MC_MainLogo_Black.svg"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Dark",
+     "w": 1977.2,
+     "h": 158.7,
+     "file": "the-morning-call/the-morning-call--horizontal--dark.svg",
+     "source": "MC_MainLogo_White.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Light",
+     "w": 1026.1,
+     "h": 565.8,
+     "file": "the-morning-call/the-morning-call--stacked--light.svg",
+     "source": "MC_StackedLogo_Black.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Dark",
+     "w": 1026.1,
+     "h": 565.8,
+     "file": "the-morning-call/the-morning-call--stacked--dark.svg",
+     "source": "MC_StackedLogo_White.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Light",
+     "w": 1024,
+     "h": 818,
+     "file": "the-morning-call/the-morning-call--lettermark--light.svg",
+     "source": "MC_Lettermark_Black.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Dark",
+     "w": 1024,
+     "h": 818,
+     "file": "the-morning-call/the-morning-call--lettermark--dark.svg",
+     "source": "MC_Lettermark_White.svg"
+    },
+    {
+     "layout": "Masthead",
+     "color": "Color",
+     "w": 4317.7,
+     "h": 346.3,
+     "file": "the-morning-call/the-morning-call--masthead--color.svg",
+     "source": "MC_Masthead.svg"
+    },
+    {
+     "layout": "Favicon",
+     "color": "Color",
+     "w": 32,
+     "h": 32,
+     "file": "the-morning-call/the-morning-call--favicon--color.svg",
+     "source": "MC_Favicon.svg"
+    }
+   ]
+  },
+  "Norristown Times Herald": {
+   "fake": false,
+   "logos": [
+    {
+     "layout": "Horizontal",
+     "color": "Light",
+     "w": 1977.2,
+     "h": 222.3,
+     "file": "norristown-times-herald/norristown-times-herald--horizontal--light.svg",
+     "source": "NTH_MainLogo_Black.svg"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Dark",
+     "w": 1977.2,
+     "h": 222.3,
+     "file": "norristown-times-herald/norristown-times-herald--horizontal--dark.svg",
+     "source": "NTH_MainLogo_White.svg"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Color",
+     "w": 1977.2,
+     "h": 352.1,
+     "file": "norristown-times-herald/norristown-times-herald--horizontal--color.svg",
+     "source": "NTH_MainLogo_Color.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Light",
+     "w": 1022,
+     "h": 994,
+     "file": "norristown-times-herald/norristown-times-herald--stacked--light.svg",
+     "source": "NTH_StackedLogo_Black.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Dark",
+     "w": 1022,
+     "h": 994,
+     "file": "norristown-times-herald/norristown-times-herald--stacked--dark.svg",
+     "source": "NTH_StackedLogo_White.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Color",
+     "w": 1025,
+     "h": 1002,
+     "file": "norristown-times-herald/norristown-times-herald--stacked--color.svg",
+     "source": "NTH_StackedLogo_Color.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Light",
+     "w": 796,
+     "h": 1024,
+     "file": "norristown-times-herald/norristown-times-herald--lettermark--light.svg",
+     "source": "NTH_Lettermark_Black.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Dark",
+     "w": 796,
+     "h": 1024,
+     "file": "norristown-times-herald/norristown-times-herald--lettermark--dark.svg",
+     "source": "NTH_Lettermark_White.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Color",
+     "w": 1024,
+     "h": 1024,
+     "file": "norristown-times-herald/norristown-times-herald--lettermark--color.svg",
+     "source": "NTH_Lettermark_Color.svg"
+    },
+    {
+     "layout": "Masthead",
+     "color": "Color",
+     "w": 1106,
+     "h": 1081,
+     "file": "norristown-times-herald/norristown-times-herald--masthead--color.svg",
+     "source": "NTH_Masthead.svg"
+    },
+    {
+     "layout": "Favicon",
+     "color": "Color",
+     "w": 32,
+     "h": 32,
+     "file": "norristown-times-herald/norristown-times-herald--favicon--color.svg",
+     "source": "NTH_Favicon.svg"
+    }
+   ]
+  },
+  "San Diego Union-Tribune": {
+   "fake": false,
+   "logos": [
+    {
+     "layout": "Horizontal",
+     "color": "Light",
+     "w": 1977.2,
+     "h": 184.3,
+     "file": "san-diego-union-tribune/san-diego-union-tribune--horizontal--light.svg",
+     "source": "SDUT_MainLogo_Black.svg"
+    },
+    {
+     "layout": "Horizontal",
+     "color": "Dark",
+     "w": 1977.2,
+     "h": 184.3,
+     "file": "san-diego-union-tribune/san-diego-union-tribune--horizontal--dark.svg",
+     "source": "SDUT_MainLogo_White.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Light",
+     "w": 1023,
+     "h": 881,
+     "file": "san-diego-union-tribune/san-diego-union-tribune--stacked--light.svg",
+     "source": "SDUT_StackedLogo_Black.svg"
+    },
+    {
+     "layout": "Stacked",
+     "color": "Dark",
+     "w": 1023,
+     "h": 881,
+     "file": "san-diego-union-tribune/san-diego-union-tribune--stacked--dark.svg",
+     "source": "SDUT_StackedLogo_White.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Light",
+     "w": 757,
+     "h": 1024,
+     "file": "san-diego-union-tribune/san-diego-union-tribune--lettermark--light.svg",
+     "source": "SDUT_Lettermark_Black.svg"
+    },
+    {
+     "layout": "Lettermark",
+     "color": "Dark",
+     "w": 757,
+     "h": 1025,
+     "file": "san-diego-union-tribune/san-diego-union-tribune--lettermark--dark.svg",
+     "source": "SDUT_Lettermark_White.svg"
+    },
+    {
+     "layout": "Masthead",
+     "color": "Color",
+     "w": 3263,
+     "h": 750,
+     "file": "san-diego-union-tribune/san-diego-union-tribune--masthead--color.svg",
+     "source": "SDUT_Masthead.svg"
+    },
+    {
+     "layout": "Favicon",
+     "color": "Color",
+     "w": 32,
+     "h": 32,
+     "file": "san-diego-union-tribune/san-diego-union-tribune--favicon--color.svg",
+     "source": "SDUT_Favicon.svg"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,22 @@
+<!-- @dsCard group="Core" height=2560 subtitle="Figma: Logo set, Platform=Master · 4 fake newspapers and 9 real papers" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Logo</title>
+<style>body{margin:0;padding:16px;background:var(--mng-color-gray-max);} .pv{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px} .pv h3{flex:0 0 100%;margin:0;font:700 14px/1.33 var(--mng-font-family-noto-sans);color:var(--mng-color-gray-min)} .pv div{padding:12px;background:var(--mng-color-gray-600);display:flex} .pv div.dk{background:var(--mng-color-gray-min)}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var NS = window.mng_web_design_system, h = React.createElement, I = NS._internal, L = NS.Logo;
+  function row(n) {
+    return h('div', { className: 'pv', key: n, style: { padding: 0, background: 'none' } }, h('h3', null, n), L.versions(n).map(function (v) {
+      return h('div', { key: v.layout + v.color, className: v.color === 'Dark' ? 'dk' : '', title: 'Layout=' + v.layout + ', Color=' + v.color },
+        h(L, { publication: n, layout: v.layout, color: v.color, height: /Horizontal|Masthead|Favicon/.test(v.layout) ? 24 : 48 }));
+    }));
+  }
+  var real = L.publications.filter(function (n) { return L.fakes.indexOf(n) < 0; });
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(I.SpecimenSection, { title: 'Fake newspapers', note: 'For mock-ups. Light is the black logo, Dark the white one, Color the brand color.' }, L.fakes.map(row)),
+    h(I.SpecimenSection, { title: 'Real papers', note: 'Only the papers our designs use. The rest are in the Figma Logo set.' }, real.map(row))));
+</script>
+</body>
+</html>

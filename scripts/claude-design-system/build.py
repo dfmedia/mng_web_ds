@@ -148,7 +148,8 @@ EXTRA = [("Icon", "Icon", "Core"), ("PaymentBadge", "PaymentBadge", "Core")]
 # Built in code from Figma documentation, not an exported component set (README written by hand in src/components/<id>/):
 # (identifier, display name, section, (file key, node) for the Figma link). LoadingAnimation (2026-12-10, Karl): the
 # Loading Animation page's two animations, Spinner (7673:28421) and the Newspaper pulse (Body Content=Loading), as one component.
-HANDWRITTEN = [("LoadingAnimation", "Loading Animation (Spinner, Newspaper pulse)", "Core", ("jFHYqhZbJjvWQmDI4myCsd", "7682:25714"))]
+HANDWRITTEN = [("LoadingAnimation", "Loading Animation (Spinner, Newspaper pulse)", "Core", ("jFHYqhZbJjvWQmDI4myCsd", "7682:25714")),
+               ("Logo", "Logo", "Core", ("jFHYqhZbJjvWQmDI4myCsd", "8126:99808"))]
 
 # Figma files (CLAUDE.md, "Figma files"). Links open the component set or page in Figma.
 FIGMA_FILES = {
@@ -778,6 +779,30 @@ def placeholder_logo_svg():
     return re.sub(r">\s+<", "><", svg).strip()
 
 
+def logo_payload():
+    """logos/component/ as inline shapes for Logo. Versions that differ only in color share one entry in `shapes`:
+    pubs[name].logos[layout][color] = [w, h, shape index, [colors], fill on the svg]."""
+    pubs, shapes, seen = {}, [], {}
+    for name, p in load("logos/component/logo-component.json")["publications"].items():
+        logos = {}
+        for l in p["logos"]:
+            svg = (REPO / "logos/component" / l["file"]).read_text().strip()
+            m = re.match(r"<svg([^>]*)>(.*)</svg>$", svg, re.S)
+            fill = re.search(r' fill="([^"]+)"', m.group(1))
+            colors = []
+            def color(c):
+                if c.group(1) not in colors:
+                    colors.append(c.group(1))
+                return f'fill="{{{colors.index(c.group(1))}}}"'
+            body = re.sub(r'fill="(#[0-9a-fA-F]{3,6})"', color, m.group(2))
+            if body not in seen:
+                seen[body] = len(shapes)
+                shapes.append(body)
+            logos.setdefault(l["layout"], {})[l["color"]] = [l["w"], l["h"], seen[body], colors] + ([fill.group(1)] if fill else [])
+        pubs[name] = {"fake": p["fake"], "logos": logos}
+    return {"pubs": pubs, "shapes": shapes}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True, help="folder to write project/ into (outside the repo)")
@@ -828,7 +853,10 @@ def main():
             dts.append((d / "types.d.ts").read_text())
     for ident, name, sec, _ in hand:
         d = SRC / "components" / ident
-        js.append(f"/* ---- {ident} ({name}) */\n" + (d / "component.js").read_text())
+        src = (d / "component.js").read_text()
+        if ident == "Logo":
+            src = src.replace("/*LOGO_DATA*/{ pubs: {}, shapes: [] }", json.dumps(logo_payload(), separators=(",", ":"), ensure_ascii=False))
+        js.append(f"/* ---- {ident} ({name}) */\n" + src)
         css.append(f"/* ---- {ident} ({name}) */\n" + (d / "component.css").read_text())
         dts.append((d / "types.d.ts").read_text())
     css.append((SRC / "blocks-type-set-trial.css").read_text())  # TRIAL (Karl, 2026-12-24): delete with the file to undo
@@ -907,20 +935,13 @@ def main():
 
     # assets: READMEs here; SVG uploads listed for the publish step
     assets = []
-    lj = load("logos/logos.json")
-    # Publication logos stay out of the system (Karl, 2026-10-29); the README links to them. Placeholders stay.
-    for g, items, key in (("Placeholder Logos", lj["placeholders"], "name"),):
-        for it in items:
-            for layout in ("horizontal", "stacked", "stacked-tall", "lettermark"):
-                if layout in it:
-                    for color, f in it[layout]["files"].items():
-                        assets.append({"group": g, "name": Path(f).name, "src": f"logos/{f}"})
+    # Newspaper logos are the Logo component (2026-12-30); it replaced the Placeholder Logos assets.
     for f in sorted((REPO / "tokens/icons/svg-missing").glob("*.svg")):
         assets.append({"group": "Icons Next Build", "name": f.name, "src": f"tokens/icons/svg-missing/{f.name}"})
     pbj = load("tokens/icons/payment-badges/payment-badges.json")
     for b in pbj["badges"] + pbj.get("wallets", {}).get("marks", []):
         assets.append({"group": "Payment Badges", "name": Path(b["file"]).name, "src": f"tokens/icons/payment-badges/{b['file']}"})
-    for g in ("Placeholder Logos", "Icons Next Build", "Payment Badges"):
+    for g in ("Icons Next Build", "Payment Badges"):
         rd = SRC / "assets" / g / "README.md"
         if rd.exists():
             (proj / "assets" / g).mkdir(parents=True, exist_ok=True)

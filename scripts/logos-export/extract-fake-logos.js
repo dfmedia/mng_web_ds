@@ -1,0 +1,5 @@
+/* Run with figma_execute in the main library. Reads the fake newspapers' vector shapes from the Logo set (Figma's own SVG
+   export hangs in a background window) and returns the input for build-logo-component.mjs. */
+const s=await figma.getNodeByIdAsync('8126:99808');const hex=c=>'#'+[c.r,c.g,c.b].map(v=>Math.round(v*255).toString(16).padStart(2,'0')).join('');const o=[];
+for(const c of s.children.filter(c=>c.name.startsWith('Publication=Fake › '))){const inv=c.absoluteTransform;const els=[];const odd=[];const walk=n=>{if(!n.visible||n.name==='Format Label')return;const f=Array.isArray(n.fills)?n.fills.filter(p=>p.visible!==false):[];const g=n.type==='TEXT'?[]:(n.fillGeometry||[]);if(f.length&&g.length){const t=n.absoluteTransform;if(f[0].type!=='SOLID')odd.push(n.name+f[0].type);const m=[t[0][0],t[1][0],t[0][1],t[1][1],t[0][2]-inv[0][2],t[1][2]-inv[1][2]].map(v=>+v.toFixed(4));els.push({f:hex(f[0].color),o:f[0].opacity,m,d:g.map(q=>q.data+'|'+q.windingRule)});}if(n.children)n.children.forEach(walk);};c.children.forEach(walk);o.push({n:c.name,id:c.id,w:+c.width.toFixed(3),h:c.height,els,odd});}
+return o
