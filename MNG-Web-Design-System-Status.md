@@ -1,6 +1,14 @@
 # MNG Web Design System — Project Status
 
-> **Updated 2026-12-30** for **six new components from the single-use landing pages, drawn as proposals** (`components/landing-pages-prompt-new-components.md`, in progress).
+> **Updated 2026-12-30 (latest)** for **Karl's first review of the new components.** This replaces what the entry below says about them.
+> - **Benefit List and Fine Print: not components** (Karl). They are body copy, written inside a card's or panel's content; links in them are still Hyperlinks. Deleted from the proposal page (no instances anywhere in the file); both "To become components" lists in Single Use Landing Pages updated.
+> - **Toggle Group: approved** (Karl). It's made of Toggle Rows, so the two are exported and added to the Claude design system together, once Toggle Row is approved.
+> - **Toggle Row:** looks good to Karl; waiting for his OK on the 40 × 40 info button.
+> - **Email Preference Card:** changed as Karl asked: the picture's top lines up with the first line of the list's name (the name is centered only when the picture is taller; the switch stays centered). Same change on the 11 Fold screens of Email Opt-Out v3 that show the list; on Desktop the picture is taller than the name, so nothing changes. Waiting for his OK.
+> - **Photo With Caption:** looks good, but moved to the end: Karl wants to finalize it with another page (which one: ask him).
+> - **Reader Dashboard v2.0 reviewed, nothing changed.** Its matching part is `NewsletterSublist` (`1723:7075`, 24 variants; with Title-Bar Container `1737:52612`), used on the Newsletters and Notifications panels: a check box at the left, the name, and an info icon that opens the description (and picture) in place, on alternating white and gray rows. Ours is a toggle at the right with a Toggletip. **Open (Karl):** switch Reader Dashboard to Toggle Row and Toggle Group, or keep the check boxes there.
+>
+> **Earlier, 2026-12-30,** for **six new components from the single-use landing pages, drawn as proposals** (`components/landing-pages-prompt-new-components.md`, in progress).
 >
 > **Main library, new page "New Components (proposal) | 2026.12.30"** (`8111:28126`, after In-Line Content Containers), each with its spec, Gherkin and description, marked DRAFT COMPONENT: **Benefit List** (`8111:28132`, with Benefit List / Item `8111:28127`), **Fine Print** (`8111:28150`), **Photo With Caption** (`8111:28475`), **Toggle Row** (`8111:28212`), **Toggle Group** (`8111:28313`), **Email Preference Card** (`8111:28458`). **Contrast:** text 18.42:1 on white, links 4.75:1 at lowest, caption 10.07:1 on `color/gray/600`. **Different from the flow screens on purpose:** info button 40 × 40 (was 24 × 24), list picture 96 × 64 / 64 × 40 (was 96 × 62 / 64 × 41), status column fixed at 80px so the list name doesn't re-wrap. **Assumed, for Karl to confirm:** links in Fine Print open in a new tab.
 >
