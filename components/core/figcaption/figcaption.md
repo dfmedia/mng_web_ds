@@ -82,7 +82,7 @@ From `figcaption.tokens.json`. References point at system tokens (`tokens/core/`
 
 No Breakpoint property: one size at every width.
 
-- **Text:** Noto Serif Italic 16 (`font/size/16`), line height 31.5px. Photo captions are always Noto Serif Italic (Karl, 2026-12-30).
+- **Text:** Noto Serif Italic 16 (`font/size/16`), line height 31.5px. Regular articles use a different, plain caption: Article Caption (WordPress Elements; Karl, 2026-12-30).
 - **Mode:** Light = `color/gray/100` text on `color/gray/600`; Dark = `color/gray/500` text on `color/gray/100`.
 - **Padding:** 16px (`spacing/200`) top and sides, 32px (`spacing/400`) at the bottom.
 - **Width:** fills its photo's width. The Device variants are the Photo Carousel's widths (324 to 1200px); nothing else changes between them.

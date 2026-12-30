@@ -41,7 +41,7 @@
   - [35. Article "type of work" popup — should be the Toggletip](#35-article-type-of-work-popup--should-be-the-toggletip)
   - [41. Hyperlink — Denver Post article links use the secondary color, not primary](#41-hyperlink--denver-post-article-links-use-the-secondary-color-not-primary)
   - [39. Share bar (SocialButtons) — button spacing, old brand colors, button order and the More button](#39-share-bar-socialbuttons--button-spacing-old-brand-colors-button-order-and-the-more-button)
-  - [44. Photo captions — Noto Sans or Helvetica, not Noto Serif Italic](#44-photo-captions--noto-sans-or-helvetica-not-noto-serif-italic)
+  - [44. Photo captions — Helvetica on the lead photo; Noto Sans Italic on Special Display 2026](#44-photo-captions--helvetica-on-the-lead-photo-noto-sans-italic-on-special-display-2026)
 - **Obituaries**
   - [24. Obituaries masthead — shadow and bottom border don't match the main masthead](#24-obituaries-masthead--shadow-and-bottom-border-dont-match-the-main-masthead)
   - [25. Obituaries navigation — hamburger and "All Sections" both visible at desktop width](#25-obituaries-navigation--hamburger-and-all-sections-both-visible-at-desktop-width)
@@ -2869,11 +2869,14 @@ The newsletter OptOutUnsub / OptOutReSub bars become a Status Notice: fixed 40px
 
 ---
 
-## 44. Photo captions — Noto Sans or Helvetica, not Noto Serif Italic
+## 44. Photo captions — Helvetica on the lead photo; Noto Sans Italic on Special Display 2026
 
-**Found:** 2026-12-30, while checking whether the Figcaption that moved to the main library is live (Karl). It isn't, on any page checked: the 6 review sites' regular articles and one Special Display 2026 article on The Press Democrat, all at 1728px. **Team:** CMS.
+**Found:** 2026-12-30, while checking whether the Figcaption that moved to the main library is live (Karl). It isn't, on any page checked: the 6 review sites' regular articles and one Special Display 2026 article on The Press Democrat, all at 1728px. Rechecked the same day at 375 and 768px on The Morning Call: same values. **Team:** CMS.
 
-**Design (Figma):** every photo caption is Noto Serif Italic (Karl, 2026-12-30). Figcaption (main library, `8120:28262`): 16px, `color/gray/100` on a `color/gray/600` box, padding 16 top and sides, 32 bottom; Dark is `color/gray/500` on `color/gray/100`.
+**Design (Figma):** two captions, kept separate (Karl, 2026-12-30).
+
+- **Regular articles: Article Caption** (WordPress Elements, Article Page, `4186:48181`): Noto Sans Regular 13, `color/gray/200`, no background. Lead Photo: line height 1.3, 12px above, 8px below, 3px `color/gray/500` line. In Story: line height 1.23, 4px above, 8px below, 1px `color/gray/500` line.
+- **Special Display 2026: Noto Serif Italic.** The photo carousel's caption is Figcaption (main library, `8120:28262`): 16px on a `color/gray/600` box.
 
 **Production:**
 
@@ -2883,7 +2886,9 @@ The newsletter OptOutUnsub / OptOutReSub bars become a Status Notice: fixed 40px
 | Photo in the story (`.wp-caption-text`) | Regular articles, all 6 review sites | Noto Sans, regular | 13 / 16px | `#5D5B5A` | none |
 | Lead photo and photos in the story | Special Display 2026 ([example](https://www.pressdemocrat.com/2026/08/06/saving-the-gravenstein-farmers-investors-eye-future-for-sonomas-legacy-apple-industry/)) | Noto Sans, italic | 16 / 24px | `#5E5D5C` | none; padding 10px |
 
-**Fix:** Noto Serif Italic for every photo caption. Whether regular articles also get the design's 16px size and gray box isn't decided; ask Karl before changing those. The new photo carousel isn't live: Special Display 2026 launched with the regular gallery (Jira CI-15108).
+Spacing and lines on regular articles: lead photo 13.93px above, 9.29px below, 3px line; in the story 5px above, 8.13px below, 1px line. The lines are `#D7D6D2` (Orange County Register) and `#DDD8D5` (The Morning Call). Chicago Tribune's photo-heavy articles center the caption with 8.13px on all sides.
+
+**Fix:** (1) Regular articles: Noto Sans on the lead photo's caption (now Helvetica), and the spacing and line color above on both. No gray box, no italic. (2) Special Display 2026: Noto Serif Italic. The new photo carousel isn't live: Special Display 2026 launched with the regular gallery (Jira CI-15108).
 
 **Status:** Open.
 

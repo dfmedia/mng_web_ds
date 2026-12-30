@@ -10,4 +10,4 @@ h('figure', { style: { margin: 0 } }, h('img', { src: photo, alt: 'Volunteers on
 | `text` / `children` | the caption | a sample |
 | `mode` | `'Light'`, `'Dark'` | `'Light'` |
 
-Photo captions are always Noto Serif Italic.
+For the photo carousel and pages outside articles. Regular articles use a different, plain caption (Noto Sans 13, no gray box): Article Caption in WordPress Elements.
