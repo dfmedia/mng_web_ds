@@ -8,7 +8,7 @@
 >
 > **Next:** (1) Karl reviews the page and the Side column. (2) Karl publishes Single Use Landing Pages, then moves the template and Figcaption (cut, paste, "Move to this file"). (3) **Reader Dashboard v2.0:** its Notifications parts are reviewed with these, brought into the main library and swapped there; not started, the file wasn't open in Figma. (4) After approval: export, Claude design system, swap the flow screens.
 >
-> **Copy rule:** "Please try again…" is only for the two log-in error lines, now also on the Voice, Copy, Naming page and in the Claude design system's Overview.
+> **Copy rule:** "Please try again…" is only for the two log-in error lines, now also on the Voice, Copy, Naming page and in the Claude design system's Overview (version **`1798651601-0217`**, "Updated December 30th, 2026 at 10:26am MT", from main@cfc8cb2; Hyperlink's guidance also says "Log in for more options" is a sentence with a Hyperlink, nothing to build).
 >
 > **Earlier, 2026-12-29,** for **the Eyebrow finalized, and Zip + Street # as house number only, renamed House Number + Zip** (Karl approved both, 12/29).
 >
