@@ -1,6 +1,11 @@
 # MNG Web Design System — Project Status
 
-> **Updated 2026-12-30 (latest)** for **every platform in the Logo grid, and complete fake logos** (Karl). Set `389:385`: **2,512 variants** (was 2,502). Still in Newspaper Logos, ready to move.
+> **Updated 2026-12-30 (latest)** for **the Logo component moved to the main library** (Karl moved it). Set `8126:99808` (key `45cd57bc7b067bcdaebde63952fff29d254b6728`), page "Logos | 2026.12.30" (`8121:342`): **2,509 variants**.
+> - **Checked after the move:** all 2,512 variants came through (726 raster images, 726 format labels, 457 placeholders); no duplicates, nothing stretched, aspect ratios locked, dropdown order and default kept; labels and outlines use the Notes variables.
+> - **Then:** the three-line Stacked Tall of Newspaper Town News removed (Karl), 3 variants.
+> - **Next:** Karl publishes the main library. Then Claude exports it, adds `Logo` to the Claude design system, and makes it the default in the Checkout Header's Logo slot.
+>
+> **Earlier, 2026-12-30,** for **every platform in the Logo grid, and complete fake logos** (Karl). Set `389:385`: **2,512 variants** (was 2,502). Still in Newspaper Logos, ready to move.
 > - **Platforms:** the separate small table is gone. App Icon, Paid Media, Paywall, Web, BlueConic and Social are columns in the main grid, with each logo on its market's row. What's missing on a platform is a page outline (2,121, one locked group), not a variant.
 > - **Fake newspapers: Master versions only, no platform versions** (Karl). All of them now exist: 15 placeholders filled, 10 variants added (Color, Lettermark, Stacked Tall, Masthead, Favicon), built from each paper's own letterforms. Colors (Karl): Fakeville teal `#007a7a`, Newspaper Town Times blue `#4555a5` (unchanged), Newspaper Town News fiery orange `#d53f0b` (its Light versions are now black; the supplied art was blue), Hill Valley colonial blue-gray `#4f6d8a`. The three-line Stacked Tall of Newspaper Town Times is removed (Karl): "Newspaper Town" stays on one line. The placeholder frames on the main library's Introduction page still have the old Newspaper Town News blue.
 > - **Placeholders left:** 457, all real publications.
@@ -491,7 +496,7 @@ Build a Figma design system for MediaNews Group (90+ properties), based on what'
 | **MNG Web Design System** (named "MNG Web Design System" until 2026-10-14, "UI Style Guide" before that) | `jFHYqhZbJjvWQmDI4myCsd` | Main library. Holds the color and typography tokens and the Color Pallets style guides. |
 | WordPress Elements (older docs call it "Website Page Templates") | `b1iZxkFwtAYq9rElmnCAzd` | Page templates and the production Masthead component set (`456:2572`, 75 variants). |
 | Reader Dashboard v2.0 | `PhXogWaQcnNSnQqxyRu4b2` | Source of truth for Reader Dashboard components (a v2.1 upgrade is planned). |
-| Newspaper Logos, Favicons, User Pics | `oXaN4tEoa4GsH4x7kWpAFZ` | Holds the newspaper **Logo** component set for now (Karl, 2026-10-08; built 2026-10-29). See open item 10. |
+| Newspaper Logos, Favicons, User Pics | `oXaN4tEoa4GsH4x7kWpAFZ` | Favicons, user pics and mastheads. The newspaper **Logo** component set moved to the main library on 2026-12-30. |
 | CRUX Style Library | `uwKNDnGRH0otKDrgYiWmUw` | Read-only reference. **Never edited.** |
 
 &nbsp;
@@ -572,7 +577,7 @@ The mercurynews.com and eastbaytimes.com sites were removed from the list on 202
 | Breaking News Banner | WordPress Elements, Menus and Parts | `506:5632` |
 | Footer / Footer_w_signup | WordPress Elements, Menus and Parts | `354:1282` / `801:1755` |
 | Ad Blocks (ad slot placeholders, 37 units) | WordPress Elements, Ads and Sponsored | `517:4304` |
-| Logo (newspaper logos: Publication × Platform × Layout × Color, 2,512 variants) | Newspaper Logos, Favicons, User Pics, section "Logo \| 2026.12.30" (page `339:2`) | `389:385` |
+| Logo (newspaper logos: Publication × Platform × Layout × Color, 2,509 variants) | Main library, page "Logos \| 2026.12.30" (`8121:342`) | `8126:99808` |
 
 &nbsp;
 
