@@ -14,11 +14,11 @@
    "name": "Foundations",
    "items": [
     {
-     "name": "Colors: Universal Grays, Alerts, Endless Tributes, theme ramps",
+     "name": "Colors: Universal Grays, Alerts, Obituaries (Endless Tributes), theme ramps",
      "where": "Main file, Colors collection; Color Pallets | 2026.10.19",
      "status": "In system",
-     "note": "Bold Coastal, Measured Vibrant, Modern Earthy.",
-     "updated": "2026-10-29"
+     "note": "Bold Coastal, Measured Vibrant, Modern Earthy. Obituaries colors renamed 2026-12-30: mng-color-obits-*.",
+     "updated": "2026-12-30"
     },
     {
      "name": "Per-site color themes (sub-themes and site overrides, 97 publications)",
@@ -220,7 +220,7 @@
      "name": "SocialButtons",
      "where": "WordPress Elements, Menus and Parts (3788:44356)",
      "status": "In system",
-     "updated": "2026-11-24",
+     "updated": "2026-12-30",
      "component": "SocialButtons",
      "note": "The share buttons on articles and obituaries: up to 6 buttons, then a More button that opens the rest. Checked against the live sites 2026-11-12. Differences from the live sites: drift doc entry 39."
     },
