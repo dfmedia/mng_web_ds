@@ -4,7 +4,8 @@
 > - **Names:** `color/tributes/*` → `color/obits/*`: `primary-obit-lighter`, `primary-obit-light`, `primary-obit`, `primary-obit-dark`, `primary-obit-darker`, `secondary-obit` (sage), `tertiary-obit` (blue `#2d84bb`), `quaternary-obit-tan`, `quaternary-obit-tan-light`. No aliases for the old names. Full table: drift entry 4 and decision log §15.
 > - **Figma (main library):** variables renamed in place; the Endless Tributes and Obituaries Widget style guides are one, "Obituaries Section Styles" (`7297:4`). Version saved first: "Before Obituaries Section Styles (2026-12-30)". **Waiting on Karl:** publish the main library, then accept the update in WordPress Elements (one button uses `primary-obit`).
 > - **Production:** the CMS team keeps the `--*-obit` names (replaces "remove them all", 2026-12-03). Drift entry 4, the fixes CSV and the Google Sheet are updated.
-> - **Claude design system:** token names, `SocialButtons` and the Overview use the new names.
+> - **Claude design system:** token names, `SocialButtons` and the Overview use the new names. Republished 2026-12-30, version `1798662148-a6e9` (from main@f52e0ae).
+> - **Merged:** pull request #38.
 >
 > **Earlier, 2026-12-30,** for **links on gray panels (drift 41.1) on hold** (Karl): the CMS team knows and isn't fixing it now; the `primary-dark` links ship with the Message box when it is built in production. Drift doc, Google Sheet row and `message-box.md` updated.
 >
