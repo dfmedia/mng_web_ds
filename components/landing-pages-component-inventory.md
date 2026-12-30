@@ -183,7 +183,7 @@ No component stays defined in the two work files. Karl moves each set with cut a
 | Local set (working copy) | Where | Before the move | Proposed main-library page |
 |---|---|---|---|
 | `DigiSubActivation` | Activate Subscription v3 `2852:38661` (and a copy on COMPONENTS v2) | pick one copy (D-1), swap the other's instances to it | ? new "Single-Use Pages" page |
-| `NewsletterManagement`, `PaymentMethodUpdates`, `PageMaintenance`, `PWReset`, `Authentication Modes` | COMPONENTS v2 | finish swaps inside them | ? same page |
+| `NewsletterManagement`, `PaymentMethodUpdates`, `PageMaintenance`, `PWReset`, `Authentication Modes` | COMPONENTS v2 → Single-Use Page Components ("Older parts") | **retired 2026-12-30 (Karl):** their last uses (the original screens on the Newsletter, Update Payment Method and Maintenance v2 pages, and the Templates page's 104 vs 24 comparison) were detached, so those screens keep their look; the five sets and the "Older parts" frame are deleted | — |
 | `EmailOptions` and its parts (`Title-Bar Container`, `Title-SubLevel`, `info`, `EmailPreferenceItem`) | Email Options E1 copy, once made | keep one copy; S1's copy retires with the old Overview | ? same page |
 | Local copies of Reader Dashboard atoms (`Item Tile`, `First Row Section`, `1stSec Left` / `Right`, `LeftSubTitle`, `2ndSection Content`) | S1, E1–E3 | **don't move**: swap to the Reader Dashboard v2.0 components | — |
 
