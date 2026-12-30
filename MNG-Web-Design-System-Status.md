@@ -1,6 +1,11 @@
 # MNG Web Design System — Project Status
 
-> **Updated 2026-12-30 (latest)** for **one obituaries palette, `color/obits`, with `-obit` names** (Karl). No color value changed.
+> **Updated 2026-12-30 (latest)** for **every platform in the Logo grid, and complete fake logos** (Karl). Set `389:385`: **2,515 variants** (was 2,502). Still in Newspaper Logos, ready to move.
+> - **Platforms:** the separate small table is gone. App Icon, Paid Media, Paywall, Web, BlueConic and Social are columns in the main grid, with each logo on its market's row. What's missing on a platform is a page outline (2,121, one locked group), not a variant.
+> - **Fake newspapers: Master versions only, no platform versions** (Karl). All of them now exist: 15 placeholders filled, 13 variants added (Color, Lettermark, Stacked Tall, Masthead, Favicon), built from each paper's own letterforms. Colors: Newspaper Town `#4555a5` (from the supplied art); Fakeville red `#a6192e` and Hill Valley green `#1f5c3a` are Claude's picks, **waiting for Karl's OK**.
+> - **Placeholders left:** 457, all real publications.
+>
+> **Earlier, 2026-12-30,** for **one obituaries palette, `color/obits`, with `-obit` names** (Karl). No color value changed.
 > - **Names:** `color/tributes/*` → `color/obits/*`: `primary-obit-lighter`, `primary-obit-light`, `primary-obit`, `primary-obit-dark`, `primary-obit-darker`, `secondary-obit` (sage), `tertiary-obit` (blue `#2d84bb`), `quaternary-obit-tan`, `quaternary-obit-tan-light`. No aliases for the old names. Full table: drift entry 4 and decision log §15.
 > - **Figma (main library):** variables renamed in place; the Endless Tributes and Obituaries Widget style guides are one, "Obituaries Section Styles" (`7297:4`). Version saved first: "Before Obituaries Section Styles (2026-12-30)". **Published by Karl 2026-12-30**; checked: WordPress Elements shows the new names and its one button uses `color/obits/primary-obit`. Nothing left on the design side; the production changes are with the CMS team (drift entry 4).
 > - **Production:** the CMS team keeps the `--*-obit` names (replaces "remove them all", 2026-12-03). Drift entry 4, the fixes CSV and the Google Sheet are updated.
@@ -567,7 +572,7 @@ The mercurynews.com and eastbaytimes.com sites were removed from the list on 202
 | Breaking News Banner | WordPress Elements, Menus and Parts | `506:5632` |
 | Footer / Footer_w_signup | WordPress Elements, Menus and Parts | `354:1282` / `801:1755` |
 | Ad Blocks (ad slot placeholders, 37 units) | WordPress Elements, Ads and Sponsored | `517:4304` |
-| Logo (newspaper logos: Publication × Platform × Layout × Color, 2,502 variants) | Newspaper Logos, Favicons, User Pics, section "Logo \| 2026.12.30" (page `339:2`) | `389:385` |
+| Logo (newspaper logos: Publication × Platform × Layout × Color, 2,515 variants) | Newspaper Logos, Favicons, User Pics, section "Logo \| 2026.12.30" (page `339:2`) | `389:385` |
 
 &nbsp;
 
