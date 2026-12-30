@@ -1,6 +1,13 @@
 # MNG Web Design System — Project Status
 
-> **Updated 2026-12-30 (latest)** for **Karl's first review of the new components.** This replaces what the entry below says about them.
+> **Updated 2026-12-30 (latest)** for **Karl's second review of the new components, and the Special Article Template in WordPress Elements.** This replaces what the entries below say about them.
+> - **Toggle Row: approved**, with its info button at 24 × 24, 8px from the name and the switch (an exception to the 40 × 40 rule, Karl). **Next: export Toggle Row and Toggle Group** and add them to the Claude design system.
+> - **Reader Dashboard keeps its check boxes** (Karl): the newsletters and notifications lists are a different affordance on purpose, a second option beside the toggles. Nothing changes there. Said in both components' specs and in CLAUDE.md.
+> - **Photo With Caption** goes in the main library (Karl), for a single photo anywhere outside the carousel. Its caption now sits directly under the photo (was 8px), as in the Photo Carousel (WordPress Elements, `1345:29271`), which the Special Article Template also uses. Figcaption (`1345:29133`, Photo Carousel Widget page) still has to move to the main library: Karl's cut and paste. Waiting for his OK.
+> - **Email Preference Card:** picture alignment changed; waiting for his OK.
+> - **Special Article Template:** its current page (2026.05.26) is copied to **WordPress Elements, new page "Special Article Template"** (`4171:54104`, after Article Page; frame `4172:4862`): 2,279 instances and all library links intact, no local components. It's in that file's Table of Contents, and the old file has a yellow note linking to it. **For later (Karl: not the focus now):** the page needs a lot of work. Seen while copying: its single photos use plain captions (Noto Sans Italic 16 and 14, and Inter Italic 12, which isn't one of our fonts) while its carousel uses Figcaption.
+>
+> **Earlier, 2026-12-30,** for **Karl's first review of the new components.** This replaces what the entry below says about them.
 > - **Benefit List and Fine Print: not components** (Karl). They are body copy, written inside a card's or panel's content; links in them are still Hyperlinks. Deleted from the proposal page (no instances anywhere in the file); both "To become components" lists in Single Use Landing Pages updated.
 > - **Toggle Group: approved** (Karl). It's made of Toggle Rows, so the two are exported and added to the Claude design system together, once Toggle Row is approved.
 > - **Toggle Row:** looks good to Karl; waiting for his OK on the 40 × 40 info button.
