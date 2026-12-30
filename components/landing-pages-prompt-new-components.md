@@ -1,6 +1,6 @@
 # Prompt for the MNGWebDesignSystem project: new components from the single-use landing pages
 
-**Status:** To do. Written 2026-12-30 in the Single Use Landing Pages project (Karl asked for a plan and a prompt). To use it, paste everything below the line into a new MNGWebDesignSystem session.
+**Status:** In progress, 2026-12-30. **Step 0 answered (Karl):** (1) the template moves to the main library, not WordPress Elements; the other local sets are reviewed as we get to them; (2) Photo With Caption goes in the main library, and Figcaption moves to the same page; (3) Email Preference Card and Toggle Row go in the main library, and Reader Dashboard's matching parts are reviewed with them now, brought in and updated there; (4) the order below. **Built:** the Side column proposal (Single-Use Page Components, `2957:24564`); all six components on the main library page "New Components (proposal) | 2026.12.30" (`8111:28126`); section E. **Waiting:** Karl's review; the two moves; Reader Dashboard v2.0 open in Figma. Exports, the Claude design system and section D follow approval. Written 2026-12-30 in the Single Use Landing Pages project (Karl asked for a plan and a prompt). To use it, paste everything below the line into a new MNGWebDesignSystem session.
 
 ---
 

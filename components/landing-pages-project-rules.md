@@ -18,6 +18,7 @@ Review every in-scope page and component in the two Figma files below, bring the
 
 - **Account Selector Feat. is never a write target or a pin in this project** (Karl, 2026-12-14). Don't write to it unless the work is on the Account Selector feature itself.
 - **One write file at a time.** Before writing, Claude names the file, pins it (`figma_navigate`, `lock: true`) and checks the pin with `figma_list_open_files` before each batch. Reads from other files use `figma_execute` with `fileKey`, which doesn't move the pin.
+- **Update (Karl, 2026-12-30): the Single-Use Page template moves now; the five Activate Subscription parts stay local for the moment and are reviewed one by one as the work gets to them.** The rule below is the goal.
 - **Local components move to the main library** (Karl, 2026-12-14): no component stays defined in Single Use Landing Pages or Email Options for Non-Registered Users. This is Karl's go-ahead under `CLAUDE.md` (Figma files, "Any other move needs Karl's go-ahead"). Claude can't move components between files: Karl cuts and pastes each set into the main library and publishes with "Move to this file", so instances stay linked. Before a move, Claude settles duplicates (only one copy moves; the others are swapped to it) and swaps local copies of Reader Dashboard atoms back to the library instead of moving them. The move list is in the inventory, §6.
 
 ## Scope (Karl, 2026-12-14)

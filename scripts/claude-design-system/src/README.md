@@ -39,7 +39,7 @@ Kristen owns our copy: her **2025 Copy Style Guide** sets the voice and the word
 - **"Reset Password"**, never "Forgot password?".
 
 **Messages and fields**
-- **Error lines start "Please try again…":** "Please try again or log in with a different method." "Please try again, use a login button above, reset your password, or create an account."
+- **The two log-in error lines start "Please try again…":** "Please try again or log in with a different method." "Please try again, use a login button above, reset your password, or create an account." This isn’t a rule for every error line; other errors are written for their case.
 - **Field labels are Title Case:** "Email Address", "Password", "Confirm Password", "Phone Number". Placeholders are optional hint text: an example ("email@address.com", "###-###-####") or a plain hint ("Display name"); there's no rule about what they say.
 - **Timers:** "Resend Code (0:59)".
 

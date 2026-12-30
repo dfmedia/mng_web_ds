@@ -1,6 +1,16 @@
 # MNG Web Design System — Project Status
 
-> **Updated 2026-12-29 (latest)** for **the Eyebrow finalized, and Zip + Street # as house number only, renamed House Number + Zip** (Karl approved both, 12/29).
+> **Updated 2026-12-30** for **six new components from the single-use landing pages, drawn as proposals** (`components/landing-pages-prompt-new-components.md`, in progress).
+>
+> **Main library, new page "New Components (proposal) | 2026.12.30"** (`8111:28126`, after In-Line Content Containers), each with its spec, Gherkin and description, marked DRAFT COMPONENT: **Benefit List** (`8111:28132`, with Benefit List / Item `8111:28127`), **Fine Print** (`8111:28150`), **Photo With Caption** (`8111:28475`), **Toggle Row** (`8111:28212`), **Toggle Group** (`8111:28313`), **Email Preference Card** (`8111:28458`). **Contrast:** text 18.42:1 on white, links 4.75:1 at lowest, caption 10.07:1 on `color/gray/600`. **Different from the flow screens on purpose:** info button 40 × 40 (was 24 × 24), list picture 96 × 64 / 64 × 40 (was 96 × 62 / 64 × 41), status column fixed at 80px so the list name doesn't re-wrap. **Assumed, for Karl to confirm:** links in Fine Print open in a new tab.
+>
+> **Single-Use Page template:** a **Side column** layout is proposed beside the set in Single Use Landing Pages (`2957:24564`; the name starts with a dot, so it isn't published). **Decided (Karl, 12/30):** the template moves to the main library, not WordPress Elements; Figcaption moves there too, onto Photo With Caption's page; the Activate Subscription parts are reviewed as we get to them; the email preference parts live in the main library.
+>
+> **Next:** (1) Karl reviews the page and the Side column. (2) Karl publishes Single Use Landing Pages, then moves the template and Figcaption (cut, paste, "Move to this file"). (3) **Reader Dashboard v2.0:** its Notifications parts are reviewed with these, brought into the main library and swapped there; not started, the file wasn't open in Figma. (4) After approval: export, Claude design system, swap the flow screens.
+>
+> **Copy rule:** "Please try again…" is only for the two log-in error lines, now also on the Voice, Copy, Naming page and in the Claude design system's Overview.
+>
+> **Earlier, 2026-12-29,** for **the Eyebrow finalized, and Zip + Street # as house number only, renamed House Number + Zip** (Karl approved both, 12/29).
 >
 > **Eyebrow.** Main library: its page is now **"Eyebrow | 2026.12.29"** (was "Eyebrow (proposal) | 2026.12.21"; same page `7975:33848`, already under READY FOR PRODUCTION, between Check Boxes and Toggle Switches; every finished component has a page of its own, so nothing moved and all node IDs and the key are unchanged). The Introduction's Table of Contents says "Eyebrow". No DRAFT COMPONENT label was there. Spec and Dev Mode description checked against the four styles: all values match; "Used in" now names Blocks Card, Blocks Article Row and Blocks Lead Article Card (it had older card names), Band also names "Digital Login", and the two detached samples in the diagram are now instances. No Gherkin: it has no behavior. Re-exported (`components/core/eyebrow/`; no token or path changes). **Claude design system:** only documentation changed (Eyebrow's page and inventory entry; Button Close's focus-ring note from earlier today); version **`1798575577-d980`**, "Updated December 29th, 2026 at 1:19pm MT", from main@99362192.
 >

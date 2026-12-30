@@ -65,7 +65,7 @@ Findings: the page title is smaller than the card headings today (20 vs 24), so 
 2. **Spacing:** design system components and tokens as much as possible, then look at the differences.
 3. **Type:** design system values wherever they exist, then look at what remains.
 4. **Main-action buttons** depend on the action: reviewed one at a time (page "Button Review | 2026.12.23 (Claude)" at the top of Single Use Landing Pages).
-5. **Built as local components in Single Use Landing Pages** for now; may move to the main library when the work is done.
+5. **The template moves to the main library** (Karl, 2026-12-30; not to WordPress Elements). Built as local components in Single Use Landing Pages until then. A **Side column** layout (Desktop: 626 + 48 + 400) is proposed beside the set (`2957:24564`).
 
 ## Built (2026-12-23): page "Single-Use Page Components | 2026.12.23" (`2902:346760`)
 
