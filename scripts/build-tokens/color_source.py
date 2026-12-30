@@ -14,7 +14,7 @@ a hex there is used as is. Stdlib only.
 import json, os, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-CORE_GROUPS = ('gray', 'feedback', 'neutral', 'surface', 'tributes')
+CORE_GROUPS = ('gray', 'feedback', 'neutral', 'surface', 'obits')
 
 
 def _load(p):

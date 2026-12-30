@@ -81,48 +81,48 @@
           "color": "rgba(0, 0, 0, 0.33)"
         },
         {
-          "slug": "tributes-primary-lighter",
-          "name": "Tributes Primary Lighter",
+          "slug": "obits-primary-obit-lighter",
+          "name": "Obits Primary Obit Lighter",
           "color": "#f15f87"
         },
         {
-          "slug": "tributes-primary-light",
-          "name": "Tributes Primary Light",
+          "slug": "obits-primary-obit-light",
+          "name": "Obits Primary Obit Light",
           "color": "#c00c3d"
         },
         {
-          "slug": "tributes-primary",
-          "name": "Tributes Primary",
+          "slug": "obits-primary-obit",
+          "name": "Obits Primary Obit",
           "color": "#8d092d"
         },
         {
-          "slug": "tributes-primary-dark",
-          "name": "Tributes Primary Dark",
+          "slug": "obits-primary-obit-dark",
+          "name": "Obits Primary Obit Dark",
           "color": "#770000"
         },
         {
-          "slug": "tributes-primary-darker",
-          "name": "Tributes Primary Darker",
+          "slug": "obits-primary-obit-darker",
+          "name": "Obits Primary Obit Darker",
           "color": "#4d0000"
         },
         {
-          "slug": "tributes-secondary",
-          "name": "Tributes Secondary",
+          "slug": "obits-secondary-obit",
+          "name": "Obits Secondary Obit",
           "color": "#b3bc9c"
         },
         {
-          "slug": "tributes-tertiary",
-          "name": "Tributes Tertiary",
+          "slug": "obits-tertiary-obit",
+          "name": "Obits Tertiary Obit",
           "color": "#2d84bb"
         },
         {
-          "slug": "tributes-tan",
-          "name": "Tributes Tan",
+          "slug": "obits-quaternary-obit-tan",
+          "name": "Obits Quaternary Obit Tan",
           "color": "#a39c8a"
         },
         {
-          "slug": "tributes-tan-light",
-          "name": "Tributes Tan Light",
+          "slug": "obits-quaternary-obit-tan-light",
+          "name": "Obits Quaternary Obit Tan Light",
           "color": "#e8e6e2"
         },
         {

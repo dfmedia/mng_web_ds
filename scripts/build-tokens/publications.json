@@ -28,16 +28,16 @@
         "$description": "Page overlay behind every modal, login panel and drawer: black at 33%; the alpha comes from Figma. Karl, 2026-12-10 (was 50%, ModalsCenter's old overlay)."
       }
     },
-    "tributes": {
-      "primary-lighter": null,
-      "primary-light": null,
-      "primary": null,
-      "primary-dark": null,
-      "primary-darker": null,
-      "secondary": null,
-      "tertiary": null,
-      "tan": null,
-      "tan-light": null
+    "obits": {
+      "primary-obit-lighter": null,
+      "primary-obit-light": null,
+      "primary-obit": null,
+      "primary-obit-dark": null,
+      "primary-obit-darker": null,
+      "secondary-obit": null,
+      "tertiary-obit": null,
+      "quaternary-obit-tan": null,
+      "quaternary-obit-tan-light": null
     }
   },
   "themes": {

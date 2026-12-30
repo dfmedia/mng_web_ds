@@ -97,7 +97,7 @@ Every site uses one of three shared themes, and many sites have their own colors
 
 - Sizes, weights and spacing are the same in every theme; only the fonts and the Section Title type change.
 - Sites with their own colors (Denver Post, Chicago Tribune, The Baltimore Sun and others) look like their theme here until their colors are added. Their color guides are already in Figma, for example the [Chicago Tribune style guide](https://www.figma.com/design/jFHYqhZbJjvWQmDI4myCsd/?node-id=7632-22566).
-- Obituaries (Endless Tributes) look the same on every site: use the Tributes colors (`mng-color-tributes-*`), whatever the theme.
+- Obituaries (Endless Tributes) look the same on every site: use the obituaries colors (`mng-color-obits-*`, for example `mng-color-obits-primary-obit`), whatever the theme.
 
 ## Color
 

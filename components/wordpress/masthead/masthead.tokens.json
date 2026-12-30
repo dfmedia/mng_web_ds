@@ -7876,11 +7876,11 @@
         "button": {
           "background": {
             "$type": "color",
-            "$value": "{color.tributes.primary}",
+            "$value": "{color.obits.primary-obit}",
             "$extensions": {
               "com.mng": {
                 "figma": {
-                  "variable": "Colors/color/tributes/primary"
+                  "variable": "Colors/color/obits/primary-obit"
                 }
               }
             }

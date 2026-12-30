@@ -344,8 +344,8 @@
         }
       }
     },
-    "tributes": {
-      "primary-lighter": {
+    "obits": {
+      "primary-obit-lighter": {
         "$value": {
           "colorSpace": "srgb",
           "components": [
@@ -362,12 +362,12 @@
             "figma": {
               "file": "MNG Web Design System",
               "collection": "Colors",
-              "variable": "color/tributes/primary-lighter"
+              "variable": "color/obits/primary-obit-lighter"
             }
           }
         }
       },
-      "primary-light": {
+      "primary-obit-light": {
         "$value": {
           "colorSpace": "srgb",
           "components": [
@@ -384,12 +384,12 @@
             "figma": {
               "file": "MNG Web Design System",
               "collection": "Colors",
-              "variable": "color/tributes/primary-light"
+              "variable": "color/obits/primary-obit-light"
             }
           }
         }
       },
-      "primary": {
+      "primary-obit": {
         "$value": {
           "colorSpace": "srgb",
           "components": [
@@ -406,12 +406,12 @@
             "figma": {
               "file": "MNG Web Design System",
               "collection": "Colors",
-              "variable": "color/tributes/primary"
+              "variable": "color/obits/primary-obit"
             }
           }
         }
       },
-      "primary-dark": {
+      "primary-obit-dark": {
         "$value": {
           "colorSpace": "srgb",
           "components": [
@@ -428,12 +428,12 @@
             "figma": {
               "file": "MNG Web Design System",
               "collection": "Colors",
-              "variable": "color/tributes/primary-dark"
+              "variable": "color/obits/primary-obit-dark"
             }
           }
         }
       },
-      "primary-darker": {
+      "primary-obit-darker": {
         "$value": {
           "colorSpace": "srgb",
           "components": [
@@ -450,12 +450,12 @@
             "figma": {
               "file": "MNG Web Design System",
               "collection": "Colors",
-              "variable": "color/tributes/primary-darker"
+              "variable": "color/obits/primary-obit-darker"
             }
           }
         }
       },
-      "secondary": {
+      "secondary-obit": {
         "$value": {
           "colorSpace": "srgb",
           "components": [
@@ -472,12 +472,12 @@
             "figma": {
               "file": "MNG Web Design System",
               "collection": "Colors",
-              "variable": "color/tributes/secondary"
+              "variable": "color/obits/secondary-obit"
             }
           }
         }
       },
-      "tertiary": {
+      "tertiary-obit": {
         "$value": {
           "colorSpace": "srgb",
           "components": [
@@ -494,12 +494,12 @@
             "figma": {
               "file": "MNG Web Design System",
               "collection": "Colors",
-              "variable": "color/tributes/tertiary"
+              "variable": "color/obits/tertiary-obit"
             }
           }
         }
       },
-      "tan": {
+      "quaternary-obit-tan": {
         "$value": {
           "colorSpace": "srgb",
           "components": [
@@ -516,12 +516,12 @@
             "figma": {
               "file": "MNG Web Design System",
               "collection": "Colors",
-              "variable": "color/tributes/tan"
+              "variable": "color/obits/quaternary-obit-tan"
             }
           }
         }
       },
-      "tan-light": {
+      "quaternary-obit-tan-light": {
         "$value": {
           "colorSpace": "srgb",
           "components": [
@@ -538,7 +538,7 @@
             "figma": {
               "file": "MNG Web Design System",
               "collection": "Colors",
-              "variable": "color/tributes/tan-light"
+              "variable": "color/obits/quaternary-obit-tan-light"
             }
           }
         }

@@ -12,7 +12,7 @@
   - [2. Font fallbacks — Helvetica instead of the design stacks (all sites)](#2-font-fallbacks--helvetica-instead-of-the-design-stacks-all-sites)
 - **Colors**
   - [3. Color Tokens — Universal Grays and Alert colors (all three themes)](#3-color-tokens--universal-grays-and-alert-colors-all-three-themes)
-  - [4. Color Tokens — Endless Tributes (obituaries) palette](#4-color-tokens--endless-tributes-obituaries-palette)
+  - [4. Color Tokens — Obituaries Section Styles (Endless Tributes theme)](#4-color-tokens--obituaries-section-styles-endless-tributes-theme)
   - [5. Color Tokens — theme and sub-theme color fixes (every publication)](#5-color-tokens--theme-and-sub-theme-color-fixes-every-publication)
   - [37. Check box — white checkmark on primary-lighter fails 3:1 (The Mercury News + East Bay Times)](#37-check-box--white-checkmark-on-primary-lighter-fails-31-the-mercury-news--east-bay-times)
 - **Spacing, radius and breakpoints**
@@ -175,42 +175,42 @@ Droid Sans isn't named anywhere in our CSS on the 6 sites.
 
 ---
 
-## 4. Color Tokens — Endless Tributes (obituaries) palette
+## 4. Color Tokens — Obituaries Section Styles (Endless Tributes theme)
 
-**Figma spec (source of truth):** the 9 `color/tributes/*` variables in the main file's Colors collection (same value in every mode, because obituary pages look the same on every site), shown in the Endless Tributes style guide on the Color Pallets page. Requested in ticket CI-14848.
+**Figma spec (source of truth):** the 9 `color/obits/*` variables in the main file's Colors collection (same value in every mode, because obituary pages look the same on every site), shown in the **Obituaries Section Styles** style guide on the Color Pallets page. Requested in ticket CI-14848.
 
-| Token | Hex |
-|---|---|
-| primary-lighter | `#f15f87` |
-| primary-light | `#c00c3d` |
-| primary ("Scarlet") | `#8d092d` |
-| primary-dark | `#770000` (rgb 119, 0, 0) |
-| primary-darker | `#4d0000` |
-| secondary ("Sage") | `#b3bc9c` |
-| tertiary ("Blue"; was Brown `#3a252b` until 2026-12-03) | `#2d84bb` |
-| tan | `#a39c8a` |
-| tan-light | `#e8e6e2` |
+**One palette, one set of names** (Karl, 2026-12-30). The Endless Tributes palette and the old obituaries widget colors are now one palette, and every name carries `-obit`. The CMS team asked to keep the `--*-obit` variable names, so they stay in the code with the values below. This replaces the 2026-12-03 decision to delete them all.
+
+| Variable in the CSS | Token (Figma) | Hex | Was (until 2026-12-30) |
+|---|---|---|---|
+| `--primary-obit-lighter` | `color/obits/primary-obit-lighter` | `#f15f87` | `color/tributes/primary-lighter` |
+| `--primary-obit-light` | `color/obits/primary-obit-light` | `#c00c3d` | `color/tributes/primary-light` |
+| `--primary-obit` ("Scarlet") | `color/obits/primary-obit` | `#8d092d` | `color/tributes/primary` |
+| `--primary-obit-dark` | `color/obits/primary-obit-dark` | `#770000` (rgb 119, 0, 0) | `color/tributes/primary-dark` |
+| `--primary-obit-darker` | `color/obits/primary-obit-darker` | `#4d0000` | `color/tributes/primary-darker` |
+| `--secondary-obit` ("Sage") | `color/obits/secondary-obit` | `#b3bc9c` | `color/tributes/secondary` |
+| `--tertiary-obit` ("Blue") | `color/obits/tertiary-obit` | `#2d84bb` | `color/tributes/tertiary` |
+| `--quaternary-obit-tan` | `color/obits/quaternary-obit-tan` | `#a39c8a` | `color/tributes/tan` |
+| `--quaternary-obit-tan-light` | `color/obits/quaternary-obit-tan-light` | `#e8e6e2` | `color/tributes/tan-light` |
 
 **Production (obituaries pages on all 6 review sites, checked live 2026-10-19; identical on every site and unchanged since 2026-09-10):**
 
-| Color | Live | Fix |
+| Variable | Live | Fix |
 |---|---|---|
-| primary `#8d092d` | Rendered, through the old widget variable `--primary-obit` | Remove `--primary-obit` (obituaries widget retired; see below). |
-| primary-light `#c00c3d` | Hover state of the primary button, through `--primary-obit-light` | Remove `--primary-obit-light` (obituaries widget retired; see below). |
-| primary-lighter `#f15f87` | Not in any stylesheet | Add it. |
-| primary-dark `#770000` | Not in any stylesheet | Add it. |
-| primary-darker `#4d0000` | Not in any stylesheet | Add it. |
-| Sage `#b3bc9c` | Declared as `--quaternary-obit`, not used on the pages checked | Remove `--quaternary-obit` (obituaries widget retired; see below). |
-| tertiary `#2d84bb` (was Brown `#3a252b`) | Brown `#3a252b` hard-coded on `.obits-homepage-*`, not on the pages checked | Change the hard-coded `#3a252b` to `#2d84bb` (design changed 2026-12-03 so dark text passes on tertiary). |
-| tan `#a39c8a` | Hard-coded (search filter button) | None. |
-| tan-light `#e8e6e2` | Renders `#ecede7` | Change to `#e8e6e2`. |
-| `--secondary-obit` `#946c82`, `--tertiary-obit` `#227db4` | Declared at `:root`, not part of the palette | Remove both (obituaries widget retired; see below). |
+| `--primary-obit` | `#8d092d`, declared at `:root` and used | None. Keep it. |
+| `--primary-obit-light` | `#c00c3d`, declared at `:root`; hover of the primary button | None. Keep it. |
+| `--primary-obit-lighter` | Not in any stylesheet | Add it, `#f15f87`. |
+| `--primary-obit-dark` | Not in any stylesheet | Add it, `#770000`. |
+| `--primary-obit-darker` | Not in any stylesheet | Add it, `#4d0000`. |
+| `--secondary-obit` | Purple `#946c82`, declared at `:root`, not used | Change to sage `#b3bc9c`. |
+| `--tertiary-obit` | `#227db4`, declared at `:root`; Brown `#3a252b` is also hard-coded on `.obits-homepage-service-*` (not on the pages checked) | Change to `#2d84bb`, and use it in place of the hard-coded `#3a252b`. Dark text passes on `#2d84bb` (4.50:1) but not on `#227db4` (4.09:1). |
+| `--quaternary-obit-tan` | `#a39c8a`, hard-coded (search filter button, `.obits-homepage-assurance-*`) | Add the variable and use it. |
+| `--quaternary-obit-tan-light` | Renders `#ecede7`, hard-coded | Add the variable, `#e8e6e2`, and use it. |
+| `--quaternary-obit` | Sage `#b3bc9c`, declared at `:root`, not used on the pages checked | Remove it. The sage is now `--secondary-obit`. |
 
-**Remove the old obituaries widget colors from the code: the widget is retired** (Karl, 2026-12-03: the obituaries widget won't be in production anymore; Figma: Shared Platform Reference style guide, "Obituaries Widget Colors (--*-obit vars) - NEED TO REMOVE THESE FROM CODE"). All five are still declared at `:root` on every site: `--primary-obit`, `--primary-obit-light`, `--secondary-obit`, `--tertiary-obit`, `--quaternary-obit`. Delete the whole set and map nothing to it. Obituary pages use only the Endless Tributes palette (the `color/tributes/*` colors above, tertiary now Blue `#2d84bb`).
+**Beige `#ccc7bc` on obituary article pages:** not a palette color, still live on Denver Post obituary articles (rechecked 2026-10-19 on two articles): the "Click here to Send Flowers" banner (`.obit-tribute-wrapper`, black text), the guestbook "Post Your Message" button (`.guestbook-form-submit`), and the "Upcoming events" and "Sign Guestbook" buttons when they show. Set in `styleArticleObit.min.css`. **Fix:** replace it with `--quaternary-obit-tan-light` `#e8e6e2` (Karl, 2026-10-19).
 
-**Beige `#ccc7bc` on obituary article pages:** not a palette color, still live on Denver Post obituary articles (rechecked 2026-10-19 on two articles): the "Click here to Send Flowers" banner (`.obit-tribute-wrapper`, black text), the guestbook "Post Your Message" button (`.guestbook-form-submit`), and the "Upcoming events" and "Sign Guestbook" buttons when they show. Set in `styleArticleObit.min.css`. **Fix:** replace it with tan-light `#e8e6e2` (Karl, 2026-10-19).
-
-**Ticket CI-14848:** its Endless Tributes, gray and alert values match the design. A comment (2026-10-19) corrects its primary-dark label to `rgb(119, 0, 0)` and the deprecated "Modern Vibrant" theme name.
+**Ticket CI-14848:** its Endless Tributes, gray and alert values match the design; the obituaries names changed 2026-12-30 (table above). A comment (2026-10-19) corrects its primary-dark label to `rgb(119, 0, 0)` and the deprecated "Modern Vibrant" theme name.
 
 **Status:** Open. These rows are also in `tokens/colors/mng-colors-fixes.csv`.
 
