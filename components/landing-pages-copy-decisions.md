@@ -1,6 +1,6 @@
 # Single-use landing pages: copy decisions
 
-> **Decided 2026-12-30 by Karl**, who took these back from Kristen's review list (they were `Kristen-Review-List.md` items 14–19). Nothing here waits on Kristen. Applied in Single Use Landing Pages (`5slzjnFAnyGRi0UXS8xbIW`) and in `components/landing-pages-gherkin.md`.
+> **Decided 2026-12-30 by Karl**, who took these back from Kristen's review list (briefly items 14–19 there, removed the same day: she doesn't need them). Nothing here waits on Kristen. Applied in Single Use Landing Pages (`5slzjnFAnyGRi0UXS8xbIW`) and in `components/landing-pages-gherkin.md`.
 
 | # | Question | Decision | Applied |
 |---|---|---|---|
