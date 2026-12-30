@@ -98,3 +98,7 @@ Also:
 ## Page names (Karl, 2026-12-29)
 
 - When we change a page in Single Use Landing Pages, its date changes to that day (`Name | YYYY.MM.DD`), as we go.
+
+## Messages in a modal (Karl, 2026-12-30)
+
+- A Message box shown as a pop-up always sits inside the design system **Modal** (Body = Plain, Show message on, the Paragraph hidden), never on its own over the overlay. The Modal gives the header title and Button Close, and the footer link ("Close This Message"); the Message box inside has no close, button or link of its own. Every page and screen in Single Use Landing Pages.
