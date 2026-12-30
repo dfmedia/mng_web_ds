@@ -103,3 +103,7 @@ Also:
 
 - A message that pops up over the page is the design system **Modal** on its own: its title (with an icon where it helps), its body text, Button Close and the footer link. Never a Message box over the overlay, and never a Message box inside the Modal.
 - A **Message box is always an in-line message**, in the page (Placement = Page or Header). Every page and screen in Single Use Landing Pages.
+
+## Notes on the left (Karl, 2026-12-30)
+
+- In the flow sections, a row's yellow notes sit in a column on the left (x 100, top-aligned with the row's screens, 24px apart), and the screens start to their right. Notes that explain an arrow stay under that arrow.
