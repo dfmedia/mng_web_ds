@@ -2,7 +2,7 @@
 
 > **Updated 2026-12-30 (latest)** for **one obituaries palette, `color/obits`, with `-obit` names** (Karl). No color value changed.
 > - **Names:** `color/tributes/*` → `color/obits/*`: `primary-obit-lighter`, `primary-obit-light`, `primary-obit`, `primary-obit-dark`, `primary-obit-darker`, `secondary-obit` (sage), `tertiary-obit` (blue `#2d84bb`), `quaternary-obit-tan`, `quaternary-obit-tan-light`. No aliases for the old names. Full table: drift entry 4 and decision log §15.
-> - **Figma (main library):** variables renamed in place; the Endless Tributes and Obituaries Widget style guides are one, "Obituaries Section Styles" (`7297:4`). Version saved first: "Before Obituaries Section Styles (2026-12-30)". **Waiting on Karl:** publish the main library, then accept the update in WordPress Elements (one button uses `primary-obit`).
+> - **Figma (main library):** variables renamed in place; the Endless Tributes and Obituaries Widget style guides are one, "Obituaries Section Styles" (`7297:4`). Version saved first: "Before Obituaries Section Styles (2026-12-30)". **Published by Karl 2026-12-30**; checked: WordPress Elements shows the new names and its one button uses `color/obits/primary-obit`. Nothing left on the design side; the production changes are with the CMS team (drift entry 4).
 > - **Production:** the CMS team keeps the `--*-obit` names (replaces "remove them all", 2026-12-03). Drift entry 4, the fixes CSV and the Google Sheet are updated.
 > - **Claude design system:** token names, `SocialButtons` and the Overview use the new names. Republished 2026-12-30, version `1798662148-a6e9` (from main@f52e0ae).
 > - **Merged:** pull request #38.
