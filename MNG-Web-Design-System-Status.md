@@ -10,6 +10,11 @@
 > - **Figma version saved before the rebuild:** "Before Logo component rebuild (2026-12-30)". **Waiting on Karl:** review, then publish the file. The repo SVGs in `logos/` are still the 2026-10-08 set.
 > - **Checked:** all 2,329 variants: none duplicated, empty or stretched; 726 raster variants all have the format label; aspect ratio locked on every variant.
 >
+> **Earlier, 2026-12-30,** for **the Figcaption production check** (Karl).
+> - **The Figcaption that moved isn't in production** on any page checked (6 review sites' regular articles, one live Special Display 2026 article). Production's captions are plain Noto Sans or Helvetica: `design-vs-production.md` 44.
+> - **Nothing was lost:** the deleted WordPress Elements set (`1345:29133`) and the main library's (`8120:28262`) match in all 12 variants. The other version, 18px (`3286:42060`, Photo Carousel Widget page, 2026.05.28 carousel), is still in WordPress Elements with all 12 variants. Nothing restored.
+> - **Waiting on Karl:** publish the main library (Figcaption and Photo With Caption have unpublished changes), then WordPress Elements.
+>
 > **Earlier, 2026-12-30,** for **Figcaption in the main library, and Photo With Caption and Figcaption in the Claude design system.**
 > - **Figcaption moved** (Karl, "Move to this file"): `8120:28262`, main library page "New Components (proposal) | 2026.12.30", with its documentation. The old key redirects to it. Then its text layer was renamed "Caption" and its padding linked to `spacing/200` and `spacing/400` (same values). **Needs a publish (Karl):** main library, then accept it in WordPress Elements.
 > - **Photo Carousel relinked** (WordPress Elements, Photo Carousel Widget page): its 140 captions pointed at an earlier Figcaption that had been deleted, not at the one that moved. All now use the main library's; no size or text changed. **Needs a publish (Karl).** The older carousel copies in Frame 12088 keep their own Figcaptions.
