@@ -144,7 +144,7 @@ Feature: Update the payment method for a subscription
       Given a logged-in reader who filled in the card form with details the card issuer refuses
       When the reader chooses "Submit Changes"
       Then the "Update Failed" modal opens over the filled-in form
-      And "Close This Window" returns the reader to the form as they left it
+      And "Close This Message" returns the reader to the form as they left it
 
     Scenario: The back end can't take the request
       Given a logged-in reader on "Select your payment method:"
@@ -170,7 +170,7 @@ Feature: Unsubscribe and manage email preferences
       Given the email's list is on
       When the reader turns the list's toggle off
       Then the reader is unsubscribed from that list
-      And a Modal says "You are now unsubscribed from [email campaign]."
+      And a Modal says "You are now unsubscribed from [list name]."
       And "Unsubscribe From Additional Emails" is hidden
 
     Scenario: The reader is already unsubscribed
@@ -178,7 +178,7 @@ Feature: Unsubscribe and manage email preferences
       When the page opens
       Then the list's toggle is off
       And "Unsubscribe From Additional Emails" is hidden
-      And after a moment a Modal says "You are already unsubscribed from [campaign name]."
+      And after a moment a Modal says "You are already unsubscribed from [list name]."
 
   Rule: The other lists open in a panel
     Scenario: The reader opens the other lists

@@ -129,3 +129,9 @@ Build each from library components. The examples in Single Use Landing Pages are
 3. Take the item off both "To become components" lists: the one on the components page and the row at the bottom of each flow.
 4. Update `components/landing-pages-component-inventory.md` and `components/landing-pages-to-do.md`.
 5. Mark this prompt **Done** with the date.
+
+## E. Copy rule change (Karl, 2026-12-30)
+
+"Error lines start 'Please try again…'" is not a rule for every error line. Only the two log-in error lines start that way, and other errors are written for their case. `CLAUDE.md` is already updated. Make the same change in the other two places that hold the copy rules:
+- the main library's **Voice, Copy, Naming** page, "Words in components" (`8028:25808`);
+- the Claude design system's Overview, "Words in components" (`scripts/claude-design-system/src/README.md`). Republish it, following the Updated-date rule.
